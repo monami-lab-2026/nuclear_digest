@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T22:30:34+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[테크] 세계 최대 '인공태양' 건설 '착착'...내년 2분기 토카막 모듈 설치 완료 예정",
+          "publisher": "내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rNnljcEVPeXFGaEF2QzRvbFJiNEVqVi00QzM1Tkh2RGtPal9scmVZV1JsMXhrb0JpSU9nR2J2WmhfTFp3eFM4bklpMmpmeHZrcExNSVgyQmk2SUpERENaOW9OYjNsc1gtS0d0LdIBcEFVX3lxTE5kY0VSRWIzeVBoVExicklva2xDTVdkdUJkbDQ4cHJURHFhQ3JNY3JiSjRDRXhTQjVXbEMwVk1iWHlNNG1wNHdabkVVU1VYNFpodlRtcTRtb2hyWnhEQWZET1JFVHFRb1p5UmNwSUNmM3A?oc=5",
+          "published": "2026-11-28T10:32:32+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.501,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Honghu Future Energy Co-founder & CEO Jiang Peng: AI Infra Underlying Infrastructure - Leverage Stellarator to Deliver Ultimate Energy for AI & Humanity | 36Kr 2026 WISE King of Business Summit",
+          "publisher": "eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XNFc5X3NQeXZyS1A2M2VFQjBsYXAtZ0hET3JuVDhSWjl5Z09xcUdocjJCa24zZHYySjE3QnJOb0p1VWZfVTRVUzNxQWtiQncxUmRF?oc=5",
+          "published": "2026-11-28T06:52:20+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.348,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER lowers its seventh 1,400-tonne reactor module with under 5 cm to spare",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUl9KeXF1eEs5enlxX25nM041TC1hNTI0ejhHekxUQUlncGEwQmFaR0hEVkV3SXpldmMzazM4Rl8tV3NncUlYRlRTc01oYXFLTkNVblgtSlFjM0JoajFsQW9XQ3VOVGhqaWtVMDNtU0hBdVhZT0VBemFpWTR3bFVoOGxUbDdWUERQcGNCd3dKZ1VMVVd3N2lSOTR3RQ?oc=5",
+          "published": "2026-11-28T06:25:59+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.33,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER completes tightest tokamak lift yet, lows 1,400-tonne load with 5 cm to spare",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDdrUFJLX21tZ0xTYWk0WnZ4X1E2Vms5LVFrSENSTVhQSkZZZnhHRE0yeWdrWWNnc0ozR0pQWU9SUXFDN1hMaGF2V3NFVlFDa0ZfUk1LM1R1dDFXcmxyV21hOEtWU1ZxM0ZwRGVIcHBWcmczTWxRZFdRcWRLTmFFQVN4RURqNmlHZkdjcFY3cXA4X3FzOEt3Qm9HdEo?oc=5",
+          "published": "2026-11-28T02:29:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.166,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Physicists Crack a 44-Year-Old Nuclear Fusion Mystery",
+          "publisher": "SciTechDaily",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkNLTEJwOUtRMDBXUkFHOTFRMzNFaXBvTGk4NkxVNHJoaEdBTlZLM2dPWHpFOHZqWkdaQTE0cDktZXpzRXhUTWZnWnE1MmNqUmhzS0liU1Z0WkI4ZkUzVG5Oc3p4VDJZSDkwcTVWT0tla09WX2hoQmo2Smp0VU56ajU5SnpDZw?oc=5",
+          "published": "2026-11-28T00:20:04+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.076,
+      "id": 4
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 2,
+      "kept": 1
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 11,
+      "kept": 4
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

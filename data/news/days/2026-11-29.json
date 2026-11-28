@@ -1,0 +1,579 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T22:30:31+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
+          "publisher": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
+          "published": "2026-11-28T14:13:23+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan voters back nuclear revival in referendum to scrap phaseout policy",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUxqN0ZOWTJWSXNQNDdxdmNtNHMzV19rZTNYdFNhWVdJdGVNdW8xeE5XY09YZ3pEQ3pwUzhWYnh4Tmk2SHVxRF95cG81VVl3eVJVMTZDVjNmWXhaMnU4aDVvM1RDMWJrSVlGenI4YnJZN0c4UnFuRlFRMFpEOVJhUXhCaWRUcEpYbXI3UFNGZW5XUEhFUzdON2RGemthZ1IzbFlEM1ZfcFpQTmVNQjhEYW5XanVwNi1QczNKRW9NbjJ1VGo5c1MxaTB4UlJCMnRLeVBSY1MzTmpldlFlem5kUXBhSnJJUVBrRlRYRtIB8gFBVV95cUxPV0ttSzJTUkVIRGFta3JWWUV4ejJRSC1wWmVYLVZ5bzV3alFjT0NlanJsMWVUWHoyb0ljQVFOT2xzX1JxTERkTks0eDJwcmZSZVE3UmRNbGxGQUttVlU4Q2tDRmk0VWgzTTZMTjgzT2NxNm5KbWVXMHIyN180blI4NXhFTTRTdFNFU1o1dTllQ0VpV3hDeG1QZzVrbnVZZXVHeHlzbURRbjNuQXBXaVpidktpS1ZUdndtR3FPN1BLeFVuRjlzMXMtdzV6SnFEeUxQV2V3bVFLREl2akpoUU5EcUdyN2RlRmJXTXJWc2FhSXg0UQ?oc=5",
+          "published": "2026-11-28T15:15:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan voters back nuclear power revival in referendum as opposition retains Taipei",
+          "publisher": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWROcjd2S0JfR2RVellhTkhCOExJNEhZQTU4YlpKem9oaE5yX2FZTU1xeFVwdmd3WDZ0MkdZXzZBNnlydXdyRzlWT2dOSE4yRmFFMWhQcHN2dkh4Q3hZc1YxbUl5QndrLUNRSjMtamZtTm81Wl9kZ29jVjRpS1QzUVAtdl92WE9RSmF3RTV3NG1EbUtRUFVGMWNxdUVIVjFuUTJ3Tlg3R1NmSzBpU1RkTXNTT2VlbkVQallLUm1LMlY2eENsZTdzbw?oc=5",
+          "published": "2026-11-28T17:10:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.778,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Donalds pursues Florida nuclear power revival despite industry headwinds",
+          "publisher": "Politico",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk2OG5NT0lEXy1nTjBVVGZMbExid2NhSzBRV1hDa2c0cHBleUZtZDh0WWM3SHVDVHlSbjJ1TjB2QmFMb1labnVFNWNaN2hXWDE1WEVNWXpxUFBlWFZzR09mckVkRDN5WmVxNWRHTDVQbVRTOV9RS2FIYlZ3X2pUZFpCT05TS2M?oc=5",
+          "published": "2026-11-28T12:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Donalds Pushes Florida Nuclear Power Revival",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2dfbmRaeG4tQUJ1RTBrQlNYNzlKTkUyWUJ0djVsRWpPM2p0TlY1VURRU1ZwRmhlUkY0OG9pLVMzQk1PVDlVTTVTOFBOakkxSHJfWUVGYVJQclN0RFB4ZngxN0g2bWRUYVV1M0xYMW5DaXZBWHgtYWZSUTVwa0FNSTVrOHZ5YTAxZHc?oc=5",
+          "published": "2026-11-28T12:39:22+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Donalds pursues Florida nuclear power revival despite ind...",
+          "publisher": "London School of Business and Research (LSBR)",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUE9QbzhqVUZXb1ZaMnNRT2RxTEFhYzJoYzhNdnFLRWNoeTlaTmlMY25ib1lGdFJYdjZKOEhDXzZBc0Vaak9vS0l3OVVvSUVWcmItUlBoa1dtem05bndiRDdrRGNETEVhRDdtZ0xON2tNbWxiWUMtdGFjeE1Mb3A4bEJVYW5TelVzZFl5a3hoT2JOQUhJZkhoNlNHS19hZw?oc=5",
+          "published": "2026-11-28T14:16:36+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.657,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tajikistan Explores Small Nuclear Power Plants With Rosatom",
+          "publisher": "Caspian Post",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkNUcThlbFJHcDZRVTNWbUxQUjNBd21kNGl5bDlYN1BJX0lqNm5CN1U1aXROT1F5eU5oaDBEcFEyQU11eF9BeWE2dmRmQ1MzN0F4cWFpUnBqX1Z4MndhLUVZN1hUNEVFUjVOQlprMkI4VGZGeEtveE1uSnB3aWc0RkRTc0VJTlNhcGRlUzNBQWVKUkdzc21UNEp3?oc=5",
+          "published": "2026-11-28T06:50:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Tajikistan holds talks with Rosatom on construction of small-scale nuclear power plants",
+          "publisher": "Daryo",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzZzT3BMUmJDRDYzOTJGLUtCTGgwckJRdFM4NGNmUnY3NVpvdi1EX29qV2gwcWozY2RhV2ZnSFhaLVVsOXlzbGc5SFoxbVRuM3B6aENqN1JsOU4yQXYwQ0ExN3Voa2FDdDY5aDUxTEVtWF9BTHVXa3RrcC1HRjBjN0gxaWJGMUFUS25CZ2xJcGJqTnZkNlhsTDZuWTlNSXJEQTZfeDhtRm0yOC1pcWlVVGZNbkxrNzVuakIw?oc=5",
+          "published": "2026-11-28T16:11:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.737,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "2026 ELECTIONS President Lai casts his vote in local elections, nuclear power referendum",
+          "publisher": "Focus Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmaDdOLWlkSGJQc1VQclI5S0dNdGl0QWRnVHVQWV9LVjJJLVZzeC1OUU9RYWRiZVpfcTU1YjdtTWRzb0djVGw0WmZibkNvN0FrQlNkcG54aw?oc=5",
+          "published": "2026-11-28T04:41:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "2026 ELECTIONS Nuclear power referendum passes",
+          "publisher": "Focus Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSDRtRV8yT3ZIYmc1c2ZBX0V6UUV6cktOOU1jTTYyNWFKbFV4SWljYXJ6UVZfTDZDYXFkWm96UHhncThUQXFPNVdRamRJTTZqZlhDWjF1MA?oc=5",
+          "published": "2026-11-28T14:29:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.666,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국수력원자력, 체코 두코바니 원전사업 협력",
+          "publisher": "글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neng1Zzl3ZjJaZmVhRDdVMnp0MVFjaFV1VWtJczVNNk52eDYza2hDeUR4UkVvenBSY1A0dEI2RnkwYkoyRWJMZEo2a0UtLURmLUdlU3B1eVlJTUIzaG1kd3pObjBrWTAzcjhRVEtRd1NoVTlo?oc=5",
+          "published": "2026-11-28T08:22:41+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 체코 두코바니 원전 건설 준비 본격화…현지 협력 강화",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBanQ4VWlSODA4NVRzamt2VG9WdDFxWmhmc21KczRudTVmZDNCY3FUaVF1M2dDc0ZrTmxBYXcxYjU5ci1qcFF4enI3WF94NFpTbTFGTVJFQ2FKOFdJSHVOYWktS0kyN050WEx2X0pKUjNvUQ?oc=5",
+          "published": "2026-11-28T12:13:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.572,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "필리핀은 2038년까지 원자력 발전을 통해 전력을 생산하는 것을 목표로 원자력 발전 개발을 적극적으로 추진하고 있다.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNekFPbHJERGl0b2pFS3owNXg4dWxoZ3VyNG9kcDBKRDlTLUtUQmdGemNhdFNFSGdPR094Qy1YNzRoM2lZejdhcENRY25DNEFKaWdhQmQ5Y1E1SENzNFBjaVBDMFdhREVYbUFKNWxnYXdZYVVPVVVENGRmNVl5MEdkQXBmNjVwdHBnSUxFWmxJVTFWM1FJbUFQaGdTZG1yM29SNS0wZjhiRWtMZw?oc=5",
+          "published": "2026-11-28T10:21:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "필리핀은 2038년까지 원자력 발전을 통해 전력을 생산하는 것을 목표로 원자력 발전 개발을 가속화하고 있다.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3RvTmVJTFpHTWxHdHRZYWpUVHJiTDM3cnNsRUV6WXV6UTV5UDE1Wjl1ejZHV25fTkVlVlFyTFY0REt0eE1lUmx3OUR0RjRfbG1EYVBTNnZTT08ya1hPY1UzT0tXRmNSRGxfTXB2M2RjekVqeDlBVzdGbVpTSnoyUTc5NzVzTlBzckJWcXBvcFNzWEVpTXpSaVJUZ1hXQmNmV1dPaGRmRQ?oc=5",
+          "published": "2026-11-28T10:45:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.51,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력본부, 8개 기관과 드론테러 공동대응 협의체 회의",
+          "publisher": "투어코리아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GejJDSThhdE53NHIyUGJVWWF3d3JZRmd3Y0F6SlZvZ19Ra2hWRjg2dXhsOVhlTlR5enRWeFlFSjBXZnk3VHV1VDIxNWFqbkhRYy04UTdiZlhyWGkyb19fbGlkRXlNNDUtYWVycTlB?oc=5",
+          "published": "2026-11-28T07:26:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부, 드론테러 공동대응 협의체 회의 개최…통합방위 유공자 감사장 수여",
+          "publisher": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWZkh6aUxxT0E2UkQ1N3k3dGxtdlQzYUw1Sl9aMWlCbng4WUsyMFZHdG1iOThsRDV5eXdodmkyTDdZTEZnUGczSi1rT2R2T3ZrOVEtQzRHaw?oc=5",
+          "published": "2026-11-28T09:46:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.469,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan to vote on restoring nuclear power as AI drives electricity demand",
+          "publisher": "Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2JHalFkdkJvN1U4d0Z5QVQ4c0pKSEdJcXByblo3TVdSckM1UWhaemsxOF95MjJGS3NUVzZhOGFmMDB0dmc3VENKVEpBSEZtOHY4eTRkSV9aaTRXU0stbnFHdjZpbzJrWlRzNEY2Y1NGOU1nRklBendYQ1ZPZjlwUXgxSW9CeG95ZUE5VjZmdEtPdWRqWXlPV01xeDF4b2hPRjQyMTRaZ3VKQnM?oc=5",
+          "published": "2026-11-28T00:23:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan votes on reviving nuclear power as AI lifts demand: what to know",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnJ5U254YUZITERMa0xHVU1kQ1JTU18zZC1YR3g0MU96aThLUzRKTUs5Z3pUdGp3SGlKUVR5UmM5bXkxVTc3c3lXQjJMSVVfbUg2aVZuekhuMWpHRTZ6b05oWnZmSF9mLVp4SjhiSkNuRmVZYlBveTF5dmdqSHRqcFFMQUhEdGdiWDRaN2FUaTh4eENOSWc?oc=5",
+          "published": "2026-11-28T05:05:59+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.275,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "올해 중저준위 방폐물 832드럼 경주로…대전에 2만9천드럼 남아",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QLXc5dURXNVpnRDVFUzNmWGlEa3ZEclVROVRMVlBHa0drMVc1ajQwaEI3ZnBlUUhWY215WkVDajNoOXJ0dDExV3d3ZVd0WWlJOEE?oc=5",
+          "published": "2026-11-28T22:00:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.979,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "고리원자력본부, ‘소통고리 대학생 자원봉사 공모대전’ 시상식",
+          "publisher": "부산경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zMmZsV0ZWM3dBR0xQSVJWZ2VQQmV1eWZ2ZFhxRDltZWEta1dwelFSMlA4c0pIZHc0aVBEQXJjc19VME1aN01zYTJGVjRXOU56NEEwVm1rbC0xU2VFaDJPaE9CRllOQQ?oc=5",
+          "published": "2026-11-28T21:56:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.976,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "영국 전력망 하루 7300만 파운드…원전·SMR 확대론 급부상",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uVjhTY0tKOGo5Uk9wNEZJMHVhOTV4MEo0MVhxUnNJZmsyUVdZU0gyOXloTHpGcXMyZFlWSkVIRnRneFpodUpMbU9qQ3dEbExaanVhaGFXLWVKTmptTjQ1NFlTeVc?oc=5",
+          "published": "2026-11-28T21:47:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.97,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Remote-controlled robots repair eight difficult steam-pipe welds inside France’s Flamanville 3 nuclear reactor to meet safety requirements",
+          "publisher": "EcoPortal.net",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PTUJIYU1idlZlRHFudkJpaXRXWFFZX0RrcmZTLVRXZjFFRHdqai1wb0xvdW5ZWE5JdklIajJqclNsckFQRnpnR05UMlc2N0RpVC0xQmZpU09iRzU0ZFVXZ25EOWV5bXFZS0djMVJmNzNVUkdheDNTMHcweE5Ocms?oc=5",
+          "published": "2026-11-28T20:55:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.934,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[심층분석] 보글 원전 7년 지연, 설계 변경만 1만2296건",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41Ulp0Rno3VDAzZTZYMDB6TFQzU2hQbllYekdSbjBXc3pOMW51R3d5dERrcUZSZzBtZE9fVnAwcGptVVE2alRhUUd6VHRGTWswSjM1YmxaRWNvZTVqbDNQekwzbHk?oc=5",
+          "published": "2026-11-28T20:32:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.918,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NASA Seeks Partners for First Lunar Nuclear Reactor by 2030",
+          "publisher": "Neutron Bytes",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkhXdmJqMC1uUkEtZm8zUVhCc3kzUHhtbkxsX19za1I4VHZjX2ZKNzU1U3lrZmlkazh1Tzh2bHp1SHBXWGVDbjhHTzEySnhfUXBOSUJBc2NsZzVITVd4bm5qVWNfZzZZU3ZXVEpLNWhiTUFsd2dWMzNubFd6TVJid3lHTUdsdUNRRGVoekMyMVhxbHFxQjVBOA?oc=5",
+          "published": "2026-11-28T20:31:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.918,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Oklo's nuclear reactor growth may hinge on Nvid...",
+          "publisher": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXk1eVpqb05KZDYxRFQyeUZPNEpXRzY2U2ZqdWtPQkU0Rmo1T29CdHNNQmVOUENJMkZjVC1Mam5qd0dTaXV2emZoU2dYb214dVIyRkt6QnAwUkhNNUxQZFNadDQwSV9YTDI5M1U4ZHVQeVA3Z2NWaGUyUTNaZDhCVGFlQUVtYThKc25LMFgtQjFSYmV4b180X2ItMnd2bV9OckYzU3E0ZGN3Vk5veUhN?oc=5",
+          "published": "2026-11-28T20:26:04+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.914,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "유럽 원전 규제협력 강화…건설비·인허가 지연 줄인다",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JVHp6TWV4TVdIRFR6T2t0QTRpUnJvekt4V1dTVDBMUi1oS1JQN2dQak1XYzh0TjBNR3FnN2lqaU84M1J2cnNyNGNmb0dFS2Y1VXBCcm5TZjcxTDcyVUdLTERaTmI?oc=5",
+          "published": "2026-11-28T19:39:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.881,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Egypt prepares national grid for Dabaa nuclear power as Essmat reviews supply security",
+          "publisher": "Dailynewsegypt",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjZiZy1jWFJxR1Q1emNNWnlkdWR0X21FREJORndjQlVkNUw3Y00zMi1ib3pEMzZOZ1JmUE5QRHdxejB3VlRVaktIN19BbkFLVzVlMkExcC1qWTBtTXdnZEF1MWJzUW1XdG9jN2JNUjV1dmlzNC1BbW5qcEFFeGQ0N3Q3RlBaRUJYemNDWTlQQVJoVlBhMUsyLXNsR0FYME5ZOTdubU04YklPX0NPMTJSQ2Q3V2VGdzU3d08xdExGNFVraHc?oc=5",
+          "published": "2026-11-28T18:45:36+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.844,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan's Population Supports a Return to Nuclear Power",
+          "publisher": "blue News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDE5R1YtZmh5V19iU3dDZncwREFLNll0OHJsQ1U5aE5rV2IxYW90YzBsU0NTTjZMZ3pBUVo4YjQ1OVJrdjVIb2d6cURjUnQzMzRLRjFWbzZhcjVFTWtWX1hhX3R4bmNEU2pHU0dfVmpvU3kxNUVHSGs5cmNIOXF3dkRnTWpxS1UxOWpvQnRZMEk2ZDcweDQtVDhTaEY?oc=5",
+          "published": "2026-11-28T18:39:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.84,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan returns to nuclear power but remains dependent on imported gas",
+          "publisher": "Tomorrow's Affairs",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnp5YkZpSThJUm1ubU5tTzgwWW12TkIteWdzZkNkUTdGUnNmS19jMkJhdkdBMXBoNU4yVzB6QkZoWVFsUmNHRG1fNVUzVmNvWFlwLWZRdW40dGt5UGdiczhocHJFM0ItanAzcWNRUnZfcFpXbkJBRG5vbE5IcFhQRFMxSWpXQkMteU83ZnptTW05SFdtdS1TYVZTbk52QkU?oc=5",
+          "published": "2026-11-28T18:18:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.825,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "SÚJB: Zaporizhzhia plant's nuclear units are undamaged, systems are functioning",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2pZdHhOTVpCQ2RvamFQV0tieWU5dkI1MDhtQ1Z1NHpMZGxydVJyNUNTQjI5UGNISUMzc0VCTUJONjZyRk5KbWYycFNmUkwzbVFkT1V5a1dZWlFYcFpOeVQ0aFdXSUdpdWtHSnFaYmxPMEttbG1HZks3MXYxaGtWUFBILVJsSXd3NlNWYTc3NUZnT3QwMEg2d19vbUo2OFFHOUI1bDVfd2tPZUluYTN3dGZwOWxVeXc?oc=5",
+          "published": "2026-11-28T17:47:45+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.804,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Poll: Most Germans oppose classifying nuclear power and gas as clean energy sources",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWQyY3V5by1QZVBGVUR6S1JTR21xLU8ycmFPeFJ2a21EbmlDaGJSLVRTNWpRbC1RUndiZzl1VElCaTBuNnFTRDZ4d3BFbjBLbkxCMGF3UmozM29ZSVIzb3FlYkhTWHZxWElIUG5PNldzenFYX2dMN3h3T2RyaVhieHA2X2lHN0stRFVqTzJnV2NjaTBKUVdlWG9leGlxdVdWWEs1OVg4ZHdmTmdfZ1BDY2Q3LV8xalE?oc=5",
+          "published": "2026-11-28T17:47:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.804,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia targets Ukraine's substations as first freeze sets in, putting nuclear power supply at risk",
+          "publisher": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2luQlcxTGJtZFpZYmlhMkdVYWw0eE10a3RzV0hGNVJzeHRRc3BsQW9ZWkFiQVdWTnhSVHNLcTI3a1NHRFI1c1p5U3lIVWtVN082bHVJdGlNQXZHWGc1MWppZENyRzhRUGtEX2VTZG9zU1hXQjFaeDdzV3lLUEFIZnUtQU96WUE3QUJFYXJJR1M0RkVoXzNFOENlOVUwd3lkVWRPVEJkRUtJejhTNjN2NWdJaGlldk5TN3NMVXVtMkQ4alQxZGxXR3pNb2x3QQ?oc=5",
+          "published": "2026-11-28T17:24:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.787,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+          "publisher": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMjBQdndHdGpWNC1TNy1McFNGZXN6U096MEY4amk0TlhMVkpTY0lyazBibjh6NGUtY1Zfcm9sVk5iWS1xSTFhZmZmVEpsaEhUX0FhWUFpRHBabkpxSXZfV0luMmR2TXh6MU1YdXpEdlE5T1NhZnVFeQ?oc=5",
+          "published": "2026-11-28T16:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.729,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI·반도체 전력 폭증에...대만도 탈원전 정책 폐기",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZlE2NnlTX3U4NEZJdzgwbmJ2QjFtVkIzTHdQczAtMVZ5TERTTy1TUVgzeWJsVjdMVkN2cnNBUC1CT1N4WGVGb2FnQnQ5MVBLYzlNMTF5LXRqUQ?oc=5",
+          "published": "2026-11-28T14:26:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.664,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"청년 창업이 지역 나눔으로\"…원자력환경공단-경주시-위덕대 '맞손'",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aRkFzMTQtd2x1MzNVcXd6b1BUcVg4UGVGektaRjdHQ0p3dU4yRXk1dWEwM19iVTI3TkFvM2VvVVoydmNCOU1zaFozNXkwNFgxb3FNUUJ4UG5rY1h4ZTlJaS14Nm1aS2hUMFUxRWhB?oc=5",
+          "published": "2026-11-28T14:04:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.649,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘탈원전 정책 폐지’ 국민투표, 찬성표 500만 표 넘으며 가결 기준 충족-뉴스-Rti방송",
+          "publisher": "Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLanI3M2xrc1ZPLTFhSHZvMnNlejRNd3JSV0hjMmtJUjhIcVFpZ3dyeWlCWFlzMm9seTVSb3BIdTZMR1daMFFfbVRUNUdIbW82ZXVjMm5HeFMwdnZM?oc=5",
+          "published": "2026-11-28T12:57:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.602,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "국제원자력기구(IAEA)는 왜 이란의 손상된 핵시설에 접근할 수 없는 걸까요?",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHhZZHRKemcyRlFIMG82cmZNQWswU0F2cDJ2UFg1blR2amJjdkxjXzB2WkFmSjRhVjZ3NGVVQUlick9zZjRsd2Rnb1I2VEhuZE9kd1lPVUk5LXpWQlYwRDNWMXZidGF0MEpUSWtLcHRhM21iSFRSX2lwQWUtOU9UXzBuaUl3Mm0yalVwLWJRQXN5WXVucEpya3l3?oc=5",
+          "published": "2026-11-28T12:37:41+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.588,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "모정환 특별시의원, 원전 주변지역 주민 안전대책 강화 촉구 > 뉴스",
+          "publisher": "더코리아",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03THA2dkhWVWlBR2E2UlFxMlk0S0JLN2dpbF9ZQlp2UkxneGw0ZzN1TnpvQzBSaXhSOHE3dk5YaGcyTWNObXd5bWtoYw?oc=5",
+          "published": "2026-11-28T12:25:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.58,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경주한수원여자축구단, 창단 첫 WK리그 우승…새로운 역사 쓰다",
+          "publisher": "GBN 경북방송",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41SUhuVDgzRTNLTEtmS29MeExudUFwWFlna1I3c1FYVmZIaS1HMVBtWVRLVENMVU9kdWxMZzliVzVUZzhtcEZYaEx1ZEhya1RWd3ppR3dDWmQ0V0hwTUlRNHVTVGlZRE05Z01QcXZ6LTNMVTRSTERn?oc=5",
+          "published": "2026-11-28T09:54:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.475,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력환경공단, 경주시⋅위덕대와 청년창업 지원 협약 체결",
+          "publisher": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZX0xxWGJSVW5za3ZMX1N6Z3RiTmFSUkpJbnRBaWNjdkQ3X1RuemFtaWl1RUJFVmZDNTVINm9kSmV4YTkySEpQRWJnNXVyWVpVWnRCUUJR?oc=5",
+          "published": "2026-11-28T09:52:15+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.473,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 55,
+      "kept": 43
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 14,
+      "kept": 4
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 50,
+      "kept": 45
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 174,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}
