@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T22:43:05+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "XIM University confers honorary doctorate on UK fusion energy expert",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWjh5Ty1XV0RjcXNLVE5NVzZNZ2hmQWZwWUN1eU5HV3ZpazV5Y21GbW5jempLLVlXVXd3eHFGdmFVVzZ5TDU4UXRyWHVWRllaRkl6X2VmdXY4cWFfcU5DMFhESFR1Y0ZrZ3o2bzlDXzdycldrektYSmlZMUxIZzVkUDVwcXFSekU3X0hOVkpSN0lzWG5oQWk3Y0QzXzVXcFdObTZObjVScXpiSkprejg0bGxBejZxWmxjOWVtQmhNV0ZrZGJ3RllnZmVRTV9DWEcxbDI0Wi1MeFBjMVl4TDQxQ9IB5gFBVV95cUxPSmE0anNsdEU4Z094RllsZ2N0RC1PaDEyMEh3WHNmMDB2MG5DdTRLVl85WjFkWDlMcEYtNU4xTG9JcENQd2NZdG44YWN6clBEV1pzWjlWNE1DSUdRLVIxYmthWXVaeFBpWmN3bUlZYXpjb3BHTWVMN0F6QzVHZ2JLdUpuLXFiV3laYlZyY3BRYzJHd1hHVDFnZG1oYjBjanNkanpRLVduajZBcWlKYzdKYzdRcEQzMmMxSHM1OHJhdFVQT094NFFpMkNxU0owVGZNYmJzYWJLTFFWVGh6REZFWnlrakdpUQ?oc=5",
+          "published": "2026-11-29T11:18:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.524,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "세계 최대 '인공태양' 건설 '착착'...내년 2분기 토카막 모듈 설치 완료 예정-Xinhua",
+          "publisher": "신화망",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yRk85bE9xejE5R3FjVlFxajF6Q3l2S1UyTnFPTUhOSG1nSXJUeUxlLXh0WmRKcTJuczNZVktCY0NmRXYxdGFJOWt3NjhBNEtzSXU2TThPQnJ0NWZCdGxrWkRZem5DREtLUjdZZDllZEUybDFxaEE?oc=5",
+          "published": "2026-11-29T07:29:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.365,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "세계 최대 ‘인공태양’ 건설 속도…토카막 모듈 9개 중 7개 설치",
+          "publisher": "뉴스아이이에스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySGVFVlFsNGNNbjdaSDZONkpjTlNHWnU0R0lUcXlVamJjLWVzNUt1UVZqZTRsSEdpcTRFTGNwUkJkSlVnVkJhRnhZZWhtRWZQZWlHeVB4d213Ni1ZYTVFcFJ6bm4yZlVCdnAzNmZ30gFyQVVfeXFMTkFxUmFFS09GZUlTcXlNMGE2b3JFSjFscnE1aFY0UmlCNHRPTk81dlhmd3p0MURqVWFwdk5FaGFETE40R3VNb3pOVmtwYlBHY3p4RzRqOHEzNUM3X2hpbzZaSC1rSlBDTEtHWlBjLVlDaWJ3?oc=5",
+          "published": "2026-11-29T04:25:53+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.238,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[미래 에너지·테크] “AI가 핵융합 완성하고, 핵융합이 AI 떠받친다”… 이경수 의장이 그리는 ‘인공태양’ 상용화 시대",
+          "publisher": "AI넷",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9HYl8xMDB0T0xWQ3I5QVRoRnB0SWZTaGJIRmdORWJORVJkbEpUUm9qVEFwYnJWb2JKRmZqRzN2cHRjZw?oc=5",
+          "published": "2026-11-29T01:51:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.131,
+      "id": 3
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 3
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 1
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

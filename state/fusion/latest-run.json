@@ -1,22 +1,22 @@
 {
-  "run_date": "2026-11-29",
-  "started_at": "2026-11-28T22:30:32+00:00",
+  "run_date": "2026-11-30",
+  "started_at": "2026-11-29T22:43:04+00:00",
   "engine": {
     "engine": "pending",
     "reason": "waiting for the Claude Code session"
   },
   "stories": 0,
-  "sources": 5,
+  "sources": 4,
   "feeds": {
     "gnews-ko-fusion": {
       "ok": true,
-      "entries": 2,
-      "kept": 1
+      "entries": 7,
+      "kept": 3
     },
     "gnews-en-fusion": {
       "ok": true,
-      "entries": 11,
-      "kept": 4
+      "entries": 7,
+      "kept": 1
     },
     "wnn": {
       "ok": true,
@@ -34,7 +34,7 @@
       "kept": 0
     }
   },
-  "days_rendered": 26,
+  "days_rendered": 27,
   "status": "success",
-  "finished_at": "2026-11-28T22:30:34+00:00"
+  "finished_at": "2026-11-29T22:43:06+00:00"
 }

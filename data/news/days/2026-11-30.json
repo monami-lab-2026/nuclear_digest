@@ -1,0 +1,755 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T22:43:03+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "수출입은행, 두산에너빌 SMR 공장신설에 7000억원 지원",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtV3VDbTRKY0ZYbWIzU2psUGlrYjgyLUNZRmQ3ZzZraWtUeVBCTmpmTUhwWUprUUVyLWNKODlSWEdxR1NCMWtXWkF1bHdNaXFWUmtPNmFwMnJheW5mbGp3atIBeEFVX3lxTE42UzMyeHVLX1lnNE41WUIxV2V6cUc0QlMzRFlNS19Uclgxa1VBYTBUV052UUg1bUFNdnlMX3gtalNfNzJ1VEpKYjZ3THl3UXcta0lYMjg0LWxqblNFNnlXaHZ4ZFQ3Q1hlYW1FUnJFRzRTYVppMklSbQ?oc=5",
+          "published": "2026-11-29T00:01:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 공장에 7000억 원 지원…연간 20기 생산",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUDdjSHNVNFNoVmZ1LTk1TTNuRlJUb2lGWkpjaDFGVl9sZms0SFlBQ0tqcHhiYWQ1cGtuS3Ywc0l5RUVGQXkzTFRrRDF1cDNwb2c1Qk40SE1mdW4tWElYVkIyY2ZZc24tY0xwMExreUlFWkNBY3M1ZkFRNWFLM1IwQ2VrOA?oc=5",
+          "published": "2026-11-29T00:38:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 생산공장 신설에 7000억원 지원",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9USUtwZnMxWDR6VUF4NlhzRDFxb2pVR0JDYkdueUtLUWJiREZucjlMVzBKX2xnMlRZQ01sZWgzUllTSkU4UDFSandtYmhOUE91NkFsTWs1TF9qelBTMW81VjlOdXNIVDRvSy1HZnlB?oc=5",
+          "published": "2026-11-29T02:30:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 생산공장 신설에 7000억원 지원",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XaWllNnJJaG5TN1p6aW56TnVSTEo3OTlnRnVXcU1ZUEZnN3VlRGNMM0dRRFNTQ0xkeW8zMjFhX2tYTmJYcGtPRldqYVhhOTk2YW1LQ1lYU1dTSnd0eXpkUGtFTzhfUHBnUXo1dw?oc=5",
+          "published": "2026-11-29T02:30:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 공장 신설에 7000억원 투입",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmc5MUVwZDl0WHI4RVFER05IVURMbWwxM2taclJGampFZXNkNVBkc3dSTXBnNUJycFlRMEFEN1VRbVdSMDg2VEcwTHV5RTZ6czV4TWlaOGRkWHN3Wkpza0NBd3FCRXlnUkNTRmpvaVZMaEJOZ0I5Xzc2Nm0tVDRadw?oc=5",
+          "published": "2026-11-29T05:24:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "두산에너빌리티, SMR 전용공장 신설..수출입은행 7000억 금융 지원",
+          "publisher": "한국정경신문",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CQVgzcUdRblM4MlVXV1QtMjJGQk9FSExWUU5lSld3Y3NEa0lzOTBvYk42dkVqNHRsZ2N5bWV0NXQ2bnFod1Z6LVVycllSUlJUWkE?oc=5",
+          "published": "2026-11-29T06:39:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "두산에너빌리티 SMR 공장에 수출입은행 7000억원 지원",
+          "publisher": "경남신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rVHMxMVpCS3NTdlBXZGpLaWo4T2NHa3I2WjFtTTFfR1BqdFJqZVFGWEozMVVJZS1uUjhETmtGekJaaVFuVDFiQTFTNU1pSTdoNGYxVnBUbzdiTlQtdjExLXRNYTVIY05PRldN?oc=5",
+          "published": "2026-11-29T07:59:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 생산공장 신설에 7000억원 금융 지원",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XRmFzV214STdKNmNFVHp2b1FrcW1yVjl5dFFSR3hBWmx4RVhDaS0tc1VDLWhLel9aRkF1Q0dUbDVMcDRxdFRHQW52VGpMRUZ3c0dFaWpvNl8zZw?oc=5",
+          "published": "2026-11-29T10:56:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 창원 SMR 공장에 7,000억 원 금융 지원",
+          "publisher": "한국IT산업뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fblB6X2twdmxhZEttaXhlcnVXcVVVUmRXMFZtS2UyZzRJdkZzeWtIVlBZNW9kb0IwaVdrTUJRSVhpTmM1ajduWDBmdEo?oc=5",
+          "published": "2026-11-29T21:59:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.97,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan votes to end nuclear-free policy, opening door to nuclear power use",
+          "publisher": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFJqM3d5VmJEeUFnd09DYmZCV1BvQTZScjk3bWtuYWNVMTA1dUhUV2YySmgzRE5tU2Fva0g1UTV2YmFmNkU3Z29JbExIR2Ewbnk3djVyaU5MeDVraEpySW1FN0JWb19Odzk0cXA2N3B1OElVX2VaSmQ1RlpZcW9BamNtZE1POVpULU1Jemk3eDNLT0xOclcydHBrMEZDMFVicFJncGpUbjRSaTdUakVJYnFBdTJEZnhBOGU3ZGg3eWYxMVRIeGM4Mm5LeGlSM05TTGFDZDkzdnl5Z9IB2gFBVV95cUxQNFJqM3d5VmJEeUFnd09DYmZCV1BvQTZScjk3bWtuYWNVMTA1dUhUV2YySmgzRE5tU2Fva0g1UTV2YmFmNkU3Z29JbExIR2Ewbnk3djVyaU5MeDVraEpySW1FN0JWb19Odzk0cXA2N3B1OElVX2VaSmQ1RlpZcW9BamNtZE1POVpULU1Jemk3eDNLT0xOclcydHBrMEZDMFVicFJncGpUbjRSaTdUakVJYnFBdTJEZnhBOGU3ZGg3eWYxMVRIeGM4Mm5LeGlSM05TTGFDZDkzdnl5Zw?oc=5",
+          "published": "2026-11-29T05:45:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan votes to scrap nuclear-free policy, opens door to nuclear power",
+          "publisher": "The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpubnNka3V0ejVNNE9vejd6VktZODFUdDBmYXk2YkFmSEhCSldxN1FhTDNfZXNGa25WV2xEYmRESXktcVVIS282cktLVWI4SHVqanlZTFU5aG9SZ3NLTjQtUG1WQVQ2ZWpsRXM5S1J1aDhwSElYTEduSDNEREo0N3JvYUhteXhOSXZqTl9LZUZYMlBUY1lyb0ItbWkzRlRCQXfSAa8BQVVfeXFMT0k3eDU1emo1d0pLdmZSeWJKdUx0YzBKejZQNHhySXZOcjRDVi14RmFkSzZpS1JhemZOMVR4MkNuNC1RMk95QlZ3c29CM3Q3LVR2cUd2REhXbjllNWFUN3MyWHFWTS1vS1pLT192d1NWWGF6U2N0SnBDYWI5aUJFUnNDUFptQmpIc2JWdV9DS19vZnN4dFRlUV9nMzVQX2FWRVFvcHJhTG9GdWRiZVJzWQ?oc=5",
+          "published": "2026-11-29T07:20:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
+          "publisher": "WCVB",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTDNoQU05MTdPbDdCT2NwamtpRmtFTk9oTWR5N2t2aWJBSW4zNzdPVmFiSjJLSG1WX2tnWUdLcnpHNjFLMlNJMDVpOG5GNHRkbk94d3Q1M2xLR1R1YWZ2NzN1cUxLVjhFYkMwNHRiUFdYWWRPRUdSR1ExOFZUUTRJbDlHcnZzVFEwS3lLSmtZV2tiMjlh?oc=5",
+          "published": "2026-11-29T11:27:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan voters back scrapping nuclear-free policy, opening door to nuclear power",
+          "publisher": "en.bd-pratidin.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwSU05dHBQWks3SUJ1SjVaVkJuMHpNWnNPVFdPVFhxZXNtRkpyRzNTRXpXTGlMT3lsVTg2SjZOdHgxa0wtbFBfanRIdW0yVHlsR2IwQXd1aXVyWkxxS25WR2w2bWF6MmV6?oc=5",
+          "published": "2026-11-29T12:18:48+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan voters back scrapping nuclear-free policy in referendum, opening door to nuclear power",
+          "publisher": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWV5UFo4SmJaT0xTQ29KWXJHSGxzcDNhX28zN19uR2ptcWhvNXJjQ3U1MmItTmRGLWZLM283aE11WXRRbkg2TXhpV0YwRUhpQ2JlU2dvYUM3UzlmVkM0SHR5VngzWTlTeWFYcHNxbG9zMWZ3NXNCVVA1VFRVQ2RPZXNhTnljaGZjNkRId3U4V1lVZ0RWaDdpdFlzM0RMOVg4eE4tdlE4WC1DWkVWUVFiYXZzdU1SS2g1QjBUSVpMakgzUUo1blZHR0xTalR1a09ZWmJJYtIB2gFBVV95cUxNcVphYzYzUV8tRjMtdDhCTUF2eU5OTHBKQ1BNNnFlTWl4WEtyb0JCVlRRZXZNZXZOd2xEbkduS1lYSlZ5Ul9xeGR5Ym9pcUZtNXgzMVRQazZFdnNZSVFWYWM0N1dnaDdqUEpGMXU0d3B1TnQwZDctR2UtSDlIOXI0ZTBXUmZOcGp3VU0zdkw2clpKOWJ5S3JrVUdZeU1WSXRmV2RTVm1qWGRFWVRPdzItM25OcFlXdDBxem5OZjFrVEFOOHd4Y0JleHd5ZDFkRVYta0lkM01CajBzQQ?oc=5",
+          "published": "2026-11-29T18:59:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.845,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Fd1BPWmZ1eVRON3ljYjNveFBfYWVabFNKaXRRTTRkSGpsRmR5WUl5TFRyRHVUSU92VUJaR2RxVUdlSFVtSEgtdDRtTjJ2X0N6cThqYjM4anVFSkhDLUJOYtIBYEFVX3lxTE9Fd1BPWmZ1eVRON3ljYjNveFBfYWVabFNKaXRRTTRkSGpsRmR5WUl5TFRyRHVUSU92VUJaR2RxVUdlSFVtSEgtdDRtTjJ2X0N6cThqYjM4anVFSkhDLUJOYg?oc=5",
+          "published": "2026-11-28T23:00:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
+          "publisher": "조세금융신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1US3RTMkZpRmpHOWV2MVZFV1NoY041TW1hOUJlRTJKVngwbFFyVU81T1BNMTZlbDFOUFFoeURPWXh3aDJ2WGNOWFpMN1gxRXUtd3NodXpPeURtTFNybERLcW9tOA?oc=5",
+          "published": "2026-11-28T23:16:16+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 창원 SMR 전용공장에 7000억원 지원",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSHl4QzV6WXF2VWV4dFAxN0g3dEY1eGhLRzNNSlFDUjU0bmotOXBrdnlzamp0UF95QXNPQlpNV2VqNmNHNlRvYV9NTUpZdw?oc=5",
+          "published": "2026-11-29T00:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 'SMR 공장' 신설에 7000억원 금융 지원",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOMjZiekxiUlJmWm0xQThnMmxkbTc5N2ZETDN1QjZ5WWViMnczcElmUTBLU0xTSlM4Qk5JcXQzYmZPVXNwSUJtd1pSS3MtNmVQYlk4Y0JFQ1NzdEZT?oc=5",
+          "published": "2026-11-29T00:25:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "두산에너빌리티, 창원 SMR 전용공장에 수은 7000억원 지원받는다",
+          "publisher": "녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oU0ZyRUVMODVCT2lJR0pydnRhZXk5SmptMmY1WjBEaU0td195NEJSTFNfRV9HWk1LQ3JvMWt4SVdkNncyLUh4elRCcWhnaTd0c3hWYk1YLXF1TXpsQmgtMDZfNDBabU5z?oc=5",
+          "published": "2026-11-29T01:42:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수출입은행, 두산에너빌리티 SMR 전용공장 신설에 7000억원 지원",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hY21mYVFRcFpxWFExekhUdVE4X2g2X0JRWUk1RC1TQjRXMks0UVZiNG45SXRTcWlPV2g5VUo0ampXSEI1OTBRX0t3S3FEa3FoLVlYRA?oc=5",
+          "published": "2026-11-29T02:12:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 SMR 전용공장 신설에 7000억원 지원",
+          "publisher": "대한경제",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSnpuYUptQ2pVcy1PUkhldHBmMlBnWWplYTlydWtHaGd1UmE5MHlnLXpBNEhTS1pUTGRsVy1NRlFEbkF1YUdCYng2QmxzUURCcFRQaVhoeEdNam5JaWg5X0RTSkhzdDgyTmowWlB3WC1xOXRu?oc=5",
+          "published": "2026-11-29T02:38:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 SMR 공장 신설에 7000억 지원",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JSktzZzlNNTRoeFhJdlQyZmxIRVFwZEdOUHpCQTZfMk45Ql9Tek0zLTVNeW1GOUxKQ0ZwZC1MdDM4NTlQVzZDVnFqbGhnV3YzZHVNTHduTEvSAVhBVV95cUxNSUpLc2c5TTU0aHhYSXZUMmZsSEVRcGRHTlB6QkE2XzJOOUJfU3pNMy01TXltRjlMSkNGcGQtTHQzODU5UFc2Q1ZxamxoZ1d2M2R1TUx3bkxL?oc=5",
+          "published": "2026-11-29T02:39:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 SMR 생산공장 신설에 7000억원 지원",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDVBcVhLVEdHLWx4NVlKLU45am1WTGNScVNMRlVRWVZFQnBfTkpoTEQ2NXRFX0FGQUZCOS1RSFdVSmVqVHc5b0NUbjNCM1ZTcXFkT3BGOGJCUWtuZzc5aEZFSTFicUlTV3ZUV0ZKc2xUQ0R2dnRpVTcyMWh5LXhSdWh3?oc=5",
+          "published": "2026-11-29T04:09:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티 ‘SMR 공장’에 7000억 지원",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BZ29CV09qSmROOWhOcXRVcFBJa2Q4dE1iekNCc3VNTXptWUdDRHo3Tng3NGdvUGpBZDJmM21mZTdKMl9udGZQblhSUVkzV3EwZXfSAVNBVV95cUxNUDRzNHZ0WWhPaVlFTTZmc3FUN2pBVy1XZ1pQQWc2MXI3WVJOMjJlU2hiQUI5TFlTRWxkTzhNdndtNE9uNXdDLUpwcjdSMnNCRmRCWQ?oc=5",
+          "published": "2026-11-29T06:39:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "두산에너빌리티 SMR 생산공장에 7000억원 금융 지원",
+          "publisher": "비건뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLU25rZHNrYVhkLTlEOTFZWTNjZUoxNUtJV2dfN05pNUFJaEdzMnh6bGZGZHNvZWJuZmtjVldDN3RFRWZCcFVEOXRHWVY1LVdZZnpEOHl6QWcwLVZkdlVxLXpuRUZHZw?oc=5",
+          "published": "2026-11-29T15:47:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.712,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력환경공단, 경주시·위덕대와 청년창업 지원 협력",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VM1cwbU1DckgzZmRXVWtMWWw3a1dOcHZsUld0Y0c3X09MXzRKbFpHam5VZjdOQTk1ejlXWjJkWjZiQW5GZUgzcG4zdTdGV1pnaWFVQUtndnlIOFFIdHo3Qm1LR0FzQ0ZXcmpGZzA1TFk?oc=5",
+          "published": "2026-11-29T01:39:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단·경주시·위덕대, 청년창업 5개사 지원 협약",
+          "publisher": "프라임경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qa0Y1OVpiLW5FMTBDcmJ2cWh4cTUxOVZzbzZINWI0UDJXN2hqcWdwWUJEd18wWnQ3ZjByNzBLek55bkxLZzZrSE9VYTJXV3RXcVBod2RxbmEyRmxiek95R3pHRDlqZTM5V1MwQng1TQ?oc=5",
+          "published": "2026-11-29T09:27:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단·경주시·위덕대, 청년 창업기업 5곳 지원 협약",
+          "publisher": "경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wQnRMM085SHFJbkkycHNPS1VHSjF1NFhJZDg2LUZHckxkZk5PZmZhUnlreGNmcmtZQTAwUGJjZWw4MGZLUHNTaHFsTmczalpCLS1TQmhVX1NXYVQycXQ2Z0RkUVhsS1U4ZlFxVURZMA?oc=5",
+          "published": "2026-11-29T10:20:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.484,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Belarus's experience in training personnel for nuclear power.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2RQdXJsVzhnS2dyVXJtazZqM0tjOERac2NPN2dzNDlNUkVvYWgyb2VFVVZBZDdqam5HbHdUbVRXdXRKMDRVMHkyWmp4RHdEaWpIb2VwOG9hUjh1emdMdFVNM0pjR1dRbnZqblRCRm9JNmdXYlNYOEhDM2hYYWJQZllCTXY0bUxadEw4WW9XOA?oc=5",
+          "published": "2026-11-29T07:12:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Belarus's experience in nuclear power plant safety and personnel training.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm51OXExT3pvU1h2b2hkakhacWFPZjQ3T3V2cjhtY0FGNWRMSE02VUFDS0NTU0hFNUNUTHJRckFrcThPNlFvRnZsNlM1czN6NUhMU3ZQZlRLal9faHJWZVpFbDRoem0xYUNpdnNvVWFNekZfV2hmRGFLRXhsVFNlcXFIcXNqS3hTS29qa05KQ3d0ajdVOXl6X3dB?oc=5",
+          "published": "2026-11-29T16:56:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.76,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 창원시에 성금 1,200만 원 기탁",
+          "publisher": "유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mZUhDb0JCQ29aNWtTSWtSZ3ZLTW5QQlZrbndySi1MNzZoYjFaQWdQYzlqNWJ1X29XZUg4Unp2LUNHaDE1bnJwLUhBYUdkcURVM3l3?oc=5",
+          "published": "2026-11-29T09:38:30+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 창원시에 성금 1,200만 원 기탁",
+          "publisher": "뉴스N연합",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91UjZDbUlMbUs5LWYybDV0MXdSa3g0TGZjcmlFUnoxWVQ3NFpnVzBaMW5CakxsNlU0blpJWmxJem1xeGpsMnlFMUpVbG12dEk?oc=5",
+          "published": "2026-11-29T11:16:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.523,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대만, '탈원전 폐기' 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RWndCVmNTU2hRNXJscEFaTXdrUkxfTWxhR1JzdzJMbmVwM21rVXotVjVLYk04TTRXek1pRDhrcFdDSzJNQnJYNTN4cTNDZw?oc=5",
+          "published": "2026-11-28T23:22:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대만, '탈원전 폐기' 국민투표 가결…AI 전력 수요에 원전 부활 - 머니투데이",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Qc2JFVm02WXM5dHllYmRKQVN6UGRla1JENE9Cb18yRVhscVJMR1NPWVI1TzY2S0xrWDdfaXg1eWxsWHhfT1dXcE9EcDBzWUhUV0x1ZUwycV9wNmhPTk9yM253ZVp3QnZmSmxiYTlR0gFuQVVfeXFMTVBzYkVWbTZZczl0eWViZEpBU3pQZGVrUkQ0T0JvXzJFWGxxUkxHU09ZUjVPNjZLTGtYN19peDV5bGxYeF9PV1dwT0RwMHNZSFRXTHVlTDJxX3A2aE9OT3IzbndlWndCdmZKbGJhOVE?oc=5",
+          "published": "2026-11-29T09:06:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.433,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대만 국민투표 탈원전 정책 폐기안 가결…AI·반도체 호황에 원전 부활 탄력",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rWnpWQURSXzNIMUFoOGpaakJPR0lGZG81bXR4NV9Td2pHYnd0NmlnaDNpc2RVZ0dCOEdWYU11a1AzNVI1WTBSXy1kZUY2aUpxUHJRemdaUUZQMzFFMlE?oc=5",
+          "published": "2026-11-29T02:14:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대만도 원전 부활 탄력... 국민투표 탈원전 폐기안 가결",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Id091eTBlck1pdjBCWmNrSDFmVXBPNVlJWXA4Wkh6R25tOHdfME5WMjJXc1JybVZRbEUtb1UzemJEVEU3cXJKZ0d3ZzNGeXlaU3FJRkdZQ2xmUQ?oc=5",
+          "published": "2026-11-29T07:08:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.351,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "수은, 두산에너빌리티 SMR 생산공장에 7000억원 금융 지원 … 연 20기 생산 기반 구축",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4za3hzTEZYTXdCSjlDWUdWUEdIZW42Z3RaQnIteWdIUEdVcUxnY2paSC1rMTFCN1hsLV9EdnpDTnJkN0toa3paNVpWYk0teXk3Vl94cE5FMElTNkJHMDV2QWJBX0dKY3F6aHpFRQ?oc=5",
+          "published": "2026-11-29T00:30:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산에너빌리티에 7000억원 지원…연간 SMR 20기 생산기반 구축",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dEpONXJ3N3FURS1pWTdXeXduSHNXeGVzb3Fuc1pkcE1jUWdfQ0QtU2c3WGVGRWtYcVZUQTQyeENDbjEyQ1lNNEZjUGVTODNhc0hF?oc=5",
+          "published": "2026-11-29T06:49:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.337,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "“차세대 원전 올인”…수은, 두산 SMR 전용공장에 7000억 지원",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TUGpKdVlKeFVqb3pmUGoySGtXVWhUU1ZEYW5tcDdodkNoY1NnUW92SUlESlByQV9pOXBfZUlpV3pVS1M5X0d4YmZybjNHczh6c2c?oc=5",
+          "published": "2026-11-29T05:20:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "수은, 두산 SMR 공장에 7000억 지원",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ib0VJbGJhWFFCdDFEQ2JKR3UxU21Gc1lBdHJIcERuSk9PYmdSbmIzWFhaVlp6dXhSXzdheUNNYVNNaXloMTdzd2d1alFkLTYwZUlvT1IxdnE3aTZLTXZtR2lIcXlDdw?oc=5",
+          "published": "2026-11-29T06:39:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.331,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대만 “탈원전 그만” 국민투표 통과… 원전 재가동 길 열렸다",
+          "publisher": "미주중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vWUZUd0dBS3ZHdzJ2RGtVOXA0WDNyRUhOQThVTjg0Ym9rM0VJU0tQUmcyZ0ZtdUtJWEkxNTBKRXhrNFpTSXhUV2ZIQmhqTUxNOE1HT1NCSmpDRnpGMkVfYUZR?oc=5",
+          "published": "2026-11-29T05:36:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대만 “탈원전 그만” 국민투표 통과… 원전 재가동 길 열렸다",
+          "publisher": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yMktUckZGZTYyVGcyeEQ3VTV1cVBlckhnV3JlZUp6c1B3MDlOWXBmV0NwZS01X0RyWDlwTFh0ejBWQ3FHOGxid0Z6WFVheS0tdDZiWTVB?oc=5",
+          "published": "2026-11-29T05:36:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.287,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 상생기업대상 대통령 표창 수상",
+          "publisher": "경북도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OcmFMbmQtYmZvRVFRNWNsNEtESk83bWZCMUF2ZTAwODVNaTktbzNja0RROWNISk5wYXQ0aGpMd3JzRzB1RjBURVdVVjNUZVh0Ui1LTlMwTFV1bXZsMEREajZ3SzIxLXZabHc?oc=5",
+          "published": "2026-11-29T02:32:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "올해의 상생기업 대상…한수원, 대통령 표창 수상",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5ZUx3RWlENnFkZUJ1WUNwT2Vnbm5aU0F2MHotWG54QktRM19mbmtvclQtNGpCVkE4MmJSeUo3MDNYMGF3aFVtT3poNE1BMUZ1R0QtOTl2Wlp1S0ExYlhtRWVNbUtqYV9Xbi1FWQ?oc=5",
+          "published": "2026-11-29T03:00:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.178,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "NEA, 원전·SMR 시뮬레이션 인재 양성…한국 SMR의 과제",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sV0t1eWkzRFFvQ21zdmw4QzdVNTZLMnN1d2c4M0hKbndaUDB6V2hhZ0EtVU51MWROa0ZNY3pSTXFXWXVZcmhFZ2Vka1k4dnU0M2VuanVLMWVmREg3eTdLaDMyY2s?oc=5",
+          "published": "2026-11-29T22:13:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.979,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[사설] 원전 공론화위 파행 에너지 정책 흔드나",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmUTRJVnhxcnZsNEZaZk11VG1FV2k3aVFFb3dpLTdESG92Z3M2ODNVU3BZQVFvX1pra1RfcWJJRHJja2N1NlV2X1FmRUdIWVRjWW0wcjBGdXI0RzhjcjdiOWFlOXNTdzQyOWwwNQ?oc=5",
+          "published": "2026-11-29T22:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.97,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "中서 대출 담보로 쓰인 엔비디아 블랙웰...대만은 AI 호황에 탈원전 폐지 [글로벌 모닝 브리핑]",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00cDZaaTFKMnFRekxpNzFDU2xFcTNpcXlvQThCUGFYX0hSYy11dEZLSG1xUllhRHp3U3ZQbHRfNzhhNXRhZjBpLTRYb2dGdlZJcnfSAVNBVV95cUxQd0NDYWV0Ui1BRlhlOG1GbEgxUnVXNEhONVlJZzNzeHNwUURTb0QxNTJqa1NDRHNuSDNDdWVpdFZheUw3dzBndkJoYldpcllYaUZRRQ?oc=5",
+          "published": "2026-11-29T21:00:09+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.929,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "내년 상반기 세종 이전기관 입지 윤곽…원안위만 반곡동행",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SYWJSRHVxNzRCbmxhcGdReFFPa2FmcFhGUmI0bnViN1NJck9fV29JRWJ1a3RCVktNSUdjeldURzdpWEZiUjR5OE1oQjRGS1hrN1VQQmNLbXYyNlE5cDFoSdIBYEFVX3lxTE1SYWJSRHVxNzRCbmxhcGdReFFPa2FmcFhGUmI0bnViN1NJck9fV29JRWJ1a3RCVktNSUdjeldURzdpWEZiUjR5OE1oQjRGS1hrN1VQQmNLbXYyNlE5cDFoSQ?oc=5",
+          "published": "2026-11-29T21:01:01+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.929,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국 원자력의 대가가 만든 초소형 원자로, AI 시대 판 바꾼다",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWQ2VWtxMHlhaVh5OTVFQVlhRDRVeHVkdEMxYVhKTVVXVXlsZ3d3MXVzdGdoSXdLcnB2MEVhV25ZVkw3eTNwUThaZE5QOEdYaWRfb2VQQjU2S2JGVm1xNnNmMDFSUGNHaXc3RXE2Xzd5Z0lnUWQzLXZsNUFjMW1UQ2JOVDZTNGpiSnFJ?oc=5",
+          "published": "2026-11-29T21:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.928,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan’s Onagawa nuclear plant builds a 95-foot seawall after the 2011 tsunami, before restarting Unit 2 in 2024",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekdBSlBpb2QzOWtzRTVsMUpXeFFHRTN6YkFGbEpHeVcwNVlSamVDZ2F4VkltRVRoTnUweF9mTkl0REEwLVEzazVlVGluOFhDMWJtQXV5ODJJRTRyRjRKY2JhR2VYcWFuMmdvc01ueGx6UzdKTkVLa05tcklJZ1RHbg?oc=5",
+          "published": "2026-11-29T20:40:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.915,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russian ambassador says number of specialists at Bushehr nuclear plant to rise to 300",
+          "publisher": "İlke Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDVqYS1nRUZycnlGZTVRMUVWTG9uNEQ2ZW52Q2ZrSzZyTG0xTV9fQ0VNM0tSM3AycFRmNGJEUHNVLWRnZTlicXlHYlFwckJUZGRfNmlUSXl0d19pSlV0Nk9jQk1zaDgxeHg2dDBLWnVTa05nSG5LYjVPdG1JNjlqQm16c3NUMUU0c29yVl9QcElveU1WRGM1Nk1kQ1hDTDdjZFN0TExXS0o4NVlUR2lNbzZtRzE4WURsWFVhd3B3TF9LQQ?oc=5",
+          "published": "2026-11-29T19:53:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.883,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Pashinyan Discusses Construction of New Nuclear Power Unit with International Experts",
+          "publisher": "MassisPost",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU5idVpBdDl6VGdkOVZhWHFJVGpldTZyTDE5TU1vOWR4Y05ZRTFvekRhaFRjczRWM0xMMl9qSlJTcml4RmxISHAyTi15UEM5LWo3djBYSnllQnlRT19jeXdNYXRacThydk9NTmVCV2prU2JTVnhvU0xSN00yTVpQeW9oclV6VUxBb2lTUTR2Mmo1dTh0QW1QY1JKR2RKeHRqQzRibzR4R1FnNFBiNlpoTjJmQ28zWkcy0gG-AUFVX3lxTE5Kd1RZY2hsdU5USTltbXBsMU1WWk5vRFVPTE5ZRTZjQnBOYzZMU0lESVpDY3I2c1A5bUFDRy05c2NpSFpHUW1PZUVVNjZlT0lZWG1XUHVuRjNsdW5WaDF0Z1ZsdEh3ZkpjX0dtcC02ZGlDdTJWb01LQ0JBQUtnanhkY0FhYTIzZWQtNTdhVTVfc1B4T2RhdmhqSFBFcm1PLUl5R01zeDJYVzNMUWlMTEtKOFVvWEs3NGFXcmpjQlE?oc=5",
+          "published": "2026-11-29T19:30:07+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.866,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Dionysis Chionis (Athlos Energy): “A nuclear power plant would be the largest project in Greece’s history”",
+          "publisher": "sofokleous10.gr",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONlhsT3dVVUI2WHg2WVpma1N6d1hhMkFNYXRBMEJ3T3lMWFVBbGp0LVNfN2JvM3RKQVFwZUxwbGg2RWt4TnEydWl2em5XbzZMOFlVZzF1SGRfUGpJUEZHM0xkN3IwUWNCZWJHcG9IUWI2VTFFTjFsa3ZSa0RxWjJraFZKLVVRMHlzOUhBTlRybFkyUkpjT3g2RkJjbXlDdk5VdGk2bVM2WGVjUlk0b1otN0pvVEZZV09oVEhJNVRoY2JyX1RhY2YyalRTOU83TFB4ekE?oc=5",
+          "published": "2026-11-29T19:04:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.848,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear New Hampshire: What building and running an atomic power plant costs compared to other sources of energy",
+          "publisher": "Concord Monitor",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sR0huYnA5bF9GQWw4N1JveVltYkFLZXVhNjRBZmdoUE5vVnNhT0JaUThPMU03WThKMElYTjFkNHA3MGE3V0hDcVJkTVA2X3pZZi1hNjBNeXV1VDVSbVFGRVNJMm9ENFE4dTBaQTFnTS01Ym1nVkRLejVneGxTQQ?oc=5",
+          "published": "2026-11-29T17:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.762,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India explores nuclear power projects at old thermal plant sites to meet 100 GW target by 2047",
+          "publisher": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1BBV1NxRVZRdUhBcmZiWkY5ZWlXc2V5cWhzVUtFWGd4OTFQd3JZaEh1ZFRjd2lQbFA5aE9aanQ1d2xGNnBTM3NOREtKcVhPNTJhbkJkaFdmdEFUUkg3dTJhdmJLLXdCYWxpajZWdnBHUE1nUTU0RzRtdy1IV19QWGxMQmtJQmtaeHVJaW5fejA2Nmtfc2E1ejJueThXV0xTYlJFQ21B0gGrAUFVX3lxTFBhdmdvWFRZX29XSkhiRzFoNkNDM2FDb2Q2NXMxc3JTWXJ2emN6YWRSODdNSDh2ZElNS3o1VFRsemRaWkNKbU00NlYtTkJUN21ZakIyV3oyWkJ2eldndmNaZVd4LXFCUGpTMmtac0pnVC1Cc2NkTXdIMDAyUlVQNU82QTg0Z0dtTFZGSUM0YnlDLU5VSWV1UkllR0QyN3RhWnl1bUJONW9sbWZJbw?oc=5",
+          "published": "2026-11-29T15:56:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.718,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "10 Best Nuclear Power Stocks to Buy for 2027",
+          "publisher": "Insider Monkey",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVB4RG9DTExoTk8teWJhVEtSemZlWjNOT0Z5dHdJUG5IdmRJb3pBS01uc0ZHVFlfOGRfQUZOcDcwMTZyNTZ3eUJibDZ4VUlZLUprcm1jRmtPVXNoM01mMjhKWHZ1aW94X0tsWW8xUU5abk5Qb29qejlxZkVsN0JFdWdERUtONVpXN1hfUGp0b05HUdIBmgFBVV95cUxPZFdLR0FYd3B5WXhJRWh6WkVQQkdpcHl1SXE1Um5yLUdPa2RLaTktcnBaQ3JRYVpJdXpsamwtQkdOYjlFZ29KZmJIcjBKZHZNamlhTzBLU29mVzlfazFHWXZHbFpJSVB5Z2pjMUlzU0hFUkM2Q0E0QkhiR2dMTUV6X0xJODI1dGZxZVZUUjNYSEdPWHVGTGZNV3Vn?oc=5",
+          "published": "2026-11-29T15:06:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.683,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan voters back referendum to abolish \"nuclear-free homeland\" policy",
+          "publisher": "The Online Citizen",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHkyclNxLTFiUGdjVVRIZW1FM2VNUGVLV1A3XzhOU3lyN1ZkMk9sbDFWVS1QYzBKWmc4MElEWF9DTl9Gam5sY085SzhQb0s4Y2tzeUtNYU9NWTVoOE1uelMybHlYSWVoWmNZeWR6TGNrVXUxWlJVVXVaQVo3MlU0WlJFRklVMThOV3RKZ0ZkMnNwdjhjQVM0MV92SWlVRnJWV3RRQ0k1ZFE2TGExSlBqV3NuNkM?oc=5",
+          "published": "2026-11-29T12:54:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.591,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "National Nuclear Abolition Action Platform STATEMENT:The Referendum is not a blank cheque for nuclear restarts; red lines on nuclear safety and waste management must be upheld.",
+          "publisher": "綠色公民行動聯盟",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBFMlAyTmZoeFNuM2hVVUlJVzFZRE1HcUFtb081ZnhRRGJmTDI0NXVjdm5PQmlfSXFTTGRmZjdFcw?oc=5",
+          "published": "2026-11-29T11:11:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.52,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Commentary: Nuclear power has evolved. So have I.",
+          "publisher": "Times Union",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjdvX1pmOFlWeVJNXzV5eEUwT3lZUzVCSXNEUnc0UUp1Q25vVWlPRVFRNWtpTFVMTmE1T1E2eTZXQ3BRMWhwM19kV3RWMjRDVEhvTUxoX0xRMmMyWDFGMkxWbzVINE91RzJfYWI5YWRpM0J0X29VTVp2dWVoUzBaWXBrT3hjbElEanctNUtHcnpWU0NO?oc=5",
+          "published": "2026-11-29T09:59:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.47,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "State Weighs Financing Framework for New Nuclear",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMlhFWmx5bURLRGEybFBxMkRTalNRZ09DdVZaSm9aR3Z2R011V0cyMUx6ZHlPWnp5TmhUa0xlNUdncldBN21nM0d6S1ZuZXdOcllVTkZZNlJneGVwWEJSbk5HY2x5SzRWZ3FrTlpYaG81akVSRkdwYnN5RDV6SHRQei1JZkt4WUpGeUlRejhOMHY?oc=5",
+          "published": "2026-11-29T09:04:07+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.431,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan voters approve reversal of longtime anti-nuclear energy policy in referendum",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXB0YmRZdEhERXBocVZxQmd1d2VQaGp2OFY5OU5oSnNzVWI0dVZQS1UwMnVrMEM4SWNTakxtZGd2czZWNE9HNnhBV3BsN2hzbjZFU21pUjh0SERPS2l4NWpqeDZqVnZ1Ulh2WFlRcWRSZ3lmMXFxenpidFR6SWY5S255bnFlZFkzRTREMzRTLW9iV0N1OW9rUzF4Z1ZRcU1mcEdQM3lZTldRa0Vfblhj?oc=5",
+          "published": "2026-11-29T07:52:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.382,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+          "publisher": "cnhinews.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT1R0b0RWeWE0d0FXTWg0MFBhZi1PaHAzQjYzX2xHQW1VSjB4bnBUaFJYcmh5UjUzM0s3cENOU2djS0lqNTR3M1NIUlJ5dFJRd3ZUZDIySnJjejV3MkxrbzBPYzU4bWt2ZGtxbTYwbXh3bVhsMGJ3R3lwWTNHS2pBaHV4dnhOUQ?oc=5",
+          "published": "2026-11-29T07:25:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.363,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 95
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 33,
+      "kept": 11
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 29,
+      "kept": 27
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 174,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}
