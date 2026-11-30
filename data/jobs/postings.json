@@ -1,4 +1,67 @@
 {
+ "307568": {
+  "id": "307568",
+  "inst": "동남권원자력의학원",
+  "group": "기타 관련",
+  "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
+  "start": "2026-07-28",
+  "end": "2026-12-09",
+  "hire": [
+   "비정규직"
+  ],
+  "kind": "신입+경력",
+  "region": [
+   "부산"
+  ],
+  "count": 1,
+  "url": "https://job.alio.go.kr/recruitview.do?idx=307568",
+  "src": "https://diramsjob.recruiter.co.kr/career/home",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "open": true
+ },
+ "307366": {
+  "id": "307366",
+  "inst": "한전KDN",
+  "group": "기타 관련",
+  "title": "한전KDN(주) 원전인프라부 신한울 3,4호기 무선특화망(5G) 구축공사 작업원 모집공고",
+  "start": "2026-11-24",
+  "end": "2026-12-08",
+  "hire": [
+   "비정규직"
+  ],
+  "kind": "신입+경력",
+  "region": [
+   "경북"
+  ],
+  "count": 8,
+  "url": "https://job.alio.go.kr/recruitview.do?idx=307366",
+  "src": ".",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "open": true
+ },
+ "307317": {
+  "id": "307317",
+  "inst": "동남권원자력의학원",
+  "group": "기타 관련",
+  "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선종양연구팀) 공개 채용",
+  "start": "2026-11-24",
+  "end": "2026-12-03",
+  "hire": [
+   "비정규직"
+  ],
+  "kind": "신입+경력",
+  "region": [
+   "부산"
+  ],
+  "count": 1,
+  "url": "https://job.alio.go.kr/recruitview.do?idx=307317",
+  "src": "https://diramsjob.recruiter.co.kr/career/home",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "open": true
+ },
  "307240": {
   "id": "307240",
   "inst": "한국원자력안전기술원",
@@ -17,7 +80,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307240",
   "src": "https://kins.recruiter.co.kr",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "open": true
  },
  "307238": {
@@ -38,7 +101,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307238",
   "src": "https://kins.recruiter.co.kr",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "open": true
  },
  "307127": {
@@ -59,8 +122,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307127",
   "src": "https://diramsjob.recruiter.co.kr/career/home",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-23",
-  "open": true
+  "last_seen": "2026-11-30",
+  "open": false
  },
  "307126": {
   "id": "307126",
@@ -80,8 +143,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307126",
   "src": "https://diramsjob.recruiter.co.kr/career/home",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-23",
-  "open": true
+  "last_seen": "2026-11-30",
+  "open": false
  },
  "307123": {
   "id": "307123",
@@ -102,7 +165,7 @@
   "src": "https://diramsjob.recruiter.co.kr/career/home",
   "first_seen": "2026-11-23",
   "last_seen": "2026-11-23",
-  "open": true
+  "open": false
  },
  "307043": {
   "id": "307043",
@@ -122,7 +185,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307043",
   "src": "https://www.kps.co.kr",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "open": false
  },
  "307018": {
@@ -143,7 +206,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307018",
   "src": "www.kps.co.kr",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "open": false
  },
  "306922": {
@@ -164,7 +227,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=306922",
   "src": "https://cnuh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=270421",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "open": false
  },
  "306418": {
