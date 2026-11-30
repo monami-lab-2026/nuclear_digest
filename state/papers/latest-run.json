@@ -1,15 +1,15 @@
 {
-  "run_date": "2026-11-23",
-  "period_start": "2026-11-16",
-  "period_end": "2026-11-22",
-  "started_at": "2026-11-23T11:11:02+09:00",
+  "run_date": "2026-11-30",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-29",
+  "started_at": "2026-11-30T12:07:18+09:00",
   "status": "success",
-  "article_count": 86,
-  "previous_count": 49,
-  "total_papers": 1020,
-  "total_runs": 14,
-  "fusion_article_count": 68,
-  "all_papers": 1325,
+  "article_count": 67,
+  "previous_count": 86,
+  "total_papers": 1087,
+  "total_runs": 15,
+  "fusion_article_count": 44,
+  "all_papers": 1435,
   "integrity": "ok",
   "email": "skipped: SMTP_USER/SMTP_PASSWORD not configured",
   "newsletter": "skipped: newsletter turned off (config/site.json newsletter.enabled)",
@@ -17,7 +17,7 @@
     "yhs0365@snu.ac.kr"
   ],
   "dashboard_url": "https://monami-lab-2026.github.io/nuclear_digest/papers/",
-  "email_path": "papers/email-2026-11-23.html",
+  "email_path": "papers/email-2026-11-30.html",
   "excel_path": "papers/nuclear-literature-database.xlsx",
-  "finished_at": "2026-11-23T11:17:23+09:00"
+  "finished_at": "2026-11-30T12:11:53+09:00"
 }
