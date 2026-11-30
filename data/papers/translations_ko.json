@@ -44,8 +44,8 @@
     "engine": "claude-session"
   },
   "10.1007/s10894-026-00613-8": {
-    "ko": "과다모드 타원형 도파관을 기반으로 한 Ka 대역 20° TE01 모드 도파관 벤드 설계",
-    "engine": "mymemory"
+    "ko": "과모드 타원 도파관 기반 Ka 대역 20° TE01 모드 도파관 굽힘부 설계",
+    "engine": "claude-session"
   },
   "10.1007/s41365-026-02003-3": {
     "ko": "China Spallation Neutron Source에서 단열 RF 중성자 스핀 플리퍼 개발",
@@ -1452,8 +1452,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113017": {
-    "ko": "CANDU-6 원자력 발전소의 펌프 흡입 라인에서 냉각재 손실 사고: CCFL 모델링 및 파단 크기의 영향",
-    "engine": "mymemory"
+    "ko": "CANDU-6 원자력발전소 펌프 흡입배관 냉각재상실사고(LOCA): CCFL 모델링과 파단 크기의 영향",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113018": {
     "ko": "리브 봉다발과 PCHE를 갖춘 LBE 자연순환 루프의 열수력 특성",
@@ -1488,8 +1488,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113028": {
-    "ko": "Morris 방법을 사용한 SFR의 소듐 화재 사고 에어로졸 매개변수에 대한 민감도 분석",
-    "engine": "mymemory"
+    "ko": "Morris 방법을 이용한 SFR 소듐 화재 사고 에어로졸 인자 민감도 분석",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113029": {
     "ko": "HTGR 영구자석 와전류 감속기에 대한 구조 매개변수 영향 해석",
@@ -1508,8 +1508,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113034": {
-    "ko": "'GEF 코드를 사용하여 경악티늄의 핵분열에 대한 핵 데이터의 결함을 식별하고 극복하기'에 대한 정오표 [Ann. Nucl. Energy 208(2024) 110784]",
-    "engine": "mymemory"
+    "ko": "“GEF 코드를 이용한 경악티늄 핵분열 핵자료의 결함 식별 및 극복” 정오표 [Ann. Nucl. Energy 208 (2024) 110784]",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113035": {
     "ko": "OpenFOAM을 이용한 열교환기 튜브 내 에어로졸 열영동 침착 수치해석 및 검증",
@@ -1532,8 +1532,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113041": {
-    "ko": "이주를 위한 운영 개입 수준 도출 시 노출 기간의 기능",
-    "engine": "mymemory"
+    "ko": "이주 운영개입준위 도출에서 피폭 기간의 역할",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113042": {
     "ko": "연소 및 방사선원 계산을 위한 연속에너지 핵분열수율 재구성",
@@ -1544,28 +1544,28 @@
     "engine": "mymemory"
   },
   "10.1016/j.anucene.2026.113044": {
-    "ko": "JHR의 반응도 예측을 개선하기 위한 차분 MSM 방법",
-    "engine": "mymemory"
+    "ko": "JHR 반응도 예측 개선을 위한 미분 MSM 방법",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113045": {
-    "ko": "검증된 데이터베이스를 기준으로 한 SPARC90 풀 스크러빙 코드의 체계적 검증 및 불확도 정량화",
-    "engine": "mymemory"
+    "ko": "검증된 데이터베이스에 대한 SPARC90 pool scrubbing 코드의 체계적 검증 및 불확실성 정량화",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113046": {
     "ko": "경사 특징 구성과 하이브리드 데이터셋 최적화를 이용한 원자력 사고 시 I-131 선원항 역산",
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113047": {
-    "ko": "수직 낙하 시 HTGR 신선 연료 저장 캐니스터의 페블베드 동적 응답에 대한 경계 구조의 영향",
-    "engine": "mymemory"
+    "ko": "수직 낙하 시 HTGR 신연료 저장 캐니스터 내 페블베드 동적 응답에 대한 경계 구조의 영향",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113048": {
-    "ko": "모방 및 앙상블 학습에 기반한 첨단 원자력 에너지 시스템을 위한 지능형 전력 제어 방법",
-    "engine": "mymemory"
+    "ko": "모방학습과 앙상블 학습 기반 차세대 원자력 시스템 지능형 출력 제어 방법",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113051": {
-    "ko": "2에너지군 원자로 모델에 대한 파인만 알파 공식의 다군 지연 중성자에 대한 혁신적인 분석적 처리",
-    "engine": "mymemory"
+    "ko": "2군 원자로 모델의 Feynman alpha 공식에 대한 다군 지발중성자의 새로운 해석적 처리",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113052": {
     "ko": "가변 작동 조건 하에서 원자력 등급 특수 밸브의 에너지 반응 및 위험 단면의 이동",
@@ -1576,8 +1576,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113054": {
-    "ko": "가속기 기반 붕소 중성자 포획 치료 시스템용 회전 리튬 타겟의 열유동 특성에 대한 수치 연구",
-    "engine": "mymemory"
+    "ko": "가속기 기반 붕소중성자포획치료 시스템용 회전 리튬 표적의 열수력 특성 수치 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113055": {
     "ko": "원전 배기체계 사용후 활성탄의 현장 열진공 재생: 파일럿 규모 검증 및 산업 실증",
@@ -1588,52 +1588,52 @@
     "engine": "mymemory"
   },
   "10.1016/j.anucene.2026.113057": {
-    "ko": "심층 강화 학습을 기반으로 한 초고온 가스 냉각형 원자로의 동적 디커플링 및 제어",
-    "engine": "mymemory"
+    "ko": "심층 강화학습 기반 초소형 고온가스로의 동적 비결합 및 제어",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113058": {
     "ko": "혁신적인 용융 염화염 고속로 도입 시나리오",
     "engine": "mymemory"
   },
   "10.1016/j.anucene.2026.113060": {
-    "ko": "원통형 연료 구성을 사용하는 고속도 TRIGA 2000 반둥(Bandung) 원자로를 위한 혁신적인 노심 설계",
-    "engine": "mymemory"
+    "ko": "원통형 핵연료 배치를 이용한 고중성자속 TRIGA 2000 Bandung 원자로의 혁신적 노심 설계",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113063": {
     "ko": "수동 냉각수 시스템의 스케일링 왜곡에 대한 CFD 평가",
     "engine": "mymemory"
   },
   "10.1016/j.anucene.2026.113064": {
-    "ko": "PWR 원자력발전소 원자로 건물에서 41Ar 소스항 과소평가에 대한 원인 분석 및 모델 개선",
-    "engine": "mymemory"
+    "ko": "가압경수로 원자력발전소 원자로건물 내 41Ar 선원항 과소평가 원인 분석 및 모델 개선",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113066": {
-    "ko": "고농축 134Xe 동위원소 가스 표적을 사용하여 13~15MeV 중성자 에너지 범위에서 중성자 포획 단면적을 최초로 측정",
-    "engine": "mymemory"
+    "ko": "고농축 134Xe 동위원소 기체 표적을 이용한 13–15 MeV 중성자 에너지 영역 중성자 포획 단면적 최초 측정",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113067": {
-    "ko": "칭화대 고속도(high flux) 원자로의 원자로 물리학 설계를 위한 LAPUTA-3D 코드 개발 및 검증",
-    "engine": "mymemory"
+    "ko": "칭화 고중성자속로 노물리 설계용 LAPUTA-3D 코드 개발 및 검증",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113068": {
-    "ko": "액체 납-비스무트 공융체를 위한 고체상 산소 제어가 적용된 가열식 질량 교환기의 수치 시뮬레이션",
-    "engine": "mymemory"
+    "ko": "액체 납-비스무트 공정합금용 고상 산소 제어 가열 물질교환기 수치 모의",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113069": {
-    "ko": "SANA 실험 시설 및 HTR-10 벤치마크 문제를 기반으로 한 NECP-Panda의 열유동 모듈 검증",
-    "engine": "mymemory"
+    "ko": "SANA 실험장치와 HTR-10 벤치마크 문제를 이용한 NECP-Panda 열수력 모듈 검증",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113070": {
-    "ko": "친환경 합성 Fe3O4/ZrO2 나노복합체: 형태학적, 광학적, 광촉매적 및 감마선 차폐 특성",
-    "engine": "mymemory"
+    "ko": "친환경 합성 Fe3O4/ZrO2 나노복합체: 형태학적, 광학적, 광촉매 및 감마선 차폐 특성",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113076": {
-    "ko": "소듐-물 단일 통과 증기발생기의 2상 열전달 계수에 대한 유전 알고리즘 보정",
-    "engine": "mymemory"
+    "ko": "소듐-물 관류형 증기발생기 2상 열전달계수의 유전 알고리즘 보정",
+    "engine": "claude-session"
   },
   "10.1016/j.anucene.2026.113080": {
-    "ko": "다양한 개시사건 영향 범위를 고려한 다중호기 확률론적 안전성 평가를 위한 예비적 이벤트 트리 방법: AP1000 원자력발전소에 대한 적용",
-    "engine": "mymemory"
+    "ko": "서로 다른 개시사건 영향 범위를 고려한 다수기 확률론적 안전성평가용 예비 사건수목 방법: AP1000 원자력발전소 적용",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116070": {
     "ko": "HL-3 토카막의 D-T 융합 제품 진단을 위한 중성자 카메라의 예비 차폐 설계",
@@ -1936,44 +1936,44 @@
     "engine": "mymemory"
   },
   "10.1016/j.fusengdes.2026.116164": {
-    "ko": "장기 실험에서 실시간 제어 vs 데이터 수집: SPIDER 경험",
-    "engine": "mymemory"
+    "ko": "장시간 실험에서 실시간 제어와 데이터 수집: SPIDER 경험",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116166": {
-    "ko": "레이저 구동 D–D 리튬 표적 삼중수소 생산 테스트를 위한 중성자원 충실도",
-    "engine": "mymemory"
+    "ko": "레이저 구동 D–D 리튬 표적 삼중수소 생산 시험을 위한 중성자원 충실도",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116167": {
-    "ko": "HL-2A 토카막의 중성자속 검출기 현장 보정 시 불확도 분석",
-    "engine": "mymemory"
+    "ko": "HL-2A 토카막 중성자속 검출기 현장 교정의 불확실성 분석",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116168": {
     "ko": "CRAFT NNBI 테스트 시설용 쿼드 드라이버 RF 음이온원 엔지니어링 설계",
     "engine": "mymemory"
   },
   "10.1016/j.fusengdes.2026.116169": {
-    "ko": "CLAM, SIMP 및 9Cr-ODS RAFM 강철에서의 중수소 수송 및 보유",
-    "engine": "mymemory"
+    "ko": "CLAM, SIMP 및 9Cr-ODS RAFM 강의 중수소 수송 및 잔류",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116175": {
     "ko": "Wendelstein 7-X를 위한 이벤트 기반 프로그램 공지 서비스 설계 및 구현",
     "engine": "mymemory"
   },
   "10.1016/j.fusengdes.2026.116178": {
-    "ko": "핵융합 다이버터에서 고속 비등에 대한 예측적 이상(二相) CFD 모델링을 위한 물리 기반 전략",
-    "engine": "mymemory"
+    "ko": "핵융합 디버터 내 고속 비등의 예측적 2상 CFD 모델링을 위한 물리 기반 전략",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116179": {
-    "ko": "ITER 진단 장치 상부 포트 플러그 #4의 전자빔 용접 제조 공정 연구",
-    "engine": "mymemory"
+    "ko": "ITER 진단용 상부 포트 플러그 #4의 전자빔 용접 제작 공정 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116181": {
-    "ko": "6MW 이온원(ion source)에 대한 예비 장펄스 실험 및 그리드 열기계적 분석",
-    "engine": "mymemory"
+    "ko": "6 MW 이온원의 예비 장펄스 실험 및 그리드 열기계 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.fusengdes.2026.116183": {
-    "ko": "중성 빔 적용을 위한 3 1/8\" 크기의 능동 브레이징 세라믹-금속 RF 진공 배리어 개발 및 검증",
-    "engine": "mymemory"
+    "ko": "중성빔 응용을 위한 3 1/8인치 규격 활성 브레이징 세라믹–금속 RF 진공 차단벽 개발 및 인증",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104571": {
     "ko": "252Cf 핵분열 선원을 이용한 구형 철 시료의 중성자 누설 스펙트럼 벤치마크",
@@ -2864,8 +2864,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.net.2026.104854": {
-    "ko": "인공지능 시대의 탈탄소화를 위한 원자력 에너지 모색: 일부 경제권의 실증적 증거",
-    "engine": "mymemory"
+    "ko": "인공지능 시대 탈탄소화를 위한 원자력 에너지 탐구: 일부 국가의 실증 근거",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104855": {
     "ko": "잠재변수 조건부 마할라노비스 점수를 적용한 오토인코더 기반 원자력발전소 허위 데이터 주입 탐지",
@@ -2904,8 +2904,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.net.2026.104866": {
-    "ko": "사용후 핵연료 피복관의 파단 고장 확률을 위한 수소화물-형태-기반 통계 모델",
-    "engine": "mymemory"
+    "ko": "수소화물 형상 기반 사용후핵연료 피복관 파괴 확률 통계 모델",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104867": {
     "ko": "우주 원자력 전원용 열전소재의 중성자 조사: 종합 리뷰",
@@ -2920,8 +2920,8 @@
     "engine": "mymemory"
   },
   "10.1016/j.net.2026.104870": {
-    "ko": "알루미늄계 MOF를 사용한 방사성 폐기물로부터의 방사성 퍼테크네이트의 실제 제거",
-    "engine": "mymemory"
+    "ko": "알루미늄 기반 MOF를 이용한 방사성폐기물 내 방사성 과테크네튬산염의 실용적 제거",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104871": {
     "ko": "내부발열 유체를 포함한 정상상태 자연순환 루프의 1차원·3차원 해석 비교 및 매개변수 연구",
@@ -2940,16 +2940,16 @@
     "engine": "claude-session"
   },
   "10.1016/j.net.2026.104875": {
-    "ko": "\"정전압 팬텀 선량측정을 위한 3D 프린팅 ABS-Pro의 수등가성: 방사선학적 특성 규명 및 100~300kVp 전역에 걸친 TOPAS 몬테카를로 검증\"에 대한 철회 통지 [원자력공학 및 기술 58(2026) 104447]",
-    "engine": "mymemory"
+    "ko": "“정전압 X선 팬텀 선량측정용 3D 프린팅 ABS-Pro의 물 등가성: 100–300 kVp 범위 방사선학적 특성 평가 및 TOPAS 몬테카를로 검증” 철회 공지 [Nuclear Engineering and Technology 58 (2026) 104447]",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104876": {
-    "ko": "'고밀도 유리 복합재의 감마선 차폐에 대한 포괄적 평가: 실험 측정 및 XCOM 검증'에 대한 철회 통지",
-    "engine": "mymemory"
+    "ko": "“고밀도 유리 복합재의 γ선 차폐 종합 평가: 실험 측정 및 XCOM 검증” 철회 공지",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104877": {
-    "ko": "폭발 시나리오에서 플루토늄 에어로졸 방출의 불확실성 정량화를 위한 기계 학습 기반 공동 확률적 소스항 역산",
-    "engine": "mymemory"
+    "ko": "폭발 시나리오에서 플루토늄 에어로졸 방출 불확실성 정량화를 위한 기계학습 기반 결합 확률론적 선원항 역산",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104878": {
     "ko": "콘칼로리미터 시험을 기반으로 한 한국 원자력 발전소에서 사용되는 전기 케이블의 연소 및 점화 특성",
@@ -2960,24 +2960,24 @@
     "engine": "mymemory"
   },
   "10.1016/j.net.2026.104880": {
-    "ko": "한국 저·중준위 방사성폐기물 처분시설을 위한 성과 기반 통합 안전성 평가 체계",
-    "engine": "mymemory"
+    "ko": "한국 중·저준위 방사성폐기물 처분시설에 대한 성능 기반 통합 안전성평가 체계",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104883": {
-    "ko": "물리화학적 특성 및 세슘 분포 계수를 통한 토양의 방사성 세슘 흡수 잠재력 예측: 설명 가능한 기계 학습 및 물질 간 전이 평가",
-    "engine": "mymemory"
+    "ko": "물리화학적 특성과 세슘 분배계수를 이용한 토양의 방사성세슘 포집능 예측: 설명 가능한 기계학습 및 재료 간 전이 평가",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104884": {
-    "ko": "적응형 차분 진화에 기반한 양극성 소자의 조사 성능 저하 및 수명 예측 연구",
-    "engine": "mymemory"
+    "ko": "적응형 차분진화 기반 바이폴라 소자의 조사 성능 저하 및 수명 예측 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104887": {
-    "ko": "ITER 원격 취급을 위한 1MGy 방사선 내성 전자 장치 개발",
-    "engine": "mymemory"
+    "ko": "ITER 원격취급용 1 MGy 내방사선 전자장치 개발",
+    "engine": "claude-session"
   },
   "10.1016/j.net.2026.104888": {
-    "ko": "BWR 폐로를 위한 구성 요소 기반 3D 중성자 활성 분석: 친산 원자력발전소",
-    "engine": "mymemory"
+    "ko": "BWR 해체를 위한 부품 기반 3차원 중성자 방사화 해석: Chinshan 원자력발전소",
+    "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102227": {
     "ko": "토카막 ASDEX 업그레이드, JET, ITER 및 EU-DEMO에 대한 종자 불순물 종에 대한 X-포인트 라디에이터 특성의 의존성에 따라",
@@ -3112,8 +3112,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102261": {
-    "ko": "텅스텐에 깊이 주입된 중수소의 정량적 깊이 프로파일링을 위한 QMS 지원 ps-LIBS",
-    "engine": "mymemory"
+    "ko": "텅스텐 내 깊게 주입된 중수소의 정량적 깊이 분포 측정을 위한 QMS 보조 ps-LIBS",
+    "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102262": {
     "ko": "Q-DEMO 활동을 위한 에멀전 공정 제조 Li2TiO3 페블의 노내 삼중수소 방출 실험",
@@ -3136,20 +3136,20 @@
     "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102268": {
-    "ko": "웬델슈타인 7-X의 다이버터에서 불순물 농축에 대한 실험적 연구",
-    "engine": "mymemory"
+    "ko": "Wendelstein 7-X 디버터 내 불순물 농축에 대한 실험적 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102269": {
     "ko": "중수소 플라즈마 노출 시 미세조직 의존 표면 열화: DS-W, APS-W, PW 비교 연구",
     "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102271": {
-    "ko": "MPEX용 플라즈마 대면 재료의 스퍼터링에 대한 고주파 시스의 영향",
-    "engine": "mymemory"
+    "ko": "MPEX 플라즈마 대향 재료 스퍼터링에 대한 고주파 쉬스의 영향",
+    "engine": "claude-session"
   },
   "10.1016/j.nme.2026.102274": {
-    "ko": "CLT 코드에서 불순물 모듈 개발",
-    "engine": "mymemory"
+    "ko": "CLT 코드의 불순물 모듈 개발",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115103": {
     "ko": "CAPRIX 연료봉 조사시험 모의 및 실험 데이터 비교: 정확한 조사 데이터의 중요성",
@@ -3725,15 +3725,15 @@
   },
   "10.1016/j.nucengdes.2026.115308": {
     "ko": "고온에서 사용후핵연료 캐니스터 벽을 통한 고속 비파괴 초음파 반이중 데이터 전송",
-    "engine": "mymemory"
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115309": {
     "ko": "모의 기포 실험에 기반한 액체 납-비스무트 내 밀리미터급 기포의 디지털 방사선 투과 측정에서 영상 변수와 기포 형상의 영향",
     "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115310": {
-    "ko": "사용후 핵연료 건식 저장 온도 범위 내에서 어닐링하는 동안 E110 합금의 특성 및 구조적 매개변수 회복. 파트 1: 기계적 시험",
-    "engine": "mymemory"
+    "ko": "사용후핵연료 건식저장 온도 범위 내 어닐링 중 E110 합금의 물성 및 구조 인자 회복. 제1부: 기계적 시험",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115311": {
     "ko": "다공성 매질을 통한 기체 방사성핵종 이동",
@@ -3776,16 +3776,16 @@
     "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115334": {
-    "ko": "마찰 접촉이 있는 경사 조건에서의 제어봉 낙하에 대한 수치적 연구",
-    "engine": "mymemory"
+    "ko": "마찰 접촉을 고려한 경사 조건에서의 제어봉 낙하 수치 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115335": {
-    "ko": "U3Si2 핵연료의 공극률 변화를 신속하게 예측하기 위한 기계 학습 기반 대리 모델링",
-    "engine": "mymemory"
+    "ko": "U3Si2 핵연료 기공률 변화 고속 예측을 위한 기계학습 기반 대리 모델링",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115336": {
-    "ko": "ARAMIS-A 용융염 원자로의 설계 최적화: 노심 와류 동력학, 열적 거동 및 출력 진동",
-    "engine": "mymemory"
+    "ko": "ARAMIS-A 용융염원자로 설계 최적화: 노심 와류 동역학, 열적 거동 및 출력 진동",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115337": {
     "ko": "2×2 나선형 꽃잎 형상 핵연료봉 다발 내 수직 공기-물 2상유동에 대한 CFD 기반 유동양식 지도 개발",
@@ -3808,20 +3808,20 @@
     "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115343": {
-    "ko": "인도-갠지 평야의 파일-뗏목 지지식 원자로 건물에 대한 지진 반응에 미치는 지역 충적층의 영향",
-    "engine": "mymemory"
+    "ko": "인도-갠지스 평원 지역 충적층이 파일-래프트 지지 원자로건물 지진 응답에 미치는 영향",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115344": {
     "ko": "HPR1000 격납건물 열전달 실험 및 온도장 예측 모델",
     "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115346": {
-    "ko": "등급화된 모래-자갈 기초 위의 원자력 안전 등급 통로에 대한 내진 안전성 분석",
-    "engine": "mymemory"
+    "ko": "입도 분포 모래-자갈 기초 위 원자력 안전등급 회랑의 내진 안전성 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115347": {
-    "ko": "THFR에서 활성화 기반 99Mo 생산을 위한 조사 채널의 설계 및 연계 중성자/열유동 분석",
-    "engine": "mymemory"
+    "ko": "THFR에서 방사화 기반 99Mo 생산용 조사채널 설계 및 중성자 해석/열수력 연계 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115348": {
     "ko": "흑연감속 채널형 용융염원자로(MSR)에서 순환 교란에 대한 열수력 및 지연중성자 선행핵 수송 응답",
@@ -3832,24 +3832,24 @@
     "engine": "mymemory"
   },
   "10.1016/j.nucengdes.2026.115351": {
-    "ko": "흡착 고정화된 염수성 액체 방사성 폐기물의 산업 규모 탈수: BN-350 시설에 대한 규모 확대 연구",
-    "engine": "mymemory"
+    "ko": "흡착 고정화 염수성 액체 방사성폐기물의 산업 규모 탈수: BN-350 시설 규모 확대 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115352": {
-    "ko": "소형 가압경수형 원자로에 대한 몬테카를로 기반의 핀 분해(pin-resolved) 중성자-열유동 연계 연소도 분석",
-    "engine": "mymemory"
+    "ko": "소형 가압경수로에 대한 몬테카를로 기반 핀 단위 중성자 해석 및 열수력 연계 연소도 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115354": {
-    "ko": "고온 수소 냉각식 핵열추진 코어의 유동 분포에 대한 수치 시뮬러리: 열물성 피드백에 대한 연성 열전달 연구",
-    "engine": "mymemory"
+    "ko": "고온 수소냉각 핵열추진 노심 유량분배 수치 모의: 열물성 되먹임에 대한 복합열전달 연구",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115355": {
-    "ko": "원자력발전소의 시너지 노화 환경 하에서 계측제어(I&amp;C) 케이블 절연재의 열화 평가",
-    "engine": "mymemory"
+    "ko": "원자력발전소 복합 열화 환경에서 I&C 케이블 절연재료의 열화 평가",
+    "engine": "claude-session"
   },
   "10.1016/j.nucengdes.2026.115356": {
-    "ko": "FR-MOX 실험 배치에 대한 TRANSURANUS 연료 성능 코드 평가",
-    "engine": "mymemory"
+    "ko": "FR-MOX 실험군에 대한 TRANSURANUS 핵연료 성능 코드 평가",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106536": {
     "ko": "원자로압력용기 확장 벨트라인 영역 고속중성자속 계산의 민감도 분석",
@@ -4304,8 +4304,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106679": {
-    "ko": "NACIE-UP 설비의 중액체금속 루프에서 강제 순환에서 자연 순환으로 전환되는 동안 균일 및 불균일 가열 하의 19핀 묶음의 열유동",
-    "engine": "mymemory"
+    "ko": "NACIE-UP 시설 중액체금속 루프에서 강제순환에서 자연순환으로 전이 시 균일 및 비균일 가열 19봉 다발의 열수력",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106680": {
     "ko": "OpenFOAM 기반 초임계 CO2 압축기의 공력 설계 공간 분석 및 3차원 블레이드 최적화",
@@ -4392,8 +4392,8 @@
     "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106702": {
-    "ko": "SS304의 입자 부식을 위한 MOOSE 기반 상장 모델 개발: 수치 검증 및 실험적 검증",
-    "engine": "mymemory"
+    "ko": "SS304 공식 부식에 대한 MOOSE 기반 상장 모델 개발: 수치 검증 및 실험 검증",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106703": {
     "ko": "MoO3 또는 WO3 첨가를 통한 은 바나듐산염 유리의 요오드 고정화 향상",
@@ -4428,40 +4428,40 @@
     "engine": "mymemory"
   },
   "10.1016/j.pnucene.2026.106712": {
-    "ko": "시뮬레이션된 PWR 축방향 제논 진동 테스트베드에서 이중모드 응답 대리 신뢰도에 대한 점근적 붕괴 예측기 및 다중 충실도 검증",
-    "engine": "mymemory"
+    "ko": "모의 PWR 축방향 제논 진동 시험대에서 쌍봉 응답 대리모델 신뢰도를 위한 점근 붕괴 예측자와 다중 충실도 검증",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106713": {
-    "ko": "강성 진동 핵원자로 동력학을 위한 위상 보정 및 증폭 조정 2단계 룽게-쿠타(Runge–Kutta) 기법",
-    "engine": "mymemory"
+    "ko": "강성 진동성 원자로 동특성을 위한 위상 맞춤 및 증폭 조정 2단계 Runge–Kutta 기법",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106714": {
-    "ko": "높은 불확실성 하에서 방사성 폐기물의 지질학적 처분을 위한 모암 선별: 비집계적 의사결정 프레임워크 및 탄산염 적용",
-    "engine": "mymemory"
+    "ko": "심층 불확실성하 방사성폐기물 지층처분 모암 선별: 비집계형 의사결정 체계와 탄산염암 적용",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106715": {
-    "ko": "액체 금속 냉각식 협폭 직사각형 채널에서 불규칙한 거칠기의 열유동 영향",
-    "engine": "mymemory"
+    "ko": "액체금속 냉각 좁은 사각 채널에서 불규칙 거칠기의 열수력 영향",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106717": {
-    "ko": "저속 조건에서 액체금속 원자로의 에너지 균형 유량계를 위한 벤츄리 기반 열 혼합 구조의 설계 및 다목적 최적화",
-    "engine": "mymemory"
+    "ko": "저유속 조건 액체금속로 에너지 평형 유량계를 위한 벤투리 기반 열혼합 구조 설계 및 다목적 최적화",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106718": {
     "ko": "원자력 열전 에너지 변환용 이중층 미니채널 판형 열교환기의 열수력 모델링",
     "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106719": {
-    "ko": "용융염 원자로 동결 밸브의 용융 및 개방 메커니즘에 대한 수치적 연구",
-    "engine": "mymemory"
+    "ko": "용융염원자로 동결밸브의 용융 및 개방 메커니즘 수치 해석",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106722": {
-    "ko": "온도 영향을 고려한 수평 캐니스터 모형에서 대체 핵핵분열기체 검출1",
-    "engine": "mymemory"
+    "ko": "온도 영향을 고려한 수평 캐니스터 모형 내 대리 핵분열기체 검출",
+    "engine": "claude-session"
   },
   "10.1016/j.pnucene.2026.106723": {
-    "ko": "다중 뷰 이미지를 사용하고 투영된 윤곽을 단순화하여 원자력 시설에 대한 기하학적 재구성 및 몬테카를로(Monte Carlo) 방사선장 계산",
-    "engine": "mymemory"
+    "ko": "다시점 영상과 투영 윤곽 단순화를 이용한 원자력시설 형상 재구성 및 몬테카를로 방사선장 계산",
+    "engine": "claude-session"
   },
   "10.1016/s0029-5493(26)00436-x": {
     "ko": "편집위원회",
@@ -4509,7 +4509,7 @@
   },
   "10.1016/s0920-3796(26)00573-9": {
     "ko": "편집위원회",
-    "engine": "mymemory"
+    "engine": "claude-session"
   },
   "10.1080/00295450.2026.2671624": {
     "ko": "TRISO-ATOPS: 가스냉각로를 위한 메커니즘 기반 선원항 모델",
@@ -4888,8 +4888,8 @@
     "engine": "claude-session"
   },
   "10.1080/00295450.2026.2755656": {
-    "ko": "노스캐롤라이나주 및 캘리포니아주에 저준위 방사성 폐기물 처분 시설을 건설하기 위한 노력에서 얻은 교훈",
-    "engine": "mymemory"
+    "ko": "North Carolina와 California의 저준위 방사성폐기물 처분시설 부지 선정 노력에서 얻은 교훈",
+    "engine": "claude-session"
   },
   "10.1080/00295450.2026.2755662": {
     "ko": "히트파이프 냉각 초소형 모듈원자로용 공기 및 sCO2 브레이턴 사이클 평가",
@@ -4912,8 +4912,8 @@
     "engine": "claude-session"
   },
   "10.1080/00295450.2026.2760093": {
-    "ko": "뉴턴의 광학에서 용융염 시스템의 현대적 응용에 이르기까지: UV-가시광선 분광법에 대한 교육적 고찰",
-    "engine": "mymemory"
+    "ko": "Newton의 Opticks에서 용융염 계통의 현대적 응용까지: 자외선-가시광 분광법 교육용 리뷰",
+    "engine": "claude-session"
   },
   "10.1080/15361055.2026.2707641": {
     "ko": "Xcimer Athena 핵융합 시범 발전소의 연료 주기 설계 고려 사항",
@@ -5316,8 +5316,8 @@
     "engine": "claude-session"
   },
   "10.1088/1361-6587/aec789": {
-    "ko": "고온 플라즈마 내 고전하 이온의 고-n 리드버그 상태 분광학을 위한 전하 교환 광자 방출 계수",
-    "engine": "mymemory"
+    "ko": "고온 플라즈마 내 고전하 이온의 고n Rydberg 상태 분광을 위한 전하교환 광자 방출계수",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aeb035": {
     "ko": "동양에서 ICRF에 의해 가열된 수소 고속 이온의 비등방성 분포 진화의 첫 번째 관찰",
@@ -5704,39 +5704,39 @@
     "engine": "mymemory"
   },
   "10.1088/1741-4326/aec6ae": {
-    "ko": "전력 배출로 인해 SPARC 분리선(separatrix)의 작동 공간이 제한됨",
-    "engine": "mymemory"
+    "ko": "출력 배출 제약을 고려한 SPARC 분리면 운전 영역",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec6af": {
-    "ko": "손실된 융합 알파 입자에 의한 SPARC PFC의 열 및 입자 부하",
-    "engine": "mymemory"
+    "ko": "손실 핵융합 알파입자에 의한 SPARC PFC 열 및 입자 부하",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec6b0": {
-    "ko": "수소 흑연법을 통한 텅스텐 내 중수소의 온도 및 기하학적 구조에 따른 입계 수송",
-    "engine": "mymemory"
+    "ko": "수소그래피를 이용한 텅스텐 내 중수소 결정립계 수송의 온도 및 형상 의존성",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec6b1": {
-    "ko": "DIII-D에서 재생 가능한 붕소 펠릿 집합체의 첫 번째 다이버터 노출 실험",
-    "engine": "mymemory"
+    "ko": "DIII-D에서 재생 가능한 붕소 페블 집합체의 최초 디버터 노출 실험",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec6b2": {
-    "ko": "단펄스 반사측정법의 상관 관계 이론",
-    "engine": "mymemory"
+    "ko": "상관 단펄스 반사계측 이론",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec725": {
-    "ko": "LHD에서 코어 밀도 붕괴의 안정성에 대한 플라즈마 연료 주입 및 가열 패턴의 영향",
-    "engine": "mymemory"
+    "ko": "LHD에서 플라즈마 연료주입 및 가열 방식이 노심 밀도 붕괴 안정성에 미치는 영향",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec726": {
-    "ko": "J-TEXT 토카막에서 난류 거동 및 스크레이프-오프층(scrape-off layer) 폭에 대한 음의 바이어스(negative bias)의 영향",
-    "engine": "mymemory"
+    "ko": "J-TEXT 토카막에서 음 바이어스가 난류 거동과 스크레이프오프층 폭에 미치는 영향",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec77e": {
-    "ko": "EAST의 EHO 유사 ELM-free H-모드 플라즈마에서 고주파수 변동과 관련된 TEM 유사 분기의 선형 식별",
-    "engine": "mymemory"
+    "ko": "EAST의 EHO 유사 ELM 없는 H-모드 플라즈마에서 고주파 요동과 연관된 TEM 유사 분지의 선형 식별",
+    "engine": "claude-session"
   },
   "10.1088/1741-4326/aec77f": {
-    "ko": "토로이달 Alfvén 고유모드 변조 불안정성과 영역(zonal)장의 생성에 대한 교차 접근법 시뮬레이션",
-    "engine": "mymemory"
+    "ko": "토로이달 Alfvén 고유모드 변조 불안정성과 zonal field 생성에 대한 교차 접근 시뮬레이션",
+    "engine": "claude-session"
   }
 }
