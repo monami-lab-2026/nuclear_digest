@@ -1,0 +1,939 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:58:46+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 협력사와 원전정비 품질 높인다…발전사 첫 종합점검",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzZElENWV1STRxS3h0MkJaSXp5M0dzQkhSeTNuVTEyT290aDlqaDVyajZPQjFNNlZ1QW5ScXlqTDJKUENzTm9rMnRlQjF3RTlXUTZoaTVfaVNIMTBnUXVMYkhzNVdqNGFsUURRMNIBcEFVX3lxTE5CTUYxRkVCLXJTYnRHaG1GRWIxSFJxTFpaRi1teHg3UVc2ZjFvbTk1Q3NlWWFTa2ZLWVhfYTIybnR6emNqUElpUDVGaThZNVRIVW42WTVpcGVSejFZU3N4dV9yZWtYdDlmWGl5TGZySWk?oc=5",
+          "published": "2026-12-01T02:51:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 협력사와 원전정비 품질 높인다…발전사 첫 종합점검",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTUYxRkVCLXJTYnRHaG1GRWIxSFJxTFpaRi1teHg3UVc2ZjFvbTk1Q3NlWWFTa2ZLWVhfYTIybnR6emNqUElpUDVGaThZNVRIVW42WTVpcGVSejFZU3N4dV9yZWtYdDlmWGl5TGZySWnSAXBBVV95cUxOQk1GMUZFQi1yU2J0R2htRkViMUhScUxaWkYtbXh4N1FXNmYxb205NUNzZVlhU2tmS1lYX2EyMm50enpjalBJaVA1Rmk4WTVUSFVuNlk1aXBlUnoxWVNzeHVfcmVrWHQ5ZlhpeUxmcklp?oc=5",
+          "published": "2026-12-01T02:59:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 협력사와 원전 정비 품질 높인다",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wSDZ6TGdHeGlaZ3R0blI0TGhsU2UxMDNVX1U4Z2NPUDJBZnNLSmxnTFpaeGhLUzVpVTlBQWV4YTRhV0ljUDEwalFxS1RSamJES2ZlME85MXNOOUF3SVdYSG8wd0VfempVMlFkNg?oc=5",
+          "published": "2026-12-01T05:20:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 협력사와 원전 정비 품질 높인다",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0Nm04MXdZTlhCX21ERWNxNVVwc18zSlBHdWVjQzJQTW4wZ2JfVGtzUjFBRlJia09Bd04yaE5MX05wVGxKNjNJSFFfRXhnRlZqM09xd2QxeWFlQQ?oc=5",
+          "published": "2026-12-01T06:45:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.99,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 우수 협력사 포상…원전 정비 품질·안전문화 강화",
+          "publisher": "드림저널",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3bW9xWnotRldkRE16c0dhZ3FJd2xmQ0FoSlU5dmpqb0U5SDdFVFNqemhEdERzZ0ZaTzNUYl81UldpdVBwLWc?oc=5",
+          "published": "2026-12-01T02:38:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 품질 우수 협력사 포상",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13dUxELXFNbVl4bWRRSWNndm80N1RoLXJlYVZzUTA2bVRZRFBJOFdnblQyaDBfZklIMjR2VjZvdkZpMk92bGpkY2FER0FISkF3cUFMakN5VFJQdWlJRTF0MEQyNzIxYkMxVkwweW1adVNwM3fSAXdBVV95cUxOYktER3ZRN3lOSkRlNG1Sc1FIRkFUcEFuTVB3RjUxcG1LbmRMZFpWRlFlaDFoWE1QOFdUS1pnWWFlb1FkRC0wcGFyTF94eWlSN1lLTDk2TXhob2hhZks5TGE0TW52YkZxMDloVW4zem1vNmNwM0xFMA?oc=5",
+          "published": "2026-12-01T05:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 협력사 품질관리 강화… 우수 협력사 포상",
+          "publisher": "Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BVy1mMklqR2ZWb01HVTdzdWpVbkR3SHJ4WmpLMmRqNFI0SW9oN3B2SVlnU3g2eTFnZkQ4ZTVfRUhwQ0NadFdkZnA5cWxZXzhCcFJPY21hXy1wamEtZ1hXcU1kNGt2Y3Mwb0JybS1FRXM?oc=5",
+          "published": "2026-12-01T05:18:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 품질·절차 준수 우수 협력사 포상",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DOTFKNENEWmlhVlFNTjNwSFVZSnpHc0dfVTcwZmVHQ3VTZENoSHlxT1lfaVczeFVtZkdmUzBXLWFZR2ZWV2VnVi1ESWR6eVRBY1JrOQ?oc=5",
+          "published": "2026-12-01T06:15:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.97,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 발전사 최초 원전 정비 절차 종합점검…우수 협력사 포상",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CblZjamZmSW9Yd2x6dE00Q3lNZUpvUjVWV2pJMjRQbEtWN2ZBVmFwUTZidlJSekxTbUhpTzhwMGVlVlFUaXpwOFhkLS1xTUd2UUs4cmZkMDBycTI1OFJLMHd1QWRsWWd2eE9v0gFvQVVfeXFMT1Y3bG1neXl3ZlRkSUlCQ1k2YjhOZXF4V3RQdVlERFJOUm5MbzM2UmJPMXVCVXZES3dIa002QXhCdDhQVXZGamswelktdFR3SXBMX2EtSDQ2ck42UXgwNk9OUmpFdjVhMGlHSXNoQ1lF?oc=5",
+          "published": "2026-12-01T03:11:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 발전사 첫 원전 정비 '절차 준수' 점검…우수 협력사 포상",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jdGxNd1FHbUhSeW1va3FpWjQzSDRBR3lSUFFNSWtfN2lad2ljUkcydzlnTXJfWDZoMTZWNzlweUNqNGlwMXFncGhpUmlXQQ?oc=5",
+          "published": "2026-12-01T05:01:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 절차 지킨 협력사 포상…발전사 첫 종합점검",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTUFNRlF3eGRpTjItcV9aWGN3R2dBM3dxelNxUGdmdzN2cFpOT01oWEFNTXh0V1hCU1Faci1fc2hUNGFXS0FVcXNsWkwzOVZlQ21UbA?oc=5",
+          "published": "2026-12-01T05:29:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 발전사 첫 '정비 절차 준수' 점검…우수 협력사 포상",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVFdwU0xOclZoZXZ1c29HTU1jaDFLQk9zcDhUcEtIb1lCYXczVkZWejdmeFpEMjFveG90VXFLNHBnOGVTTzdmUmhiRG9Vd3hkdHE1YkJ6NEQyZw?oc=5",
+          "published": "2026-12-01T05:47:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 발전사 최초 원전 정비 협력사 점검…우수 협력사 포상",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBNVhQZnVtSVJYWkctNFpIZW9sTWpxWVdtWjE2dW1kenNiR0NNQ0s0RDBYODVob2hRLWVrMHZOeWE2MGdBQkpSY0s5TzZiSXVyUHVXN0JxRWFBSkxUeHRRaXVWVdIBbEFVX3lxTE90WENhVFktOXdLdGdzTVpfLU9pSE1RREowMG00eG1YNXJLbGIyNWVDNTkyQW5VS0JKcGpKbER4UlRzT3hweHRGSG1YNG9fdV9RNlVtd3ZXZUVVd244WlkzSU1fU0tkSW5tWFpEMA?oc=5",
+          "published": "2026-12-01T06:11:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.967,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력환경공단, 기후부와 IAEA 국제 기술회의 개최 `방폐장 안전관리 경험 국제사회와 공유`",
+          "publisher": "CBN뉴스",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEhzOXlZb2lRYzlXWjh4Q1RfWkp0dG40cWhvQUl1aW04UHpONFBGckVhdzYwT2NMckNWRF9CbjU4NFBKbFk5N1NrUGJwYUJMU0xMNEhLUGFvTV9FMU9yU19TY0drNGpBVEdDeHFvNnFScjQwemNDMkNSS0I2R1lmeA?oc=5",
+          "published": "2026-12-01T00:44:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주서 IAEA 국제 기술회의… 방폐장 안전관리 경험 공유",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZWdnSExfeHlFWXB3VlctZmhDTlRvc3ZOeGFOY0lOMXY4b3pnUEk1OTR4bDBGbEtDUmZBeFBicEE0OWRqOG5OQUhxc0xKeFA2Snp0U0l1WWprdw?oc=5",
+          "published": "2026-12-01T01:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 방폐장 안전관리 경험 국제사회와 공유",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FU0gxSVpmM19vUHpFb0IxeF9Cem9JM2dBN1hOMWo0d2pXMmpZYi1oSUY4S19MVkdoR0JwMzhkdy13RFduVnB0RzZkWXhjMkNWVmUxTVlpS3QtajBLbTdSOE5QZTFRZw?oc=5",
+          "published": "2026-12-01T01:34:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력환경공단, 경주서 IAEA 국제 기술회의…방폐장 안전관리 협력 강화",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sdWp1bG9FNHJ1c29ndkVnUWFrZ2NiQVUtT2d2M1pJNkx5Zk9udGtReW5aQUxHY3N3MGVCX2l0dHY5bUtGZ0RNZXA2VV9vc0QzV1lDNlhfZ1JkdkczRWFCeWZEZUZkb3JHQmVuSzBqaVU?oc=5",
+          "published": "2026-12-01T04:54:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 방폐장 안전관리 경험을 국제사회와 공유하다",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tdklWVzI1bDJUNUluWG1yV2JNd2hxQjRGOFFSeDcxRmRpZXZ1cGdaRmV1aVhJS3JEWWljOHNXUkc5Um05SUxaV2hWTER4d1pwcDZBX2o2V09nT2hTb2pDejFFd1pKTWphUW04WGl6eE5zUQ?oc=5",
+          "published": "2026-12-01T05:43:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.948,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant",
+          "publisher": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON1BSN0sxSjNMaDlkdmdhREI5Q1JkS0FCUjhXbmlLWHh0YWlrbUVIY01zczRUX2MzbEZudzZUYU9Xb0E4Zm5wSWZuYTItbU94WXM1OFVqd3V1UlVnMUUwVjhmdXVMSlIzV0JjYS1OeU1wZzhxWG9TekhHVkdpM01MWWRocDYtM04yNTlBVTZaM2QtSTUxN2NFd0pxZ3VwOGlRUzBYYTNvNG9UMFJQUmpHYnNNNnlaLTV2WVRka2Q2a21jSk93M2VtcTZKdzV0VmQzYlFhZ2k2OVpabTVMenlkQlNyYWZpZw?oc=5",
+          "published": "2026-11-30T22:42:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant",
+          "publisher": "Kansas City Star",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VYVhHNzdJOFZmaXUzRFVRSEt6dHJNVGExRThaNVBWVjlld0RzcEQwNk1UREJrd1Rxd3VSbjRSTWFOVWRTOVhqbW9rWVg4TVkzQi1Cb0VhT3ROelZCY1IxQkt6M2NCXzY0dlhRZmMyZTBIUnFXZE5PNG5tUUI?oc=5",
+          "published": "2026-11-30T23:08:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local weekend ceasefire to restore power to Zaporizhzhia nuclear plant",
+          "publisher": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFJla2xYa09ZZVhsVTc4NTljN092ZWtMVVVBMTdqamlZNEpmX0lLdi1xQUNPNjRfQ0ZKWVZZSG1IaEZNRXNMT0ZlZlFJVVN2Mk5id1V5S3BqM3JteDhlQmx1aUhNQ0VLQ1h0c2QyUEx6MU9qWXA3UUhtQTk5cVlYMExrcC1kV0s4TWNXdDU1V3R5cmN4LWoyUzlUMU9DWTk3WUxERHJCZERJbVBxdEt0MzZ0MDBTMkJsYW5FaA?oc=5",
+          "published": "2026-12-01T00:12:09+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire from December 5 to repair power line at Zaporizhzhia Nuclear plant",
+          "publisher": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWW5YSXFKMlNFSlB5QUtHVjB1LVdZM0hlT1FQUWVmazZEckwxUFRlVm14X1pWTTAyR1EzTm83NFVpa1BJRWhSM1hBZGFpb3NnQ29DenMtODl6VnNmZHpFcy1PUGNxQ2dqbUpLaEhlZ19JaUpJaWp1OGRCcldMNnl5MVJGOTJoUmdQM1JXaElfTjJiRUtnTnNwRzNscnpkcC1MQnA1ajBTam11d0VlRXdIWVpralJ0OGdoVjhRNW8zZ01mdzdhQWNLakZfNjZqLUZtVUE?oc=5",
+          "published": "2026-12-01T01:12:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes Dec. 5 truce to restore power to Zaporizhzhia nuclear plant",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTAydzRfbDRPelducEw0VHBtdkJRSE5FcHV3SnVROHJFelJWYkpCMTNjcU1tb2dyMWEwSGlQLXoxR0EtVk9RM2ZxeHBMOElPQUhqWk9HSjBYTTdwNjFaWnROajR6U3dZajA0dV9aSXhBOS0xbWhhVU5vdTYzejdUeGt2Qk85Zm5PVE9qZGZ5ZV9sc0pSMFZ6VjVpTQ?oc=5",
+          "published": "2026-12-01T01:12:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Reuters: Russia proposes ceasefire to repair power line to Zaporizhzhia Nuclear Power Plant",
+          "publisher": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qOGk5NGxiV0I3MjJ2VmU5OUhfTzRtektkV0laVkNfOE9IR3hPM28xSE5CQ1hUX0piTTZZcEpVbXN3WFlER3I1VTZoOGJRRmVGdXFjR3hQZEswQmlHRFRFMUZYdETSAXBBVV95cUxObC1PVUFrQkswRVFmXy1hWDIyeTB0SzkyYUFoSXJaZmx6VVd2RHlSY0hXakRNd3Jydks0YUFNdm96V1FNcWM5WENUZ19OLVdTd00xUGF4Z3d3aDFiaXh6dE41VWFnSlNteTdseTFYM2Za?oc=5",
+          "published": "2026-12-01T03:09:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire from 5 December to repair power line at Zaporizhzhia nuclear plant",
+          "publisher": "Cyprus Inform",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXVWUkt4Z0xfMWlwTGZpeEZFOGdza2NyNWlYUHhIck9vWGNXbFd1aWwyeXE5OHNjaXYzaG94Ui1Da0JIZXYzQkxMeURiUzdwc1hVVXpBSFdmdEczVDlNTnQ4d3Y1X0NocWxQYVlTZWFRUG1jYU41UG5qSTlZa242VUFYbnRxSXJTX1lTU1pacm5lMTdjWkhVUUVRUUdtS3kzNXNmRzJlUXZNaVBqVTc5WDltQWdrVnpMQ0tyb1hDaE9PSFhpZVBLN0huNDZVOFk?oc=5",
+          "published": "2026-12-01T04:44:22+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine",
+          "publisher": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcEF0Y3FIVGs4WkxZODBheExuS2RjWmNiZ2ZCSUdOXzdzX2lXclVhYnVVN2NUeDk1aUhuUXBfVDZ5elNLSURvUUFkRGxETG1VZEhmVjQtTTZ0c0YxM0J4NC04a2VfMTFaQ05ZNWFka2U1V29YVzhleTlCY18tdFpGUmoyTVdzcHNWcFpaaDk1S2FDYjNWd2hUbjJneW1DbjJmMG9PbUpfYmw5ak5CTmhoY2RNNDBwMHBvN2VELWxMYnh3MExHRHNpMjM4c0daNHZDb0RibzkxVnQ4OGxi0gHcAUFVX3lxTFBsOTd4SG9jSnoyaVhhTnJoblB5SmhxSWViUndvRkNPYUtQWHotamJPZ2U0VHU0OG9PSFh6eEVpOVQza0otQXhNWW9vcE1YWUNjMm9EMWlubHF3NGVENDBlNlpKRUxDaGtLMTM5WkIwVGtNTXZacWxicTlRUjZmWUFFZDBOREh0ZzgwMUdLSThhZ0RWeUpXS2VKM3pvN3YyMWw0M0EzU1ZHaDlteGhxX0Jyd0F2WWxWZktsUE1EcTNUNWVGc2NtcjRNT2R1NldjdVhQQ1pTTjdlckZCVHQ?oc=5",
+          "published": "2026-12-01T04:54:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.914,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "PM Modi hails first criticality of India’s fourth indigenous 700 MW nuclear reactor at Rajasthan’s...",
+          "publisher": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeVR2NDJHYnVoTWY1SlpFM3NRc0p2S1dpWlBxUDFZRlVkbkRSa19ham1jYzBaWUhwTHpVbnNyWWRuUW40MGkxWWd2cWFaWDRsSE1zU0YtTmVDc3lzT0hiWGZpb2ViUUdUdW9UalR5eGwxbXQ4eXFRazVBT3dwUFY2bE9WRDFic1lRN3RGSGdYN0x3MVRvcWhSb1c4THdPZUxYSkJPNG1RNmlrVXhVWE5GTDVlaHJQbjMyQ0VmWk9fbWY5RlFZbndvSW5OSUV1VEV2OGxSRnJHWF9vN0p1emFMZWJ2WDNJRExqeTdPMnBmZDfSAfYBQVVfeXFMTW5rQVRNNEtyU0FNT3RvaTFGNm5aa2FMaXp6YkRuQ3F4WnZUajR0d21wWUVqUHF4UWJ0dS1mQ3M0RTVOckFhb0Z6UkZSc01Ic3N5VDk3ZnpBZE5VS3Q1UWxxb2JlMndMMk5JSWRhUkNqLU5FSlF3cHN0R0tWY1NfRFZLUC1vaEU4RTVEMl9qRDl2NlJxMWJmU3hudHBWMV9KUWkwZXhlZ3BaNkMzTjhJOGNTRUktZmt1Umdwb0RPNXBVQWpXV1Nvcm1lLVl0c1BPWlB0OEMxZHMwRFZodlVWWEtwZ3hUUkdyWEFTX2g1Q2JtQ0o3amhR?oc=5",
+          "published": "2026-11-30T16:42:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "PM Modi hails attainment of first criticality at Rajasthan’s RAPP-8 nuclear reactor",
+          "publisher": "DD India",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazc4dzVGOFdCcnBXTkFYQ1RtV2s2UXF6SjBFdHBmWlU3eEM0Wk82NTVPLUZzUUxaTlpNMUZqTjFnbi04a19oNnpVb1B0SGJFZEltSUx6OGxjeUNDbThJZWhsNENpUzc4amtLbDBrcm9TRXItTXE2MjdxYnk2OVd2amgyVGM1SURTd04wZ3VTX1NLcXBFQnhSNWxSR01Da2Z3V3czNFNsdW1Oc09QSVc4Y1ljRQ?oc=5",
+          "published": "2026-11-30T17:06:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "What is first criticality? India's fourth indigenous 700 MW nuclear reactor hits key milestone",
+          "publisher": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSW9wUzBhYkxTalJnY1RSUzFqME1OMHJyalpqS2hWNENsN3BNbTlJa2VFSWw5d1NmVGI1dndVbWlkZlVxUUNhTzlFYWlxQjh1dWV4ODNxbWpOSXhZdzBia2NBVVduMk9hdkxDLUt4U3pZSmhsMnlOWndwckNCNjF5SWE1cVd1U2NXMlBiaEs3YUZJa1lVVXpMQTltU09aVEt0Tmtrc0Y0S0dVVDF60gGyAUFVX3lxTFBKMTRlX25lYzVZXzlvSVRBbjAtNVUtWnVYNFd0cWw3MC15dnRoMkhvSS0za3MyZ3pvc0ZkSEJiY2V5WTBMZzF4d25uYUVtdkFPZWZMVEFtSzBjcGxQUUFPNUdKbGNHX1JtRFlTai02bTZNb1IzVnF0S0Fiajd5UmppMXhhcU9tU1dwVFBrTFlEQVk2ME42U0FDZkdXZlNjM1QxUDcyTzZEVm84WEY2eDBRb3c?oc=5",
+          "published": "2026-12-01T00:20:21+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India's 4th indigenous 700 MW nuclear reactor achieves first criticality at Rajasthan's Rawatbhata",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYjM3a044c21RZVg0Q2gzcEpjZVI0ekZoN2NNcHVtZ2RXbjd2OFNqM2tMY00wY0xsWWtqSWlzaHhsN0NBRXo2WkJ3Wjh6bm1nMjBsRFVVMjlXZWpfX3AtS3Zqc1VpY2oxZGd3b1NQVlZPcE41TlQwMktNVngwbnZlT0JCTFVYNEFLRG5iSmlTcVcwSmxLa1RwQUpRbkVJSFVDbjF5VXoteE1lVU9sV2dXeXBNcnp3SzZUU0J3UVplb1hQSVJpNk9SLXoxanFwR185b2ZCcEN6QkdGRjdkTUNnVnVuYllwRjhaaEpQUWRHZGZoZ9IB9wFBVV95cUxNRkpLN2pPR19YbkZGZEx2TFFXVzAyYmZ3Y0JIQlB0VXJ2VS1MM0gzd1h2aXFjUjFtaUF2N0RSaTI1SmlxMGktZEVfNE1SSUlpb2lJTVRNbktRSzR3Q2FxRS1TX2sxWDdDQWNRV25fb0JLZ0pTNE9td0dXa2tweEQwY1g0dHhQU05yc3oxOEhkM0l3SG9oUzlhZ2Nab1oxSzMtYTYwVzk0N3pIN0k5bkFJV2VEQ1VVVGN1RHprd0hrSDBCcy14ZS1EZnd2dFd1bE9WSEg2QUQwOVRiUmlKWjRZWWtnaUtyNEd6VzV1dURhcFFUNlZfVElZ?oc=5",
+          "published": "2026-12-01T04:01:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.877,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 구조물 공정 최대 40% 단축 실증 마쳤다",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42b3BJazFwNkd1OXF4ZmxzN29ycTl1Ml83SnV1WkR2aWFOR2JTRXJDYWpZSVdKQUQzME5nSldyeWJHbDEzeWV1UC1qYWl3UUZ3dHFQQm91WkpGTzlsZ2NGWDZhTTFmbjJCbWs0X3IxOVhLUQ?oc=5",
+          "published": "2026-11-30T06:59:01+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조로 원전 구조물 공정 최대 40% 단축 실증",
+          "publisher": "인사이트에너지뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sUTJDRlhoRURRUUM2clVHcElxR01XLUgtUVREUGNNZVpEdml5cFFfdEJvUkt0ZmdKa0hlNUptWHRpdkFEZFc0cWlKYW9SS2t3MjEtYXM5c3NhaHNtOHhOZGpHOWVxZC1lTkNR0gFrQVVfeXFMTmxRMkNGWGhFRFFRQzZyVUdwSXFHTVctSC1RVERQY01lWkR2aXlwUV90Qm9SS3RmZ0prSGU1Sm1YdGl2QURkVzRxaUphb1JLa3cyMS1hczlzc2Foc204eE5kakc5ZXFkLWVOQ1E?oc=5",
+          "published": "2026-11-30T07:20:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 구조물 공정 40% 단축 'SC 공법' 실증",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VEFFYkNEWXJKRjZNdWNOeUNVQkthV2tFaGhaLVNFMVlHRnNSdUhHNXR6T2ljZXFDUm1ITWF4OEhWSzdUeG4yS2djZDJST2FKUEwzVVplYWRpSzk5RmFrNGxYTXE?oc=5",
+          "published": "2026-11-30T08:09:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 실증…원전 구조물 공정 최대 40% 단축",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41cS1SQXlOd3ctZktLTURyanU1YWY1S3MyYlZGT2ljbWIzOHp0b2NBQ2pucTRhMU52Y0FMTnVheDlBbzhaSHhJUWpyLXFQdEdwMFd5UjFPY2ZXOUZoemM4LXhMb1JScHdJclN0RGh0cmZ2cjDSAXdBVV95cUxOMXdORE1keTFUMlI3ZlVocUNLSmZNMWpXelB0WFVMeWZ4dVRpd1YxVTdxVXF0ZHZqZ3pqUjl5YXlUZHlOMkJpQkpmdmpIcG1meFVmVnFzZUduSEhTaTQ0VHRNZWFiRDFTMzdfdVlBUHhVSWNNd3hROA?oc=5",
+          "published": "2026-11-30T08:09:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ʻ강판콘크리트 구조ʼ로 원전 구조물 공정 최대 40% 단축 실증",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RUnFjWm4xSHBKZEF6RWJSWU1qWlU2anNiY2VtN1VwZHhKcUJEREZYbDZDQUNjRncwQnhnS3Z3NGNMNjQ4eWI4eTFTTE5lMlRodXVFVnpZVmZCMEhSQzM4MDNYcU5oUQ?oc=5",
+          "published": "2026-11-30T08:31:38+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 구조물 공정 최대 40% 단축 기술 실증...세대 원전 적용 추진",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CYXZxcTJIU0g3U1BYalRFNWg1TGloeUh6c2xpZnJsMFBVS2xyMFExX0RBdjVqSnNOOVZBYjJUeVU5VGFVRU5NM1c0VUlxOF9TaHFIaWt6UjFiMUQ5UHctdHlvMTBHdWs?oc=5",
+          "published": "2026-11-30T09:53:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ʻ강판콘크리트 구조ʼ로 원전 구조물 공정 최대 40% 단축 실증",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85dnh1UlNqUlp3N29tWTQ1NTI0RTdCNG9qRXFHLXU0dzNORE5PeXJlX2hoMUlfQzN6VFBMYUdvb1BBaGZTMTZVcnNPMTh5YVY2QTlxTm5GazhEXzV0MjdwRVZlR1Q4Sk5WSXc?oc=5",
+          "published": "2026-11-30T10:44:47+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조로 원전 구조물 공정 최대 40% 단축한다",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zT0FlQXlCdlZXamtuQVRwRjBNNnVtR0Foc3RjdE9MU3NCdmIyTGRjbHRPQjJfYWVYVjBjMTlvY0E3SUFBWW9EMG9jbHEyc29RdHpZUnQ1OFF5RnBUYzBQR0xmZjFzRE9temZRX2JHUk3SAXBBVV95cUxPM09BZUF5QnZWV2prbkFUcEYwTTZ1bUdBaHN0Y3RPTFNzQnZiMkxkY2x0T0IyX2FlWFYwYzE5b2NBN0lBQVlvRDBvY2xxMnNvUXR6WVJ0NThReUZwVGMwUEdMZmYxc0RPbXpmUV9iR1JN?oc=5",
+          "published": "2026-11-30T12:19:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원전 구조물 공정 최대 40% 단축…한수원, SC구조 현장 실증 성공",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12RURFWC0tYnRwTUk5SkpKUzJVaFN6b3pIQmZORHM0eGljR1cyN1RiejBsQ0lwYzNpb1NVVXoxSG1mYWs0em9EYzVQSjJIbzNZdlkyLWNIMWYwX0UzenJkalE0NjJHZw?oc=5",
+          "published": "2026-11-30T23:10:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 구조물 공정 최대 40% 단축…비결은 공장 제작",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94RWJqTUwyYXpEbDl5NnBPSmhVdlZDZ2tVMUpqTGx6XzRZSXhNOHFXVncxZXpPYlBHZkFNT01KWUdRaW1fTTlJckItTEkyQXFUekZ2MkU1MDQxcHVwUHdyZG9rZ3lFMkpoU05R0gFvQVVfeXFMUHNCOHJZTjMwWUk2UWQ0NmlDeTcxc2pfZHZOM2pQSjIzekZGVnVTdXRfMWRwb3VrVXNTcWRCZjVfU0xnUGg0UXFCVThTSDcwakJiWnBHOVI0MlNIRndweFhBNUpORTlldFkwQThCTlc4?oc=5",
+          "published": "2026-11-30T23:40:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 구조물 공정 최대 40% 단축 기술 실증",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xbHhjelB0UkFZeWMyVkE4WC13RHJMQUV1ZDA3c3lzeHh2d1cyTkcweWFDSHdKWjNzVEhzbkE0RWF1aExldVdiY19ZN05QMVoxMGJQYTQ4X0RNQQ?oc=5",
+          "published": "2026-12-01T01:20:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.765,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan votes in favour of return to nuclear energy",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+          "published": "2026-11-30T16:27:06+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwan Votes In Favor Of Return To Nuclear Energy",
+          "publisher": "Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNem02UXJwVnBWcmhxakt1UmxiVHNKa19UN1M2cjZieF9CeV9aMWhPcUF4NnZMaWN0MjhSZ2IzUDRVcEFxcUY4cENUX3ZHODdBckZZZkFRWmpWVTNySURxckJXWGNvOFpucFhoUV9SeXFoT0VyVzRUTEdPZjNXcXQwRk04WERFSHR4b2hNcTd6ak9BYm8?oc=5",
+          "published": "2026-12-01T00:39:06+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.736,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 강판콘크리트 구조 실대형 목업 완료…원전 공정 최대 40% 단축 확인",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ENlVPUUJSRzZGRUFRZ05LQVgxNTZFTTlHajVXbzhONmZkUVNmYTA2dG8tRks2dXVJRVFIWnFMYW10dkFLVzQzYlV4c3BfTUQzd3J1TzB6Wl9wcGFjU3p0SGtYYVhoNzR2dnVEQ1A4NA?oc=5",
+          "published": "2026-11-30T07:03:31+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 공정 최대 40% 단축..강판콘크리트 구조 실대형 목업 완료식",
+          "publisher": "한국정경신문",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqVmMyenhqcWM1N0hsOHk2RGxpWG1CSE9HVldMQjBKYWstb0ZINlBTSm90NWpyQnd1VVlVM1BIUVRoa1NiRjZmSFVlSHZsTDJPWHc?oc=5",
+          "published": "2026-11-30T07:22:24+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조 실증…원전 건설 공정 최대 40% 단축",
+          "publisher": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5zamhLUnAyYkpYUndlcjduUFBUYjdEejA2aEcxVTdocTh6Wmd5eHluZTk2SC1uWnNvVjRrQjNKdFpvQQ?oc=5",
+          "published": "2026-11-30T08:45:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조 실증 성공…원전 건설공정 최대 40% 단축",
+          "publisher": "드림저널",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ORWg5NjRJUXJSeTBGbDAyMkY3Tmw1M2F0UC12TzdHVl92RUo4S0F6anEtamp6RE9rTXlJTlpja2hwa2FMRnc?oc=5",
+          "published": "2026-11-30T09:22:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ‘강판콘크리트’ 공법 실증 완료…원전 구조물 공정 최대 40% 단축 효과",
+          "publisher": "SR타임스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3ZU9uZ19RUVdrQU5JREJMazVLRzhCXzZjTjJvOW5ES3h5Z1NfTHZuR3ZaVU9fcEVUUVpXYTU0S0ViZ2VmNldIZWkzYVNRdEJXWHktMkdBZThoTmVCTTNucm5nbGFYQXll0gFrQVVfeXFMUHRENDQxNVVPZ0lNQ2lmRE5DRC1sWXhzSU8zUE5ueUdDb0FJeGFzQ0RNeTRMSEIxUVdnV1JBbzRISzhXNXNqYmFxVXlmVURZTmJvQVVOanBSQUM4dVBaamRrQmhteG9UUWxSaG8?oc=5",
+          "published": "2026-11-30T09:46:52+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조로 원전 공정 최대 40% 단축 실증",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsTjVOYmZMbC1hdzNLVERRbVNNUDNjcDNnOHZ3YjB0NS1Hb29uRVNHMkZ0aW1PMWJnZF9mcWZNbnRnbHI0UmpwYWY1bElmWUpucGk4RnQ3YjBJZjFLbVZ2bk4wUjgtXzI3ajNV?oc=5",
+          "published": "2026-12-01T00:32:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.732,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 구조물 공사기간 최대 40% 단축…한수원, 강판콘크리트 실증",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82OFZ2TEoxdlNtZWNNaGRIUF9zRW1iZW95M0MtRGwxQlBzTG53d3hmSkVPU0JTdXJobXgyM0RTaW9acDJlZUhBMzdqUF9yZXhpQzFkWUp3MHpvVlU?oc=5",
+          "published": "2026-11-30T07:36:04+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 공법 실증…원전 구조물 시공 기간 최대 40% 단축",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrMlZmM1RzdW44b0pfZndEWDR3YV8wNnVSQjVMZ2NmVHNZT3BmUTA3RXp1R3kwYmpHbjV5OE8td0hNZVNYWU5KNEdhR2dzVnQ2WnlROUswSjJBMEIwRDRMWjZPOWFMR3NWNjVR0gFvQVVfeXFMTnNMYzh1YTAtdzNxWTQ0YkprVGFocGh5MkduZUxaS3lGMTAtZnpCT1g4a2ZMYTlmTVpSOWwtazZjZC1RY1Y1SzhNNi1QMlpLU01SOGwwRDl3azZfWWFKdXd1TDRmR1RZT1pGUzNvYnZr?oc=5",
+          "published": "2026-11-30T08:03:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 실증···원전 구조물 시공 기간 최대 40% 단축",
+          "publisher": "현대경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yekVydWJmNllfM0k1SnUzd2oySlNMRFQxc0h4M0VZZWplWUo5ek9FM1dXMG5Za0VhZGpfRXlyNFBrSzlMXzVvYnBBbTRLTjY1Y0VvWWpSdXV4eTJwRlFYa3UzZFdsY2hT0gFrQVVfeXFMTTdLN1lCaEtEbnRwWnJveHN6NVMzUV9XeTZ5UjBTVTJkNm9IUlowVXVmX0NEN0toN055RWF0X1NWemRjbG9qVG1vQXZEWDdQbHlIY2lHNmZNRUhPTFZlbmd4LWNQNlpIam1nVFE?oc=5",
+          "published": "2026-11-30T08:08:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판 콘크리트 실물모형 실증 완료…원전 공기 최대 40% 단축",
+          "publisher": "데일리한국",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tV1hHbUJqMEZLbmo5OXFBNjVENmlGdmxRYWdjQ0Vwc3hDWW9HYTI1MTdKemVWNHlmbTFoeUJQYlFPZzhJdG8tenF1aUlGWTMzZ0g0b0tJRTFpYV9FbDE2ZHF1ZDNteXA3RVQtaE9jSdIBc0FVX3lxTE80WEU1V0Q0Z2pqRExiUHVhM1ptQ3lNX0stQXBFOXBqMEJ6dW94SHo1a0dyN1dXaUpmbngzNjZoUi1yeXZfSERTZTE3MGlWVkhpSnF1Q1l4TEwxLUFDeVlWX01LR3NzWkdmWjZSWEQ5cncycGc?oc=5",
+          "published": "2026-11-30T08:43:22+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 “강판콘크리트로 원전 구조물 공정 40% 줄여”",
+          "publisher": "대한전문건설신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yUkU3c2pmLWN5d0J5VzlUTElpUTZnOEI0LXMxU2F5dlozbDhsczgzcVJCa0FTdW9MWnJaUUpBdVdESnFSVnRZcmlCZmVQMEZqQ1FiRmMtcUhaSWFkSjBtczR1MTFBdjdy0gFsQVVfeXFMT25UT19XM0poRFR3alNqRzRrcVJReWt2b0g2VWw3VUpVekxodTdrQkNjdjFMVW1fTUd5VE9RUWh0YXRQcm9jajBZRTQ5aWRxaVNSaHdLWFJmdUo4UkZKMUNXMC1Ca2NZUnZxUVVj?oc=5",
+          "published": "2026-11-30T08:48:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.076,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘2026 울산 원자력산업 전주기 학술토론회’ 개최",
+          "publisher": "서프라이즈뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nTEpsRXc2X2VyTlMtQk0ybzRCYkh2QzRnT0RTeTlmSE9nLU00dWNzVno2ZC1pdTBteXRFei1pWk5PX1dLNmdzZDBuZ1FZZ1NRVllPZl9pSHJWdVRWcmFZNnM4bG9HMWJvbVR4U1BB?oc=5",
+          "published": "2026-11-30T23:06:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "울산시, ‘2026 울산 원자력산업 전주기 학술토론회’ 개최",
+          "publisher": "오늘의한국",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOU9pU1hqWFFrX1ZCMHBzWjFBd2pUU3RUX0dCVGxmSG9fbml1V0hBbzF1UHJvUXZqMl9XU3BfcUlrM1I3emw1eFM4SWQtNld3ZDVPUFBLTnVGWHdoQ1Q4ajBMcmlFRGNw?oc=5",
+          "published": "2026-12-01T04:23:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "울산시, 2026 울산 원자력산업 전주기 학술토론회 개최",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkQVNkZ08xbXMxeHdVSk5xRU9YVkd0YW1oR3g3NHFPRFRGblgtME1wYjk2NEoyVTlFWjVLdm94dTFRZUdrOXY3OGpTbTVpeEdUblRKNTVsMGthWjRJeEFoejhBMHJvaWttMWNvQWxzYU16QQ?oc=5",
+          "published": "2026-12-01T06:36:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.985,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Lance ISR operations to resume following cyberattack",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-11-30/article-8624/lance-isr-operations-to-resume-following-cyberattack/",
+          "published": "2026-11-30T22:19:33+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.639,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "SRS to begin head end processes for HALEU production at H Canyon",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/",
+          "published": "2026-11-30T21:07:06+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.589,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRG Pallas details plans for new medical isotope processing facility",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-11-30/article-8622/nrg-pallas-details-plans-for-new-medical-isotope-processing-facility/",
+          "published": "2026-11-30T16:54:14+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.414,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Palisades enters cold shutdown on road to restart",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+          "published": "2026-11-30T15:51:43+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.37,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Milestone submissions for Bruce C project",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/milestone-submissions-for-bruce-c-project",
+          "published": "2026-11-30T15:18:35+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.347,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Polish city of Łódź to consider SMR deployment",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
+          "published": "2026-11-30T14:54:47+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.331,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NLIC roundup: State and local news from the final five contenders",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-11-30/article-8621/nlic-roundup-state-and-local-news-from-the-final-five-contenders/",
+          "published": "2026-11-30T13:21:35+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.266,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+          "published": "2026-11-30T10:00:00+00:00",
+          "feed": "nrc",
+          "region": "해외"
+        }
+      ],
+      "score": 2.126,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Temelín's first unit switching to Westinghouse fuel",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/temelins-first-unit-switching-to-westinghouse-fuel",
+          "published": "2026-11-30T09:52:58+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.121,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 협력사와 함께 원전 정비 품질 한 단계 제고",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR1ZKVFBuNkhJREVzLUZzRGtmd2F5dVpiLXFPSTBQa1o5U2s3cHl5aFoxZHhCZUhpT1Zaa1NyM1VEakVnd1ZfTkFJMUdhY2w4RWE0OW5haHZzTVlCQzZGdnl6X01WVHdjS3YwV0J3MUcyTDZzaVItVTlaVS1NQ1pXV2RiWjZramo0WWFmLUdsYVRTN0dYM0tpVVVKVE9rRTNSUWFfamYtWUxtTlp4X3UtRXVIR2hnMGRZMDlFa3NNWkxabTE5Z2twcHhoeGR4WkxKME5WR2Y0cHVVc0JWOTFOQXlWZWVTaGJpdm1ndHZIdVlPZ3RhZGZ2SlJfM21tOTg5YlFPSWpMQUJzVVRu?oc=5",
+          "published": "2026-12-01T05:49:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 협력사와 함께 원전 정비 품질 한 단계 높인다",
+          "publisher": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QNnBDbHlxaFNXbllQVDVSTnZBaGpPWU5faGh0QWJwX3AyM05FNFNKQVE5akM0R2REWkxhZXR1SUdfcVduX2s1RU9JcFZQNmNMRDFNcW1R?oc=5",
+          "published": "2026-12-01T06:39:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.987,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 안전은 정비부터…협력사 정비 품질 관리 강화",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wSlYwZ0doZzFIdGtMcVRraTlzbmFXLXdTQklhczNEN0RyWTlacmxPc3dxdGpMSlFmR0Z3Q1BlbWdFSm40Mk40blBYZ250eGlYR0FxaV8xdkR4dWRsMVhXWGk0TmVWbllwVG1MYms5OA?oc=5",
+          "published": "2026-12-01T04:38:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 협력사 품질관리 강화",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rSVRjMTRyNy1hTzFub09ubENPVVJIdjRYcW1kOXhMYVVrUmtTR0llbE5OMy1kSFAxM1lBV0xibEZOOHVubjJYRzhHaHUzRDcxMzhZYjVJMnB0QVd2LTFxaVd2VDFrYkkxc1E?oc=5",
+          "published": "2026-12-01T04:51:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.912,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 건설 공기 최대 40% 단축… 한수원, 'SC구조' 실대형 실증 완료",
+          "publisher": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwOFQzY3Vnd3ZWcUdjUlZHVUhPcVl6VUxtbEV2TWdKYng3S2QzSnZhMklyWmMtRUs1dGFIQ1pCcVZkRklya2V5eTBwVkJUMVFCcHZVcm5uNk8tTk40M0N1UGhsOHdJekFHLWpscjFB0gFyQVVfeXFMT3VJYkRCbUR6Sk05aGRQeldpM2xvLWIxX1U3MnMwVkdyRVdOUUIxYkFwVHAzOThlcDQ0cEJ0VEhPOV9Xd19QT0wzMnl3ZjZsbmFJWm1INkNJcC1KaWttZ25xZk9XcmxqelVwVVdzMWRBczZ3?oc=5",
+          "published": "2026-11-30T07:20:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, SC 구조 실증...원전 건설공기 최대 40% 단축",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nM2ZxQTlqRjRwRk40QlZTOFBnYzhGeVB3MWpvYkRSSXR3NUg1YVhNNl94WDRvc1BMa0RWNkNQSUdmZEt3dXpVT3ZhVUprUjM1a1MzYkZNU2VxM2RhaUplNlktU3d0SXgtOEE?oc=5",
+          "published": "2026-12-01T04:47:33+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.909,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력환경공단, IAEA와 방폐장 외부재해 안전성평가 논의",
+          "publisher": "아시아타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NZFAycllMWHdBTnFqLVJkaDg3VDFCMzZ1Yl9mems3WUJyRElORlZtNWd6eVZlemxtTDFyMjRMZzdpZGNGRXEtMkJ0cmYwR0VqYndRaWNYbC1XR0s0VHc?oc=5",
+          "published": "2026-12-01T01:23:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, IAEA 국제 기술회의 개최...경주 방폐장 외부재해 안전성 논의",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoUzlxS2plVWtFQ3FaX1NSZmZJbFFpekJCOGdDZDhabE10NkVlc3VZQjNGeGJRdFFyT3oyZS1VMUp4LVBQZFRubE16aTZXODBXZzBrdHlVWmY5N29mN09icHI3dHoyLTFVUGc?oc=5",
+          "published": "2026-12-01T04:47:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.909,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "동남권원자력의학원, 공공보건의료계획 평가 종합 '최우수'",
+          "publisher": "CNB뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTVhoS292bEVPV1FCeVljX3YxX3lSaXo5TXFiSFJkTF9KWDBnMlRhWm1MTE1oanBiWTJzNEhZWWtCTDE3S2FYVGtYc25vQjhmWXJ3ajZMcmxRV1FNT0ZJYW93U0lHS1d2djZJ?oc=5",
+          "published": "2026-12-01T01:47:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "동남권원자력의학원, 공공보건의료계획 결과 평가 '최우수'",
+          "publisher": "의학신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fYjRoWGFPcHQtQ21tRldfSUpQV2FmS2NORmtpWFN2Vm5iVkZrSXV1d3p1TWVHQkd3ZmpEWjRPOGhtRnlyMF9ocWRMdHYwNnhacTJvc01jTzQwODNFZVgzR0Jka3ZjYUNoZWc?oc=5",
+          "published": "2026-12-01T04:29:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.897,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 홍천양수건설소, 지역아동센터와 ‘따뜻한 동행’",
+          "publisher": "강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVDRWallIVzMxdHJPYUhRSnRpdDFXelpvdUVBaU1kT2xINVZ5N2pRREpFZl91d3kxdzFQclN2SWVzUUlzdzRfRGJFSTd1UElFQnlGTEVIRVJGdW8?oc=5",
+          "published": "2026-11-30T15:05:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 홍천양수건설소, 지역아동센터에 후원금 720만원 전달",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RUDJSLXhCVXVJNW9YV2VUX2JVNWhXSzAtd0h4cU02VlFHT0E4eGRjSjZNUFZHOU9OR2VmUlBvOEx6SDdTbEZGeUdCLWw0SmdrZ2E5enV3WkdBbFZhQi04UGdUWXBRSjV5VFpTOXZlaWc?oc=5",
+          "published": "2026-12-01T03:31:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.856,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인사] 한전원자력연료",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KR2Q3Umsyby1QNkNpQW53MUN4OUtEMHlfQU0ybERsOTYwU2gyMVQ4eVB0ZzBKWXRVUWp4bFdfeW9oa3RzNktrVWhCRDlyZlJHaEtkcG51REdtRGI1eVZhNC1vajBZQ0l5cXVGMF8yRU3SAXBBVV95cUxPSkdkN1JrMm8tUDZDaUFudzFDeDlLRDB5X0FNMmxEbDk2MFNoMjFUOHlQdGcwSll0VVFqeGxXX3lvaGt0czZLa1VoQkQ5cmZSR2hLZHBudURHbURiNXlWYTQtb2owWUNJeXF1RjBfMkVN?oc=5",
+          "published": "2026-12-01T01:52:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "(인사)한전원자력연료",
+          "publisher": "에너지타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4MjVyanBxUEt1elZBXzMxa2xYdER1OF9GZ3MzSldSMTdnYXlDOFBKSWFYaGFQT0hRcklIMV81MWFDT0dCNGQyVEFNQnVjektrd3cyeThiV1RqU0xmdWhscEo1TGFlMTN3YnhYS0VnbHA5X2hMMUHSAXZBVV95cUxQODI1cmpwcVBLdXpWQV8zMWtsWHREdThfRmdzM0pXUjE3Z2F5QzhQSklhWGhhUE9IUXJJSDFfNTFhQ09HQjRkMlRBTUJ1Y3pLa3d3Mnk4YldUalNMZnVobHBKNUxhZTEzd2J4WEtFZ2xwOV9oTDFB?oc=5",
+          "published": "2026-12-01T03:31:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.856,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Can Taiwan Bring Back Nuclear Power? What It Means for the AI Industry｜Industry｜2026-12-01｜web only",
+          "publisher": "天下雜誌",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5URGVoRFQtRmtEZjJmMlBBUnlhcTVpekRNbzlfWWh0RVZUc2xQNXc4QXRnTTFQeVdSTThXU2F6bUxzdjczLTRTQlA5Rm5CRVg4TXZQdnRJSmUtSXpzUnVWZFpkcmVxanM?oc=5",
+          "published": "2026-12-01T01:16:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Can Taiwan Bring Back Nuclear Power? What It Means for the AI Industry",
+          "publisher": "Perspectify",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXBvT2FNREd0b0NUTnJlal9OWDRpX3JiMWZIQTFaaXJ5SXpSRG0walJ4d0dxV1FTTmgxQVlacVZWOXdxZTJSNzhGMFVhVnFMcm4xbW0xdFZ6MmdwT3RhcUZPU05Vdk0zcVd1V2FwYWNEdXAzZU9pTExJc0NzbU9ldGV5OVgyZHZaMXhuV25ZYW9JOGxNNGlNRG84X0pBM0NiMldkdTl5ekV1cjNzbVZ2RzRzamRJdw?oc=5",
+          "published": "2026-12-01T03:09:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.841,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "RAPP-8 Achieves First Criticality: India's Nuclear Leap",
+          "publisher": "Hindustan Herald",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzV3FMTDU4NUFJYmRzTHVacWF4X19hcGI1RTltbTNIMXRXb0k0YXAxMEY1ZFNtWEw4dm82MmppWVVLSHh5am5MVURfYVM4ckRzMzFtNUVqbEtwVjVINmkxRFY1bV83ajhRMWF3Tm92c0VUelBneDJaUFZaVm90ZEE?oc=5",
+          "published": "2026-11-30T18:21:31+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rajasthan nuclear unit-8 achieves first criticality: PM",
+          "publisher": "The Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGdGZ0xnTXQ5dks0dkgtQU93aHI2Skd4clpsNkxoQXJaY01mUzV0YXFDYUJPRzh3UEZlWVUwYVpNMzgzTXZCdkVsZVZVTEt0TWdka2JRRS00NFJmVFg2LU5FRUVFc2FXbXJsTkEzMkF6QV85bWFqSEpwOUszcWR4ZnIzaGp3YndNVEhUUDBDdUpMSDgySm03TUl3Z9IBmwFBVV95cUxNcGdGZ0xnTXQ5dks0dkgtQU93aHI2Skd4clpsNkxoQXJaY01mUzV0YXFDYUJPRzh3UEZlWVUwYVpNMzgzTXZCdkVsZVZVTEt0TWdka2JRRS00NFJmVFg2LU5FRUVFc2FXbXJsTkEzMkF6QV85bWFqSEpwOUszcWR4ZnIzaGp3YndNVEhUUDBDdUpMSDgySm03TUl3Zw?oc=5",
+          "published": "2026-12-01T03:03:07+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.836,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-follow-up-mission-reviews-finlands-nuclear-and-radiation-safety-framework-and-radioactive-waste-management",
+          "published": "2026-11-30T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 1.709,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 97
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 62,
+      "kept": 40
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 100,
+      "kept": 86
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 2
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 175,
+      "kept": 1
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 4
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:58:48+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaHlLLWRza0phcEQtZUJCWk5tZEN0U2w0RXJnZENUbnBYZ080dkI2LTQ4bDdUUmREek0wSUFsZ3J1bTFvd1hCNUttdVJ0TmJaR09rdlNFQ1gzdExJbFJhbjRoX1pfRzVocU5hSW5HSFlzWHN1VlR1OWc3ZUs1dmZXVmNnTmp1WGRrSmlUWmp2THp5Yms4amdEdDkxTWU3bHpNWVo4MUlUS0NrVFJFZGFuSURyX0h5ajAzY0t0RWpYWmhjTTN1Z3FtTXhWY20xVUVJS1VicmlWal8?oc=5",
+          "published": "2026-11-30T10:57:04+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3kzaS1haS0tMFhhcTV6dFJ1YjUxbGRjR25GM1MyOFhldlZ2Q1VHc0NPMC1iaDh2eDg2ZV90VkcyYTluNl9JOHoyeHNHZlFLekFLTmVNc2JmRjRLdHRBR2x3aWdISm9oZUVzR1ljaGtxYVBTRElxRUFwT1BIMkt1WHZFNUREN1FkZUFGQlg1akl0b3dRaUJfLTZuSDZOR2pnUkdUdXdpdXFucjI2dWs0Rlh2bHlMWDRDZXUxdzU4S09vZw?oc=5",
+          "published": "2026-11-30T10:58:33+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s",
+          "publisher": "ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWW15WU5ENWxLMnhoSHZKejFXZW5yNXlIR3UxS3BycHFDU3E0ZllTVEpneDlMdk5qcVhvSmYtbHozNGd6bmI2c0pWUUdCQ092ZjhtZmwxNnQ0emtpa3czRFdJM2tFQTlodVRweXNVZjdPMHJBeU5VdTBpZ2RUbk5XQXd1OXY1ZFIxOW5sYWxCVGJ6UmdsUDhxRzBUbkV6bDl6RGpjV2RoQkl5VkJwNmZoaDhiVURBMV9MNGR4cWpFQlR0SEZGem9QUTgteThnWEw50gHWAUFVX3lxTE1lTm5PWVdPRjYzS21MakxKQWE1S2dYRHZVcDZCWmloTVY0OHJaQkY2RnV1dm93N1YtZVVRNUxMN0lGdTFkM2V2NlE1RVNIWU5IQy16TUhGendaRElmaG53RWNsZEZZRVBNSDYzV2VoaXg2bjVaS1ZNY1lyUU1EMWVKUmdIWlZlQkc2V1UtUzhZMmdlcmRCUlBodnUyeXR1WjYyZnJIU2Z2bVpFSzR0MHlDeWdEbEhDQUE3Tjc0WkY5REdwRzR2ZkJlSDAtSFZNSFo1djNPRUE?oc=5",
+          "published": "2026-11-30T11:41:53+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Japan brings 57 companies together to build nuclear fusion reactor by the 2030s",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcVBZckRhbG5BN25JSkI4Y0JMdU9kT1YwUFpPdm5fdGJxeGJTakN0cS1wUmV5MEo0Tlo3ZEZKa0JkLXVXNm5FYTBOS1JJNDIycEhFY2Q5T1pQSkltSUtRcGNReUlpaC1nUU02MDlIR2FnWHc3UDAyUmNoNlNwTUxQcDdBZFFQRzFia01rcVR0X3RNYmJDSllEay13dWFPTnpqZmVzQkhUWXk4YlptSi1PNFdwcndIUV94RTRFQTFwdHR4MVBCMlduWWIwZ2FSM3JIYWFaM19mX0c3NTVwOWNLM3JENEtrVXNDY1VwT1liMlhkTGfSAfgBQVVfeXFMUDVqR192a3dVRTl4R09qY3RUcHJVdmFETndxLVZodG5ITWY2dFA1Qm1IYjR3Q2lESUlUN3E1RHlwVU1BWlZURmstQmRRR29DTnZKZGMwVUFaMk5yVVpZS2d4ZXItWTVFT2FiYnVEYmoxdk11SU5iZ2hpaGc2cVJEWDY1Y2NIQ1EycVJDQ3Jyc3haQTUxa3RDTEFpaEl4cnlzUm5FSUtKRGtUX3NkaDdXeVpfZF9sNlBpS1F2ZHBWcm5ma01WRmNHYk81SHIySERPLW5IV1dtT2g2ODlZZDdjOWl4VEdRUWRVanhZSGNGbGRwUGR3NzZTbjU?oc=5",
+          "published": "2026-11-30T11:48:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Japan unites 57 firms to develop nuclear fusion reactor by the 2030s",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0hDaHlEdmhuU2ZyaWVtMjdKNVRHRjBWUk8xNnpqa2lDY19nalhyMUdYY0NTdS01M1BIQlR6YkxxbE55RS1NVmQ0clZ6YXRseHRoRi15Vm52VzU2LWp2WlVvR3Nsb2VQN2tqS2JFR3BWUGQ0OUpmZ2lBWm9FbzFkSlVPSGJEbXlDbG92aXBwOXpOOGQ0YWxUek9Jaw?oc=5",
+          "published": "2026-11-30T12:52:18+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 3.246,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[핵융합의 현주소] 과학적 난제에서 상업적 도전으로...2027년 전망은",
+          "publisher": "SDG뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSW9HRl9mb1Z1TTJRN1FmUzZ6QVRCMk1MR0NlME1xbFNZZC02dkwyWGhqUXNyVV90UmUyS25SUmRfRnlVLURFOEFYSW5XQXVfMXV2eWtaM09RSGpnOGFLa2hJTmlKdzjSAWtBVV95cUxONV96emNBTDFzVUZjSG92YzlRa0N1XzJGZ192Zk9abGdIMlVySFNqaUM4em0wN2U0MlhQWlRLcHhlUTJhdHRHQ0taREE1R05ma2hpaDAxOVVXMzdfY2g2elpIZVNDd3EydlExOA?oc=5",
+          "published": "2026-12-01T01:06:33+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.755,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "차세대 청정에너지 인공태양 재조명… 모비스·일진파워 매수 불붙나",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NQnlaQjU2QkpmNjNBRkplSmVpZktyOEtNam94d1lNY1Y4YVhWRHNlcHdOUFZLNVdrNTUzdXV5Q1QzWUNGNGxZN3E5cmVhTk0zYmJyX1lfc2hUTG82aDAweDNucUJWdnpJRHVmaWI3dGNKWmIyb1dZ0gF3QVVfeXFMTk1CeVpCNTZCSmY2M0FGSmVKZWlmS3I4S01qb3h3WU1jVjhhWFZEc2Vwd05QVks1V2s1NTN1dXlDVDNZQ0Y0bFk3cTlyZWFOTTNiYnJfWV9zaFRMbzZoMDB4M25xQlZ2eklEdWZpYjd0Y0paYjJvV1k?oc=5",
+          "published": "2026-12-01T01:02:48+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.753,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Starlight Engine Partners With Over 50 Companies to Realize Nuclear Fusion Power",
+          "publisher": "News On Japan",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54VXNYa093ZHljNmROclpUN0VSYjZOLXI2c3BGLWo0cThUa2E1aGZYUnJzVURhazR4OHpkVUNUR2duYmx2VDZoMVV0Y1VLaGR0c3FsMA?oc=5",
+          "published": "2026-11-30T18:19:06+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.472,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Proxima Fusion completes first 3D radial plate for stellarator coil",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5",
+          "published": "2026-11-30T17:28:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.437,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[AWS 리인벤트 2026] IRCAI와 핵융합·산불 예측 기후테크 10곳 키운다",
+          "publisher": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX1I3U1doUXpaWGxWMXpndjd5YkpfbDBLM1A1YzVSNXBYMEVZTncwUDNrSFhfLTcwNTNVeDcyUnRsa0tLdVlDSEZQc2tlVGFNcnh4VWgtb0M2cVUwU3J0VW1ZRmgzYTJITU1QSw?oc=5",
+          "published": "2026-11-30T16:12:28+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.385,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "FAST Project: Starlight Engine Launches 57-Company Alliance to Build Japanese Fusion Reactor",
+          "publisher": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOTVSRDJBS0lQOEk4cXNfYXNzcWJwYjc2cWVvNE8tVGRXcGF6ZHZrQ2QyMVpTSHdkMWIwM2RPcFhOdlFEN2FCZjBBTVlTNXRwWWlIbDdMR3pFM19NaEVMcGdhOWVTU19ENnduRkE5ME5OcklEYkU3MzNlYXc1cnlFR0o4dFZBbnFVWnRraVJpdjZaWm1QZFlrR25tVlBLaHIzZFJWX0ZHenotbTl3UzdvSDZLM1dZLWRhSUJWM3JycFQ3QTc4NU1KNw?oc=5",
+          "published": "2026-11-30T15:27:23+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.353,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
+          "published": "2026-11-30T13:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.254,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module",
+          "publisher": "NucNet",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRoWV82X2xOVXl6dWdDTUZVaDJnWlpHSkd1V1VEWk5XcU5WY2VuWnQ3OXpmRGpYMm1Jb0ZIN0FjdUJWNThrMVNyNWJReDdpd1VUWXlmeWtSbG1VWHFHYUEyQkszR2xfM3NYWHJPZF9KWUlhUThQY1JQV19CYlV1S2sydDhYSVpNOEc1aXNZZTFsNnpDaXFNWktuNzFGZmpya1lDdHRWdmEzUEgybmZj?oc=5",
+          "published": "2026-11-30T11:42:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.197,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan's top companies form nuclear fusion alliance for faster development",
+          "publisher": "Nikkei Asia",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnAtYjZncU9vOW96VHduY3BCNEgwV045NWNSdWNRd250VVhyM0FZRm9JYjY2dkhWV2FxcF9DV0poR2FnanRKdXVOelp5czV3MzBKWE5HX0FYaVE0ZXluM1hKdjAtYnliTWJuS1BRMlJVVWZPQkVURGcyU2FFQ0JBeDRXQ0xJTElkUkk4WXFBM25mR1dyY3A2U3lEdFdfQTExRlEtRGF5WlpIeVRGNVZFUElucw?oc=5",
+          "published": "2026-11-30T08:38:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.069,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear Fusion Market Overview Covers Key Trends And Industry Developments",
+          "publisher": "openPR.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGRhVFpwTjZZOWVHQVhzVXNpSHZjRmhsdmxqNlJmYjEzVEhGell1X0FVdkltX01wMFptWllNM0lQOWdHcEdPUHNLeXZiSVJsWkJNTVRIQmRNREMyZHNsdzVoOVM4a05ZV1Y5U1NyRlFibzVCZTY4eUx0MGJweHFzYUpmR0NmYTBEbXFnM18yRnJzMGFqRlduNnpKdjBKdw?oc=5",
+          "published": "2026-11-30T08:21:45+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.058,
+      "id": 10
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 13,
+      "kept": 3
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 27,
+      "kept": 12
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
