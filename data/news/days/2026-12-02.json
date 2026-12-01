@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T16:01:06+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwanese voters in support of nuclear power; South Africa plots 5.2-GW nuclear expansion",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-01/article-8625/taiwanese-voters-in-support-of-nuclear-power-south-africa-plots-52gw-nuclear-expansion/",
+          "published": "2026-12-01T15:40:25+00:00",
+          "feed": "ans",
+          "region": "해외"
+        },
+        {
+          "title": "Taiwanese voters in support of nuclear power; South Africa plots 5.2-GW nuclear expansion",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFkzcEJWREltVDgwSFVMQzluU0hSZmltbDF0Y3EtQzhNS0p1c1hNdFB1alBBbl94eHhLQ0hCZ05oYlRyOVQ3TzdwOXhoVXhXMXZPVlYwal9RY3FCNThyWEI2LWJqc1hDdHdMYTRxWlJzZ2tzNTQxUGhxMVdmaTA3Q1Q2ZTY5bWhPWHptUWYzMjZTRUdIWEs1d2Q3MWt4anNNeEVBSWg3a0cySDhBLUdReE9NYW4tTGVEMkJobERLbENkWmM?oc=5",
+          "published": "2026-12-01T15:41:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.986,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+          "published": "2026-11-30T22:39:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire near Zaporizhzhia Nuclear Power Plant and names date",
+          "publisher": "RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZi1kTldrQk9zWW1WZWxZTVVVS3FvOUJtNVhOUDlJOG8yU092S0NCZnNIN1BHV19DRVNITHc4b2VfRkZRMUV2U1dEX3NrSEtjdnpLTlZoU1ZKTnhDVUJmTm4yX3V5WGROWXJSYkdOTjBtdFlYM2JhMlNsTlVWOHRCV2loN2JmZF81eHdvU3pTWWliczJobzYtdUJUd0xMdw?oc=5",
+          "published": "2026-12-01T07:40:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire to repair power line to Zaporizhzhya nuclear plant",
+          "publisher": "The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlJINUNKdl9xd1VYandmaHA1SFFWM2pKZ0EwMnljOTVOdHlMUjFNZmxNV1hsSlBXYUMzc0Z6UHNJbXcya1daMU9zSjlWSWpBLXhhdjJGR2NpT0x2VzYxS3lKWlExeW1NYzNueWNhaGJUTzB1d1RzdmVIMFo2WDZnUHBSWUZ5Z0lWOEp1ZUtLWHZValp4N2xFYThKT3N2aHBxX0hwVjFMWU1fbTQ1YjdFRWNhYllqdG5UNHfSAbYBQVVfeXFMTVBVdkNnQmZkckZUcnB3ODNTNlNGZjhxUzR3LVc2X1hpUFplWnp6MXA4OGpsb1ZtRmE5aVVTSVFyd2RfMzRNWS1mVzVvWUt6SERmLXBXNWVVMFFNcGh3WjhXVlR2T2lVejRkYzJsWXdCWVM0UWdOY1lsaG9vcDJwWUNlNFQxMEIxR3RBWTVIVlRDY2Vmd0pOQ1RqTTY0RkdCdXdabTRpRmVVT3NDVm1jMmpFWG1rbHc?oc=5",
+          "published": "2026-12-01T08:10:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes December 5 ceasefire to repair Zaporizhzhia nuclear plant power line",
+          "publisher": "Hromadske",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWdhaGNHeXljckJoZzlQMEZPSEY1ckNSY0xreHp0dHM4eTh0WDUyT3RRQzFtUWdqQW5NYVQ0Q3dKLUdyM0NzekQzWGtUTkRQWU5jRll5RFFUSmdoSnE5WFFWYzlybXNXa2VPYURHRFByaTdXdHgtNmh3eFZlOU9ZYlR0UGUxTzNnZXVUMC10VWRHTlVnS0VLUXdVbXQzZHFfVFZNNExHZUZiWDNGWWFDWGRYN1RETW1WTkhYU1cteGnSAcABQVVfeXFMTVVnYWhjR3l5Y3JCaGc5UDBGT0hGNXJDUmNMa3h6dHRzOHk4dFg1Mk90UUMxbVFnakFuTWFUNEN3Si1HcjNDc3pEM1hrVE5EUFlOY0ZZeURRVEpnaEpxOVhRVmM5cm1zV2tlT2FER0RQcmk3V3R4LTZod3hWZTlPWWJUdFBlMU8zZ2V1VDAtdFVkR05VZ0tFS1F3VW10M2RxX1RWTTRMR2VGYlgzRllhQ1hkWDdURE1tVk5IWFNXLXhp?oc=5",
+          "published": "2026-12-01T08:18:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia proposes local ceasefire to repair power line at Zaporizhzhia nuclear plant",
+          "publisher": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRVFKOHc0b1k1YW5qRTJVSXZnNUpaMkY1SnJWU1RRTElhdlZENklQYWlnVktSaDRXalZmWHBKTzZoN3BnczZ1VWNkNC1uVlBSZHVZ?oc=5",
+          "published": "2026-12-01T11:48:32+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia seeks local truce with Ukraine to fix nuclear plant power line...",
+          "publisher": "LBCI Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkVkMmZLN0xHNDZmdHYzckVCNFk1SFI1Z3Mzd25ldWo2VHJyVFRGekVkUTVlOVJQQXB0d01PdU52VF94dVpoaXVHSWdIMmdNazIwWGd5MEN4T0VrZllGbG9VVktvS3pPa1RhWE5QTmdzcnBzM0F6Rm1ZMmdveThjdVptRWxKLVZuSGhlb2xxZE82UVpsOE9UNmtaSWxHcEtVSERjZnozWEIzU2RxN1JpYnBPU1NFTldLTzQ0?oc=5",
+          "published": "2026-12-01T14:51:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia seeks local truce with Ukraine to fix nuclear plant power line",
+          "publisher": "24NewsHD",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0NQSTZ5SG9PM2hQNk9WQTlhT09zeGRwQkZhSk9UdEdSWEUyQVBER1YxazVwRm82YXI2YjFFOUFmaEUzOWVxNldQaE5ES0xnTmVBVlJtbHY2Z1dFRENMLVgxa0QwWUQzMGJ5ajh1Nm9VcjRVQmYwX1JsMEVucUZYVzY1MzZfNF85cE1MQkd2VTAtemdOcWx0QjZ6RUFPQQ?oc=5",
+          "published": "2026-12-01T14:52:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.952,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First criticality for Indian plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+          "published": "2026-12-01T12:35:29+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "Regulator Clears India’s Rajasthan-8 Nuclear Plant For First Criticality",
+          "publisher": "NucNet",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE5VbjlkbmVSdW0yaXZwZVlFYmVjYVZQZnp4aDZVX0ExYU1KVllGU0RoVDV0akE5T1c2blJpSkRfLUFkSEJ3R0tzanJVMlVNNnZNSnhWMFlKZVR5Unk5c1UySmRuclhRTWNyU0dWOUZ4REFESDFaakJlcUswNzBoOXM4bUpxdE5oMG5COG5Dakp4MktzS2ZVOEZiNlI4NFVIWjVuRllSXzBma2Y3VVRB?oc=5",
+          "published": "2026-11-30T18:27:48+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.857,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China National Nuclear Power's Jiangsu Unit 7 Nears Commercial Operation",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcW9wQm1zM2lxeHNjc281M2NEc09qMXQ4WExUbkhmQnNyV1dJMko0YUg5aDJfZEhlSWFhWWtBUUZOOTE5Uk1GM2Y2OFNPMFFoMFJ4Ulk2YTFRR1JfYmNHUlZKeUhFRDNFWGlmdk1Fb0lIWmFyOWRoZ1gxZk1za0pwVzZINUpDTGRYS1UwTHVPUFJ2MnV0dnBNekxaRnlaUnF2Y1MzSnpWYTZFYlNyMEhJYnBWYjRNUUxTLWl4ckZmVVdGVDQ?oc=5",
+          "published": "2026-11-30T23:30:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Unit 7 of Tianwan Nuclear Power Plant starts commercial operation in east China",
+          "publisher": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2ktMVIzWkJ2Ti1xVklQcmZCZUVGTXZQSGx6RGdEeERzZFJnZEF0WFR3T2VSaDFoUS1KZ2U0ak9oN0J2S19lZ0JBMGhwY2RNc3RrZUtMWWVxMkp4Y3lnckJFRnltWW8xdzJia1hCMXJpMklPakc3eXM2dEJxQlFJY29PRzVrdk9DeU1lVHRYazlCbWVZX0NqZ09PRkFQSzlBTnV2NXpIRThXN2tRaUliemNxbjU0TFBaQllSaTJZejFNeERDdWZ3elYwNA?oc=5",
+          "published": "2026-12-01T08:35:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "China’s Tianwan-7 Nuclear Plant Begins Commercial Operation",
+          "publisher": "NucNet",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2lkUkY5cG50MTBnRFpfaGtSYUdoOU14NloxYlpJSUNDb3NFZXFKd2FRWTFYVWs5QWJkYUJyblFpdHlzWFI2a3RVRGJTNzlNUXE1Y2hjbENtRkFzSUVsSnlLQ3c2RFh0VkJqdmR5ZlVVRWJIcms4bXFWdDVPaE50Qld3Z3JXNGNtTU5zV2Nkamw0THJ4WU9HTG81d1NxQQ?oc=5",
+          "published": "2026-12-01T15:22:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.974,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Transforming Problematic Radioactive Waste into Disposable Solutions",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-01/article-8601/transforming-problematic-radioactive-waste-into-disposable-solutions/",
+          "published": "2026-12-01T13:02:15+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.876,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전시의회 원자력안전 특위, 시민 안전 확보 위한 본격 행보",
+          "publisher": "www.mediatoday.asia",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2huN0o0OVVLUFhnaVdLSXNnUEJZVEJ6aTExNkh6NG1fSGNJVU9vSTJtTUJmbmZQeHRaU05ocW55dUxzY0ZKNkhNZUFCUGNNMGMyVGhkNXctSWZNQ2dZOTZzcWxLMWowbnJIejdqOG9HUlZWbk1ReVRaNHNWVHNzVHlKcVpuNHdvdzkxcV9rRXZuWmJ3cFlGSFhfd2IxZWdOZ0p1Sw?oc=5",
+          "published": "2026-12-01T09:11:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시의회 원자력안전 특위, 시민 안전 확보 위한 제도 개선 나선다",
+          "publisher": "충청매일",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1feU9mQUZwMmVPaEhPLUQxX0NxcTJMM3M0clVtU1lRZXJ3NHpwMU9pQWZRcDQ4ZTVNVnhJTk0zYWdLXzNZaTlUYWo5TUR3TVhpTUNBYzVGd2dyblBIZnNjcnVNRmE3azBSVnc?oc=5",
+          "published": "2026-12-01T09:35:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시의회 원자력안전 특위, 시민 안전 확보 위한 본격 행보",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mU1lEdnc1TFNIT0l1bV91dVl2RGxtWHNrOU9FWUQySVBweFhYak4yMWUtNE5ZTlpaanVHdzZoRWU5U0oyM1RTN0xleEhMWGFfWFhFR3MzRnl5VkF4bjFQbEwzSk51ZXlXLTVJQ0pFS3I2dw?oc=5",
+          "published": "2026-12-01T12:15:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.843,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Seventh unit at Tianwan site commissioned",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+          "published": "2026-12-01T12:02:52+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.835,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC issues licence for world's first commercial laser enrichment plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+          "published": "2026-12-01T08:33:55+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.689,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 정비 협력사 품질관리 점검…우수업체 포상",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JYnI4UFQ4QWhYdjZyMG1HWkx3bllMX29nc0hUanloQVBISFhRWXQzTFduQkRlT1NLa3lURjM2bVFaNTJjTVRPek5KellVWDg0Yk9JcldGMVBWcVlyellDaHpRNEYwN3hfSkFocV9IOA?oc=5",
+          "published": "2026-12-01T05:34:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 협력사 절차 준수 종합점검 …우수 업체 포상",
+          "publisher": "뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXBaWEZWU21Da3U4RktqdHFVQmhpUmpQbVkxNkhoVmd6cmN4TmFUQUhsalVJSjlkaExLMEVVZ29HWWVzRUpGMXRFZnZudlJoTjMyWWY4RTIwdXYyTV9Yd3o2Uzg0MWNiMXFmWVRmZExBaFBYM2w4bXhpWTBUR0Q2WNIBgAFBVV95cUxQNXBaWEZWU21Da3U4RktqdHFVQmhpUmpQbVkxNkhoVmd6cmN4TmFUQUhsalVJSjlkaExLMEVVZ29HWWVzRUpGMXRFZnZudlJoTjMyWWY4RTIwdXYyTV9Yd3o2Uzg0MWNiMXFmWVRmZExBaFBYM2w4bXhpWTBUR0Q2WA?oc=5",
+          "published": "2026-12-01T06:57:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 협력사 품질평가 첫 시행…우수 업체 포상",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMGRyR1hKcHVmWEdUVnd6ZmhBanAxYVFJVGRLYVNyMmVEaGtnaWtSSzFEb25sVklnX2FacWx2M0hybTkwRjdMazVjRkJlcW1ZdmRhT215TDQycnh4Y3c?oc=5",
+          "published": "2026-12-01T07:57:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.664,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
+          "published": "2026-12-01T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.333,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
+          "published": "2026-12-01T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.333,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
+          "published": "2026-12-01T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.333,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "RAPP-8 advances towards first criticality, strengthening India’s nuclear power ambitions",
+          "publisher": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVpqd0s4N2RWS0F1SnUtS29rZ0IzU2llQVN5Um9fYzJ1akx6QkFRYWxfMlBDeUlSak1iOEdPV1R3TTJNcXhua01BOXlnQnctbURDSWdSMXk4aHJWZVNKb0lxd25SRlNjc05Zc0Q2NGt2bVNfckVucXRQdExqdDYzMUxHM1ZfelZaUE9GOEpNRmFONXNYTklCaTI3SmdvSXJ0eDNQUFlZcDNaTXJuQ1Q0eEhpd0NDY0F5VU90bUtR?oc=5",
+          "published": "2026-11-30T17:10:41+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rawatbhata nuclear plant reaches first criticality: What it means for India's nuclear power goals",
+          "publisher": "IndulgExpress",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWjBOZzBRX0RSWWJxUW9QXzZIMnl5aXlRRHliVFdQMnhFZ2R2bEpGUWo5MnFFV2ItYU9iQ05SV1hzb0prejBRUUFDUzEtM09FVWJENG1kVlJwd09BWW54WmNtSGFrdF9uVk95SElWZkJOaUJqTG54MkE4Mm15TmhHSHFCT0RXWjhLb3E0Z2xfbHlkRzFXLUVURTJ0S2xsZFNsZVh1U0RCal9lejJWOU5PTHFZR0F5OGFUVER3QzlsRF93ZzVZWm8zdW1xenpJNWt0RzBjTVJka214c2hBdHpr0gHsAUFVX3lxTE1xVHQ4WUMzV05kQ0l0SzREWVBfVWlJVk5BNjFoTVBoS29LLXM3cFBWbTd1M0JuY3FSRy1oU1NrTU1QTzRmeXFIb3Fkd2Z3NmlNblIzWU10eDdvVDl0VDU1engzUVNyaU1Gazhaa1NZTXMybWxZQ3Fhd3JqYVg2aFFhalg5NlpDMkM0ZGhhOGJRM3NQOTVyM09Iam56RlZnQWZRMGt4eXhQYy1Zb2ktV1prZVVveTVkZ3lweVBpT2Fua1JJei1SWm1lNHNzMHZBQkx6aUt0eEwtM0hYaXlGRktONm5sTUstYmptNlNU?oc=5",
+          "published": "2026-12-01T15:24:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.975,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bangladesh secures two years of Russian nuclear fuel",
+          "publisher": "www.malaysiasun.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajFKdFpQcEpSazFmNTYzeVpRc3hQUmd1MExNeE5lRXN6em5ZM3N0djloNFBQYzVseFlzeGdtUUVrME5lbUx3dFI0SENUbkFjbU5nM21EMGZnNmxxMlJSNHR6VF93bnFkN2M2R0JxWU1wekdtcjdrQnFRM1ozOTNSemYxcUNJekpNck5xcVdaQUpiSGRmM2Z1WFJB?oc=5",
+          "published": "2026-12-01T08:43:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Bangladesh secures two-year supply of Russian fuel for first nuclear plant",
+          "publisher": "Egyptian Gazette",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnNsVEgwMEF5U1RZa1p0dG5penJxeV9GRlJvaVpiajdGMTZhZjdpMHdmVXA5bjhrdmh4dTNPRzJQT0l3UmczZUZsT2hJYkp1cjNQemd5eEFiMzNWZm1SbjRwODBEOTZNLThjSk10eHFBUW5ONTYxcGdEd3Q5T0VKN214MjdWRVhNc05sa1ZMVl9jZXZET3d5YnpIRWdjWnFYSENwX1M2bzhhMC1PTF93?oc=5",
+          "published": "2026-12-01T14:36:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.941,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India’s homegrown nuclear power plant achieves first criticality",
+          "publisher": "Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2oyaWVqYS1TRTlZNkNqQ3VCV3dxaEpYaDRGMnpBMVFhT0loRGNlY2szRzI3bUtnSHhsWkwtMkxRcjRTelVDVmhDOGlOWEY1akNSb25JWnhINU9lcWRwc2txTHlMV2FMQ2ZVc0xkeWJ0MHBOelo3bVVqbEJpaUhhcVcwOUVrR21uN1RKQnd0d3ZLRG9xSHZhc2IyUTAyb19udmZfakVn?oc=5",
+          "published": "2026-12-01T12:32:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "China’s homegrown 3D software can design an entire nuclear power plant",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaGhYS21HSU52REFLZ1h0amVTcGJiS1BVMkxyLWdMWGJRUWpzeDB0cl9yVTVkS0JXdmZFa0NpeElPck5VeWwzbVhIVnRGTllkQ2VyTXBVbE9iUFVhQ3padkQzNlRQM0FGR3N4Tm43UjhWT2hBdVBmUXZHbWxUaXJOWGtEeTJUTEozcWtvNjZrZGpJdnhVYXhSUEZ6bXIyMU03?oc=5",
+          "published": "2026-12-01T14:33:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.939,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bluecore advances floating nuclear power plant testing plans",
+          "publisher": "Splash247",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0ZLX3cwVDB0MmxkUHdyNEdpck45RkVadVMtVkJnYXczTUVaNkFZYnNZNHAzTXBDUlF4UGhmOEdNclB5V1ZSR2x3dGF2ekNpOF9BMHBJcVVZaHN1Wi1RMVlBdmZwaHpwNlItMEJEc1RLSl84ejRNeDZRZmZnaGNpd3NwV0FxelFCNlhF?oc=5",
+          "published": "2026-12-01T11:22:58+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
+          "publisher": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOWNFZk9vd0J3M0hrYmlMT2dNb2cyeElZeHZiR1d5bVZUREFhOFN5THFTTEJtbWtZOU1nN21sSjlFTUE2cDJzSDFMNWtEeW41VFo2NHhwdE85V251bElVNHVoVEFLUk4wZGc2cW1aNC01OTlnUHUxTXYydnRXUDRRVkNBbVlteG9tLTRQZkxQOV9CYWRsV0FtTTNSWThFdVFuendwMkF5OThoWnRELVZmRUlMdGdOSnd1VmI0YTU5T05PT1k?oc=5",
+          "published": "2026-12-01T14:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.916,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "2026년도 재외공관장회의 ｢원자력 및 방산 분야 중점의제 전략회의｣ 개최 상세보기|보도자료",
+          "publisher": "외교부",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Pdk9RUFFXMlRVcFRzeUFUQnRSd250NnVKamZaOEY5bGxpUTdmdGpLSWphTG5ZZklONC1MaGhZUnhsR0pWbkZPT1BmM3JWSXAwY1EwaWg2dUFvUlh2UkNhTUwtYzh3VzA?oc=5",
+          "published": "2026-12-01T10:59:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "2026년도 재외공관장회의 ｢원자력 및 방산 분야 중점의제 전략회의｣ 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13YTN2S2F5LXRoYzJBUGluWWwxUk1mMnlXdnNKQ19hNFVrRXV6TlVqanFmZVZhc0ZlTDhHYm8wUEp3UzNHQW5NNE5rQ1M1dUVtRXFPdWhIZE0zUmZOVG84MkhB?oc=5",
+          "published": "2026-12-01T12:02:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.835,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전시의회 원자력안전 특위…방폐물 반출과 국가 지원 제도화 추진",
+          "publisher": "충청일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LOGZfamFRSHBITld3OHlpSDBuYk84aVhfMGZyZmFKQng5VXdJUkxPcGJuYU9UaVFNeVBMQlFzcmxGb2hDcDBGck02anNPd3Jtb1VmNFBXRGpRdHBpVVMyM2JFSi11OHpiYm1yd21YOEU?oc=5",
+          "published": "2026-12-01T09:22:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시의회 원자력안전특위, 방폐물 반출 확대·정부 지원 추진",
+          "publisher": "타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oX01hSGVWQnNSMHR5Sk9ZR2wyb2RraVFKQVAzaTRUQTRaUlVjb0l6bmRvLVpoX3BVVU1fVHBDSW5aTkNPNmlwQnZud2VlYTExci1NSw?oc=5",
+          "published": "2026-12-01T10:55:16+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.788,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Kazakhstan assesses U.S. small modular reactor technologies for potential deployment",
+          "publisher": "Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMk1xbVBFTm5WYjFXMGZGVlFGTGdNc3hyT21fV2kxRVhiSmpjZUJNZjhVTHl2c09wcDljVENoSnltY0NBcGJ6YUt5WU03bVU0ekhkVkFZSHUwekxNV2o4ZHBhN1lKbnh1cThUX1BfQUdJNW9NMENURzFYaUJTZTZjWFpMYlVMdnphdEVNQW5VNE5ReklpQ3ZKUkc5Y3BmdF9tV043aExia0o4ZWZxVU9KUEpkZ1lKUGfSAbcBQVVfeXFMTTJNcW1QRU5uVmIxVzBmRlZRRkxnTXN4ck9tX1dpMUVYYkpqY2VCTWY4VUx5dnNPcHA5Y1RDaEp5bWNDQXBiemFLeVlNN21VNHpIZFZBWUh1MHpMTVdqOGRwYTdZSm54dXE4VF9QX0FHSTVvTTBDVEcxWGlCU2U2Y1haTGJVTHZ6YXRFTUFuVTROUXpJaUN2SlJHOWNwZnRfbVdON2hMYmtKOGVmcVVPSlBKZGdZSlBn?oc=5",
+          "published": "2026-12-01T10:44:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Kazakhstan assesses U.S. small modular reactor technologies for potential deployment",
+          "publisher": "jiji press",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tSWNscUNsMGtJdVROQWlvem1zbXdKMW1pM1NtbVlGY0dfZUlJbjBDeVN3cENkR1BNSTdUSGU5M1JtMWZjV3kwQVhmelFxTmY3YjJLVlgwRkdxakFDRHlyaWhST0JFeHByV1RHcmJkNjY5OHlJbWZ4X0hSbzVKdw?oc=5",
+          "published": "2026-12-01T10:55:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.788,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 건설기간 최대 40% 단축…한수원, 강판콘크리트 기술 검증",
+          "publisher": "노컷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3ZWVkSlpSZUY4TEdaYVllRGJsbnRUMGtEQ3NQMHB5aW9SdmxQVTNSOW0zR24wOWRvbmh2SmFnTU5WRXNadlZNMkNreVlCNVdYSWxsQw?oc=5",
+          "published": "2026-12-01T06:54:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 강판콘크리트 구조 실증…원전 건설공기 최대 40% 단축",
+          "publisher": "시사캐스트",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMVdMRHVjbVhHd3NMMU5jV1hmV0lQeEtvSGw5QmtSMmFEYVQwa3pzZUNNVVU3emlWV0RVQ0Y5WHd1TE5fZ3Q3Q1NkZ2ZSU1RPSExrMkpYZFNyV3Y1YTBNeldaZEdkQXk4?oc=5",
+          "published": "2026-12-01T09:44:33+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.739,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 정비 협력사 종합점검 확대, 품질 관리 강화",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTldURVI2QWNpaU90am9md1I1Qms5ZXhGZjJIbVE3RExsVmhLc3RxLUNyTU41bVhfR3djcjc5RXE0MlJ3WmF0THB0TlZTWFIwU0ZTZGRmemJJN21OMU5oY0RPQ3JiZm5IMTdjSkJ4T0p3YjlHRXhmSVJpYlRaRVBRRnRKTDlsa09pWnFjSWlXRlZZUDB4OEhnRTItVQ?oc=5",
+          "published": "2026-12-01T03:11:40+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 협력사 원전 정비 품질관리 강화",
+          "publisher": "국토일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02MXI5VkduLUloZVhYbGM5d3Vlb204M2Y3dzVWMjlUSW96YnVWNjJ3eTJ3bDB4M0lIbUZyRElyTk5rYUV1SFUzbW82Z3BiT2dwaFdydzlQQ3c1RmRIU29PN1FHLWY?oc=5",
+          "published": "2026-12-01T08:37:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.692,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 협력사 종합 점검…정비 품질 우수 협력사엔 포상",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcnpLdG45ZklmUG5POTVWamx3RjVjNE1BajU0aDREcU5UNVI4dkZRWlVlZWRxUWlDOTJLc2Y4OVZnZnJoZ3ZQZnJHZmJ0SlR4cElyUGFWWFU5dHlva3NYTdIBeEFVX3lxTFA0SGw0NVN6UGVMOFVfMFJPM2hVQmlDTEU1T3FLUXhsS0pKc0dqeVFaUTU2MV9ad01UUjNVZmlGNmxObmprc2pnekpfcDl0ZWZMdkRGU3dldVpUSG1jdllNRlVQU3ZHbW9CZXVvRDF5enFTLTVRZXJxTw?oc=5",
+          "published": "2026-12-01T04:53:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 정비 품질 종합점검…우수 협력사 포상",
+          "publisher": "경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10Zno0RW9RWUhNN2M0WW9sQmZGWlNiUUFSTmV6VFBodFZycnNROHRoYnRIT19pLWNFZkJHTm5xR0c2c1pDVTRzenNSSDVPYm5ScmNOb0VETzhkcWNJaHVoaEtaSXFRUVhnRnhLTGE0Zw?oc=5",
+          "published": "2026-12-01T08:28:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.686,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국해양대 부산테크노파크와 조선/해양/원자력 융복합 협력.. 해양 SMR 기업지원/인력양성 맞손",
+          "publisher": "베리타스알파",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYV2JXc29UWDRLZWlTeXRMWk44ZHJEUlE3cEh3NEpxdExkSk1zM0R3R0RZLXM4SlV3djVXc1pmT3pMUnBtUW5ZVWNfMHJ4NlAyWWQ4SmRZR3FFdEV0aVFRQlRYWkw2R2x1M3hlRg?oc=5",
+          "published": "2026-12-01T00:42:16+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국해양대-부산테크노파크, 조선·해양·원자력 육성 맞손",
+          "publisher": "물류신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbU05LU1LR2VXdnpHbEhJSG90d3Ixa2E3UTZKd1hmN3lxRVJoYzdpM2tLbHJGMlZVN2hEX3FSZE01VmJZT2VpRkwyNFctLVdkVzVZRGNTRl9mS19BOExxX1phMmMxNjRrWE5V?oc=5",
+          "published": "2026-12-01T08:17:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.678,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력환경공단·IAEA, 경주서 방폐장 '외부사건 안전성평가' 기술회의 개최",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43Ym9KQ2ZaZFhvd09uTHNNMkJjVDlGTFhvNzZxNnVPZmlrUHp3bW0yV1ozcFk0cV9XeTR5OWlEUzQyd3JwNGhwOXc1d04?oc=5",
+          "published": "2026-12-01T01:17:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력환경공단, 경주서 IAEA 방폐장 안전성평가 기술회의 개최",
+          "publisher": "NSP통신",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfRG9yYkdIczBHcHZlWE1HbXVuMl9VM0lEM0VHQVZ6SDNrYmI5VmpLcDlqUHpHa2xsTUVTSEExb2VtLTNZT0ltYWlXbTBhUTd0ckxXazBsbFVuNGhsWVROVw?oc=5",
+          "published": "2026-12-01T07:48:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.658,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, UAE 바라카 원전 연료 추가 공급",
+          "publisher": "굿모닝충청",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZWExcmRIamtBT2lWYWpsQmdFYy16eHFpcVktaDJQWXRVdnAzX3pPemdSMndNbXhlYzZRdl9MRFd5MkNlcDNuNkVIY1huLVh4SHNlTVRwR0o1OVNfRFZrVXVjR0NqZk9MakNNeDM0RFBjQQ?oc=5",
+          "published": "2026-11-30T23:13:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전연료, UAE 바라카 원전과 ‘장기 동행’…연료 추가 공급",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRUtLR3lRNzNiT3JSOHlTaUVXbG5CY2dNMHJ1LUZCcTdJVzZvM3ZJZmpfU2ZGTkVkUHQ2WFNfSkYtYUc2b19TR3hYY3IxR2doV3NoMlBLc01IWE12aWZrMmZSZFZuUQ?oc=5",
+          "published": "2026-11-30T23:18:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.304,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 협력사 정비 품질 향상 지원 강화",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zSjN4dXNGTkRYeGo5cURDNlpxeHpxdWdUZk1YOVBmSEZwOUF1QjR6dnRVaU9SbG1MZEt2VldDTlNRX0dUM25NWHd6WndHU0luVU5IR0pCWkY2NjhubGNCTC1FQXN6TlZoREE?oc=5",
+          "published": "2026-12-01T14:38:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.943,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성본부, 드론테러 대응 협력체계 확대, 원전 방호 강화",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhejRkM2NPS2E2ancxenZsVEpEanJFUTBTRW95LUNNSkVCVjNKcU5DUXEwcGc5dGVaa1FHekh2QTRhanNwWVZlZGFCekxNaFNTWC1nSmFQemZucmM1MWFuMzhoSG1vWlVZd3Zj0gFUQVVfeXFMUHVjU242SE9pTjVQbmlJZnREOW5aQUZsOUVZWDB6WHRHN3hiWkc3MHZOYS0tRV9xZUhCSVhEOEdLT213SDJUdGJMLU5FX0pHNWVaSG1l?oc=5",
+          "published": "2026-12-01T14:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.916,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한빛원자력본부·영광군 이통장연합회, 농업인 ‘영농비 절감을 위한 영농자재 바우처 지원사업' 협력",
+          "publisher": "시사의창",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kRENqT1JQYnN0bmJRNExfdUNXVXdrRDlpaG1CQ3oycE5wcXJnbVRHSlMtTF91RUJqYWV1aDJaOWYzUTZrbHJ1WGtWXzJjOFNNNnEySg?oc=5",
+          "published": "2026-12-01T13:39:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.902,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전시의회 원자력특위, '방사성폐기물 장기 보관 국가 책임 필요'... 안전 점검 박차",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13cEdvNFl2RGcxcWFGdVl2MExJRWJRQ1pnSWhTV3VuYkMxNnVTeTlmU1VnMjVPWVNRVHFhTm9zYVVEdmlfRzZvS00waDlHMDZJUE1nZ2Mwd0I5T0FJVnZLX3F5aDZhZW5NeUxKc3pfWTk?oc=5",
+          "published": "2026-12-01T12:08:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.838,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력환경공단, 기후부와 경주서 IAEA 국제 기술회의 개최... 방폐장 안전관리 경험 국제사회와 공유",
+          "publisher": "영남신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zUHlLc1IwMXlvSlBLTXU1ZmdJelloaFhMNXRQYUdMU2xvaXFNdnZRTmRaZ3JmVmhZV0ZFbkYwQ2RFbTk5QU90eVRFMEtFQ3Eyb3FZOVYwU0FjZGl3WHFLTTBDOWVTZFZyTWxjbFJR?oc=5",
+          "published": "2026-12-01T11:20:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.805,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 73
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 43,
+      "kept": 14
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 100,
+      "kept": 79
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 49,
+      "kept": 3
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 3
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 175,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 2
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T16:01:09+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Midlands consultancy positions for UK SMR expansion and fusion energy opportunities following major utility contract win",
+          "publisher": "East Midlands Business Link",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQU1BsMmpZVEc0TWRiNmN5aVJmN0Uwa1RRNENYQnl5bmJXQkFkdGlYNTlJNTZYZkQyTXUydWtOdkZYSTJNUGQ3MVNMZVNTTVlwcUF6dTVobGNiLWtGRGE2a1BJZzVVdzZvcmNFNzFSTHFZbTJfS3FTejlUcmJxWldvNWVqbnJMVlJSeFJGclI0dEVtYWpuSVdNcThWMzRvc2w0Y3dLNUdUbG9nWkpIQ3ZFbThJTjNJR1E4bW5IWDJYVzY1T3M3YWE5bWdiZ2xKMHg0U18zbEZJSmttaVdEajR0WWZXSVp5Uk8xVE91RUVOOGx5Ukd0bmdpelNOeGl1UDRpZ3ZJ?oc=5",
+          "published": "2026-12-01T15:52:10+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.994,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Starforge raises €6.6M to bring fusion reactor manufacturing into the mainstream",
+          "publisher": "Resilience Media",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHg1aUtlR085QUV4bVRUUzVBQU15S0FpWkgzOWV1OW8yNjQxOUxBOEN1empPRFBEVWxqT25NQlRNQm1ZOXg0RnJWT3ljQ0dub28xTmk3MDRtYm1sdUJYdjlsaVZTeHYyM2VGOFRscTk4ODlvN3NORDlFWENJMDZvalZFcEc4bGtMekJLOEp3OUJzVV9RcXNmSFdVSlZwOFk5a1hUajRuSlF6SlZ0?oc=5",
+          "published": "2026-12-01T13:12:26+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.883,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합연, 헬륨 ‘2개국 이상 직수입’에 기술평가 10점",
+          "publisher": "온라인가스저널",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yd2U1ZHhqbzFwem9HVHMwWmYzMEFRbGk1Yi15ZTVQaXEtRjVBbi1VUzBqZUQzMTZZdHF3b01yem9UdlA1OHFFc3JnZHdyTEJuaDJ0SDBDMEFMdi1ESjIxMkVTVUZrUkNZ?oc=5",
+          "published": "2026-12-01T11:16:26+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.802,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Pivots To Nuclear Fusion After Losing More Than Two-Thirds Of Its Value",
+          "publisher": "2oceansvibe News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmNOVTRpTlFnTThuTTVoRy05Z1pDRWtCbkNubGhIbzVUVl84YmthS2hFNUt1YVlvRmk4OVItTnV5MG1NTlphM0thOFB6WkhENmxLcEJzNWROSGFfR2NqdEtuV1U3bU1Od3k0MjRlZUp2YXcwSkV3SFVDbzFrU1V2bjhfVWxHMkxDVFVieHlYcUtVMjZD?oc=5",
+          "published": "2026-12-01T10:49:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.784,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "NVIDIA, 핵융합 에너지 시뮬레이션 가속화를 위한 cuPlasma 공개",
+          "publisher": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV09NajRpR2hKbldCOG5VemZlSW91QlhIc3RkQlRfT19oSnpSYk8tT3BLRnIwVVVVcUlBUVZ4cWdReUJSVUhjbG1LRjJRQk9UY2pGaEtrUTVLQnBDeFJMcjV0MnUtNlZlYkVvRTkwRDFaeXMtU0txdTJOYXlGTjh4bVRwdThMUGJjUG5pME9CSQ?oc=5",
+          "published": "2026-12-01T10:48:06+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.783,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NVIDIA Introduces cuPlasma to Speed Fusion Energy Simulations",
+          "publisher": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JOSWFZU1lGZk1WZG42YmlPQjdBZWMweDB0OWZuSHRYcWRDSTk5SXRtMzRVV3dxdGt6TExNNnFVOHNvSDM1MjVwQjRldTl5c1RScGlCUjdlek1xZS1hdVlFU19rUlR6QzBTc2dQalRpMGhGUG1PZjV5WTQ0U2Z6aVJ1NzFPV0otRXA4?oc=5",
+          "published": "2026-12-01T10:48:06+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.783,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Energy Market Growth Influenced By Technological",
+          "publisher": "openPR.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkpNTUtOcHhfdEFnNDROQ3pSa2V0cTREMm5HdUpNcWhac0FzOHo3VjkyV0I2TUlISGlPb0hXNld5anUxSzNJZHVXazVVZ282WEMyVi0tY05kTjNBNHY2aFl2UHhUdHNHTmxUc05RcVNva3RqXzExVWptTzZGQ3ZBQTFzSnF6d2stX2EzWnNJb0VadERTVXc?oc=5",
+          "published": "2026-12-01T10:44:36+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.78,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합연, ITER 삼중수소 저장 시스템 제작 착수… ㈜씨이에스 참가",
+          "publisher": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mZjFEenlpVk0zLUlDR0lqU0tLSEZFc0hRYUZEcUlwY3piMmhOOWZ1REdoTU5mdTdTTld4WWQ0UnRhRTNCYkhzMjQyUjJQUVZaMTJxRkFXUXY3cktVdEhzVWV4SQ?oc=5",
+          "published": "2026-12-01T08:56:30+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.705,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "NVIDIA, 제네시스 미션의 핵융합 연구 가속을 위해 cuPlasma 출시",
+          "publisher": "Mezha.net",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWYwY0xPWXdsU3ZBalQwcEptU3NUcUQ2X3BpSUpRN0x4MWxqZG5DTWlIQ293UlNkMHVjSmU0NERzWllydlBJUTk5MHRDbG0yanlhRzU5Z1BIVkFWa1QybG1NajNHMDVzLWNIcVcyY29Td0d2M1YtODlDT1R5ZW5uendsckVadF83X01TamUxTEE0VHh4T2ZYaVJjaXdvWk94QVE?oc=5",
+          "published": "2026-12-01T03:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.458,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan's Starlight Engine Rallies 57 Companies for Private-Sector Fusion Power Demo, Tapping AI Design for 2030s Push",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vRUJ2OWlZNmtmcDBEc3pNT0hQSFlxTVhjMmhZbGJUcXFSMzAweHdKTW9ZSXEyTW1IQ0NNWGM0SWFpNHluTjJHYjl6OEh0QnJ0LVR2cGRWS1Jwel90ZXQyODdIYnBFMVhtSF9HcGFIWGROOWtkWEE?oc=5",
+          "published": "2026-11-30T18:55:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.121,
+      "id": 9
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 17,
+      "kept": 4
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 29,
+      "kept": 6
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 49,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
