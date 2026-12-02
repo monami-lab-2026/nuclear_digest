@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:37:05+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU Sets Strategy for Commercial Fusion Power Plants",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN05GOEZQajVTdUVDTWluSF8ydnVCOXQxZmR4QWlzWHl2dGtuTVlyMmpTQ2VuNDdlNVBxWjhqSnVPY3ZTXzdkWjJYc3NscjFGaVR2MjUtOUtkQm5rX1FMdUlwd0d6QUZvU2RLOVBzQUx2cTdkSDBOZlg3cXo2bHRDS1JPQ1JFZw?oc=5",
+          "published": "2026-12-02T10:50:10+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "EU unveils roadmap for 1st commercial fusion power plants",
+          "publisher": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUN2Q19HUG1Za01lVXF0M1kyWFBNTHpGb0F2MjVEOFdiN1VEOWJpY0FYUG1GaVV0OWZPRVRKTGotVDZTTGgtTEg2YTFCRGdKVXNHM2YyS0lVUlhELUtYV1VyRldlZHNhakdwb1I5REpEQ2JvZmRSdmVsblExejUxQ3hSQzNJa0hxb0otUEVmUzBITzlvV09n?oc=5",
+          "published": "2026-12-02T18:02:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "EU unveils strategy for commercial fusion power plants by 2034 — Anadolu",
+          "publisher": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3dTRXoxbmNxN3lHQUJRaGRYQkRfbDkyWU5zVEJ4U3lpWElxd0dBS1pBRHBlWC1rWVhjeGw5NDNKaENFalRENDVIQWRDSEI2SFZqLWl6eWJwN3JNQ2JUeU1ZSXQ4YWJrd21uRTZHd2pXT2pURVJWbi04ZlpSTzFodFZzem01NGY3d2Z6cXlOMWYxV3dpcDRQalRpMFJWS2s4dlRreTVYMjF1NGF3aGQ2TDFxUnVGbEJ2VENtZXVlNXg4aVBWLWVN?oc=5",
+          "published": "2026-12-02T18:18:59+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 2.862,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Brussels sets 2034 to prepare the first nuclear fusion power plants in the EU",
+          "publisher": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzFqcEhPNTBoZFF2dmNpWjlTTHFjQ3pfaG9qaTVFMjBYTXBqM1JpaHNMNnY1Vi1nVVUtbHI0Um9hRTFaRUxXb3VXMldicjZGSllQY0FBWFkzdkI2Wm41YlJWVk1JZlZnQ2h5S0tNREw2dXFfOHJPalZhTHRiUmI4SG1ySWo2VExTejF3czdUTjVPNXQ1Yl96aGF6ZUM0VTItQ0JhdVc5aWd1ZDFGcko1ZXJtWnBScUE1U0HSAboBQVVfeXFMTU8xanBITzUwaGRRdnZjaVo5U0xxY0N6X2hvamk1RTIwWE1wajNSaWhzTDZ2NVYtZ1VVLWxyNFJvYUUxWkVMV291VzJXYnI2RkpZUGNBQVhZM3ZCNlpuNWJSVlZNSWZWZ0NoeUtLTURMNnVxXzhyT2pWYUx0YlJiOEhtcklqNlRMU3oxd3M3VE41TzV0NWJfemhhemVDNFUyLUNCYXVXOWlndWQxRnJKNWVybVpwUnFBNVNB?oc=5",
+          "published": "2026-12-02T11:17:15+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "The EU aspires to build nuclear fusion power plants in 2034",
+          "publisher": "Diari ARA",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVR1c1pLRFdrTmJPNmhUQmtxbXRub001eW5ELWdDOHdZUk83UDZveFphVTFPSnhBNDhxVUN3WVZMekRKdURFSTRFM0l1OExTUURfRmNobkEtNFlUZ180a1F5RTJNVk5NcnhFbUVCZnllR1NNaTVSV0lOTTRoeHJBRk5JR2xHUUliQm9SMjE2RnRnYmxNUFN5Mi1WMExKckRuelRNaw?oc=5",
+          "published": "2026-12-02T12:23:54+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Brussels sets 2034 as the horizon for building the first nuclear fusion power plants",
+          "publisher": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekFKLXJfRmdlUjNsN21Sc0NqM2V1VmdkSnJSNnVJQkQzR01pbjNwaVNiN2RtRWZnV0JzQ3BhMlZnemZzLVZPSTZpTWZPOTNQWVV3V1VMTEFWQ0t1b3RZcDdJS0ZvVTlZVUZwTHppV2ZOdjNvdU9oajZQbUt4bllLanlPUTRrWjY3WkplNHJVTUJVSnJoNjFIVE9RZHZGa2VxZG1qc0MtUERvMWdYZ2dfOXk3eDJrblRhRFBGdC14cThjd9IBwgFBVV95cUxOekFKLXJfRmdlUjNsN21Sc0NqM2V1VmdkSnJSNnVJQkQzR01pbjNwaVNiN2RtRWZnV0JzQ3BhMlZnemZzLVZPSTZpTWZPOTNQWVV3V1VMTEFWQ0t1b3RZcDdJS0ZvVTlZVUZwTHppV2ZOdjNvdU9oajZQbUt4bllLanlPUTRrWjY3WkplNHJVTUJVSnJoNjFIVE9RZHZGa2VxZG1qc0MtUERvMWdYZ2dfOXk3eDJrblRhRFBGdC14cThjdw?oc=5",
+          "published": "2026-12-02T15:52:21+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 2.761,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Commission sets out EU path to develop fusion energy",
+          "publisher": "PubAffairs Bruxelles",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjRyVkVESDhkTTE0YzJnX2hvd0RMd1dnY0l1QkpTWVlvZjltVjE0dWJYMXJWQjNlNzdkV3E4LWFxR3JDMG92OFlreWpsNDZPRlJubFRDYjZ0b0FXZDVhQy1Wd0VIRjJqSm5kU2tubkFWTzJnNW5seXJuU20yemlpdVl5cm5jWkhEVG9LcEt1QVZwN1d0TlVCSVd2X3VpdjRQdnhkZzBHMWFxa3l2?oc=5",
+          "published": "2026-12-02T16:17:14+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "EU sets path to develop fusion energy",
+          "publisher": "EUbusiness.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibW9kODVaSGJCU2x1YnozZ3ltS3RjZVFyWmVMajlYelNMS0FxQlhSSXpSUVE0UERrVHB6MUVaVndERF9Bb2VqaEkxd3dnQWozS2RoNUtEZTdZZTY0Ny1IaWx0a24tcVo0ZGpldVZ4M3h0eGdwSEo2cW5Relo?oc=5",
+          "published": "2026-12-02T18:10:11+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.856,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Energy Aims to Strengthen Europe's Energy Independence",
+          "publisher": "blue News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEtEVGVjTGJUOVpGV09KbjU5blBDbXpBS1BJelVab0YtUm5FSVphWDNWNUJZY19BV0tPemYzcFhlUFk1cGhWdWVoSW5jTTV1UkNSWmhIVC1zZUhsamhMbmhlVDVwbzVtMWRzTGVUNkVQRzhka1A4ZmpjV1dFMThpMHhjcHMydFJ1anBMV01iaG1lS0VFb3pIa3pubktFQ0R6amVIaXlB?oc=5",
+          "published": "2026-12-02T11:27:27+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "EU aims to strengthen Europe's energy independence with fusion energy",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJuODRlZWFPTm1UcmNRNVJ3eHgwMUhTYXo0bGVoZGdTaWRGSTZveHVrUjBTTF9sUVhtamdqMHJ4Y0x2VHNtaVJFOUdhRVd5XzRmam9VWW9KblNFZTktUjB5N09ULU1HTGktZTdQdXpjVWdVMnNpckVESVlYS1JFZmZVVUtSclA4VTVVZ091Rm9pX1NxSTJr?oc=5",
+          "published": "2026-12-02T12:18:51+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.612,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[종목상담 주식민원처리반] 엔비디아, 핵융합 계산 단축 SW 공개 이슈 '비츠로테크'",
+          "publisher": "MTN 머니투데이방송",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HOWVjUFpaME4ySk1hUE9FRF8wY05hbU93LUJiVUV1YXpsc3U2TWtiVGpXRWV3OGNCRU9scVVYMGRfMVRsMklwbXJ4WWJ2a05RWkJNdjA4WERSellt?oc=5",
+          "published": "2026-12-02T10:06:07+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "[종목상담 주식민원처리반] 엔비디아, 핵융합 계산 단축 SW 공개 이슈 '비츠로테크'",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2dklBQzQ1OTZYajlFNXdPczBKUnAzR1M2ZkhRbXNTX2FzcjJ6SlBJbGJSald5TTBVTmdtSUN4TW1uV1ltVWNMWkFRdnRQb1Y4MWNkWWh5R3lKS0ZydFBJV1JKWEg0Ykc2NEsxXzV30gFuQVVfeXFMUDZ2SUFDNDU5NlhqOUU1d09zMEpScDNHUzZmSFFtc1NfYXNyMnpKUElsYlJqV3lNMFVOZ21JQ3hNbW5XWW1VY0xaQVF2dFBvVjgxY2RZaHlHeUpLRnJ0UElXUkpYSDRiRzY0SzFfNXc?oc=5",
+          "published": "2026-12-02T10:16:14+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.527,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Brussels bets on fusion power in race for potential €2 trillion global market",
+          "publisher": "EU Reporter",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUhEbWlfdmh6MmhYVTFsQXRuX1B6Z2dxcE5kX0Y5YThGU1EtN3BWM1NiWHQ2M1VBM0lzRW80V252QlZHc3V4cVRQLWR2VGRjRF93LXRmRTN4YUswT0llb0FjTzZheV9kSDNiUFZKUXlhWWZ1aGxmeDhybVVvSFZVZEJZVkRUeE5lQzN5M3lHQjVTanBMQllPSHFRejM0WHI2cWlWbmxhODBuN1dFUDcwMVJZa21leE9PQ2dmSS15Yw?oc=5",
+          "published": "2026-12-02T20:40:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.961,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Commission unveils ambitious fusion energy strategy",
+          "publisher": "European Interest",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnpZWmFmdUNfcnR0b0JJU1JjVEtfUVVrVk1weWhFRVlHWXN2WDhVV3pQVkM1ZnBCTVQyaFlaRnZ5V25CbE56ZFg3NGx1MUJCMWI2Zzg2NXA0cG12T1N0M1lWUlMzS3VjbDNzOWlvNzM4TndXNXlRd0FhbVUtNkZWS0hsbGZwSkhRU2F6eQ?oc=5",
+          "published": "2026-12-02T19:43:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.921,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "LLNL Hosts Fusion Energy Innovation Workshop",
+          "publisher": "Mirage News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1dZQmpOX285V1pYaTZGeTk3aU45SjViRE04RFd4ZWlrVmRmbTB4OFJIQkJ3M1RWa0JQR0dVRmZvYWlfMU5XbkZnaDZkMEpsQ1JIaFZMMXNsNTAtTHRpSG5NdnVTWll2ZTFTT0F1WVo2N0FBY3ZfN2RFNUF5b3plT2JPZkdVYTA?oc=5",
+          "published": "2026-12-02T17:14:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.817,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Half a kilo of fuel to power Brussels for a day? Europe sets its sights on nuclear fusion",
+          "publisher": "EU Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFN2V2F0bGxoV3VJZGozZ1ZzNWtyNmpib21yZ2NidENuNjhzdHdnNFoydG9MM1Q5d1ZSMDZDTU5taEdKUmdJLXUxTGpNVFpLZjVtZTJ3ZW1vWm1oU2xRY1pSRGo4WG1jLVNMdGZBUGVJZ2J5TERfV0RGLVVEQ20zMmp3N3JHeGo1d3Jtdg?oc=5",
+          "published": "2026-12-02T16:14:01+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.776,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU Unveils Nuclear Fusion Commercialization Strategy, Aims to Build Industrial Base by 2034; Also Backs Japan-Europe Joint Research",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PenZGMVV6ZWJTbnVhMzJzSTZDYUFBX25HVlktdHp5ZER3blNqWUFJWUFiSmlfTlpVWGpZSEpoTGZXamN1NVUtdGVJM1lIR2FYVWVnS3FfTGV1QmRyWlFSdlM4QVJ5U3JIZ05EWTVQTHU1NnFqNUE?oc=5",
+          "published": "2026-12-02T15:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.728,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Brussels presents the EU strategy on nuclear fusion",
+          "publisher": "FASI.eu",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXBBaGZ2TVBlU2lRVUdOVnR1QzY5a1JJc3liTG8zUXJOZXZyOVZocWQyQ2x4N291M0N0TmVLSDZvVFBNNG9yMTNlQnVBVWZCRFlQeFNnOExtRUo4R0JWUVloMTh4aENWODUwcUtEa3lKcWxXQnZKYlRIaWhySENNb2xZMlljNHQ2WmtDQmRmRURROC1mY0NzdVplbTRhR0lkaWdr?oc=5",
+          "published": "2026-12-02T14:44:48+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.714,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia Takes Managerial Roles at ITER Project",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3NTSTFGSm5YZHBHM3ctbGhRZlZYOUZqbjQ3WHRid2ViZERhZDE5TVJhcnlvX2VfQ1JfLTdfZEtsbEJ0WHBjUjZIVGNwYVZDZlNodThFTk5hYXo3NVpZLXNVMFhIMUpUQXJxYUtDdmp1OUpldkx0WkVLbUNoT3F3N3VEYlNGRTBLbXc?oc=5",
+          "published": "2026-12-02T13:30:20+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.662,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU research and innovation for fusion energy",
+          "publisher": "research-and-innovation.ec.europa.eu",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc?oc=5",
+          "published": "2026-12-02T12:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.599,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER completes tight-clearance lift of seventh tokamak module",
+          "publisher": "Hoist",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjg5Y1NhYWxoZ0NfSXAtSUxqUHV1MEZMWnRoa0NRRmdTZzd4bWpWa2VydGt3QXRPYUFpZ3VjdVRBSXdNaTNheHZJU205Q01xR0JLUTJySURDc1l3S1JVaEdjTnIxRjhFdUZPMXluQWZHNkRXMnpURDU0Zm9GOS0wWTBGQWJmTkEtc0Rkdg?oc=5",
+          "published": "2026-12-02T09:50:33+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.509,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Swiss Plasma Model Tests Big Tech's Nuclear Fusion Ambitions",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGVFdU9HalBERmdjVktNS29iNmlKTzY2ZHQ3Q0pYdkpRc25POWlzM0Q3UGREaEZQTDRETzFnV1FpLWxVby1KZDlVQ0pHdXB4bzloSUZnSERoYTFnY1ZlS2l4T2I4YTNhSEhsME1SeDVvUng5NHFPVll1NERnVXQ3OWhZbFNBT2dTQVdnekcxZmc4NXk5RTdXUzZoUFRaeDRFMlMyVjNB?oc=5",
+          "published": "2026-12-02T09:09:25+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.481,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "FAST Alliance: 57 Japanese firms join forces to advance fusion power",
+          "publisher": "https://internationalfinance.com/",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWtUaDhmVXVrZTdJQ2RqWHg2LXVubHVrQkNwVFBsQzlxaWp6T3YtVlNWS1p3U28xYVhpM3A5QVNPOVAxZnJPUVE1TWNRc3ZieTVNaVIzQXN1YVM2Ql9FdWlWdGlnT3pyQlN2eEdQSC05OVlUaHg3MXptbUJ3STVyRk5QRlZVXzQyUkRxbG9wcTFxdTNQX3I0UGtNWVpNRFpWSlhZVlRtVEZPVkRU?oc=5",
+          "published": "2026-12-02T08:45:07+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.464,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[특징주] 신화프리텍, 업종 수급 몰리며 급등...K-2·K-9 방산 및 원전·핵융합 설비 사업 부각",
+          "publisher": "와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcHBvRXNjbHBqZHRrUl82Y1BmaVZ5dUhON1FfWHZiTzZONVRDU2lEUEo3MGpqTWNSb1J5NHE2UFd6WUtXQ043WTR1ZUI2WnVBZkNySnJneGp1dU1hNG9vbDAyMS1xVkVOWWdDLQ?oc=5",
+          "published": "2026-12-02T06:27:45+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.369,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전력망부터 핵융합·양자컴퓨터까지… 엔비디아, AI 컴퓨팅 혁신 전방위 확대",
+          "publisher": "뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yNEtRSWR3bEJienBCS0RRUDRuM29vUUZGQnF5WXlTZ0s3Wlp6clhiTHBqUzhkLVJDSGRIY25nR1NxUzIwTm9WUDNRUFVITkQtY1pFS3YwYS1UdGlBWEhwR2d0dWp5VG1QemJxZA?oc=5",
+          "published": "2026-12-02T04:56:13+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.305,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[특징주] 모비스, 핵융합에너지·초전도체 테마 강세에 상한가 직행...EPICS 기반 핵융합 정밀제어 기술 부각",
+          "publisher": "와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XRmR1N3BmYWVzWUZQV0doZUVZc0hXSFVaX25vT0RFazNfWmtwaG9qQklMb29lN1BMTDNSanJ5OWJzV3o3d3RVRS1IREJydEVaM29vR3pPZUtkWUxZdHZ3R012QU1FWWNOeDhoUw?oc=5",
+          "published": "2026-12-02T04:10:54+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.274,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What a Nuclear Fusion Pilot Plant Must Prove Before Power Flows",
+          "publisher": "Discovery Alert",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMk15OEUtbThRYTN5NjhpcVY2blBROGNSN0ZtU3R2N2ttZmZVTWJiSEk2NUtQdXNzb3VJZW9vZVY5eUdxb21aVnlIbzd5c1RFcVpEWFlLNURnNHVGbzFfUEx4eHJjblNZQnlRcENIaWR5VmkwMFVUVG1HSkVxQTFZWU9QRQ?oc=5",
+          "published": "2026-12-02T04:03:30+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.268,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI가 켜는 인공태양, 핵융합발전의 12번의 점화",
+          "publisher": "브런치",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaM1VxNWZabTVYNHRYNk9za0NnWXIyR0R4X3h5cXRERnlfTkNHME1pU0VkczBoQkc1aWx2NUFsc3ZNSWNa?oc=5",
+          "published": "2026-12-02T03:59:07+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.265,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "엔비디아, AI 전력난 해결에 '핵융합 30배 가속 혁명' 청사진 공개…韓 핵심 공급망 '들썩'",
+          "publisher": "프라임경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRR3daUVg0Y3BCcUs2U0dBTEpTQjNUeFNyd3NMR0l2NlVtOWp3UlVtS3dDRVF3dW1iTHNRTGdRNWhEVjZVMkYtVlppeS15TjI3dXF2NnMtYUVVNGZVdjh2U1J3WFVtTV93ZXlRMg?oc=5",
+          "published": "2026-12-02T02:10:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.19,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "David Janashvili Appointed CFO of General Fusion",
+          "publisher": "https://hrtoday.in/",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMUh6Y1dDYXpjYnduRkplSGdsZUQtSUZsWmlYUW5LaEc2X195cEtFbHNlSmlmTEtfUWR1T1lsZHFrTjJmNGZqM0NkYmctZUZTNG41YW5NdERvTC1Yd2NkUVI1aEg1VWl6V29jVHNjeTFfci1DUTFN?oc=5",
+          "published": "2026-12-02T01:58:56+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.182,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"핵융합 계산 4개월→4일\"…엔비디아, 양자·바이오 난제 도전",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDE1eHl0cFN1Ui12aDZPdFZVWGN1VGJYekdvM2I3dEpUcHg3TkpXQXlpRDJINnBHaEhWSTl6T3ZSQUxhc2xoTGN5YXVsNjV4M3dfX21LODlqdjlJc2dzMFVweGNEdGpqdi1jTG15QWhMNnNid21VTGZRR3NoUDY4MA?oc=5",
+          "published": "2026-12-02T01:09:36+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.148,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위, 한국핵융합에너지연구원과 현장 소통 간담회 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTE5XbllKa3B3TGlFanZDTEMwb0I4cWJramhYOWQ5cmVDN1lPZGFMbW5nQ25pZ0Jmc2FfdGZpVkVBUU95U3R6cjR4WGtPSy10NUxaSUl3TnQ4UnA0RV9lcFRhc0VCeTBQZzRxU2JVRmg0WGhFWERueFZVYVJMRG5tblBPYw?oc=5",
+          "published": "2026-12-02T01:04:50+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.144,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI 데이터센터, 전력 모자라면 스스로 줄인다…엔비디아 기술로 GPU 전력 25%↓",
+          "publisher": "콕스뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XcHFPNDBXR2FXMEtybGhzQmpxTHVwU0F4dXdJTFNhNEhDbTNmMUlOeTdVZ0RCcXhlZ2N4eEFhd1pmSmJMTFYxa3BSbTFnVEl2TEJGRjktYnBiQk9ic2ZnTC1WUWdkS3R1bnc?oc=5",
+          "published": "2026-12-02T00:29:16+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.12,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Fuel Cycles Inc., General Atomics, and Canadian Nuclear Laboratories launch the International Tritium Academy, offering hands-on training for the global tritium talent that fusion energy will depend on",
+          "publisher": "LO_SPECIALE »",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQRVF6Ti1yMC1EcWdWb0t6TF9XY0c1dmNZN0lxVXhpM2d4X1hGVXZvMnRRdF9oTjgya0c2Q0tDbi1hd3Y1RGlDT3FvTFQ2VVQ4bl9QeDNmOWJmM2NjT1JqeVBvcExFc2llR2Rnalh5RUVEVFJNTlNVN3F1S2xuOTY0OERpaGhRRndCNTZBNGZFeHlxUDF3djZXZW1PdFQwSU1uV1Jhb3VqZVhHR2FhWkdJdWdpWEhqYkJUX0RXUVl2ZW5EVXB4a2NsS3pWRUdBdi1rUVAxVm4yY1lBSXNKanAwMzhSU2FSM2dROTZvckdKcjltUDF1WUtFcHpFZzRrX2xSbE50eU5sRVBEeGRtdVFBMGVLMkpPWkx0cXphaXpNWjJnX2hQdUpXV0Q0LTk0MEpQNEU0dEU4RHRmbTRpV0dtQVpkSENqcTJ0QjlmZ0FJaEZqbjVDY2ZIaFpVRjlPeWs?oc=5",
+          "published": "2026-12-01T23:34:30+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.082,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Model Maps Heat Trapping for Fusion Reactors",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYm9hV1dmY1lBRmhPLVZReU54Rkpua09oZVhnUXcwYzYxamlWdlJWam1HV3J1dlBDTWdOOE83OW55OVB0UWpad2UtNVZjZUR1cU9nakFQRldMZElpRFRrM09VamVuenhVa21pSENEQmc4c1pTX2syY0l3X2xWZDRoRjA3UDY?oc=5",
+          "published": "2026-12-01T22:54:54+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.054,
+      "id": 27
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 18,
+      "kept": 10
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 38,
+      "kept": 25
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

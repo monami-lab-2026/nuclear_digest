@@ -1,0 +1,1067 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:37:03+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Duke Energy seeks to add 20 more years to operating license for Brunswick Nuclear Plant – Company Announcement",
+          "publisher": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0kyc2FfY2ZYWDF1dVd6cGw3M2V3bTZMaHNlaThESDJNNVZ4MWxNUUpwLWR0OHNnX1R4eXdOVW1fRGpfSHhFTnNDcEZRaUFjaXR6WTBod3VEczNwR0tRekZFQ3lFbHFQNjFyTUs5cEl6MjFDUVNqY0lYLWU5LVNEOXN5aGpCOUQ0bDFPNVp2NmJNeWRTb2hwaQ?oc=5",
+          "published": "2026-12-02T19:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy seeks to add 20 more years to operating license for Brunswick Nuclear Plant",
+          "publisher": "Fidelity Investments",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3RwY0p3WUxpd2p4NzhTejM2RmhxZHl0SUQ5cWllV3VpTlhZNFU4d0RJZk5NVFFDc2k3bkc0b1RubUtyaU13N2hLd2dQWnV6cTdqRXduaWRsQ0cyMC0xU2tRN0VQSllyOXpib3p0MkJBbmtXOTR3R0FiaUNmUzFqMjM5TzA0LWtiMGc?oc=5",
+          "published": "2026-12-02T19:00:52+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy applies to extend Brunswick Nuclear Plant license by 20 years",
+          "publisher": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzU0dHMwcGNsRHZiSk5aNmZMUnVLOHZhaHJmTlhVS2Q4QmtGMDVLSXVfN0FCWnAtbkZJb0Y1ZHlXelVWUHJuVWdkRHdWclJhclI0Z1ozSFNYUjdpM1lyb2pFbnpwcXFpcFRnZ0J3VnVrSWp6WWt3bjhDVE5ZcFk5REt1aVc4RDBqSXNhb1hKS0VPLW9Ta3Uxa3JUZVNRWFp3TTZhZFdhWTNhM2ppUFhmVHJ6NVU1ODkybGxQdE51WVdzdUtRazJPOXlsUmY?oc=5",
+          "published": "2026-12-02T19:03:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy files for 20-year license renewal at Brunswick nuclear plant",
+          "publisher": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM3ZCYU96ZFVWWVNJUGdGNWduRFRqZVh4QzF2T1F3ZkhwNkVJWmhRaEtBQ25GODNQU1ZBNGUtcUtfdnNuTXFXZEFKaDBCTTM3c0lJMmgyOTBfejlGeXBPVVFoSHFjd0J6Y1Iwdl9wNllZcmUxaWxSRGtqaEZ2bWJUQmtnaTV5Y0huMmNjNWVZT29Vd1RQN1BvYTlRbWRLOXZ2NXlmUmZvdlpKeTdSaHF5WWhHWGRUS2RqRksxTnktOXNsVmZjQWhxVTlJbFI?oc=5",
+          "published": "2026-12-02T19:14:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy Seeks 20-Year License Extension for Brunswick Nuclear Plant",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajYwS2c2Y2ZSazJxbVhtTEhydDZRQlZyRG5CSEFKR0hLR19Hbm9ZOERVWWZhVklOZUxwVzNaTU5aUEYxYTZkTnJhUmdhOU45X1FseDFxcHNfQXBEcEhhRmZldXlzdl9uc1ozRHRNWGZFMzhmQjJYNHY4UXBtWHhjb1JxRVotaFhuZS1yeFlSc3hkTHlwa3pKc2xZS1U3U2dsaTFTTFBLN2U4RGh4X0dON0tZU3E3N2VwVzVoRGh0SF9sZw?oc=5",
+          "published": "2026-12-02T20:44:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy looks to extend operating license for Brunswick Nuclear Plant",
+          "publisher": "ExchangeMonitor",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3RuRURmOTQ2MzE1cWxaTUpNc1hMbm5GQkxZTzhSdWwtYjJ1OWJZWmU1N2ljV1dNWkR0ZmQ4MXNKWUNzdUUzNkE5YkxGbjl2Y3VHVmlYdGlBMkQ4VktXcng2SjNUS3Ytdl9VLXN0TkpoNFFSQlZsc09CaDZubXdsa1RpcEpVdG9WRnFTSjBndEJwN3M2T1hDYlE0NnlCVmo3eXhja1FqQnZvUQ?oc=5",
+          "published": "2026-12-02T21:30:52+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.996,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "산업차관, 체코 원전사업 점검 \"역량있는 새 시공사 선정돼야\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNjhET2VXdWFId3ctSTY4emZZWmZxMWxaclk0ZUU2UmlhWUZPMnVNRXBsX0FHQktERVVMX0h5ZTFEZm1na2lEeUpmQjRRdmF4Zk9jemh0U2ZlYko4cGJ4UdIBYEFVX3lxTE9zNjhET2VXdWFId3ctSTY4emZZWmZxMWxaclk0ZUU2UmlhWUZPMnVNRXBsX0FHQktERVVMX0h5ZTFEZm1na2lEeUpmQjRRdmF4Zk9jemh0U2ZlYko4cGJ4UQ?oc=5",
+          "published": "2026-12-02T02:00:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "산업차관, 체코 원전사업 점검 \"역량있는 새 시공사 선정돼야\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuVWxXYWpZVVpzMEdEQk1QNXJISjl2dU1CeTExOFgxYzNYSkVCUHJDQzFOVHpmQUVhMWpRMVlOdmpwWDhENzV6aFRiOC14MXB6T0E?oc=5",
+          "published": "2026-12-02T02:00:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "산업차관, 체코 원전사업 점검 “역량있는 새 시공사 선정돼야”",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUck40ZklwTXhaUU9LRVdLVzZoSjdPQmQ1RnRBQjNKWXl0SlZxbzZudXRGUTMxMzZGX05DNEhJeTUzQ0hzaVpaOUU0MDB5MkdNU20tOGcwMzFUcmM?oc=5",
+          "published": "2026-12-02T02:26:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "산업차관, 체코 원전사업 점검…\"역량있는 새 시공사 선정돼야\"",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQzBNbV9ZR2N2Zjg0dnhORjRiQlJSZFhMZER3X0s4YW4zb1A0dzd5UVpHTk5BMFdtWTdkaGYtWWtfMXVoN3d1Sm9DLXRIbklveU84SkFVWmlJQzRVdDZmbG9vakhnX2c?oc=5",
+          "published": "2026-12-02T20:56:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.972,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력환경공단, 경주시에 러브펀드 1500만원 기부",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Hbk5xa2REN3FVN2EwbFRnVTVjMFlya2ROU2pmNnpTRERMa1dqbEl1b3RUb2tKY2lNZG5qQ1lFd19YQXg3MGNWcFExTGMyRDlKaDZJVkZUS1NPUDlHcXNENUZ1Ym5ieTRmZEVqLW5yY04tdw?oc=5",
+          "published": "2026-12-02T06:59:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주시에 ‘사랑의 러브펀드’ 1500만 원 기탁",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45M0c3eFlHZHBlc2d2cjJEVHpRd0FsLS1FLWJPMnEzZl93RkFtUTM5LXpqWG45ODlSTndLRXB1b0YwT2VqbzFGNGZ3bW9CSUtBOVVLX3FHQWx2eHhmT3BhTE5mV3VhT1p0aUoyNVZKekY?oc=5",
+          "published": "2026-12-02T07:02:09+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단 임직원, 급여 모아 경주시에 1500만 원 기탁",
+          "publisher": "경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JM3pOQTR3cmpLUHNkeGdzWGhCNC11cFVtU1FCMGdySy14MVA3Z3RHYV9fX2UzSU5EdGNIeUVXeERaeXc4QWEzR0JzX0J3bG1EY1d5elN0UW9KX2JMVi1LbDM2ZnJLOC1udVBXVThCUQ?oc=5",
+          "published": "2026-12-02T09:23:06+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주시에 러브펀드 1,500만 원 기부",
+          "publisher": "영남신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CT2cxVF9KSjJ5WDFUYncyTFF6YXB6S1VpZTRJdjM0WWZzX2dIcVlyYTN6NXo4TkZHeHdwbkYxY1pTVWI1bTFsNlZucTNHYVJOWGswQklKVkUycE5mb05XZGRtR1FQSDFkdXotRkNn?oc=5",
+          "published": "2026-12-02T11:38:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주시에 러브펀드 1천500만원 기부",
+          "publisher": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vRlVjeVJBd0xmRjhMbktheEF1RXVIUWZxQVlvbmhnQ0lCVWt5Q0dUaGNVX0VSeEpFS25OekFZejNwQzkzWXFpSmQ0NDFLNnF3VDZ2LUxrWlE4cHc3TmFHcWhB?oc=5",
+          "published": "2026-12-02T12:46:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주 취약계층 위해 '사랑의 러브펀드' 1500만원 기탁",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85aTJFREFLdV9nUkstRkZ2U3BONWMxN3d6bTl1NXQ1Um96T1RfZVRkdkdOSnBFVnRzb2c1TWZQSTd6SHY4MkhYZWUzWWNyV2dxUHAwSUxkNnfSAVRBVV95cUxNcU5hbmdkV3k1UDlFZU5EUHJwOUs5UGcyNzJOb244ZWpELVR6d2NrYlQ1bjZNQnR1NXItaDEycEZlMkV5NlRfY18xVGIyUGlnOVlmUnQ?oc=5",
+          "published": "2026-12-02T14:25:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, 경주시에 ‘사랑의 러브펀드’ 1,500만 원 기탁",
+          "publisher": "산업인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15TTNYc1VlMDVneHdvSmVUdmh3dmRqeWZNQUdBWW0ySDFxOWxlY3B2NFEzRGJSdDVaWHV1LV82WEx3eHZ5NGNhdU9RLTdyU3VRNEpQMVZHS0F6R2xHTzM1V3RrYWpkRDZPU0gxa2xB?oc=5",
+          "published": "2026-12-02T17:25:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.826,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "에기평, ‘SMR 로봇활용 제작지원센터’ 첫삽",
+          "publisher": "매일건설신문",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LUlllUDdBemtIakVybzB4UHFRdVNxYlNnM0c4NUxYSzBKUXlpRFY1UFBjQnFwUk9WeXJ0ZzRnTzEwbEE?oc=5",
+          "published": "2026-12-02T05:56:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "에기평, ‘SMR 로봇활용 제작지원센터’ 착공⋯중소·중견기업 제조 역량↑",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcUU5aEtELUU2OURkR1ZZejlabmp1OS1PM1djNEtzNnJoM2RrZmtHMjJsR1VrQWh3ck0tei1nSnFiUmFMWkE1b2lkendfSmpZVWxqbA?oc=5",
+          "published": "2026-12-02T06:11:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "에기평, SMR 로봇활용 제작지원센터 본격 구축",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pNUhCcnRmMmNIc181RkxiZFdkYTl3S3pQOFdITktycDEycXdYZURiQXhLLWJhU0FLQmhlUl9hbUQtVE5iTE5RWVR4TjdJQWNUVVpFUUVQbDIwVnc2M0plVTQ5b19HYUdlMlV0WW5ST03SAXBBVV95cUxNaTVIQnJ0ZjJjSHNfNUZMYmRXZGE5d0t6UDhXSE5LcnAxMnF3WGVEYkF4Sy1iYVNBS0JoZVJfYW1ELVROYkxOUVlUeE43SUFjVFVaRVFFUGwyMFZ3NjNKZVU0OW9fR2FHZTJVdFluUk9N?oc=5",
+          "published": "2026-12-02T06:27:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "에기평, ‘SMR 로봇활용 제작지원센터’ 첫 삽",
+          "publisher": "ebiznews",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuaTRIRGxqa0ZhZzlWcHR5dkFYNF9RVEJNSTZaQlVsVTB3bFZMVF9GXzdraDlRR0JvZ3BsNlVnNzY2LXlsQm5XYjlOaDhhZ1h4WVpzRU1FT1FtX1BwM0hPSmdldlRCM1p1Wk9r?oc=5",
+          "published": "2026-12-02T13:49:42+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.675,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대제철, 한수원과 CCUS·청정수소 기술 개발 협력",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NU3FPLXpvRF9jd2NYTXY5dDFfSUViWDRDLVpXeWlfbEdWdE5OT0lxczRtMTFPVExxRXFXNHJPZFFUei10ZWltc3JuMkRsMGhPczBKV1lGcUEtc1JONjUzcUZpWFk?oc=5",
+          "published": "2026-12-02T00:35:51+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 CCUS·청정수소 기술 협력···탄소중립 생태계 확장",
+          "publisher": "서울파이낸스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WU3NaS3NFdlJreFVIb2c1Z2w1bUNzaFBSSU9UUHpOUlh0Snk0S2N1MWg3REVuSnp4RTFvWm5VcUhiRkhGYTRGaEpNN2RERTZSeG1DV2FjTV9MckVJOHJhWEJaY1RZWlRTMlE?oc=5",
+          "published": "2026-12-02T00:41:50+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 ‘CCUS·청정수소 기술협력’ 맞손",
+          "publisher": "한국증권신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9STVpMdjJxb1VDbFVpSWhTLUJvMlJRYVRKNlpkak02aTZBRnExS2J3eDczR3U4ZFU4OGVncGVhcWUtMGZCYUdhZFhLTmZneG93SjZMVFZFQ0d6eHlnWGYwcEhKSVRXcDNWSGQ4?oc=5",
+          "published": "2026-12-02T01:01:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철·한수원, 'CCUS·청정수소' 기술협력…광물탄산화 나선다",
+          "publisher": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RSGx0cndtZ0dQRWJ1dF9NYmpCeEctQXFiYnhXWl9TU29WWWdpN2dmWW8ybzktU3hlR09YN0dXVkx2N0ZhZFVRNTRRc2tzR1ZvSVFxQTdTT3VFb0taWHJXc0xUUkc?oc=5",
+          "published": "2026-12-02T01:21:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철·한수원, 당진제철소서 CCUS·청정수소 기술협력 업무협약",
+          "publisher": "당진신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dXRMMnhqR2JEenZLanR2U25KWGhObm5Sd2stQ1VTb0ZRaEJYZTNyOW1NcUpMMDdKZjExeVdjS2lkT1VTRDl0N2o4bHJlSllTUktsZTVoVDBlR0Q5ZzRvTEdMRDZ2NmpY?oc=5",
+          "published": "2026-12-02T02:15:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 '맞손'",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10SHhPQXdIZUduMk5aY1FLNGhBM0FoMVZHc0JrWGp6RHEzclF6X0lzQkRRT053VnpwS2QwZFYxaVQtWUhBOUxJTFI3R2xPZw?oc=5",
+          "published": "2026-12-02T03:31:25+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철-한수원, 탄소중립 기술협력…CCUS·청정수소 사업 발굴",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhWkhfdnlBNnpyWmNzb1FHM0FQS2dndzlmUjZCSDZqYnNaYjJuOTA1NzgxSDdiZGk2Z2RqSHhVMFlvZXlILXJpaTU2dTJ0ZGdBbi1HS3VNaUdJV1NKcEdtSGtYZjRKN2hmV3lmZFBVYnQ?oc=5",
+          "published": "2026-12-02T08:27:11+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 MOU 체결",
+          "publisher": "한국금융신문",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rSjRwTTVfZHoxVkFBOUdoNzAwS0dWY2w5VFV0c29vYkI3bG9sMDJ0U0l3YVR3cTROcjE1NmVJeU1GOFVVemt1X1J1MmZYejdLNlNJMTk3M2FrLWV0d00tZDBFQU44d0laSzRZV1A1TWJJQ2I5RUVQMkNBNC0?oc=5",
+          "published": "2026-12-02T08:35:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "[카드] 현대제철·한수원, CCUS·청정수소 '동맹'",
+          "publisher": "프라임경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWV9Jdno5OVNqTDFINDcyT3NLMV9Ub1QwbWZRd0ZpTFF6LVQ3dmsxQUItUkViV2pRX2k2V0N1N2JsMEN6LXJvVlU3RU9YZlVES29EVmNzQU5ydjBXcEREcW5rel9wV2dLWUFuVXVHZ0s1Zw?oc=5",
+          "published": "2026-12-02T09:16:28+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 MOU 체결 새창으로 읽기",
+          "publisher": "마일드경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44dlZsRThYRGNiS3o5ZkxoZk1ET1ExUXM3WEozYVNVai03T0E3VXJMRURNY3hUZVN0WHFrbG9nRXBXTjd4YVFfd0pzWFJzbDh5NHNDMXRNV05wSERoNk9VZHdIZTBMMVkyMm9J?oc=5",
+          "published": "2026-12-02T13:06:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.646,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대제철·한수원, 탄소포집 넘어 청정수소까지 기술협력 확대",
+          "publisher": "철강금속신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVHh0NEd5VlpqNnUtOHlVX1VldmYydkRubXRZUHRqVGEtWk55R3hJaThhZVRNdk0wZlEzeDN5QVFsUkpqeUxraU9WLUdOU29rMnltd2oxT3I3UW1acDhNaFViTGt1aU13eFE?oc=5",
+          "published": "2026-12-02T00:23:05+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 기술 협력",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWQ5Yldzb1M3Q01KdmVpLXBJVnk3Vm1xZGZpLTN1MU9JUlBibHpReWVULUM3a0xTMzJYc2RhZkZsYmViVlVod1ZRQ2NsRlFTcTBpTGhQbEVhZ3NVT0g5cEF3UXBmeXROUlJpWUhxdWU5SWRrQkxOaE1iQnpfbzFGc0kwbmtUZw?oc=5",
+          "published": "2026-12-02T00:27:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소포집 넘어 청정수소 협력 확대",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jUENaTEhLSHI0VFhNQjRaYk5lLS1WVGFNajV5MXNzR3daT3hKT2diaGtKbnJ2ODFjN1NDWEhGNEdfeDctdlZ4UV81cnJjNkwzVjgwRWloeUxpRW42Zko3SVBzT2Q?oc=5",
+          "published": "2026-12-02T00:30:05+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 기술 협력",
+          "publisher": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTd01iMzR1M0JBQXNFUzl5MmFzUE5ZYmFqbGtjbGt2SGl0VHBHc3NFZUZBVzFKZ0JvNkIzaTNfZWtCcWZZd1k2MTFBbE5VUDJfN25LZFdENUhmZ9IBVEFVX3lxTE8wQVl6SmZWUTFCcHBvUmU5ZWNENTZpMXBmVmFIZ2ZWZHFGdUlaYUUwNEk4cUdXcE05Q19mX2hDVUFJLWZORXdZVjAwWjlJMXozbmx5MQ?oc=5",
+          "published": "2026-12-02T00:35:44+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 기술 개발 협력",
+          "publisher": "스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNYTdhZHliaWROVnZnWE9kdGdDT2xjZkRWOXhuMXVQdGN4MmpEdzR1QlV1Vk5OcTBBaEY5bF9ROVREVU1haXNCQndjbFZ5YmI5TXk1V1JIYmFSb0NpbjVNZU9nQTltQkhxS2RiY011cWdPb0nSAXdBVV95cUxNMkZiVEJGZGlyZXI1SmUwZUpJUlJjc0dQVDc4SWpBRlRxZjAtRmFGY05sQzNieURnUFZCakZSMk4zc180RVVSbV9PMURSY1ZuVmg3UFZ3aC1EN3lTdDJjNU5tVnlLRm85bDV5TnFpbHIyOEQwY2h3QQ?oc=5",
+          "published": "2026-12-02T00:47:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철·한수원, 탄소포집·청정수소 기술 개발 협력",
+          "publisher": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11V0JMOHBqT3dwZjhwY0ZYYVd0dVNGcFd0X2ZWcnB0cUVUNFFwSklfZTBpcnZrRzVIaU1IbWNFUDVHeERfNlQxUFplYlp5ay1hM2pfNE5JLUx6ZkUzbVJJ0gFfQVVfeXFMTXVXQkw4cGpPd3BmOHBjRlhhV3R1U0ZwV3RfZlZycHRxRVQ0UXBKSV9lMGlydmtHNUhpTUhtY0VQNUd4RF82VDFQWmViWnlrLWEzal80TkktTHpmRTNtUkk?oc=5",
+          "published": "2026-12-02T01:15:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소 포집·청정 수소 기술 개발 협력",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXRrZ3JuWTZXejJCZVFGWFpEZWMyQjN3a3R2dHctaHE3ZGM1MlhFeW1NUGVVel93OVpPNzlZVkdPNTN6NVlKMkJZakUxckthN0dqSGtYbW0tSFlYNjZGYnBLYjNNR3ZTSWstUFRSblhLV3lqMWs0Sy1wanQzU1UtdzhzVzQ?oc=5",
+          "published": "2026-12-02T01:27:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철-한수원, 탄소포집·청정수소 기술개발 ‘맞손’",
+          "publisher": "뉴스;트리",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lRjNQS1JRQ0o1dUdkRGExTkoyUWxiamZxMEVGUmhuaDlab0dncEs0ZTdYYXlWNzBSdEtxei1FX2hLQmdONEMzSDhhMkw1dmtQYTZEZEtwUlIwYWZ1YWJMR1RB?oc=5",
+          "published": "2026-12-02T01:40:13+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철-한수원, 탄소포집·청정수소 기술협력 MOU",
+          "publisher": "1코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ta0h5WVREWHZYODhrVXhGQzA0SHJCbWx6U1JTVjNFZTNTLVBJTDkxZEEtUnV5emtXYU1LZnBpX3RtSHp0WDdvcmlBcGF2ekFkUElzb2w5RFRUUHhIdWlINHdabUktMml2SE5XcXlIOWY?oc=5",
+          "published": "2026-12-02T08:57:47+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 기술협력…저탄소 사업 확대",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14YXpqZUx0NlpMMThFTENyc1B3Zzl5UHYxbThuUnpWeTFiSk1XVXQ4ZTI2aENCOGJYZXZMR1VkV1I0eTVqVlVtU21PanNQRkYtblc4bU9CQVB5NldHMHI3NTZ3UmF5UjlzR1Q40gFvQVVfeXFMUDk4c1hFZGc3NkhsaEZLX0hBZnVJcFRleXRxaXNhRVV6cVMxZGNvamhtelBPZGotT1ViaUVmQlpEWFBOYUtTV3pDRE9HZFM3alNWek5Wd0s5dnVpbHl2OGxXWUMwZGQzYnBjZVNoN1JB?oc=5",
+          "published": "2026-12-02T09:16:53+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소 감축 기술 협력… CCUS 넘어 청정수소까지",
+          "publisher": "비즈트리뷴",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XYktGbkY0UHJBX2lEcmtwc19icUxvejhSNEJtME9pdk9lZUdPMF9DQVVLRjI5Wl9fRE5PWWFubjNYdjdyLS1jSXA4TU9QWGZ5Ni1HekVrZWtzX3JXQzNSSDRmUWlwcWR4TUlCTG91eDk?oc=5",
+          "published": "2026-12-02T11:42:13+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.587,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "INL to support Bluecore reactor testing and development",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
+          "published": "2026-12-01T14:16:14+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "INL to support testing of Bluecore Energy's floating nuclear reactor",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmJyN1lfLTdDTnFNRHI3U0Z5elV0OXowbHVwY19JaEtVWTJsNVNPcTZIX3NLNkpZVktldGRZcFFUMjh6M3ZjcVpJeHRUWExFd0FtOEtZUm5oRmpPdlFBYzVONGk2TmlNd1dSVl9NalhKUnlzREtVRTFwTjd0N3B1Q3NwWE1ENlBMMDJneURmUzFVLS1WNnpOOA?oc=5",
+          "published": "2026-12-02T10:04:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.519,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대제철·한수원, CCUS 기술 공동개발…탄소중립 협력 확대",
+          "publisher": "더트래커",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRU5DUGZyRHhjVTN4OTFWQnRSVlJEdHNnbkFEYmk0bUhlMUo5QW5ndzZNR21Pbk81Ukd5SVZPOWNLZmVlbzJhTDZGYnhRUVMtd3dScnIxbHo?oc=5",
+          "published": "2026-12-02T00:24:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 CCUS 공동 개발…탄소중립 속도",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IQWktMW13YTRtVXQ0aC1sLURZMzlJaFVCNHl2QjBYaGJzaFFqT25NQm5BcGtwQXY5RXI4TWlrZGp2UzZNaHNTYi05WjZueEJqczdkS2ROdGF4NEN3WTBfTm1KRmlFS3BoQ2NLdNIBckFVX3lxTE5MdnVWdTJLdUx1SHlKSFViMTlEMUNUTXQxNm1lSFU1eUE2UUdCYmsyb0cwUkdReEhmODZMblN6Z3dUcWJCSFZndGRIazA3QkFFMXF0a3VaZGZHZ3FDcjBFaXBPcDRRU1NhWEwxOGh1WmI1QQ?oc=5",
+          "published": "2026-12-02T00:38:30+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소중립 기술 협력 강화… CCUS 공동 개발 추진",
+          "publisher": "Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MUkJSSlBnM0F5dWROSlM0RGFNbXBVaEQxMGRySWpYbjZmbF9BMDlpVENJSko4cDFHd1JsRTJILXVkZUY1bGlIUzRYU3Jtem5PS0VYaGpUNUxlU2xsUWFMSEc3M3ltVzZmT19ycWJxc1E?oc=5",
+          "published": "2026-12-02T04:18:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철·한수원, CCUS·청정수소 기술협력…탄소중립 공동 추진",
+          "publisher": "공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LU1d1clFwSDh5dURDZVA5Sml5My14TXVVdEFOMm0zaUIydEt0Si1rSHZ2SVNzeGR4eG90UVVRQ1pQbFVrSkJHOG1sb1ZoTWZOekxBbG1qa0g1RzVCa2t1UmZfb0JpaXRu?oc=5",
+          "published": "2026-12-02T06:34:50+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소중립 해법 찾는다…CCUS 협력 확대",
+          "publisher": "위키리크스한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02VVRpTW9HMmQyaldhQXVlckhEYnpldkRtakxFNGVxbEg4bUFybzVWVlRTbGRLc3NaTVk1MUJHLXFpeU85dC1LVllFRHdLRGpHQ01XSnhtRzJPcXpuVFVOY215RDZKX2gtX0wtVF9Manc?oc=5",
+          "published": "2026-12-02T09:34:12+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.498,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 경영진, 내부통제 강화 서약…리스크 사전 예방 다짐",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yek9VTmJ6NHAydVpScnQ4alNEWnFHTGw0bW1LRFMwWHdOdDhnUEFGa1V2Y1BnVFZKeVU5YUhyczQ0azRwQ2s3X1gwVGFYaWVOaUNUZFNieGRZTlR6aDlTMzJFT1ZuV0VPRWtRWVFZTQ?oc=5",
+          "published": "2026-12-02T06:34:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 서약…리스크 사전 예방 다짐",
+          "publisher": "더트래커",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zMnNJZDMwQW1ZWkVoNlVRLUI2TUl5ZzFuMGRSSFRPQnlCOGxoN0Y1LVVSZXhnQ1pBN192YlNDcG9yUW5XSE9iZ0dURV9tUXNaSWdENWo1MGw?oc=5",
+          "published": "2026-12-02T06:35:13+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 실천 서약… '사전 예방' 체계 구축",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMkl6MFNkOWFWaW9SWVZMV3d4M0VYSWNrb2pCZko1YlpKbW5uRUtONFJ2MlN6ajhOX3dFNnlGMzRzNDZBWTRMODJCdmpQRTB2WGRUWXg2aTVDUXNIUmlVSUxlODIwVUQ0OTFYMWVoWTNfZw?oc=5",
+          "published": "2026-12-02T06:44:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 서약…리스크 사전 예방 나선다",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWDgtSEVzenhqSWJmT2hmTmttNWxqQjlmb1dpejNURkNOSEhLWHBtZTdnYkZEQWtwOXduSFVySTdCYkxWOER2OEV2ejFkQnhXamhmQ0R5ekk0aHk5OXc?oc=5",
+          "published": "2026-12-02T07:10:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 다짐",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NcnZZaFA2eG5rQkFOSGVQUkxsQno1TXBCc2hDT2NpdkFhVHRfWjN5STZnTS1xcVc2QXVILTlPQWozR1NuRlVBejY1SUVzbWlwQVdmZlA3TnM4aTNrMnp2Mm9vQ3lLc0VkRGx6T1B3?oc=5",
+          "published": "2026-12-02T07:15:31+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 서약·특강 진행",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrd2dsNnJvMEkxSlR3YUFlbFRYVWNXUUhSMDFTMjkyRjJOSHpPNlhGNmJvTkJCbmgwTk9ORi1wMEJvQ0NSdzNsMVNaajdlbmZhc2hJelB1VU54WnBnSHR4TTlCbE1uemN6TmlNVnJ1SnU?oc=5",
+          "published": "2026-12-02T07:25:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 내부통제 강화 서약…위험 사전 예방",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd0owbU5Ja0tiSHk4YWNUclNvVXZERnZ6ZEotbTYwVzh1VjNCeXFkVjk4dWJ5M3ZlNlprcFpXWDdKNzVkSFdBUkZRY043V0lMNUVmOEVQSlNMZ1pKSXZLamlHUldQTTRFWmE5ckpWTlEtbXdjVkZLQm0zd1RwcmVwU3BiZGtPMF9UdUZqSXlMNXV3Q0lfR3pjUVpNQjFNY3pCWHA4V0JBckZub2w1b19wWnluOWtKOGNxQVJWZ3pXUTZoUF9Dd1NOeGZDUTBGNkVYZHllVkFaRi1YcnJUQmhsbFcyTU9McFlGQTlpNHR3Yl9kUS15Vkk5bW15ekpIZ0p5dDd1UFBUZFp1Q3lzS292bGswWlV3UWM?oc=5",
+          "published": "2026-12-02T08:45:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.464,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "탄소중립 손잡은 한수원·현대제철…탄소 포집·활용 기술 공동 개발 |",
+          "publisher": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uYTB5bkUxTlNTdncyckFpaWFPOFJScnN6eUJhRmlRS0d4T1ZuZzVCNm5PZlFZeWZQXzA1ZUx2dDg0aDdlLVNUcjR6Wk5IZzg1VUpDbENPTmhjdERVVkx4LXk4aHhKMFhXYjZyUFlHeWhleGVJ?oc=5",
+          "published": "2026-12-02T00:43:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소 포집·활용 기술 공동개발",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52RW0yZS1BRmh2WlRlZXRaQjlORG85WWZmVjJYX2NpZEdIQkttM1QtSHJhc3JQR2JrenJ5ZmViZVN2a2lPdlFOcF9Vcy1sOGtzVkVxLXIzQ2dKdw?oc=5",
+          "published": "2026-12-02T01:19:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소 포집·활용 기술 공동개발",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MMmV2cEJNb1B4aTNXRXZmc1ZoT1ZUM0VxTWRqSEJSWGxuN1N6cEpsQkZtQ3p0MjFvLWVMOGZ0SXZpTTVOYlg3Q3RSWURtMFNfNl9IdWhfV3Z1dlNlRjM2VW91MG8tZkU?oc=5",
+          "published": "2026-12-02T01:28:19+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소포집 기술 공동개발…저탄소 사업 협력",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WSUUxbkw5c2xxT1pMOHBwZ0d3NW9YdldNM3dzTEdVanNySEtZa0MyZ1h4TWlpWGlOeVJkQUlnQ3d5SXlkeXNwMVdmUW1tZlJNaHJCZ1JvUlZ4Z9IBWEFVX3lxTE5IdjZxMUtoYkliNHU3aGI5NjZ3dGVjUkJ4TVJtS3dsRF9wNTd2TnQyeHF2aExxTnlFM2xLWjJkclU5dDlMMW9QMm1kSm1qM3g3Tk9QSTF4Yko?oc=5",
+          "published": "2026-12-02T01:47:10+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원과 현대제철, 이산화탄소 포집·활용·저장 기술 공동 개발",
+          "publisher": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kN0d2V0x6WHhFZGhPZm9PcE15RS1NSzBZTUw1eHNMNTRmSHJhZWlIU011ZmJMVl95UTlJUWo1Zm9pbHJVTmdFU0d4UVU1S1dSLXdNTGNDUFlvWWs0ODYxbWdR?oc=5",
+          "published": "2026-12-02T02:13:12+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 현대제철과 탄소 포집·청정수소 기술 공동개발",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBZXhPM2VHSDJFUVRGcjBpbll0YjhMOHRBQ21tMWxrVU1QRWs4QmJuN050NXp2ZDhxc1p5aXZzaVRPMGkxNV9NXzNUMzlZSmNFRjlmMFQzdHJFTGxGdW1ladIBeEFVX3lxTE5qQVpvcUdUa2VFSy1sNmFaU3RVTkJhd054UGQ4MkFFWndYR1VLRUhrbno4MEpQYjYtMjBKcFlCZ2puNktzVjRsLW1nYTlDd0N2UnNkdE1TSTlUS1Ewb2Q5UnZuam03X19nRm52bVBaU0NNMGRaeTRVSQ?oc=5",
+          "published": "2026-12-02T02:18:22+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원-현대제철, 탄소 포집·활용 ʻ맞손ʼ",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KemhsdkRXVGsxNFJYZDBtQUVfSlJmN2JCWWdRVW9nVTZfN21XbFNyMl9USFZ2MGJuLW85a1o3S0piSlhVRWdTd2EybV9WLWU0WElib2wwRXlHSGE3Y2JJTkRQeTJwbmlOaEVyYVB3?oc=5",
+          "published": "2026-12-02T05:15:40+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·현대제철, 탄소 포집·활용 기술 공동개발…청정수소도 협력",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MWGVjWXZTODRQc2kyOFlyN3NHUDRsVXFMeko0NU84MXRxRjdFeG1lemJMSmNEaFpGMlBRSlNlTjNDSmJuQVY2Vi1pQ2g0ZDJySnF1UXNFb3FjZw?oc=5",
+          "published": "2026-12-02T06:28:49+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.369,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bluecore Energy advances floating nuclear power development",
+          "publisher": "WorkBoat",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTRhU0RyeWN2cUV1MVFWTl9FVllYTzBtOFFPRU5rX191WVdRT3dGRGYwMWhaaGI3czg5UXBTbS1kWkxwYUJSRl91WUZqcjVnX2RBQ3UzOTVpYTNjN1pBSTFfbFdxWWFIdlJabHhUZU1Mb01MX1Y3SmZ1NlhBSnhFTnp5M3k2NndGckhvdQ?oc=5",
+          "published": "2026-12-01T22:58:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Bluecore Energy advances floating nuclear plant testing with Idaho National Laboratory",
+          "publisher": "Baird Maritime",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0V6MjR6aUd5bFdSVUUyTGlud0ZmNEpKaDVwLUNQZHNaUXpoNURNMEtWakpnc1g4QkpjUkJUY2wzQWNQSVZEUkxIRHhGNzg0N09qaWNRb18xTjJRaWtvV2FmMEpIdmFnVWpEUVdTZGE1bFVIamUtRU5XWm9vVDgxY2l1aHF1UGhJakJ0ZnBUQW94TUhERjUzVmVOUVlsOWpYLUVvOGV30gGzAUFVX3lxTE9xdU9ldnAwbWRLV1NrR0RudjEwaEktN1ZZSExIcF9feFN0SkY5eVlDS1B1Qk1icTZEVmFrVVpaREYtR3hCSndPTE1JM1hFWTRLUkxnck9hTHhaSEhDSHdJMUdPYnllMGZ0dTNUSnF3MU1TandFQUEwUlVBV3g2eUFOaFV5T2pvYkdYcXE1ZjYwcUktTEh1bjl5OEN4Rm1CWl9vWXpKNjhSYzlkNmtycktDYmlB?oc=5",
+          "published": "2026-12-02T00:26:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Bluecore Energy Advances Floating Nuclear Power Technology With Idaho National Laboratory And Regulatory Milestones",
+          "publisher": "Pulse 2.0",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVXlJXzhSUGZvTlp5bVpvbWR3Zjdrb2t5MzJZQnJVY1l2WnJ1NEFCU3NuZ3BjcHFuYVdSeldJVVNHd1Z2ZDU2M0lONkhUZWd4blZXXzZneFZWdGZhZWc5enMwSEFzR3otbVI5MU9aUmZPa21HNnQxX1NPQURvTjJVeTd1R2JPU3RObFFvZlBZUmxBQXoyMW9FOEZ5TW5pNm5JMXN3cy16aUpWQUdIbFBGRzdMSldfYUE0dFpuU09YZFZmVWVtLV96N09tX1Rsei02?oc=5",
+          "published": "2026-12-02T19:11:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.899,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Maritime surges: Bluecore Energy, Tesser Atomics, Ocean Atomics, and ATLAS",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-02/article-8629/maritime-surges-bluecore-energy-tesser-atomics-ocean-atomics-and-atlas/",
+          "published": "2026-12-02T19:01:56+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.892,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Latest localized ceasefire in the works at Zaporizhzhia",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-02/article-8627/latest-localized-ceasefire-in-the-works-at-zaporizhzhia/",
+          "published": "2026-12-02T13:07:00+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.646,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대제철·한수원, 탄소중립 실현 기술협력 맞손",
+          "publisher": "뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWi13LVF0bF85WHRTUF83UTdVOUNRcklUZXJUSExROGplZUdKeVN0T1dSRWcxN3NNZnFoN0ZtVl9DS1JKdU5UTjVsMHN4Y0c0QWpyR3NLRHhFQ1hQVDBuWnJ2OXM0N0c3Q2Z0VkFqSHBxaGtlVnpUTmlwZGFoUHBwY9IBgAFBVV95cUxOWi13LVF0bF85WHRTUF83UTdVOUNRcklUZXJUSExROGplZUdKeVN0T1dSRWcxN3NNZnFoN0ZtVl9DS1JKdU5UTjVsMHN4Y0c0QWpyR3NLRHhFQ1hQVDBuWnJ2OXM0N0c3Q2Z0VkFqSHBxaGtlVnpUTmlwZGFoUHBwYw?oc=5",
+          "published": "2026-12-02T01:10:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철-한수원, 탄소중립 기술 개발 맞손 [뉴스큐]",
+          "publisher": "www.newsq.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PQURIQ1FvMUpuczR1MW9xUkwtVUdzRWpyN0QxczZmdUMtWnowa2ZmeUZhYmJmRnI1T3p2bk9Fc1BTbjMxelBwYTg1blhIY1N5cy1kcUl6b0JIYmQ3U1lHTjkyY1B6NlAwMVE?oc=5",
+          "published": "2026-12-02T05:12:09+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소중립 기술 개발 맞손",
+          "publisher": "민중의소리",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zc2JKN3llMVRMU0M5Mm94emthaFZ2ZkJrRjJqQlFZTldUMGdjYm1hcS1PWkhRbVJVemE4TUlUd3oxdnZkUS1IaS0tdw?oc=5",
+          "published": "2026-12-02T12:38:20+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.626,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[게시판] 한수원-현대제철, 탄소포집 기술개발 업무협약",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93UFo3MlJwNFAzN3dCODdQSjJpTmo5VFFIWjBqY2o1RkhyalBDbEc0MFVwU0F1YkRHcGtIZ0ZaUURfLWF5RjY3UjlGZVluRVdwWXJGcTFDNU41dmw3NWNud9IBYEFVX3lxTE93UFo3MlJwNFAzN3dCODdQSjJpTmo5VFFIWjBqY2o1RkhyalBDbEc0MFVwU0F1YkRHcGtIZ0ZaUURfLWF5RjY3UjlGZVluRVdwWXJGcTFDNU41dmw3NWNudw?oc=5",
+          "published": "2026-12-02T02:01:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "[게시판] 한수원-현대제철, 탄소포집 기술개발 업무협약",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vaWItb2FWUGtDVHhPLWEycFJOU3NHQkYwaVBOOW1zc2VnWVFkcGkySjVHZXB0M2FuSDNyZjl4bGp4WXJSemtWZzNhWURQQ1FaekE?oc=5",
+          "published": "2026-12-02T02:01:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철·한수원, 탄소포집 기술 개발 협력",
+          "publisher": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUV3VKaWtha0pzdUt0anRKTW4tYTREWHlDLU5EUWVVLWZGUnRUaUp6NUZNY2p3NEZrbk8zWXJxd0tXNTNHZS03emNSZ3NlamVXWmswcVVBRkViSmJuSTlN0gFfQVVfeXFMUFRXdUppa2FrSnN1S3RqdEpNbi1hNERYeUMtTkRRZVUtZkZSdFRpSno1Rk1janc0RmtuTzNZcnF3S1c1M0dlLTd6Y1Jnc2VqZVdaazBxVUFGRWJKYm5JOU0?oc=5",
+          "published": "2026-12-02T11:34:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.581,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "KHNP aims to cut SMR construction time with composite structure",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+          "published": "2026-12-02T11:15:27+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.568,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "All you need to know about COP31 and nuclear energy - podcast",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/all-you-need-to-know-about-cop31-and-nuclear-energy-podcast",
+          "published": "2026-12-02T11:10:03+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.565,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Lance restarts operations as cybersecurity incident 'contained'",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained",
+          "published": "2026-12-02T10:31:24+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.538,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Main control room ready for use at Xudabao 1",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
+          "published": "2026-12-02T09:57:21+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.514,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 경영진 내부통제 실천 서약…윤리·준법경영 다짐",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tbVNRbldPWkh0U0hDLVdDT3ZfM0Y4RG9CWG1qNGkzRnZHaVlkaUFianhrM2l0YlZwSjlnQ1l3OXNkOU01TW14cXJFczhUdWliUVRZbm51bklZbVd4bDQ0ZDhGdjBub1JMOGJRTFZQMm9fUTTSAXdBVV95cUxNODBSZTBUVF83NXFVbk1UUTJqU2IzZGJPSHNUZ0RJUHlocENSZFQxcWJWYW5pOW1pWm9YOUhnQ1hOSGEtNEI0TDNlNUFIZWQwQWNnS3ZLc2dxSnhpNnV5VXlGdWlvUnE3bGo2bjE5cWs2dkdwcHVTRQ?oc=5",
+          "published": "2026-12-02T06:47:19+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 경영진부터 내부통제 강화…윤리·준법경영 다짐",
+          "publisher": "노컷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yd0VmenhuSGoySjFGdXZqMExueU1KRUo5c1UzbU5aeThLTTRDNWpfRVFfUWpnd09CRUZscnpvNmJfM09xZEwyTGF0NlVpTDRwcUE?oc=5",
+          "published": "2026-12-02T07:59:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 경영진, 내부통제 강화 서약 … 윤리·준법경영 실천 의지 다져",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTW41Mm91ak5nbl9EcmRseUFkMzFpNDdTRUFUM3ZNZEsycUtkU01kTF9PN0cyZ1I0TnVfTllLOEw0Q1VudFNiMzhmaVlJQkxLa1k0b3NKTjhDc2J2eFNYUzFEYWhXb2tzeHA0eg?oc=5",
+          "published": "2026-12-02T09:43:52+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.505,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Concreting completed for Paks II unit's foundation",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
+          "published": "2026-12-02T09:16:40+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.486,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전국원전동맹, 권익현 협의회장 이임…원자력안전교부세 신설 공동 대응 지속",
+          "publisher": "더펜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93STJhdG1QVEVZRVl6Nmt6elRHekFXRVJFSmtfVVZGMU85enJSdjZnQ3ZNWllwZmNSR0VkdUJ5bkRCcFhGSUlUYXRlcGJURHdFcjcyZmx1LTVTS3IzbHBiU3ZSZw?oc=5",
+          "published": "2026-12-02T07:48:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "전국원전동맹, 원자력안전교부세 신설 공동 대응",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbHZwc3VjVFhsQWJaYnR2OEdyNnJHT3VjWDlFNG1RMnRGTV9YYld1QTB0ejdTdEp5X25MRXl5OVJwbEVoRmVyQzdYWHF5THBMQXUzQTdYa1FBaC0ybXIxMVAyTnFFYURGWmc?oc=5",
+          "published": "2026-12-02T07:58:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[전북 24시] 전국원전동맹, 원자력안전교부세 신설 공동 대응 지속",
+          "publisher": "시사저널",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NNFZmWjdvZjdhVEFRZU9kSGZTRFl4Tlk1OE1PcFB5d3BLa2dPbHpsUWQyZElLRjlNc3daYlRMX3RxSHBGb3hvVWxtcXdRcFQwWkxyZDFUbk51Rm1DN185bUpwQTQzbHFWREpnSmo1X2pMZjjSAXNBVV95cUxPTTRWZlo3b2Y3YVRBUWVPZEhmU0RZeE5ZNThNT3BQeXdwS2tnT2x6bFFkMmRJS0Y5TXN3WmJUTF90cUhwRm94b1VsbXF3UXBUMFpMcmQxVG5OdUZtQzdfOW1KcEE0M2xxVkRKZ0pqNV9qTGY4?oc=5",
+          "published": "2026-12-02T08:43:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.463,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "순천향대서울병원, 원자력안전위원회 방사선안전관리 우수기관 선정",
+          "publisher": "재활뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lSHY2bWhZX2NyUDV2eUpETlpES0tTckZzcGZsUHFGLVlaeDBtN2RSWVVIbG9BY21scGlBanRWaXl5b2NkXzZhQmdmMEJWbmwwMlUwZHBmcVBjNm13YV8zbWh1ZnRETld3cXpz?oc=5",
+          "published": "2026-12-02T04:15:05+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "순천향대서울병원, 원자력안전위원회 ‘방사선안전관리 우수기관’ 선정",
+          "publisher": "팜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hajNPeVd4ZzhQY0VaMlJ2QlJ6ZU52eURLV3R2LXFubmVsSTQ0Nl9neGdMNTRxWXhBYVJNM3NCOHdJeUl1VGl2M21tSzFQWXBIejdCY2duVzZvWGdOaEFJamJiemdTdm1IY0JLdQ?oc=5",
+          "published": "2026-12-02T07:10:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "순천향대 서울병원, 원자력안전위원회 방사선안전관리 우수기관",
+          "publisher": "메디칼업저버",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16b0RfS082QjFxdURQakVid2pIa3Q5OUlrd09tdzJ5UVZoNE1Kbl90SWhNWjlqb3VzN1BySDcydWJXQWU2MEJDdnI1VVQybUZlMHVab3paSG5XREU0cHA5UVFOVEEwSlozekZ3?oc=5",
+          "published": "2026-12-02T07:41:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.42,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tianwan Nuclear Power Plant's Unit 7 enters commercial operation",
+          "publisher": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnNwMjNSRmlQWXRWbTc5SFo2VFktWU13YnVYaHdJMFg1SHFLR1dXaGVCMkN6YXJwcVAySXc3WFpxbWZ3bDF6Q01iNGpPNUhoWC03WVBvQ1BUOXNDTll6QUtGd09MZUk4SWUxSGZFckloaDhVbFpLTXRUMDhsUHpQVFJqR1l0NGl1bGFOZXRaM3V2Z2NzNUNtYzhaeS1GcF8tYkphNDA0akRjMzJtNmRfazc5MEdZMGF3OG1iZng2T2NxMDBramNRZg?oc=5",
+          "published": "2026-12-02T06:20:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Tianwan Nuclear Power Plant's Unit 7 enters commercial operation",
+          "publisher": "Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmbG5NQ0VrX2NucFA0N0ZfTjRibDdsSWtHbm1VZHBtdXY3dFRsWDE0LWxSUnFXam5oTmQ3Q3l5SldTRUFHNzFCVXE4ZVI2Z1RrRExJd1hZaVpzVHUzTi1nedIBXEFVX3lxTE5EZmlnSldDRDdxUUVBT0Q0cGJNSC1FMDkweVE4a3oyQTR1YWxtam1wa2VYVUI3WWpVWDZ0b0hWSTVfSDAxb1ZyeUFwNlNJRC1TNnpaWi1hcFdhZGhm?oc=5",
+          "published": "2026-12-02T07:20:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Tianwan Nuclear Power Plant's Unit 7 enters commercial operation",
+          "publisher": "Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EZmlnSldDRDdxUUVBT0Q0cGJNSC1FMDkweVE4a3oyQTR1YWxtam1wa2VYVUI3WWpVWDZ0b0hWSTVfSDAxb1ZyeUFwNlNJRC1TNnpaWi1hcFdhZGhm0gFcQVVfeXFMTkRmaWdKV0NEN3FRRUFPRDRwYk1ILUUwOTB5UThrejJBNHVhbG1qbXBrZVhVQjdZalVYNnRvSFZJNV9IMDFvVnJ5QXA2U0lELVM2elpaLWFwV2FkaGY?oc=5",
+          "published": "2026-12-02T07:20:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.405,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 기술 공동개발 추진",
+          "publisher": "페로타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83eC1uNzVyalA3TENReHAtVjlfRmdwTkJCWDBuby1PWnNMTGZHVHcxcTVwTl9VdU9JWDd4OXRjX1FtbW1hTWQxaEVuQTdOVGludV93bDZXNU16WkR2ajd3eFlud3VPU0dDYWp1QQ?oc=5",
+          "published": "2026-12-02T00:49:43+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·광물탄산화 기술 공동개발 협약 체결",
+          "publisher": "코리아리포트",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Qkhmd19hREttZTd2Z3hGVmRybFlwQnhHY2RmZ1dMWEFlQXlHMkVPZ3hTdXgycHNJWnk0ZkhrdVpkWXlyUE5Fci1Dcm1GLVRhX0ZRNDJsdkQ3YnJRNmpFVVRBLVBkbnpnUGZVSXZ0Sm4?oc=5",
+          "published": "2026-12-02T03:55:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "현대제철, 한수원과 탄소포집·청정수소 협력…제철 부산물 활용 추진",
+          "publisher": "FETV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTDNoNEJ2dVNUTWNxT01PUDUxUDNFUUJ6MmFIb3F1Y0ZkdXNDd3ROanBFckRnNENCS09PZ1RwSVFTd1gtMnFEMGk5cko5eFRXdzVlOFF3V0ZVUVYtcm9ocklDbmpvbkRi?oc=5",
+          "published": "2026-12-02T06:37:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.375,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+          "published": "2026-12-02T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.099,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+          "published": "2026-12-02T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.099,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC licenses GLE’s Paducah Laser Enrichment Facility",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/",
+          "published": "2026-12-01T21:27:47+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 1.994,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Breaking the stalemate",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-01/article-8600/breaking-the-stalemate/",
+          "published": "2026-12-01T17:59:21+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 1.849,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인사] 한전원자력연료, 팀·부장급 48명 보직 이동",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vdEZuc25tWjdlZ1JDekVmRjRxNVpXVDhzUU9aa1l0YnlqUjNSeHJ3d0J4R0x2OTd2RnB2dWJyQk56OWtFTFcyanVEVi1UNlhVODlrUTBLRm9Wd2Y4X09ITlVhZXc?oc=5",
+          "published": "2026-12-01T23:36:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한전원자력연료(주) (팀·부장급 보직)",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50QUpBck0tU3dKeDZRa3M3dHdUNHIwcFZfZmQ3amxNV0wxWXhuWDJETWZ3Njh1eVFCYXE1VjBETHNLUDJvYWZHUnAzdE9uZTliRGtpNHROQzE5ZFFJeVJHWldaZGh1Z1I3S1puRw?oc=5",
+          "published": "2026-12-02T10:19:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.529,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 98
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 100,
+      "kept": 92
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 79,
+      "kept": 75
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 7
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 2
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 174,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 4
+    }
+  }
+}
