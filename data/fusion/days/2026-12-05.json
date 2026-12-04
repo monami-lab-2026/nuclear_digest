@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T23:19:17+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zap reaches DOE milestones for plasma pressure and stability",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/",
+          "published": "2026-12-04T18:31:09+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.8,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU launches fusion energy strategy",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/eu-launches-fusion-energy-strategy",
+          "published": "2026-12-04T17:04:17+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.74,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EC plans fusion framework, calls for new test facilities",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-03/article-8633/ec-plans-fusion-framework-calls-for-new-test-facilities/",
+          "published": "2026-12-03T21:32:32+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 1.926,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "American Fusion Inc. (OTCQB: AMFN) Completes Landmark Acquisition of North Texas Ranch Facility, Establishing Permanent Home for Texatron™ Fusion Energy Development and Testing",
+          "publisher": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPak1YRXZmdEpWTGYwc0FPSGYtZTU5Sy1wck5wTVVTMmJVY0dZczVyQVROS1BVUlI4VTB3WnBLa2dKQlFDZGVCa2lyYkFQaDhRUzVDeU1IRjNyOHo0bm9nMVJXang4TjRlb2I4d20zU19YUklRYWhkQ2lQTlU1TGJHRnN2ak93Zw?oc=5",
+          "published": "2026-12-03T23:41:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "American Fusion Inc. Announces Establishment Of Permanent Home For Texatron Fusion Energy Development And Testing",
+          "publisher": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ2ExVFNaRWVoWnBZamlrU0UteEZyWXFZZVZfa0g1cEZrbTkyVGpzUFpCeW44cDRrdlIyVmo5dGpKV2FrU1pwOFBkMU02WHVrWGRoOVdIU1VRS1NfajRGWklmZ294a2p2Sy1hdHlHX3o1VWVkTmZKUE5WTHpScW5tUExKTTZSNWc2dDZuSGRXYUhQck5OcGtXTG1vVGpHbW80eV9WZEF2blRPMnE1OHNuN1ItblJ3TEtLVGFpdTZ2Q3dWb1dKV3hUTUJjYzhoLThjQl92eXZNUTM1U3Y4dFFLNDRGekNxY0k?oc=5",
+          "published": "2026-12-04T05:50:47+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.272,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New prediction says SPARC fusion reactor needs more heating power than planned",
+          "publisher": "The Cool Down",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnhtLS1YOVVkVVlyMlRRWS1HQ0Z0NEVjX0J4ajlReklyeUZWa0l1LUdqY21KVVhBY3RFNGUtbzZMMkpKQk1pckU0d0ludkJjenRMN09VMlp2VkhIVjFVc1hSX3VDRm5UeXMwSElmY2Z4SkpGdVdwZzR6bjRzY2V1WFgzaU85cHM?oc=5",
+          "published": "2026-12-04T16:56:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.734,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Solid-state laser firing 10 times a second could power US fusion plant",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcTBCRXBJX195V2gwT0hVU1g1aFNHaUNvWV9OWVJQOEFRY0k1UlMyRW8zTF9LSHBQZFhOUVA1TXZSaGJKbFR1U25Tc2dadmFzRmtocGFSc2FqWlNOTm9PemN3ZzN2ZFlDWXlESmF3UUtXWGgwNzB3XzFVY3hpSUlVWDBn?oc=5",
+          "published": "2026-12-04T15:56:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.692,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU sets out nuclear fusion development strategy",
+          "publisher": "Balkan Green Energy News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkdkVG5BT3RzRWwwdjdOa1JwOWh1LU11Z2UwZnNnYVhnQzFwcHYwS3dTQnAtd0NydDFxWHBnNDlkRHpCczM1MllEcmtfU2pjOVpPYkhyVnNhMXVaVTU4VjAzcGEzRVAzVVI0M2hUUDlTWTQ2aDhLV1BJcTJwYzBxSXFrRGZoekNmNHc?oc=5",
+          "published": "2026-12-04T15:31:52+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.675,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Yomiuri: 57 Firms Unite in Japan to Fast-Track Progress in Nuclear Fusion",
+          "publisher": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSWw0SFJEblJtVXU4dERBSWxmb3lOOUVwNHlfRi10QncyZW1jbzRnRlZ6YzlVSnBBUk9rZm9ISkU2emJSM3RFdjF3UGdpQnczUEFOLThMb3plbkplQVpWdVMxMy0wNVduVDZFRjRxQ3o2VUtxNWRiVDZqZmNlUHhKUjJDQWVDVmlnWF9sMFlEb3AyUGxaSjJ5VVgxMVF6dndVZFlzb1FEQ2FpZ21IMFRzLVhKYWloRDJpU3FXNDByRHU0QnlZOTlKV0NoS2U?oc=5",
+          "published": "2026-12-04T10:55:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.483,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 발전 대표 병목 '블랑켓'…스타트업이 풀 수 있을까",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmRXlVdXRXcHF6VWhjUTNNVFFrdHJmbkwxNGZkRGxHV3NrMUtsbDdkYjBZa0hmcGRVS19lNUM0SHMza1hxemhvY2JxS1c2bEM4UUlPbTB3MWVZWGZPYkdnY0JyTC1GSkVqaFHSAW9BVV95cUxNTVVpX2JrQnRtVklwZktScTdWNDFpLUo3dDVkVC1oSGc5c2ozZ1BMSC1sN2VueWZDazZ3MjFlb1cxMXowNGk2V3gwUlhudTMxM05JakZDck9rRlRJUnl5Y2FkNm42bTBWY2dkYlBXU0E?oc=5",
+          "published": "2026-12-04T08:59:21+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.403,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "2026.12.04.(금) Signal Evening \"증시급락 · 양자 · 핵융합\"",
+          "publisher": "네이버 프리미엄콘텐츠",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWNGcWJtdW5DY2ZidkFFRmF5bGUxQzJmRjllWTJNR0F2bTlpOHVBbjUta3QyZmtwNmljazZScnZsa2dZZTZDdDFSVVhfVTNiRGtCUldJeDNQV05CNzR4bTJ0d0huZUtjOEhQNmJOQS02cVRFRGxGaHgyLVJyakM4clN3?oc=5",
+          "published": "2026-12-04T07:49:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.354,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트라이텍, 'KoVAC 2026' 글로벌 미디어 인터뷰서 'AI 기반 가상 핵융합로 디지털 트윈' 소개… 미국·EU 해외 사업 파트너 찾는다",
+          "publisher": "에이빙",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNkFCcUw0c1ZpTXFtTUtKQlpTZEJBUlVmMXlfcXRXTkhQdDlZSFNjNU9COXg2NlhXenZ1b0tZdmZkQ3JPTUV3UnRWZ0ZQNjF5ZVFySVNlc29YNjRLSG9aLVRNQmNieWU0ZVlz0gFrQVVfeXFMTzA2QUJxTDRzVmlNcW1NS0pCWlNkQkFSVWYxeV9xdFdOSFB0OVlIU2M1T0I5eDY2WFd6dnVvS1l2ZmRDck9NRXdSdFZnRlA2MXllUXJJU2Vzb1g2NEtIb1otVE1CY2J5ZTRlWXM?oc=5",
+          "published": "2026-12-04T07:29:10+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.34,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER begins operations at its magnet cold test facility",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3ZBTVFmTXhNMzhfYXlteGh1Tm9pbTNMYWE2M0tvR0IxY3VEUFZLRW5aeS1jRG8ydUpIOXR3bE84ZENWUFdiYy01b3ByMGVvQjJrcHBISjNuR01aYWJPbHJWZnk4cWxKZlZfdS1HaTRTZDc2OUp1bUpUWlA0UkpLNkY3VWZ0azlVeFY0bHBTcHBIYkJPZXhPZFBn?oc=5",
+          "published": "2026-12-04T07:15:36+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.331,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 국비 5552억 확보 ′5년 연속 증가′…인공태양·반도체 미래산업 육성 탄력",
+          "publisher": "메가경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSmtSYUxNVUxaNDJEaTlGd1FGMHdtZ1dhZ291aVFSZXFaZWNqSHI2R1pVMnRUUzBFdGRNenhNd0kwMjZVWE95eTJlZ1Z6VEQzYThQbGt4T2F3LXJqZHVDZHRHVWhUQmxxXzdXOUFMMEdod9IBckFVX3lxTE8zSmtSYUxNVUxaNDJEaTlGd1FGMHdtZ1dhZ291aVFSZXFaZWNqSHI2R1pVMnRUUzBFdGRNenhNd0kwMjZVWE95eTJlZ1Z6VEQzYThQbGt4T2F3LXJqZHVDZHRHVWhUQmxxXzdXOUFMMEdodw?oc=5",
+          "published": "2026-12-04T06:50:07+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.313,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER vacuum vessel exempted from fission-based regulation",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+          "published": "2026-12-04T06:22:37+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.294,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘인공태양’에만 1천631억원…국비 5천552억원 확보한 나주, 미래 에너지 도시로 도약",
+          "publisher": "투어코리아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45czZwOUY0ME0tRC04dVcxbmJVdW5BYVVaR0xuWjJjWUtfUFlIMVF6Skl5Q3ZtT2hlMklqM3Fhby0tZlM3cTVla05PbEtEcXZoTi12ZUg3YzMzeDdZb09CNHhIdjlZdjdWRXhxQjdB?oc=5",
+          "published": "2026-12-04T05:53:42+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.274,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "커먼웰스 퓨전 시스템즈, 내년 핵융합 장치 ‘스파크(SPARC)’ 가동",
+          "publisher": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMkJ1bkRvMEttcFNWTl9sRDdkZXJkeFd6N3dWR0RKZFdUMjRkc0MwYWhIeVhuRVJfYUJBZlZZUXd4aE9IMmM0MG5UMU1DaFZ3WHBIa1g0LS1LQXE1RUZyY0dPcXBIOWQw?oc=5",
+          "published": "2026-12-04T05:54:04+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.274,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 내년 국비 5552억 확보…인공태양·반도체 사업에 1683억",
+          "publisher": "브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13YXRQTXBERm56MzMxanhERFNLMGJELWRoQkI0bWdVSS14dGNEQW1HcXRFMWJDUVZiSkFUT3FjT1dmbUNvb2RGZHVUZXdPc19rakN3MV9UTXVSQQ?oc=5",
+          "published": "2026-12-04T05:01:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.237,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "특징주, 신화프리텍-핵융합에너지 테마 상승세에 8.94% ↑",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyQnRiUnYyUWJKOWtocm5RWmZiLVJfQUpXWHgtaERuRUN1emFqbzJyOU1tNlptbDZnaFRvMGhrRlQtTTU2ekV5SzhnYTBlUC14TWc?oc=5",
+          "published": "2026-12-04T00:25:28+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.046,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "American Fusion CEO가 지배하는 SPV, 핵융합 시험용 텍사스 목장 인수",
+          "publisher": "Investing.com 한국어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1V25mOXpSV3YtdFRCbDhpcHFqZ0VBaWNXT251bGV2bmJBcVRJWlh0UjFkY3pQMzNJb2VPNlBnOGN6bUxSaWVMREx1ZG1kR3htbGtkOVl4aHU4NGtDZHdBRlN0SldCS0Mzc2pGUUI5SEI?oc=5",
+          "published": "2026-12-03T23:45:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.018,
+      "id": 18
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 17,
+      "kept": 9
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 24,
+      "kept": 8
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 2
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
