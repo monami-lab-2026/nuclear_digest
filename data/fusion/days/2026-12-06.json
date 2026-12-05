@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T22:43:19+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+          "publisher": "Science Daily",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oWXlTeHd1UzBXeXZzZFkwXzIyVXlZOTRsUmpzTVJCTG1uNDJ6OGJiYkg2R1haS0JOV25aRllHenFoMHJOZ0d6dFpzOVpMWVBzWFdFdXVBSnBHTWxPSkVsQ0UwNUlMbVlMX1RlaDdR?oc=5",
+          "published": "2026-12-05T21:30:41+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.95,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How Canadian Scientists Used Electrochemistry to Boost Nuclear Fusion Rates by 15% in a Benchtop Reactor",
+          "publisher": "Engineerine",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXlqQV9hU1I4YkFWd1NYN19rMFk3T0NaWXhfWWdFN2lRaXRqbGJBOU50WGwtN0liV01sREs0Q2VReFJaUzlhNUtKWUFtT3paeVRKQzF0YmYyTWZuQUpfblhjM3dpRV96eTUzbG1tWVBQNTE2MHZDQXZiNFVDYUV0dXdVbkU?oc=5",
+          "published": "2026-12-05T12:08:20+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.559,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Anubal Fusion Raises ₹25 Crore to Advance Laser Fusion Research",
+          "publisher": "CIOL",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjkyQi1WaUpJTFpjRENGbVgtXzkybDkwTlYwbWw4TE5MOVVwR2xLS0ZhNl9hSzVuTDFUQTV5eHJva1hqaDlLMWNrYV8xZHh5Q2RoUk5ZMjlVQzVuREoxM0hzb1VidXBVWmxyZGU1TER1TnQ4NGd5UXZfc1J3UnlET0xUaUtRbWhJOXBXbUwyYzB3MHlyY1dUR2w2Rmh2MURvT3VyOVRFLVRNSFhHMUVwMUVHNVZCY3VvSkHSAboBQVVfeXFMT3I5MkItVmlKSUxaY0RDRm1YLV85Mmw5ME5WMG1sOExOTDlVcEdsS0tGYTZfYUs1bkwxVEE1eXhyb2tYamg5SzFja2FfMWR4eUNkaFJOWTI5VUM1bkRKMTNIc29VYnVwVVpscmRlNUxEdU50ODRneVF2X3NSd1J5RE9MVGlLUW1oSTlwV21MMmMwdzB5cmNXVEdsNkZodjFEb091cjlURS1UTUhYRzFFcDFFRzVWQmN1b0pB?oc=5",
+          "published": "2026-12-05T11:44:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.543,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear fusion and the future of energy",
+          "publisher": "Meer | English edition",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WWWM0ZlRoWlludFR0UWtxU0VtNldaRExfbzM4d2NiWFhxZ1A0WG9oZG1LbTBfakNXLVBwRTBEcktGQzM2LWY4TUxWdGF4eXpPMU9GbGZ6UTlMYVVlLTRMaHZfNGhzekQwS2JXMUtncEJYXzNXZmEwS2hR?oc=5",
+          "published": "2026-12-05T09:03:21+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.431,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Proxima Fusion 3D-prints the first radial plate of its stellarator",
+          "publisher": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeG9HbWZfMEk5dW41UkxTYVBOemNneVg3Q1RnY1VOOTZicC1IeURnMk9HeHRjOHNLWWNhQmM5VUtFeDhnUVpkOHNmM2RzV21WNGhIc2V0Z19RUndIdkR0RWVkVTVvSmRKeXFiUFFiTVhRRUpkdl9qNnV1MzkzeDNXYmRYQWs0TnF1MHlrTmxNN0RzM2VTWUd1UjRBMzVpOVRZQkhwV2tDUDBlajRNSHRsYk9B?oc=5",
+          "published": "2026-12-05T07:17:17+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.357,
+      "id": 4
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 3,
+      "kept": 0
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 12,
+      "kept": 5
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

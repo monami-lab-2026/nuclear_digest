@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T22:43:17+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA reports start of ninth local ceasefire to repair power supply to Zaporizhzhia Nuclear Power Plant",
+          "publisher": "Mezha.net",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3BjSTc4QnVTenlndGI1NkhoMDlMeVIwYmlzUjgtekdkdm1heVBnMDVsS1dLTmpSb3lvOWV0NU42TTV1VzlDZUtfTWJuZGVBcjgxeFVRWmlaNHBxOXZ2NU9sanlxallNUUNMdnFNa2dVRG11d1l0N1psakJ2N0tnbS1Ucw?oc=5",
+          "published": "2026-12-05T09:24:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "IAEA: Ninth local ceasefire takes effect around Zaporizhzhia Nuclear Power Plant",
+          "publisher": "Apa.az",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRy16MjYwVERDNk82anN2RldIa3hOX21oQlpkdnNGaWFTYkxjbV9KUF9xQ1A2TXRHTmkwU3hOelJ2NXBkei1xZnVZUWh0Tkl2dk1WLXFIeDZRY0VzNVlDVUo5YjNqYi0yUk1lQldPeDhLcjdlSE03UVFCODlTOXNsREZCRWVXeGRLSi1HVXd3aFg3cUxRTXJVNDc3ZFdGTENhWEpmYlE5YnhzdS1NazZvZw?oc=5",
+          "published": "2026-12-05T09:51:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ninth ceasefire takes effect around Ukraine's Zaporizhzhia Nuclear Power Plant",
+          "publisher": "AzerNews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rMk02emh2REJnWnpUaXExUy0wT2t1ckJFTk1XNGNIRTlsTHZzOVY0RXVza3ZvWG9GOWc2NVdpMjdOYlQ3YjFIWklxTlJpTXMxQWhRQw?oc=5",
+          "published": "2026-12-05T10:25:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ninth Ceasefire Takes Effect Around Ukraine's Zaporizhzhia Nuclear Power Plant",
+          "publisher": "MENAFN.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9sbkpsek9RZHdOTlRaYmtRMHhwb3J2NU1scXFybklpSEhyY2FXVkFuZGRobXNvVjhPU3VVbXJGSGxtc0NxZllHY3J5TGNtY0tkQzR1SndrSTdVSGxITzJQQ1NtOWtfQzhiMlc0dnBoc2ktY29PTVFtOVhudEhLQU5hSWFaQ3BjT3R2M1ZpcTJwcFYzal83cm53anBManhZMTRSZVNUNGZPbE0?oc=5",
+          "published": "2026-12-05T11:05:15+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Grossi (IAEA): \"The ninth ceasefire in the Zaporizhia nuclear power plant area comes into effect.\"",
+          "publisher": "Agenzia Nova",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVVItVkYzQmI0U0FmNHRLbW11YXJ1X2dPZjR0SlVaNzEwYUEzQmtjLWVVeG9UQWxlSWIyN0VOcEVKZUVCcjhBaVh6TDQ0VVNzSkRhT3UxTGVPUjRSQ1JQZkZXVUktREZWU05ZMWU4RGdtT1dVYWlOSFR6NjhDQVBxMUNtZ0dUY2lrRUZpaWtHakdUZHdYUWVnNFNpYldVUHFEd3hvZVN4SXY4dnB3NFZPVERZNjg2TExh?oc=5",
+          "published": "2026-12-05T12:04:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ninth IAEA-Brokered Ceasefire Begins to Restore Power to Zaporizhzhia Nuclear Plant",
+          "publisher": "Kyiv Post",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jdEZickNYYmRrZkJJc2p2djhYYXF0dklCQWMxWEhXdkotUnJtakhHQ1JMVGRZSndiUUxrUUMxMWJXZ2ZOeVliUzNtRQ?oc=5",
+          "published": "2026-12-05T13:31:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ukraine and Russia agree to ninth local ceasefire near Zaporizhzhya nuclear plant",
+          "publisher": "The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFdlUWJkZXVVcDlfeDBqcGdlTGlWcEt4VTFMcDdEaHZkdUtVWjhKSE5QUEZyZmFodFNiZS0tcVhNeGt4czhKY1R3cmlHNjBFVUZuNG0zX0o4RC02eXgyaUJ6bWJjVktXU1g4YUtVaGYyX0xoVjdROFpkcEQ5Y01feUlsX3hMbmJzZGhXNFBlR29VVHJfVU9Rd3JYTFVHa2hmY193d092a1AzeTBaNFHSAaMBQVVfeXFMT01SRGlveXZHMnFWMDRWaVh2UEp6T1pvdDVBcDY1OTZQbnVYNTFDWTVtQTdEY2kybEpZQmpyMW03VHA2NEZmUlh2QXVZUFE5RVJHYXZhaXJtNWVYQ25YaHotaDNIMnRFVDZOdlNwa0xkSXlIUjJPaGhQeEJURllIQnA4VzRxeTVodzJ1VUlWRkNYcV9McXFlQ3JyWUdCMVQyRkh3Yw?oc=5",
+          "published": "2026-12-05T13:50:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Local Ceasefire Declared Around Zaporizhzhia Nuclear Power Plant to Repair Power Line",
+          "publisher": "Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFF2LWgwVXRtMmpROVBhdVg5WVNxQnZ1cWNkWXFTQzdENjF5WmczbkFmLWFxUU13dDV1M0tDRjBfZHM3VjZ2OWhEUm5EYVFBMGctZDZkSEQ0eE9ucXIxcnc3MW5vTTdFZzBGUEpSOUlzU2pMekpIV1hiUVVRMnRfbHVjR3FST0U?oc=5",
+          "published": "2026-12-05T15:09:31+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHFXWUJzNW1pbkIxbk10TjNxS0J4cWdvRUFnbDNaZHRFUFlXUmFQNlhzSWVDMVBBZFJHck1ZdFdJY0tSSk9Nc1p2OVFMRV8xM0lZNTRjRVhsc1M2UVdRQS1JMjhKc0w3QzBkOHpUeDdlODNOb0JyLWZqYzNjVlJ3WnhZS2pHWld0VVlMVmhUVDhMYVJMejZZT05pLVU1Tjg?oc=5",
+          "published": "2026-12-05T16:13:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+          "publisher": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aOFBEUy1mMmRHSnJMQzhMZ2dFUmZqbmFzQldIQThhMUxMYjlFUzFma1VnMTY4ejlNRFByVzYtclBRVUpmbGFPNUlqVmExajlnc1p1S2hFZnRtUW80UnBpNl8ySFRMRXdVczc3elFIQjjSAXBBVV95cUxOWjhQRFMtZjJkR0pyTEM4TGdnRVJmam5hc0JXSEE4YTFMTGI5RVMxZmtVZzE2OHo5TURQclc2LXJQUVVKZmxhTzVJalZhMWo5Z3NadUtoRWZ0bVFvNFJwaTZfMkhUTEV3VXM3N3pRSEI4?oc=5",
+          "published": "2026-12-05T16:13:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ceasefire begins to restore external power supply to Zaporizhzhia nuclear plant",
+          "publisher": "Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWS1GSHozc04xbjMySTh5NnVsYkdHQ3ZlemI4bnMzYVAyUDFrTTZMWE5DMW9NZzA5TVViZzVpamYwaERoRzZBRlNFclRFMndadHBUYzRDd2ZnSjZyUkVMZ1BuTTRhMjNXQVdGQmk4R3V6NVZDaFZGeGNSaGJzUTg3WHZhNml5amVBdUZXX0lwREYycFlieU1EZUVFNmNWSlhnekNaVTQ3RXdjY0pZOXFpdE1kUnk5RmNOUUQwZ0REOXhZWG9zR0VEaVM4b9IB0AFBVV95cUxQYzEyZlRwY0txNDVnSnNCVDUxVEVTQlZIZHVfQjA1c1dZYUFiNHFYbFVjX2VOVnY4RS1jcDVoQ0VjTWhRZlhvS2pUWXR4NVVVam1OaVhfV00tci1jNE4yek5GLWx4VHAtTF9yNDh0eVFJaTNoMUZJVUhOYk85MDVseGhqQ0F4Q25wQVpnWXYwbHZJbTk3TUtOY0NVZHZpenlHYWw3d2RESWppN1AtdnZmS2IxaFpQNTRhXzJVRUMzZ3JUUndnV3g5NnA2enZTaVJ6?oc=5",
+          "published": "2026-12-05T16:20:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ceasefire begins to restore external power supply to Zaporizhzhia nuclear plant",
+          "publisher": "The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNmhMdG9lbjh6N0xFYk1HQzVoS0lFdEZydERBaW03aTU5dDF6WEtyLVE5NGsxZTlYYmVTMXZGVE1ZTFZWVWp0a0R2YlNIQ3hwSHpPc3hfSFBhMTdtWS04LS1rNThMaEN6cWdqelpsa2tkQng4VWdTa0xjc1ExaUlEV2ZxNlA3cTRrZ1RuUzA2N19pbDFyVnM0QnlTeVNyeU5xSVJzak5RYzVodmM5NU40bEozNnktMzhMTDYwSnJnZmE3MVdpRnZRZmtTQlM3V0VCajVSSWlR0gHWAUFVX3lxTFA2aEx0b2VuOHo3TEViTUdDNWhLSUV0RnJ0REFpbTdpNTl0MXpYS3ItUTk0azFlOVhiZVMxdkZUTVlMVlZVanRrRHZiU0hDeHBIek9zeF9IUGExN21ZLTgtLWs1OExoQ3pxZ2p6Wmxra2RCeDhVZ1NrTGNzUTFpSURXZnE2UDdxNGtnVG5TMDY3X2lsMXJWczRCeVN5U3J5TnFJUnNqTlFjNWh2Yzk1TjRsSjM2eS0zOExMNjBKcmdmYTcxV2lGdlFma1NCUzdXRUJqNVJJaVE?oc=5",
+          "published": "2026-12-05T16:28:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ninth Ceasefire to Restore Power to the Zaporizhzhia Nuclear Power Plant ᐉ News from Fakti.bg - World",
+          "publisher": "Fakti.bg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS2pFeTgteENHcFRiVUxlbWZiWmJ1ZTVRLWpCcnVMTldDcW4tdlJpM1V2MGY2a3RXMmhxaDB5clNENmR0X2RMOGdFaElvcWlON1B6VERUSkR2UGV4YXR1dkc0Z0NxNzM2cS0zMjRhVUx4VGtEUXZUUWJGM2oteWRBUDZMaDYyNng1UDJ1bG9HNlF5LXVGNzVldTN2bWlNa1ZBTnIyb2NremhGYWVtMXdr?oc=5",
+          "published": "2026-12-05T16:48:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "IAEA: Russia and Ukraine temporarily cease fire around Zaporizhzhia nuclear power plant.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmwyd09XcmR4aFNYY0RXS004RDg3V3pqT3N2X0VFTjRZTDZheXAtZHFVQjVMQ19faTJ5aWdSX2xVZEFNeTRHbFJlbjBtUjNiMjRTQ2ZYUXpsZjlMRWR0ejdYU3Jkc1pWN3pGdVRJbjhTVWRQNjNVXzlLY0FYemp5NkloQzU2MFJueGIzTHlwY2RFZ1ZOZGc4dWY2NWlsWmJMSlE?oc=5",
+          "published": "2026-12-05T17:11:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+          "publisher": "The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONTNURUR1bThTUmphc1owUHpZZ3NHdExqTzlVdm5nNTZKQ08xUkFQVGFIcFQ3am1tSTR1SVJtWng0R3paM0dmU3dnN2thMU5Ramd6RFB4Nk05dnZ4LUl1cWlpQzZlZXdfZXNxX3Rlemt0UElIdTRjMVZ2X19KUnJ5NTIxQ25WdTQ4NHFzRDhKbW45dk1ZNzRhS1lXTElkeUE4LTlTeHFTcUhVTHMyeGd1aQ?oc=5",
+          "published": "2026-12-05T19:48:55+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Zaporizhzhia nuclear plant reconnected to power grid after localized ceasefire: IAEA",
+          "publisher": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa3U4MUtZb0g2QWY5NHkwVzEzbEZGekZ6RGVsSVlWR2NVNVRxSkVRM0c5RVE5d1hwV3MyM2VPRVhza0JXWWt6THBCcUNVRjNNVnRFVnJHSDVzaWgzb2xmcUNQcklJU05RVk9QS20xY2NXQ1czWjJoVm5zVUg4MlBCcTZ4cm52ZXB3enRlUFhnaW54R0FsVGZMSDNOdnVuN1RzMUZucDZwQVBSM1drdVU4QlVtNVkwaDVoYjRjVDdXX0Q4NUpzZ0xDOGUycVRVN3RQ?oc=5",
+          "published": "2026-12-05T20:35:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ceasefire begins to restore external power supply to Zaporizhzhia nuclear plant",
+          "publisher": "Social News XYZ",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONW5RWlBJZUxWNWFNVFowdXZlT0pnQzRoSk5HQ0E1VHBYMGY3RDlVbm1MNUo2OU9QeWJYV0RYMnhyX3RyNzl4VENkOURORlRDVE5XZXI0YzcycWY1SURmbGtGMk1TQWl5b2lIcXJSZUlXbl9WTl9RbmRtdmc2SXRrcHFOdUwxVjQtZjVfbjBDenU5bXlQSF9wZmNMNFF5Mm85S2lqUS13YjR0cUxOVXNDZTZodFB3OERNelHSAboBQVVfeXFMTjVuUVpQSWVMVjVhTVRaMHV2ZU9KZ0M0aEpOR0NBNVRwWDBmN0Q5VW5tTDVKNjlPUHliWFdEWDJ4cl90cjc5eFRDZDlETkZUQ1ROV2VyNGM3MnFmNUlEZmxrRjJNU0FpeW9pSHFyUmVJV25fVk5fUW5kbXZnNkl0a3BxTnVMMVY0LWY1X24wQ3p1OW15UEhfcGZjTDRReTJvOUtpalEtd2I0dHFMTlVzQ2U2aHRQdzhETXpR?oc=5",
+          "published": "2026-12-05T22:04:17+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.973,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+          "published": "2026-12-05T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.053,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Emergency siren test scheduled for Dec. 7 at Limerick nuclear plant",
+          "publisher": "Reading Eagle",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGgwT0xzTTRHTFREc3drYU9lQVMyS1lrbEZqUnlWZ2RrWHBBREx4SmFYaHJjUmtDVm1BVWdlOS10WWk3Z2I4OVdzMjdHMTUzT204NlR4eTBYd3NaVkxvenlobzdsTVJpT1Y5THVtb3EwUDlRc2lhUFFfNVFfcG8wazJ4RkwyVG4tUjUzMm5iWlpkbVJwWVhkemNVeDRYN3FzeHlqaTRmeVZzX0E?oc=5",
+          "published": "2026-12-05T20:27:59+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Emergency siren test scheduled for Dec. 7 at Limerick nuclear plant",
+          "publisher": "thereporteronline",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUdGV1gyR3BydVZ4OHY1TXJnNGlzMlpUVzN6V21Gb2xsdC1xQU4tX2Z0cTA0MGRTSEszS1FVZUhUVE9JWU15V25IUUgyNGNqcDRDZ28wWjZkc21ySjJTZE5fLThXMEVfc202TVJteG5lblpKd0s2R1FodFFwMmN5a1RxdExleU9mQWNsc3RxTlVKeHBZaXU0NXMxRG1SLWl4d19iTEJtSUJNcDE2RTBFRzhn?oc=5",
+          "published": "2026-12-05T20:29:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.907,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA-brokered truce allows power repairs at Ukraine's Zaporizhzhia nuclear plant",
+          "publisher": "TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NGRxclUzLVBaREJnR3cwdnhxbEd2WWJVcmhDN01zT1FDOGx6UGVpU3BRaTlqdllLV2s1ZkxhM3Z6NkxMYW9jdkxVWDZxY0FTNnlidXQ0OUs?oc=5",
+          "published": "2026-12-05T13:12:59+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "External power restored to Zaporizhzhia nuclear plant",
+          "publisher": "Report.az",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmU5VzdNOVBtdjVYMXJTRHNYZHlOQ3dzdkJQMHlzeHYxd2wxNi1HM1NEc3lxaExpdlRDa00tbTQxbDBnX012UTVqZVBOTEY5MElUVWF1TEoweG1zOV9mclF1WWlaZk1zRHRjdnFxUklFU1N3aE1vR0VuVUY0NWdmMXNMWnlJd3ds?oc=5",
+          "published": "2026-12-05T18:59:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.845,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "External power supply to Zaporizhzhia Nuclear Power Station has been restored, - ’Energoatom’",
+          "publisher": "Цензор.НЕТ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFpZNTVkU2FLS0NDU3RibkJkX3RRQ1I0UmMyUzYya1Q1UERzYnJleGstcXVYV0Nmd0NYYU9Zd0xjRXAxWjVLV3NYUjJFMzJtdVpuNU9zdVhmcldvSzdwZ0ZoT2tRaVNYb3ZBTmxSM25xcDRzUTJjLVU4QV9tVlJYVVYxTGFxV0FTbk1GRV9sZ0E1M1lSUUx6eldIUTQ0WU5BejFQMGUwNmswNncwNUVqeFk1ZlBKdFlkYWQxZGRFdnE?oc=5",
+          "published": "2026-12-05T17:28:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Power supply restored at Zaporizhzhia nuclear plant, Likhachev says",
+          "publisher": "Operativ Məlumat Mərkəzi",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXFZU3BsMm5LT1Y3TmxZYi1xOFV1Q3ZURm9YNEMwNFJyNVlTZXAtZmVPM3RMWWt6VnRlWC1mTVVZM1J6MlpYSjk2MHJTNHc1LVlBNVRFdWEzellVY0ZUSHNqa1JtMDdoVEZFcG5DUTJlWkNURmtOY0VpaFFVbFRNbU81X1ptQmtvNTQ0STNJbXNfVHYwQXhTQU43b01OWlNjQVEwSg?oc=5",
+          "published": "2026-12-05T17:49:19+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.796,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "하블리첵 체코 장관, 베트남 순방 뒤 방한…두코바니 원전 준비 논의",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUthMmpsdEdIT3RZcTRndXZldERnZ0ZnY1BMbDdfTE5oMXpiSEs4Y0toUm03VEg0RXZnaUs0WVBQTkVWVnZROGFDSzllRm5lYmdVSEJ2UW9JdThoV242N3FEb0MzSy1WazVQeC05Zkc2RnlGLVpmWUVSVUszVmF2QlJLcVo?oc=5",
+          "published": "2026-12-05T21:55:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.967,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ghana seeks US' support to advance Nuclear Power Programme",
+          "publisher": "GhanaWeb",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFJHRTQ2c1RrNEU2RDVIMFNmeWxMb0FocGJOUkFhcnBfLV85NXp6V2lGQ0k4WVNnRTh1cVI2bHViTHJna0hGQjZSOUdVcTUwWXYzazlEbng4Zl9fdkJGbC1lMURBa0pQa3FSWnBObElCQ3RFUUw4RXpmOUlFaFVuSnRCZUxGM3lxVGRvS2NvclpHNk1jdWNWdGdaVG5GNTUtNGFaUTJuMW1CbmNkMDJJd3Y1ZXBrckFFVHA3cms3MUs?oc=5",
+          "published": "2026-12-05T21:02:40+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.93,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "반도체 산업 성장에 전력 수요 급증…원전 부활나선 대만",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IMjJVZVdCLUc4aGpTOGMtZU1LZFQ2S0dJY0d6OG5oMnlXMms1aXdOY2RLOXdOaGNnTWlnVDM5RFRHZGl0c29nOEk4bzB1SV9FblhvdXVuZG94NWlJeU9QdDliRDdrU3E50gFuQVVfeXFMT2dZbnpJaEd2blZCbGZUb3czNVVKY2IxekkyZlJadTZIcjVmczBWWUt2S3NlUi0zMWhTYWdFMTNqWmZjOGRYZDlGaUFXOWE3RUM0R19VQlJrV0MxeVhVNTI2enpCVVhOZHFxOUFrRXc?oc=5",
+          "published": "2026-12-05T21:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.928,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Freezing weather disrupts water-level instruments at Arkansas Nuclear One, prompting federal scrutiny of nuclear plant winter protections",
+          "publisher": "EcoPortal.net",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KU3R0eWxvV3ZmdGgwVzVHZGFDUDVrNG9XeUh0SWs4QVVxWk43QV9IemZfM1JqQ2FZdkZBNVRMYllVc1hMZVJNUlJ2VWxHdjAtVkZWY3RQcV9PbElsNzN3YnE4X3dtWmhGN3FnZndwbEt4UDQ?oc=5",
+          "published": "2026-12-05T20:55:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.925,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "At Japan's Mihama nuclear plant, a 826 MW reactor shut down over three drops a second seeping from insulation, which traced back to a cover installed upside down",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMDk3X1VxcldrdjF5bGljWldHS1QwNVlJZkI5RF8wX0lyTlp2MFI5dmVjbEs4aXFma1BFVVFIYjhnQ1JEN053TG1meU56aEJGbHQ0ZDBpc2tsekZCSUtwWTdQeGRkN21fdlU0djlRRnZQZDg?oc=5",
+          "published": "2026-12-05T20:50:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.921,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA working with Russia, Ukraine on nuclear plant fuel",
+          "publisher": "Breakingthenews.net",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVJacG5PZGdycUtUb1lmWVlVYlZ1bDl6dnhURmJRUlpPUGhsdXBwQ001VkRTM1ZsUldSUUphbHhRcEFSZXIzUUZVZVZVYjEydHdHQmZ1V3V6U3czTks0QlVaRXRkYnpLLU1JRy1hUlVneUtaRzFVakR4TG12dFFaUDR4enpVaU15NEYxN0lxMXk2SHFLdElSbFkydmdiVnlj?oc=5",
+          "published": "2026-12-05T19:51:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.88,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "국제원자력기구(IAEA): 러시아와 우크라이나, 자포리자 원자력 발전소 주변에서 일시적으로 휴전.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZfcjVWb3Q4YmVOTTZWUWV3RjE0TjN4OEt3R1FpajdudV9famRxMllvOUNJNm1Mb0ZMZW1Gd2dYR18wOU16Nl9JV1NIZUdpcTBoZmdJX1QxNjNQUzRONm5VSW9wMDU4T1dJNnYwV0oyTjBqTlViUDdDYU9IUXJHQzVKVFJzVG5tRjNCeUxMdU1LR2ZwRy1GaGFCV2t0cmxwSmc?oc=5",
+          "published": "2026-12-05T19:40:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.873,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "국제원자력기구, 대홍수 겪은 네팔 수자원 회복에 원자력 과학 투입",
+          "publisher": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zemdMVjhVYjE0WElXR3NqNE5RRjdnRDZ3TmYyUlNFMjZDaVNGYmQtMmZteUdPeGR6c1lWdWsxdHh6R2hkWV9FNkJzZmJsNm01Q3ktVWJyRDk2a0tmSWIyUGdxWGlFaWx0?oc=5",
+          "published": "2026-12-05T19:18:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.858,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia-Ukraine Agree Local Truce To Reconnect Electricity to Zaporizhzhya’s Nuclear Plant",
+          "publisher": "teleSUR English",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXl3WG1FV0wtVXFsbUEtRHo2M0VvWnRocVNCZkJPbHl5eE9XWDg1Y3RaNmRsa0wtN3gtT3JqdXJHaEo1STZ0SDZJM0Z3aUQxWHZLNmNnVERqVG1pTml6SW9CY0ViS0gtc0I5Q3NnVHh1bllCSFM2dThZTmpiWDIwdzZzaHFDSFhLUEIzVzk1cm16N1dSOFppS2JUMEdtUXAtaHFILXN5eXRMeGo2TmNrYWt0U0xrc0dVTUpCUA?oc=5",
+          "published": "2026-12-05T18:49:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.838,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "자포리자 원전, 외부 전력선 복구 작업 착수",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMGZJV0o0MnFzeWtwWDRsWkJMdnlSS2F2ZWRTTldjb3d0YjB0MWVNZmVfQUNrQWJhWkVwMVNkMUVOS1Npc0hQQlZVZDRrdEw1Tjd5SUtFUDJyYm5PbGfSAV5BVV95cUxPZDBmSVdKNDJxc3lrcFg0bFpCTHZ5UkthdmVkU05XY293dGIwdDFlTWZlX0FDa0FiYVpFcDFTZDFFTktTaXNIUEJWVWQ0a3RMNU43eUlLRVAycmJuT2xn?oc=5",
+          "published": "2026-12-05T18:16:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.815,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "LS證 “한전기술, 원전 기대감 반영된",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QNGJXMVpOM0YtM3QwVGJvWDdwTWxsUlF5Y0U4NzRLekpjUng1cnc5d0pEY3E5NWFjQ1JWejlqRUJkTlJGNmJHZzFocS1lSExqaWlWMG5ER014cnJBSTJLWTFORzVxVXF2?oc=5",
+          "published": "2026-12-05T17:53:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.799,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[특징주] 배당 확대·원전 모멘텀 부",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xbWJMZmE5WWVZbkZSQWNRbk5hVERkT29CRThoRDdQUEp2ZW1qSEFNVjRPN3dpNU9YM3NJZnJXbl9vSHY2SVhmMEJQT05QVkVDTlBRdW9sN1hhTnBNVXFidjFkc1dvREtY?oc=5",
+          "published": "2026-12-05T17:41:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.791,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
+          "publisher": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+          "published": "2026-12-05T17:15:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.772,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "캐나다, 2030 온실가스 감축 목표 달성 실패 공식 인정…원전 확대·전력 2배 ‘기후 현실주의’로 선회",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QcW5pdklQUElDN3NIcjRsOXg0MXUwc0swWjlHVDBxcE5tM0VfY0lMTGJtb1ViTS1JTE1FOE9kWG9ZZkpGRWxQNWg5ZGRLNnp0VVNucUtwZ2JQM1NTeDJMbVJpdkM3b2dsZ2xR?oc=5",
+          "published": "2026-12-05T17:08:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.767,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EXCLUSIVE: Nuclear Energy Developer Secured Option on 653-Acre Madison Township Property",
+          "publisher": "exploreJefferson",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVhfTzFpNXVPNzVacXppRTdiU2EwU2FpLV9oa2FrR3NQYk5sMnpPSTVERTk0bDBMVWs0TFV6aG5QMUhzS21YeTFabmRFcTNNN2lFZDBuYl8yeU44NTRMOEVoTjhCa0hGMGl5Q1pyMzRQVVprdTk0S2VYYkV3Y1llODNtSUVMTnZWMmx5Zm1TT0Y5VG45N2hKSnAwbFhZNVlQWEhFeUpNMGpHb09fd09DV0hmWGR3WVFmT3BrMnFyX2M4MmI0ZHRxZEc2cVFXRmFNMEFxM3BwdEk3SVJ3d3FMYy1OZkVGQQ?oc=5",
+          "published": "2026-12-05T16:35:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.745,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Limerick nuclear power plant and its four listed companies",
+          "publisher": "Mugglehead Investment Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VbV8wZU1hTnY4VmhtMzQ2cnA1Q2haTWlsS0JaaVhGWUVBamxkS3BHcTVnUW1BWGhQNEhobHdWNWNJR0NLbGtlYUd6ZTRmamIwS0xLNEVIU2lHZlNOTkVhNEhR?oc=5",
+          "published": "2026-12-05T15:27:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.697,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Seven largest nuclear power plants currently operating worldwide",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXdmQmFJV19HOGdteXVRRl9kZUtVZjBvb2FyTWNnVnhDMEczb1RQVlJwTUJOSElrcmRYdDJDbXNybHd5cDN5WUxOc2E0bl9SbEpNZkgtdmdWa2hFektiLVhENm5iaFc4QkdXUjEzVURIUEZFUTVFNVF0RDFjcDAyV2NEbHZPcmdHdWlTb0tB?oc=5",
+          "published": "2026-12-05T14:57:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.676,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "싱가포르·말레이시아, 원자력 안전 4대 협력",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zQ25TRG5MRjJvNlVLVER1QXhXbVVCWFRleUZVVGhLQ3NNTDhZamtRWGZ1cDVoZmowV0ZhaEVUS001cWI3S0RDZndObVNQU0E3VmFmaEVHWnZXbTk2NGhkV3pQVEM?oc=5",
+          "published": "2026-12-05T14:06:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.641,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vistra Signs Nuclear Power Deals With AWS and Meta",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUVuSFBjRWtHSUxjbm0yMDJqd2h4ZUFNR2hOUlBSRzZDYTJaZmNOWWRya2hrcXp0LW05OVlZcVJrMEdQOUhrMU1vWXl4QnVVeXdOMjBjWDNITUN2VjZtZkx4d0tOWTdodVFCZzF0YzIyN2V2cHROZW16X3NETGdBWXl6WQ?oc=5",
+          "published": "2026-12-05T14:04:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.639,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "두산에너빌리티 주가 3%대 상승…교보증권, 2027년 원전·가스터빈 이익 성장 전망",
+          "publisher": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9reU42R2NWX1hsdXJBTGMtdVo5dFVvaER3SDlYSy1uX1R5WHp6YVZaOUlhU0haS3BReWtsQ2pJMTNTREVXaXFWSU1zZGwtZkxULUJYSjFycnRVbWx1Yk5CdUVkYw?oc=5",
+          "published": "2026-12-05T13:57:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.635,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "비스트라($VST), AWS·메타와 원전 3.8GW 계약",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vb2ZSTGVlVnRnTGVlQWJER1NrMGYxaTVvTnlUTGFrVEdnb21qUXI5TEdoMzZWX0lfMVJ4ZUZJVGpWWVE3RlNqWVJqbWZWdnZ50gFWQVVfeXFMTU92Q056cGpEUGNYdjZtS3QyRXA2Zk9tYmpPVzJoZlRndDNWbnJmU29fVlpYZy1jMjdfcmdJQWg0WHFXSE5fTkJMWUktTVIxVnBmaWtaS1E?oc=5",
+          "published": "2026-12-05T13:54:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.633,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "2026년 지방 차원의 방사능 및 원자력 사고 대응 훈련에서 촬영된 인상적인 사진들입니다.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFRnT193NDUtRjdDandSclVBdTMzdF9uelRPZ0RLajRhNzAzVHRwbG9xTTRmWGRPODAwU1ZSTHhkMlVjS0psNXdVblVlLUphTUtqdnM3M0ZDaEJFRXZJeTNDMWpxVnQxZ0oza3poV1B5eE50S2VwT0tFWXZnVFJHNXNHX1B1VXl4WUhmd0YtTVZLbU85ZktzYVN1ZUNRa0NRSmV3RTRpWFUxTXZJOVE?oc=5",
+          "published": "2026-12-05T13:55:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.633,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "WiN Korea, 여성 원자력 인재 육성·글로벌 협력 강화",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTZVczUXdFWXV6dWQ4RW1aOEx1Z3g1bHBNcFg2V1p0NGZhVkZqTldsTlRwbGI2dG9zTllXUXFfeXd0Y2VQZEozMWE3bklSVTBmOXNPSDk4bk1QUGZlOHVOTzVZZFQ?oc=5",
+          "published": "2026-12-05T13:52:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.632,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[심층분석] “반도체는 YES, 원자력은 NO?”… 산업 유치와 전력 인프라, 취사선택할 수 없다",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tU0hfaEppaVJuOXNOVkMzS19Fcmx3bWMyZmwwTE1vSHZ6QkVuWlhEOEphMmtsMDJBai1NdGEyMmY2UXhaQnNqWkNobmthcVRMYXBuSDNTN01PaWwxSmk4bGQyZzBwQk93X1dr?oc=5",
+          "published": "2026-12-05T13:40:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.623,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "25조 원 쏟고도 원전·SMR은 뒷전… 해마다 불어나는 보조금에 미래 투자 여력 잠식 우려",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uV3VmOUpRLXh0dGlXSXlERVhxOFlCUlBydUxpYXY0MnZrQVhsZjk3VUdmZDVsSXAtcFdvcVFzdlEyOFlaZTJ0dGU0Qm4tbm5kVmo1cERnR2F3TXgyRlRJWE1WcTZHQkY5cU53?oc=5",
+          "published": "2026-12-05T13:40:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.623,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 59,
+      "kept": 39
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 12,
+      "kept": 0
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 53,
+      "kept": 47
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 173,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}
