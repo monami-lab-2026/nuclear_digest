@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T22:49:20+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zaporizhzhia Nuclear Power Plant Restores External Power From Ukraine’s Grid After 10-Day Outage",
+          "publisher": "Kyiv Post",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00RXIzVG4zYm1xTjV0T244Z0Y2TmEtVUo3YVFZcG9FRW9XanZULXJCV1NkRVJYX3dGUmdfYnNNTmo5THVZX1VkTW9GSQ?oc=5",
+          "published": "2026-12-06T10:32:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Zaporizhzhya nuclear power plant reconnects to Ukraine’s power grid",
+          "publisher": "The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHJOT2IzdlJaRVpELU5kM21LMGVpNVJyeXdwdVRKSV9tQkRSdGxzRi1FbkxuNWNVVWNXY2VfYWg4cVprU3ZCZkdiRjhUMU9rX3JBa29GOVltZjZEaExOOEJiME9Ib2NTOXpYSUpHQ3hXeElmb21Lc1FTalluRDBrUWkxUlFuSWNidGVUeDVWNEFKV1lUY3pQdzduMzB0VFBVS3FEZjlsY3pDU3J2X2fSAaMBQVVfeXFMUFlLaC1rU1B6eG9LQm9xMW82SExHLW9PZzRfeXNTMHllNG1PMmVpU2IzeGpnTEhfU2tlc3UxRng4OVlmcTJleFo0MzFEc24xWVZvd19RSERTbU5oYmI3eVNGRXpIWXNpOHZHc3BrNlYta01xbVo0WjhNSm1jTWVtZkQ0NWo5YkZFMEZyS2tDLXFZOXZsRUN2SUNVS2lRV3Fia0prMA?oc=5",
+          "published": "2026-12-06T11:04:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Power to Ukraine nuclear plant restored after truce: Russia",
+          "publisher": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0ozWTNWalZnUkdtRkhfWHNBckxaNWVsOEhNMnVTN1hMQTI0MEZRaEdMVEp5OUpCZm9QcVdOY2ZYanNlbXREZ3Q0SC1QOE5pRXFYOHg5TXZXRnBfMWxQaWNsNHhBZUh5Zk9KVjhVRUJ4Y0RkcDNnNUE5aDhHS3FZRWhfcUJBYVh3bUxZUTMwOTJ3MVpnMXhCMnk3a2c5RXpldHZqYkI0cGZLNXJMemVJWURMTzY2Zlh1VlRPa1lna9IBxgFBVV95cUxOdHZwVTQzaUliUW5JUDlHejkwSDNFSkhNX1VhNnEyUUdHUXo3SmdfdEVzb2FfUjRwVm0zSThlc3Z2akNpY0FCbUVKSnlNcFpiYi02OEI1b2dkM25GMU5LajY3VjByZ3hQdkdfSThtaUlqTzBCZVh0cnQzSm9RR0h4N0ZxaG5UMmk5TGpCNEtZYkxzclRFTWpNRmhjbEo0VUxReFRudFRraGFpVTBUYld5eVB5NzY0TkxObUF4YmlUUlN1dWoxOGc?oc=5",
+          "published": "2026-12-06T17:03:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Zaporizhzhia Nuclear Plant Restores External Power After 10 Days on Generators and a Local Truce",
+          "publisher": "Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTd2V3lGWmo4WjhhVjNnV05rSnBGNzdlVVNvcDdHUV9QMG5nT1dVa2VXLTNzRFBELXItaWgxRmxEbmdwdHVFaWV6TWNSaGFpSFY3em1zTUJMdFBDa1ZqTUtrNG5CdnNlU1Bsa1JkUVlncW1kR01DaVBHTnJoRDNyZ2M5bw?oc=5",
+          "published": "2026-12-06T17:04:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Power to Ukraine nuclear plant restored after truce: Russia",
+          "publisher": "Perspectify",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmZ2SDdRRzlVVXRXN2RZc3lTYngwZ0RGaWdKRjhuRmp2Vk9hcnI3NlYyNURjcF9LTkJzV2lvLU5fS1p3cVRSUzNxd0t1MVdKWm5QeTNVenFYZktuYkI0Um1uYlBKckVkM29PVF8zQXpiNjVtRHNXN0psOVpoVVpOXy1lNWR1U2VpZFlKYlNtWG1McE0tZDQ4a2FEVktKdjFrY2xMaElzaw?oc=5",
+          "published": "2026-12-06T18:24:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.816,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Major Ukrainian nuclear power plant restored after short-lived truce to allow repairs",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSzh5cklVcVRMMnhuRHdwbUFJWXI2bjlrVEUzTzhrQzBlM1Q2YXBXVjNIQUxPaEViUEFVUU9FaXprZlpRZU4wTU40cERjYUVNR3lYV05VUHRmbXlDb0xheDNRQVluMkFSd05qQ1NZQmFhaURRZDdTVjNjNDlEYl92V1N2SVotOUNSUGFUY3B0aTdsRVZjeWtGWXBQUEpWNVp6OFZjbnN4WGFHclUxdExBMVU4cWlRQkJPR296OFhVS0FjVjRWdGZOcEZ3MXoweVB4Z3R4U2txTUllRDdxWGJz?oc=5",
+          "published": "2026-12-06T12:17:53+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Nuclear plant in Ukraine restored power after truce with Russia",
+          "publisher": "Al-Bawaba",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Z2J4eHZlYldSQ3poeUNEYi1JX0k5TFVjSm5kUGpNV0xkN2JwcTl1T3lEU1ZadkJxRjhBMDNycmtrQkNoak1YWHRHTi01ZExycS10ZzlLdlVPdmozQTNkMGF4Wm90cHIwekpHM1RFclNvV1E4WEEyTl9yVUJTdGs?oc=5",
+          "published": "2026-12-06T12:38:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.576,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력, ‘광고비 매체 쏠림·연말 몰아주기’ 논란",
+          "publisher": "서울일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03ekJwVDhZVWVtUGZnNmhRX055Tmc4LUV3TS1HakxBQ2JHT3NHMHNmV2VNSlllRE9SQW15WHktbnNhb29odUVvTG40czlaMnVBY2JXQk5IYVNYQmZYQVpOTmZNY1NHTGw1dThaU9IBb0FVX3lxTE94QVJVRUhQMlgxbFByTGRScXFfZ2c3YlVuY2VFenQ3ZHpYd0dPRlZWM2ZMYmdHNDFyZ2Q2cjhtcktyX0M2QlBrNTFnRDd1dUwzUFRKZUVWRU1lR3R6ZEhYaWplbzBqVTRfdjZwa3Z5QQ?oc=5",
+          "published": "2026-12-06T06:56:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력, ‘광고비 매체 쏠림·연말 몰아주기’ 논란",
+          "publisher": "서울일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QVJVRUhQMlgxbFByTGRScXFfZ2c3YlVuY2VFenQ3ZHpYd0dPRlZWM2ZMYmdHNDFyZ2Q2cjhtcktyX0M2QlBrNTFnRDd1dUwzUFRKZUVWRU1lR3R6ZEhYaWplbzBqVTRfdjZwa3Z5QdIBb0FVX3lxTE94QVJVRUhQMlgxbFByTGRScXFfZ2c3YlVuY2VFenQ3ZHpYd0dPRlZWM2ZMYmdHNDFyZ2Q2cjhtcktyX0M2QlBrNTFnRDd1dUwzUFRKZUVWRU1lR3R6ZEhYaWplbzBqVTRfdjZwa3Z5QQ?oc=5",
+          "published": "2026-12-06T07:17:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.353,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[심층] 중국 원전 '세계 2위' 초읽기…프랑스 추월이 던지는 의미",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0waXJZRmV2VlFxSkxzbnY2SksxWlFUT3lLbnU0UktnMnBMX1g5aVdiMUVRZVhjd0pqNDZnVXhPRFJLQU1RYkJvLUYxbmtHQlkySUtFSkgtamRJVk41MjBrdExkU2k?oc=5",
+          "published": "2026-12-06T22:36:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.991,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "SMR 상용화 경쟁, '데이터 공유·국제협력'이 승부 가른다",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HVzRkVzNHWEVxaTI1dVNITWVBMFVjVTNZMzh1WmJBcWl2VXRPVUxzZVkzMGVaZkxmME1kb1FGQmdiNWdqWFBGenZXLW9sTzVDR3ZRb2lqM3Y4eEQ2Z2JHQlFUR0U?oc=5",
+          "published": "2026-12-06T21:58:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.965,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "중국 원전, 올해 6기 가동…프랑스 제치고 세계 2위 눈앞",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WNHBsWTI2TWpZN0tteDBqT0g5U0VXc0VzQW9LNEFfdjlXQnRoZFQ1eEN6NUYzVVRuTzdCOXZ0aVg4bTFxN2FjMDhrazQ0YnpqbXFEam9TcVA3YUN3UlhLSGdIdTc?oc=5",
+          "published": "2026-12-06T21:28:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.944,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "사용후핵연료 우라늄 95% 회수…美 샤인, 신기술 개발",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vT2FiemNLWG8zLXk5M1dQTjVVSVc1SUdPVGNNbVBLWHBYSWEwaGZXX1ZETUdlNENYUVlFeW1nUE5MU0h2SHgtSzM0UGx5eE80Mk11STRrbGk1M1oybVpjOEZleGk?oc=5",
+          "published": "2026-12-06T21:20:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.938,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美 원자력 전주기 혁신단지 3개州 압축…핵연료 자립 가속",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54SXhzVlJOSG90SW5KYkZ0RWR1dFl4ZUJaeFkyZTU5TUlfYW1XOXNtTXFrQlMwRzhLcmU0UDJuS3d4N0tSckZaYjV6azhFR0YyaWpXTk53cHhlTU1QYXJZZWhlb3Q?oc=5",
+          "published": "2026-12-06T21:10:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.931,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "초소형원자로 20기분 우라늄 확보…美 안타레스, 상용화 박차",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMZENIQl9EX0JNOU4tWjdvaDdwUUxOLUhpSkdZc0VpWVVyRy01bXVPc0MtMHJoTFhJYm5GRmJoVU1LaFloUXZjR0hmTE5TbVZLYkNrUzl2aVVuTU5ZcFZ6Wl95RFo?oc=5",
+          "published": "2026-12-06T20:52:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.919,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대중 반대에…웨스팅하우스 AP1000 '40년 연장' 신속처리 철회",
+          "publisher": "한국신용신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVRXJVNWtWTjZUNUZPME0yNlNiNFltaGJhZWxaRTBlblc3R3FEOXdpVGtpTFVJeXNqZmlFMjNlbnpQcjB6MzgtcEt0SjQzUTVzRXdXWUVoZExPZ0FoQ1IzQjZzTGNKRVVVRXRV?oc=5",
+          "published": "2026-12-06T20:42:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.912,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력 선박 경쟁…유럽 뉴클레오, 2036년 부유식 원전 도입",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1ZTZlV3hqUnY1d2l1V1dDLV93NmZHbWZnMXZadXEwUU5lVHpfMWpTSmlTblR2RUY3TzluQmpvN1JWeGZ2MUlYVUlRYmlnUm5jYTlDUWtOQk8xOC1QVUctSVhDejM?oc=5",
+          "published": "2026-12-06T20:36:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.907,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "포시바, 사용후핵연료 처분기술 19개국 수출…시장 선점",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nRTF4WmFhNWJyOUdxamJ6Y0RhenhwckM4MmtVeFVJRk1FRHV1R1BEQ0kwVk5jRDNFMnFqNFJjZW4xU3VBZW0yR0s3NDB0VTVHN0ZGMDFwZkhRVXFLMzVKTFNaSXY?oc=5",
+          "published": "2026-12-06T20:03:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.885,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "탈석탄-AI 시대, 적절한 원전의 비중은? [기고]",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MYjR4VTM3ckVxajlDOVBmcUJMYm12REU3SFdVcEpDbHFhNUhtRG9DR2hhTl9xRkdiUEVlV1Jpc2E3WEdGbUZNQlhGZmFwWkVxbEE3WkZRVEU3UnZURHlUUk1xdTBOVzhtU2F3UWVtV00ybkXSAXNBVV95cUxPTGI0eFUzN3JFcWo5QzlQZnFCTGJtdkRFN0hXVXBKQ2xxYTVIbURvQ0doYU5fcUZHYlBFZVdSaXNhN1hHRm1GTUJYRmZhcFpFcWxBN1pGUVRFN1J2VER5VFJNcXUwTlc4bVNhd1FlbVdNMm5F?oc=5",
+          "published": "2026-12-06T19:30:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.862,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "In 1955, Arco, Idaho, drew electricity from an experimental nuclear reactor; the unusual power supply cam",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMVNSTEE0d2VoUEhQT1plNldDc2tLQkVEQkY1bk4wcERJWkl1UUFJYS1PbF9teHRZZnRHeG1xSjlOYnM0TjI0UVJwZmlCSnhmOU84VExsdDhkUHlqQXhNYklicnhCeHJ3T1V5NmFpV3VlWUJGOTZsQzZYdTJqR2d6aGNtZE94LWN5dks4Nms2VEZ6eWNkUWQ0NGoyMlFYNFNJZXJmNXBHajVVMWFnbng0NUxaMERqWmNBMlBacU1uZ1JvTFpjNE15eVVPMXo3T242T1VWS25fLUNYV2J0cnVEazRsTENhMkxTMnNpbHczbVQ5eGZaZEtPSkJNMzRnN3pDVndESDZ2dEpSbGpLMWt6MGI3SEVjYW9LM3dfb0NfMHNERFFadEZtUUpmUWtjVHpzaXp5WDJLalDSAbgCQVVfeXFMTzFTUkxBNHdlaFBIUE9aZTZXQ3NrS0JFREJGNW5OMHBESVpJdVFBSWEtT2xfbXh0WWZ0R3htcUo5TmJzNE4yNFFScGZpQkp4ZjlPOFRMbHQ4ZFB5akF4TWJJYnJ4Qnhyd09VeTZhaVd1ZVlCRjk2bEM2WHUyakdnemhjbWRPeC1jeXZLODZrNlRGenljZFFkNDRqMjJRWDRTSWVyZjVwR2o1VTFhZ254NDVMWjBEalpjQTJQWnFNbmdSb0xaYzRNeXlVTzF6N09uNk9VVktuXy1DWFdidHJ1RGs0bExDYTJMUzJzaWx3M21UOXhmWmRLT0pCTTM0Zzd6Q1Z3REg2dnRKUmxqSzFrejBiN0hFY2FvSzN3X29DXzBzRERRWnRGbVFKZlFrY1R6c2l6eVgyS2pQ?oc=5",
+          "published": "2026-12-06T19:30:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.862,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "IAEA, 태국 핵안보 21년 만에 점검…물리적방호 강화 권고",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZWlWa0xlbFU0SFhkME0wcjRRM2k1VXRua2JoWUthQ1FyWklNWHJOaEpseVdpTzIwMXpjQ1d0ZElMd2ZHRU43cmVJT0FJVTFfakoyWlVESUxmVmF6THFfaUU3R2k?oc=5",
+          "published": "2026-12-06T19:26:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.859,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "In 1957, A UK Nuclear Reactor Got Out Of Control. They Didn't Expect What Happened Next",
+          "publisher": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wcEhaU2hiaDA2MnpiNUhQbzZZaFdxbkg2c0pnNFJHczNPRk8weHVTdmFfXzNzazhtNHV6VnkwaV9IeGsxNWVzMmhEXzhVUWhEVC1Kd3ZHVGNSUmNSdTBqd1AyUlJvZjVzbTBSSkptaS1lbkR3Z0F6SE8ySQ?oc=5",
+          "published": "2026-12-06T19:25:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.858,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ice crystals force New Jersey’s Salem Unit 2 nuclear reactor offline in 2019 while Unit 1 drops to 88% power",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaF9IVzVWLVVmaEZZRFRacDR1VzZfUVl3cHVXZm5iREtoMEIxYWFXNzFJM05XN1p6UDhfX1ZJbkMxMTc4ZnVxLXgwMzJNeGVQckI5ZEN2c0RCTm04X1otMVFtU29sSWFfSWU2TjJVVlhnWWhqUWhIZTU4RXdNZ1VPWg?oc=5",
+          "published": "2026-12-06T18:40:34+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.827,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "러시아가 흑해에서 우크라이나 무기 수송선을 공격했으며, 자포리자 원자력 발전소는 전력을 복구했습니다.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdHk2VjRMeWJYTXN0TnZTc0tNTkxIREJwcS10NjdxLThmTlYwM19VaVFpMGw1MC1odERBeDdqcm5XS1AtRE1pLWVLemdBbDFWcjdSNm9kTlVzclByVEpqQW0zNnl0UmFoU254TVF6UnBjYk1nSXhiZ3VrYU9ZNl9DbG56enZvSXNpaHhNWExqb0p0QXJoNUdmZFB1clBhUldYdmVDSzdnX2ZZTUk5SW1uaDFDRTBTUHFWbkF4X0JKMUl1c2VjWGsxalhTWnZoek1aS3Q3NmdhY3Y?oc=5",
+          "published": "2026-12-06T15:16:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.686,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia talks about floating nuclear power plant for Namibia",
+          "publisher": "New Era",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkJnZGV6Tlp2VjdTWGdZQk9TaWp2VlJDQWhpNlZ0MGhfZVBnS2E2Z3ZFY0E3LTRYMWh4YzB6WGNiVV9QRVczSWNjU3BrSWFDYk5jM1hqY2FaSHdudWtvdkVDOUV2N2ttRUdWYXNuT2JVd0VIVk92RkJick9iT3VlWGtfUlM3MVVub3c?oc=5",
+          "published": "2026-12-06T15:07:06+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.679,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "베트남, 원전 인프라 2035 계획 확정…‘보조설비 30% 현지화’ 내걸고 닌투언 2 협력국은 공석",
+          "publisher": "https://www.sisaworld.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQi1mbGdFMExwNDFxTmxlNWYyMEo0VFJlbms3TTlSWTMycW1rX1gyb2hMenp0TmY3ZnllaVpfMDRFN3luS1FmbkNCcHFJSmhGRUdTenA1b0pscUNmWXNIVVNjM3dIN21vYnc?oc=5",
+          "published": "2026-12-06T14:52:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.669,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "두산에너빌리티 SMR 생산기지 구축 “정책금융 7000억원 투입”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUV2lUU1JUWmN2Q1ZFQ0I5QnJQRGR2OEVCLXEtUWJ3dUN5ODJaM0U4T3dtZVpYX1BvUHpzR2pXYlE5UHZzNkE4NU1FTnI1dWMxMk5vWFN4SEx2RmRZa1JYTWM1cU9idw?oc=5",
+          "published": "2026-12-06T14:38:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.659,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "30 years ago, an ice buildup caused a water pump failure during routine testing at Michigan’s Fermi 2 nuclear plant",
+          "publisher": "EcoPortal.net",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WcUtNYmI0aFZxc1AtYWpVbmNsajBhM2JvNXVkZjViM3o5WXRMNEk1dnh4Ums2ZmJDNDlYcHhPaHljM1g4RFpkUy1ReG9oNTZLRVpJRGRHWXhJWlB0ckl0T1Q3ZjUtNm9QX1g2Sll6U0VpYUdqSkVJ?oc=5",
+          "published": "2026-12-06T12:55:45+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.588,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Landowner backs £20m skills centre near former nuclear power station",
+          "publisher": "Nation.Cymru",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFk1TWVWUm1zbEJkcDU2OXdfNVpfb3BZNFFNcV92THB5UHZQVGdXZ0lZOFU5eW1rT3lEUlNTZndLYlN4Njc3WTF3X0lFX21POWFvZkdrOGVqMEszMFlyNjZFcUVhNzZtakF6aU9ZMzduRi1yRFloQmZTRXpwZXYtNThCZFJTUE83dVFRdDVPd2swdWNpdVRZY3Zn?oc=5",
+          "published": "2026-12-06T11:35:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.532,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Foreign media on Kazakhstan: U.S. study identifies three small modular reactor designs for Kazakhstan; Rybakina turns focus to Roland Garros after landmark season",
+          "publisher": "Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUFIwcFFpeFpzeDNEYWtkTUdHVnM0M3pYSGEtQS1lX0dONndGcnQyZHB1MnllUWg5Z2FEU2pvUFFaWXIyNWQtYW42RFJGOFlaM0tWSDBGeFRzMlVRbG02cjdqVXc4R0todTJvX3AzSFdkcUhpaUI5UmZhTVdnZkNCR1lJZ3B0ckpWazNmUjZBcUJiWnJidm45RVo1YUdNWWdWMlhiVDFBa1VYa2g0STFuTTRLc2ltQWs3TTRVUE5aUW84anJ2MmNfZDVPay0tSi1YU0JpVFduQy1xSUZqMDJHWjh5eG40NHF3Tk5EUlVUaVh1a3NySzNkRUU0dzFha1hpNHZFWXFhUGNsUi1qSk9vSTdpYVB3N1RUWVFFMdIBnAJBVV95cUxPUFIwcFFpeFpzeDNEYWtkTUdHVnM0M3pYSGEtQS1lX0dONndGcnQyZHB1MnllUWg5Z2FEU2pvUFFaWXIyNWQtYW42RFJGOFlaM0tWSDBGeFRzMlVRbG02cjdqVXc4R0todTJvX3AzSFdkcUhpaUI5UmZhTVdnZkNCR1lJZ3B0ckpWazNmUjZBcUJiWnJidm45RVo1YUdNWWdWMlhiVDFBa1VYa2g0STFuTTRLc2ltQWs3TTRVUE5aUW84anJ2MmNfZDVPay0tSi1YU0JpVFduQy1xSUZqMDJHWjh5eG40NHF3Tk5EUlVUaVh1a3NySzNkRUU0dzFha1hpNHZFWXFhUGNsUi1qSk9vSTdpYVB3N1RUWVFFMQ?oc=5",
+          "published": "2026-12-06T09:34:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.448,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA: Russia and Ukraine agree to local ceasefire around Zaporizhzhia nuclear power plant",
+          "publisher": "VOV World",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeWoyQzR1LUxfTlNtZGpEc2tPZ2QwU3hrQ1N2RzQxaTJCTjgwT0FaSC1XdERQVG53eU42bmtRQzNReXlwa19wWUtDQTdHNXNoamVTUzZSLWV3S3JUdzUxanhOTDN2T25JdUtBUXNOZ1dhc0FzZE84RUtOcmFRMkxwYjZURWpITGZmSUVvV0xJVXc5OS1qMTV0QmVCaVUzWXBoN2NtTFh5VTNwMWJwdS0ydENNRDc2dXhKbG1LTnpsTTJWdFh1?oc=5",
+          "published": "2026-12-06T07:31:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.362,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zaporizhzhia ceasefire enables nuclear plant repairs",
+          "publisher": "Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOV9kUUFOdm94NXJqcU02eHJPMlAwN2owT29yeDV3OWdMQUhxNWJXWmFMVFpxaXJ6OURYa19LekR0N0ZxVDJVRVBvLV9ocHB1Mm5VczRVTWdacE5tU2ZoUGJibXpIUFJwVTFpV2JaTTRxRUFvWnVRdWdHclNVT3pyOWlJdHU1MmVJQ3dQQTZUa2NNb2JXcE9HcXhoYmxQbEE2R3JFOQ?oc=5",
+          "published": "2026-12-06T06:09:26+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.306,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taiwan votes to revive nuclear power amid surging AI demand and energy security fears",
+          "publisher": "DD India",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0dENW56NWU4eThFdVRwUS1CX0JlYlJqZndkc1pvTHlwekkyZ1l5NUFKVG8zWjZHVE02SmpvY0VIRm45QXBDbF84Ym5yXy1aSmE0MkZjSlAzOFJyblpFQml0UDY1Z1hnUjBSUi04SnB6SzJYR3RSUjVGVGRNMUdSR2szYy04ZUVvV1ZRODFOVW1Uc1dTVEljNkJfaFUwVmJodTJ6RVFSSW5VdU1SQ2JjUWJobngyanc?oc=5",
+          "published": "2026-12-06T05:13:35+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.267,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Delaware County Signed On To Explore Nuclear Power. No Reactor Is Coming — Yet",
+          "publisher": "Muncie Voice",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRXJILTJPV1ZDWTQ0YURBdGVXOXdoWGhORVcza1diaUMwSGhYMEpmeWlPNDN6LTdQalRSTWl4blM1T0IxZVI0ejQyYTdTNGpxSUFtenZiSm1CRm9SWTdoX2tQbVowS0Z3ajhRcjVvSnBiMzdKM2ZXNGxOT3p1US1NeVlZbWl0UVZSY0hHR3pxaV9BRmJ0c1dIaGhlZWZWNEFoNlNzOTRKUEFEUQ?oc=5",
+          "published": "2026-12-06T02:40:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.16,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Indonesia’s Nuclear Strategic Choices – OpEd",
+          "publisher": "Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXBkTmlxaHBVSXRFODRKV2hjRnhKM1RfSF9KZ28yMHBTNXV1Rnkxam1LVWl6Z1lTMndzREZLRmxaSXp0VmpFckE4RTk5UWdzSjFzQUh1eXpUUFBqaVhTamU3M0lQUTktMWN4NExGU2pCWXNHcXVpaUduNHc1aXVPMVF5MlpYWG40?oc=5",
+          "published": "2026-12-06T02:07:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.138,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Experience in operating nuclear power plants from Belarus",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EUlNMcTZOOTRxbEVKLUdJOE9vT3ZjTlFwd29OU2VyTUkxZGxPZmV3dm5RWU1xeExrWUF6dHRjZFlJVHlPSW9sOU5lRXNhVkkzazZfRXlac2wyemZnM0VkSms0Qk02V096QVJFTzlENzJBaDV0TXVIbHF0Zw?oc=5",
+          "published": "2026-12-06T01:14:05+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.101,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 57,
+      "kept": 49
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 16,
+      "kept": 4
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 24,
+      "kept": 20
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 173,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}

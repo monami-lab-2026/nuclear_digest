@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T22:49:22+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tritium, the scarce fuel that conditions nuclear fusion",
+          "publisher": "Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcm81RVBKeTlnT2lhMVFGUFg1QVpUVzUzSVhKOG1kcEVVcWtwbzV2eWhfWVdXSzhhZ0VnUUJ4SklJc0hETmtNMlhzMkQ2bXo5UDNZWWN2RWNHdVphSjM0OGRwYkFQOVhKLS15MndfWUFoSDhXbDJSaXZfUmdBU1o2QUdod3N2TXBWOHlQaXZ6N1gwbnlPU0xDVl9wdG5IcVJoSnl1Yzh0T0NrbkhMR2c?oc=5",
+          "published": "2026-12-06T14:49:06+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.666,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New Theory Solves 44-Year-Old Fusion Puzzle and Predicts Tokamak Heating Needs",
+          "publisher": "SSBCrack",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmtYVXNRdDdfS1FxXzdYVlJPYkNxWlcyX2dHS3B4MENmOWxlVVFVZmdzdGZsbVMwWW9mczE0QlZlZkZ5VUs2cDBUZHV3Y01IRzhWRzZOeFU2bm5OejZzaXY1SkNWLU5Za29BbktUeGp6QXRqemdKeDhXNEV2S2ljTUNzb3YtcW5fWDlTM3lTX0w1Tm5vUWw2NmVCQ0VIWDJ4ejNyUE84SEQ?oc=5",
+          "published": "2026-12-06T14:30:17+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.653,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 국비 5,552억 원 확보…인공태양·반도체 중심 미래산업 육성",
+          "publisher": "지이코노미",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rOU9sVmRpU0t5ODdNVWxtcmozN2VmTk81Y2MxYUNHQmNBVEdTeXFQTmpaR0hCR2xPZFFiLUdkbGdKdFZIOHU3SGFNYkg4RWVxVzFPdzQxdnZBd0RuMkRtQmtWVk4?oc=5",
+          "published": "2026-12-06T14:07:06+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.637,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "1400톤 중량물에 여유 공간 5cm…ITER 초정밀 조립 성공",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQVUw2VW1VRENkTzRSRVFLdER2bDE3enJKZVdLZEZlTlNfZDhEY0Vrb011SGxpRzNOeThON1ZhMU1OcEI5NGF4RDJKaUpLVHR5YWl3TEVDMWgxNFdjRUZUdGRGcTRoUQ?oc=5",
+          "published": "2026-12-06T13:44:19+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.622,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Swiss scientists create model to predict tokamak heating — ScienceDaily",
+          "publisher": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2oyZ1Z5TlB6d3MyZ1BiMDhETVJPMWNiT2NvbF9mN3hkTE9GLTZrYXBZcjNlX1BCS3VTSDVVMnRBb2VPRUxYVTNSTm9VZ0FjUHIwNHIxNlZaV21KNWwwbGsyS1YyeEFhaFpaU1NhSmNVSzN3ZVMxMXpaVlVZajNfSXNRcU1ya2tOaHJQbWkwb2tVR1E2VDJua0Nsd0hVUDhoNHFNUklycnpiQ1BxN1V3RXE0OVp4N1lYaXlLVTRnZw?oc=5",
+          "published": "2026-12-06T12:55:25+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.588,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tokamak Network Token (TON) - $0.1898",
+          "publisher": "Bleap",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Vcy1IRkNITTlQeTVVRlZIZzdYbm5IV3dyQmxFVVE5V1pBeXlCUW9LdXlqNF9WVWowaVZ1X1FwVjZtWHhXeUlsSGdDM2ljQkVSZkYzaHVGTFEyQmNaVklJZmpKZ01nZjBxS1FldXZrZWVBSnpk?oc=5",
+          "published": "2026-12-06T09:45:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.455,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[정책탐구생활] AI 전력원 ‘인공태양’… 한국형 혁신핵융합로는 어떻게 전기를 만들까",
+          "publisher": "브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY2trMWxjckNrb2ZjT0gtdE5EUjY0VnRia2VkNjBrcHh3VVFzaVo1eUFvSFRNWHVPNkZ5RkI3WExQc2ZZODAyaWxkdlZxbkVYQ3I4Q0t3ZDZOZw?oc=5",
+          "published": "2026-12-06T05:11:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.265,
+      "id": 6
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 8,
+      "kept": 3
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 4
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
