@@ -1,173 +1,89 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "title": "한울원전 신한울 #3·4 용접사 양성…교육생 전원 취업",
+   "publisher": "에너지타임즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qYl9oTWVwWkRMRkZmSTQzT3pUZkZ6MElWMzh4TTN0QlV1M0N3N2ZrV3YwS280alp6M3R0U0lzeUg3SXhqMXhWWjdBeEhvelp5dVVWM1VwaUJuRjdHLVUxV0VpTnMzR0RrMUgyMA?oc=5",
+   "published": "2026-12-06T11:02:00+00:00",
+   "region": "국내"
+  },
+  {
+   "title": "한국여성원자력전문인협회·KINGS, 미래 원자력 전문인력 양성 맞손",
+   "publisher": "한국원자력신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DelVRWDNIS3VsMHFVSFNGTjhhSDM5dWhMZUtpanpKZ19yS3Y2LUVqN3FmYjNlVktMY0RiZy1xNlN3aHp3OHJocXJvYUU1VFEzRXpra2g2cFRMOWd5S1pYUHJrUWhfMW_SAWtBVV95cUxOZGtLZHZtSXIwNHMzRUxZT2c4VjhrUkVpMTVsbXlxRnV2RVctc25OSng1RU8tUEplbVB1M1pCdlFrWFdqRTBtb3pRLXNMU2FrZk51UHU4XzZNdXpkeGtrSzF5cUFqRkRJMUd0cw?oc=5",
+   "published": "2026-12-03T09:02:23+00:00",
+   "region": "국내"
+  },
+  {
+   "title": "\"경험에 기술 전문인력까지\"… 대우건설의 '30년' 원전 저력",
+   "publisher": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1YUplQ2FZNDB4OVk2Y3ZBQWc5WjJRcWhWOFdIMldxR3lINFlLanJ2cFkybGx0LXNYUDF3MmZGV2JLMTF0bGlwaXhEQjBjbE5TaWZmd2kwTllwLXVtVjlRSTBxb25sdWhuVEHSAW9BVV95cUxQYmY2MHZnRU9QbWNSa3RUVFZycnl0NlVHQUFXQ09UOG9DeUpWRTVQZkluRE5QMjBzbmxfM1l1RVRNXzNIbjVJbm1vY2xVWkRKMkNEQXkxYjgwaC02VzVSSVdHc2M2a1hhQ0NFV1FsMWs?oc=5",
+   "published": "2026-12-03T06:18:38+00:00",
+   "region": "국내"
+  },
+  {
+   "title": "원자력 여성인재 육성…WiN Korea·KINGS 협약",
+   "publisher": "에너지안전신문",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KZi1QYW94MFQxRDdlLXJsWXZ0bW0wYVpuYVpDXzBITHFPWE1MVE5JT1dldUJuWkdBUzVESzZESmpWTnZyS1NNS0EtSGlpYk9lWTFlSEJMUmh2M2w1bzNLOXI2NWk?oc=5",
+   "published": "2026-12-03T05:19:41+00:00",
+   "region": "국내"
+  },
+  {
+   "title": "Updates from Roane State | $1.3M in nuclear workforce grants and entrepreneurial recognition",
+   "publisher": "Teknovation.biz",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejZEZTRtbWQ5M2JINThBZldWQmI0QXVaX3YzYW9RY0dfbzFScDY5T2lBR1BrbXZ6QkQxYlNKd3U4TzNZT1EzMmNERkhobjNJOG5FYmg5QUw0SUVEbnRtOGo2bTNXSi1MSVZhTG5OS3JOdmZOYTdMaVNxZGpuMVFSaG95U2RsUW9Za1NqUVdrX0ZKd1lVaF9faWdVSmxnYlE2dDNUaHZUcXhLVEFyWmNta3FOQWlJNUhsRUE?oc=5",
+   "published": "2026-12-01T21:44:29+00:00",
+   "region": "해외"
+  },
+  {
+   "title": "[단독] SMR 공급망 선점 경쟁…인증·인력·경제성 확보 관건",
+   "publisher": "에너지안전신문",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CUEFONkpYLTVVWFNzaEtra2ctVmpWTm9SSTV1Mng5VjVqY01OVGtFWndpdDFyYnNROTBmTFoyRmI4eVloUmxZY1ZCQTlDeEk2Q0M3S2dsS3RIUXpDYlBEWjZCcUs?oc=5",
+   "published": "2026-12-01T10:25:26+00:00",
+   "region": "국내"
+  },
+  {
+   "title": "NEI Nuclear Energy Workforce Summit",
+   "publisher": "Department of Energy (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Udi05WnR5ODRlVXhwLWI1UU9rQm83S05xbENXWXlhcXpQYzd0Y0RTd2RQRDVOQ0p5akFvQW9DeEZrdFphRE83T0RsekNJZnNNdGkxYXhsb2kxUkpLOFo3UnZxSGk3THFNTGpPaFRsSEs5SjdJM21vdA?oc=5",
+   "published": "2026-11-30T08:00:00+00:00",
+   "region": "해외"
+  },
+  {
+   "title": "Infographic: U.S. Jobs in Nuclear Energy",
+   "publisher": "Department of Energy (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TUmxzZDlRZFdGWFQzVkpFbVgwdVlTUUlDX3RzUHJyZThsTE1nYldJbWNkTGYwdS1hX05fdXprTXdwdEE0WlczRXFfa0t1RFhNOTZVcFRQUTNDZDNEa09XclhwUTF2cjhMWjR2cGdvX2hKbUs2UnFLZQ?oc=5",
+   "published": "2026-11-30T08:00:00+00:00",
+   "region": "해외"
+  },
   {
    "title": "Bechtel working on nuclear workforce in Poland, South Carolina",
    "publisher": "ExchangeMonitor",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTFKQmxqaWNFSnVmSjkxTEplNy1qNURWUlRWOUxBM3prMXlsWGt1Q3haNkMwRzRlRlFzYjFpX2kyNjA2cmlnRVBMcU4xZXpuRHRGMXZOM0sxaGhpbjVndHZKSXN4dUUzWm51ZnVUX0p0WENLRmdYTU1vd0lpY0c0QW1RMXk5OUd4ci1oUjBKVE9FQktUR3RndjZR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUFiMTM4YmM5Nmppb2pBMjhpeXNITVI1NFg0dlRHNDZ5MmFEQW5FZUIwU3Npa0pXU3BMMm9ob1M1OHlyT2ZEZFpfV3NoeURpTWFMeXlVTEpFcDFCV0ROalJObGw2N2FJN29qbVFvZmM4ZE1rNWxEVnl0QU8ycG44eTVyeFlobnMwT0FFNDU2RFN1NmNVeVRLYXFtZDlOYXRZTUV3YWNXU1dTZw?oc=5",
    "published": "2026-11-29T18:36:25+00:00",
    "region": "해외"
   },
   {
-   "title": "경일대, 울진군과 '2026 울진 원자력 기업 홍보 및 채용 박람회' 개최",
-   "publisher": "뉴스프리존",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4ySnNVN3dLdnppWGtkVWdlUHRrRzVrYnJLZmFhUGc3Ny1uTTNkOGNId1B4U1ZKNjl5a2pCSXZ1MEJPUVM1S1lNSUVxbE95UTNHdjRwcUxOeFBMR2hGam9GV3k4bk5FZlRweDRTN2NwRlZOS1HSAXdBVV95cUxQS0oya0NGX05YQldtLWlJZmppTzFZVzB5andpTzNDREltUWswbUVha1BLSHpkN010azlTOUg2QWVaMG1mWDZNc0F4eWdLQjJTMFZJaVZQOW96RlJEYXJmZHdaaS01YmNFVmFJQUZQQldHTzhpY09qOA?oc=5",
-   "published": "2026-11-27T20:31:39+00:00",
+   "title": "한국원자력통제기술원, 핵안보 지키는 인재 육성 ‘산실’ 공로",
+   "publisher": "한국원자력신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS1hhQnFEQlJodVZHZ3RRdERIbTdTOS1pdXcydG8zaG1NQzJYVEZCSVl3SjBkWmVVOHBvMUNkYlR4eG1mU0VicEtfdnAzcDZ0bHlKUVZfOWZtUWJNajdmYnpkVVdZdTDSAWtBVV95cUxPaUptUWNDQkxCZHpOQ2xGUkR3dG1OS1NJZTlhYXJlRnp0WGhLendJbFJ6UjdWWVJaNzcwNjA0M1lPU2xCZE80LXQwcHBBMjl5LUpYT0thMVpWbloxTGVqaG9STm84ZkVXWGxhdw?oc=5",
+   "published": "2026-11-26T09:28:38+00:00",
    "region": "국내"
   },
   {
-   "title": "한국원자력산업협회, 국산화·독자수출·인력 양성으로 원전 기업 뒷받침",
-   "publisher": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVi1haXVFUk1FaGd5RzNmNUVFR2RjcFZ0UUNXeXMtZ0R4MV9GVzc0ZlJMOVdFNzQtVnl5RUEtcVJ2dV9YSFI1S01VeFFHWGp3Qm5RcThjTGVSQQ?oc=5",
-   "published": "2026-11-26T06:39:06+00:00",
+   "title": "원전 정책 급변에 산업계 ‘흔들’…공급망 인력 줄고 공사비 1.2조 불어[대한민국 전기국가 2035⑨]",
+   "publisher": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTTJScVlHeFJnZDJ3QlVwWTU5ZEJkdHMyaEl5bHZMSDlOcnNRUjd1NHdJZTlEekk2NVcyQ3p0c2ZTTkpJcTNab0lWSGRZNVRnMGQ4WQ?oc=5",
+   "published": "2026-11-24T20:00:00+00:00",
    "region": "국내"
   },
   {
-   "title": "UToledo helps lead way in future of nuclear workforce",
-   "publisher": "WTOL",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhJMVNzR2E5MFNUSHNHUjNDS3ZGVXlTaUFUWDAzVzhBTGQwLWxTZ3RTZTRUTmVsbFhwNHpMM0djWGQtdnIxYUpZNm0wWThPSmVUdnZRMWx2ei1BVUJLd3ZUdk1ZckxDYUJJSTlGbTlfQ0E5TTd4Z3lwUTI1ejl1ODNtM25Zc05PemhTajl4VGxDeHRYTGdhSjd5WndjNDFucDZobGp0U0R1XzFaMUx2MVVvbnE0OUtLdVBWVFMxRnNBWlBDdlI0OG9mTFY?oc=5",
-   "published": "2026-11-23T21:28:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "TN Partners With Government to Power Nuclear Workforce",
-   "publisher": "Upper Cumberland Business Journal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGd4Z01TM0s4WWxhQXVUZ3NLM0g1Q1FMejFQMVBVMzFKR1pCMm5yWXg1aVBaejBPbThNckZzZkMxZTZpWG83aUpBNERodlVMM1RTZmhRb2dkbThMOUc0RGlHV2w1aE91SEZhVWN3eUVIZkNqWGhiMnBIYUZXUkNiaHBFcUhGbTNoWnk2WUl2UzRXMU51aHEyLQ?oc=5",
-   "published": "2026-11-23T10:50:58+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "미국 원전 인력 37만5000명 필요…SMR 시대 인재양성 속도",
+   "title": "이란 부셰르 원전, 러시아 인력 300명 확대…공정 재개 시동",
    "publisher": "에너지안전신문",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUFllcmZKZGtnYm1CRkpLbk0xTmJuWG5IcXdGREZFcXlVTFNUNWV5UzlZMjllZ0pKX014QzU5RXpPWHBmclphS2JzcFNGSUdZVkFtMHc2MjlEMW5XSWlZNjFFbkc?oc=5",
-   "published": "2026-11-21T21:28:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBydlJ6Uzcya25Nal82eTFZTUp6X2dQZmlmVjFMelFMTzJFY183WWlkZTVLVUxacTFhUFFQT2puQ2NjeEFtcnJJRlRiZ1JEMFVDUVg2ckJDbHZfRExzN1F3RXoxQWM?oc=5",
+   "published": "2026-11-23T08:00:00+00:00",
    "region": "국내"
-  },
-  {
-   "title": "Trump promise of hundreds of thousands of nuclear jobs doesn’t add up",
-   "publisher": "Alternet",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUQUYwVW1kZy1ib0YwZnBJUnpnQU9DSEtMeTV3M1d4RG00NC1jUkRPN1hEdjdlNENGMTBUdHFNNVFSOUh3ZVVPbkp3Z19sVFJ0LW5kVnRxaw?oc=5",
-   "published": "2026-11-21T14:43:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Trump dangled a nuclear jobs boom — Now comes the fine print",
-   "publisher": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjc2gxVkZacW56bWpuNXdxc0FpNlNjZFkteEgwR28ycEVtdXh6MjgyMTd6bmVnTXlmdlZzLTF3NXF5TWdyRVZUcmotRi1aOVdzU1A3Z2FQMmpUZkNSOWtOREpiMnctdkkxbVJvMm1TR3Bac0FBakxwcWZEVEhUZFRmbWZTcE5yWks3NE82R0PSAZYBQVVfeXFMTXhjUURBNU5qZDlQVkwwSmFXTlByNVlDYUY0cjZkajlMdnlvZ0VoRG01bF8yWGRQb3RqOVhaTThzYkc1enljbHFfdHZsOERBVUF0ZkI3ejB2WFNUU1Z3UGVtWVV3RER1elZwVFZaYkVFdHkzNjVGckJHZmtfeFh4T1dpbjdZaEpWdG9JaTJyamxWQ0VOaFVB?oc=5",
-   "published": "2026-11-21T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Tennessee goes Nuclear: U.S. Department of Commerce announces $12 million nuclear workforce investment at UT",
-   "publisher": "The Daily Beacon",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGZ5Sk5FY2pCMjlzUXl3NENrZ1pNZGNqdUx5Z1ZqWndLVWZ6UlQ3S1ZqdkIyUGh4SXlGcnhRU05VOHpvMEphTFRsTWtIQWZweTNLUTR1MFJOdzk1RjRMRWc1SWZIcnd6WFlpNW5lWDE1cnZ5ajdrak5xRnhBc3VXbzZfUE5nb19jWWNNVEV3eG1PTV9JWmhLNGdDWXBnZXFnYTVrWnRQSHpma0VfeVVmZXQ3cExqaXN6NUxnc2EzMkt5QzlJbVYwejAybGdqeGJ6eGZyR3J5V1plTGVL?oc=5",
-   "published": "2026-11-20T19:55:10+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Tennessee gets $12M to build nuclear workforce",
-   "publisher": "Johnson City Press",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVpxdzl1ZWNac2dQY2gwZXZXemhkVE9FVU8yS3JuSUQ4dDVCMTVraGh5RHVWZC15ZVI3UTE3UUhoOUs5Z0V0NXp3NWJBT08yNF8tX2ViaUFUekY5QXFlSWtabm0yU19Takl3UExXczRSSGNZR2NDVW83ZVBJR1BlTDRUUDZHdWJsYzBKaTU4SHU?oc=5",
-   "published": "2026-11-19T22:41:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "UM, Femology Launch $38.4M Detroit Nuclear Workforce Plan",
-   "publisher": "Hoodline",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTS1aREQ1dmQ2T3NTXy1udDZ4S0dUX21yYk1CYzdfUVEzd3JlQlBCLWxMVkRCMzZPcGJhQjV3bHhWU1h1RW0yZUlpVFRaWnBpaXp1QlZnMG14WmFuNl85QXpXV183dUNVXzlkdmVlYVlLMDJLSTdCT3Y5RlN6VVRvR1dMa1dLTjNFeGhMeTNkTWE0eTR6bnZuNnlVYXdHWEZodmhpdlJOcHQ?oc=5",
-   "published": "2026-11-19T14:22:52+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Tennessee commits $12M to train nuclear workforce as industry growth accelerates",
-   "publisher": "WKRN News 2",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU9vazlQYUVrMFNTUmRBTEpZbVRQRXlhbmQyWGVNX0hzNXVtNlo0Ni1kZFhLMlVpa1lnLW9BUURGS1Z3WHFic2V2SXFBY1p4UXFyV191WEo3emdBVXEzYXJ2ODNXYkFvVE5RODhXTU5yQWpRaGltbkFvVDlTLWVXdi1kUW4tdXRCMUtmaXZfMEo3cjhDMUcxVGd2U25yalF1bERYV9IBqgFBVV95cUxPYnFPYVRCazZOZUZlUHVKNFpJTnFSaVlLbGFSd2dlQVJFbUMtNnBxMGZiU2wzQ0RFRm1KU3dqVGhrLU9ZRWVFR2xsenBYYjlEajhXUFE0eWhmdnpxTTAyTzVqbzZZdTkzOVQ2UjBlVGxHY0xKQnRkcVd5bS12VnhPUjJacDhOQ09mb3hvc1p3Z2pSVnp6NkxjVjVRT1pvUU5TYlI4aWMwcGdVdw?oc=5",
-   "published": "2026-11-19T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "USC, Bechtel and Gdańsk University of Technology launch transatlantic nuclear workforce partnership",
-   "publisher": "University of South Carolina",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2VvTW1rRGtibTRHNzJONTZram10bjRreTd2TWxKLTlSV0NUN2xxQWJEb21ZLWVveVAzLUg4X0ZCOTVBOVpoWTRuMThhS3oxbzAtdmpvWjR6NFo5bHpaOXZ3MEhJV0ROekxVUnR3dUlWbW9IdXk0dzd6dEJURExnQ091U3NNYWFSTV9wNV9BOXJySHZPVFUxTVN3?oc=5",
-   "published": "2026-11-19T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Tennessee invests $12 million to boost workforce development for nuclear industry",
-   "publisher": "WJHL",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlZnXzlWMTNsWVc5RUpsOUdyX1BobGhLaFp0Q00wMmVpMTBoUEluTDhmUmRodHBPV0wxSHVSUmFzVEZ3V2k5dE9UaTg3aXpyUWpoR3owRUV0c2RNdVQzNS10WndlakhHclV1X2NkdURrUU1raDNzWHhweUFHT2k1RFJvUGNLeE5ZZlJ4Tng3aWZuUFFyYVFybVdwYkJFUy1CWnR5VFQ3eDJVbTNydG9Wb1BraktkU09fY1FPOTFWN2t2UGVR0gHKAUFVX3lxTE9CYW9XZ01xc2kxaFdJaE9vMVJ3QmpxYzhTQmJsZHJQYVRfQW9VbTZ1b0xidlJKZjBONFZ1UU8xTElzd0V2bUdXVmVtbzRBYmdjVUFhX3hlbVUyMXgzZGFVcDFuUHQtdU5pWnB1U0tESkRtN1VzUW56UWk4UTRSRDFLSnV6V0x5VUdQRlN3ZlppQ3pfUTJiMjdReFdOVlhfOW1RUE1vWUhZVmRZTnNFekNCYUM3c0dBaWRQUUJlc2QxTmtFa2o2M0hPZ0E?oc=5",
-   "published": "2026-11-19T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Commerce Announces Tennessee Nuclear Workforce Partnership",
-   "publisher": "Hoodline",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2wyZWNkQ1BUc2VjeXFQbEhEby1tYjZES0lUQV9jVTJwTDB1cDM5Wm9ZZzFuWTBfbnJpQzR5RlB5MTFseXRKNjhEeHBLdklhUEFsWGZTWGh6c05SQTVDOUZOZ1FzUWR3UjlSVVpib0hlYnMtWkJyclBoX0ctN1pMeHNIUmdJcDZzR1gyWkhFYzNxQQ?oc=5",
-   "published": "2026-11-19T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Tennessee Partners With U.S. Government To Help Build A Nuclear Workforce",
-   "publisher": "Chattanoogan.com Breaking News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzhYa2JNOEVXM2thZTlWbjJmLVNRa2R6MVpXWFYtUnc1bnFwUHl1VkpFQlhEdm1kNldzTUllTDFrdUVKVThoZElvQXBoRkZtYmhSMUs3ZTlXR0J0RklPamI5bDNaT1RDaGRNQ202Y0Y4cFNGM2o5R0ZpQXJRYVhPRnhSSlh2NTNYTk5UME0wTXhrcFYyN0E?oc=5",
-   "published": "2026-11-18T21:38:59+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "New investments in Tennessee’s nuclear workforce",
-   "publisher": "WKRN News 2",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejJ6ajFTcVdYRmJYa3RacUo0NW1xTDJZM3poM1A0SldyNlQ1bHRaOC1jMTVRbDJPNWY5dUg0WlBJMG9LMHhZRlh2OHV3SFpaMkZ4Tl9FazRiQjA4bGNFVzVoSnZURDd2YTVKanl0cG56b2kzUGNTTkRfNHU5YnBqX2k0MjFKSlJXbFprZw?oc=5",
-   "published": "2026-11-18T21:28:02+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Nuclear workforce growth shows encouraging progress",
-   "publisher": "Nuclear Industry Association",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52RmQ3RE5aVXJpZkhCNDJCeWtTUm5JRzdQWFBRWlVYQl9nZ2pPb2V6VTFsODRLN3RZdlljVEZEeXFWUHBVcThVLU80ak5mR2E4V3p1ajd5YkpsWllSMjJzczc2MkhNOFhiS2pwZUFUR0ZBaXF4SnphZnU0N1pmRWs?oc=5",
-   "published": "2026-11-18T09:20:22+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "UM and Michigan Central org launch push to train up Detroit’s nuclear workforce",
-   "publisher": "Crain's Detroit Business",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkE0a0w4eHY1QU5qS04weTJxQWJBTGd6bnBVTnJwZG9aUEcxdzhLMFlPODV5YVQtZDg3SUJRcV85UG9qLU5TT0ZhNUFSZjI0V0hFalRKY0swRlFjOUQ2R3hXcnBHRmY3Rjk1ay15V0RQanp3R09GNExQX1B1Q3NPdmV3ZlA2aDFzWlNjaFoxRUcwYjJTNWc0MU5yVGc4UQ?oc=5",
-   "published": "2026-11-18T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "US Department of Commerce partners with TN Nuclear Workforce to help expand nuclear energy capacity",
-   "publisher": "WBIR",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVm5zd1JFbU5MSnVsYVotQmRjTUw0T1A3TlI3QlBlalZsTHNHS2ZneXR4bWZlYVFBOVBzUUZ3NjY3ZzU5aE9mUGVfWmhFRlJqMkRvY0s4RndISHR5aDM1VkplVUpfVGNmaTVNS1JUTlJtcDFPdEhEeHYzSlNPd3F2MUFSREx5ZEpXTHkwdkZGcWFmQWlka3FBMnNsR2JuY0RWU3pnQzhzeGVGNlptdlRVMkNxZjR5c01mSlBrWkhSdjdrNXZobW9INUdHYVRGWmZYRW1QRHFTR1B3MGFmV0dkOS0yNnA2bXFxY3RkQi12V20yOV9ad3BLVTZFTQ?oc=5",
-   "published": "2026-11-18T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "UT, Commerce Dept. partnering on $12 million nuclear workforce push",
-   "publisher": "Knoxville News Sentinel",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXVrM0FhTzVZX2prOEpfZFV0eGVBTjJUcWlabEVzemREdlZXQ183cUtmU2dMWlFBcnRqRFNQR0QzeDcxeUR3eGdnajZTVDMtV3BaV2VCX2dOQVdqR3ZqbFJBVk54ZXRYMGhMNFQzT1oxTTdfUFF3a2lnNmZhYXVhM1RGWXhyQjRDdzN2emt2anRmU3d0RHA0N3hOZHIwMlF4LUo3RTUyRGEtcU03bGZNLUFXTG5JaUZ3bTZZQVhNeTZxWjg?oc=5",
-   "published": "2026-11-18T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Namibia urged to improve nuclear skills",
-   "publisher": "Windhoek Observer",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MQjFXaXBqRWJqelZmNFdlZC1YeGZwS1ZyVHUzd1dFZ2ZZVDdQRzU1TzBfVFUzNWdtX0hBX0NaWmxQVG1wcG4yeGNZb3BPcmNsemVjSnlKZE5WUVV6V3Z5dVNnb2VSdlF0U3U4eksyekRCcVJl?oc=5",
-   "published": "2026-11-18T08:00:00+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "The Power To Do Nuclear Workforce Transformation",
-   "publisher": "University of Toledo",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwdHpRTXFCaVZKRHM5UHRyVm1WVzVsdFpfczJtMnZUQkdBZ2N3bDlnbHBIRU5YT21FZXFLd0kxcmdQQ3dySUk3Z1hWc1hHQnF6NDItZQ?oc=5",
-   "published": "2026-11-18T00:25:37+00:00",
-   "region": "해외"
-  },
-  {
-   "title": "Rosatom Forum Puts Nuclear Skills on the Agenda as Ghana Plans to Train 2,000 Scientists",
-   "publisher": "CediRates",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0FzaHVMMXNBQ3RJVGhZQ2ZybGVBenptaEFaYnZNT0Y0bFNoem5qcEJrV3VOS0xLa1dYMjFDaGVHeHJaWXZGN0lGb1NIbG12MC10cndqa2FyZnZYSElKS1pEQTUtcG42Rmx6OUpHcV84R3dWazVBNU1HYnY0NG1BN2l1NHY3RG51TE02d001VkQ2YjlxcTFub2xYSnl4UGl2blIwVG4wRGZDSm12eExnNmNTdG1wZw?oc=5",
-   "published": "2026-11-18T00:10:16+00:00",
-   "region": "해외"
   }
  ]
 }
