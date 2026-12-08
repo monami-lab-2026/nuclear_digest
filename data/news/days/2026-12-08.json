@@ -1,0 +1,787 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T05:07:27+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "동남권원자력의학원, 8일 ‘방사선비상진료 심포지엄’ 개최",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pdm9WV3pPVGY4a3ROTDlYQlUwTU94QWRBYWZBMkV3SFh5YVJIcy10LUNNc05EV2F5QTY4bTNqeFFORmJZVm9kVVpGYllMTFhYcEpNUkVEcUxNRnExV09paDRxM3R4VUNPTW5waUxfMVZZOHd3Q1VfdjVZVQ?oc=5",
+          "published": "2026-12-07T12:29:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "동남권원자력의학원, 2026년 방사선비상진료 심포지엄 개최",
+          "publisher": "메드월드뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XX2NvVjZoNlVXOF9FNEllU25KNEc4NHFza0ZIQzlsQjhNRzd2ZG5Hak41N0hhQzhkUWVyMUdXdkVFaFhZRHhLck5fQUoxelNwSEJ2Rkw0TGN5VWg3MDZRUnU1eDVxTFU?oc=5",
+          "published": "2026-12-07T13:42:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "동남권원자력의학원, 방사선비상진료 역량 강화 심포지엄 개최",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dXplSk45X2pvdEVPZVFkWm92Sjl1azBJbzdvMkw2VjRlcGJyM2RQUGZhUXhfVEMzRTlVQ01Ua2pVSXF3bDJhUFNUVXFNY2gxc3VlUmI1V2hHQ3lNUzBrSg?oc=5",
+          "published": "2026-12-08T00:33:15+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "동남권원자력의학원, 방사선비상진료 심포지엄 개최",
+          "publisher": "CNB뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZlNvbVV1Mi1IOGNnQWVYcXhtc2R6cTlBWVlXX3NwQk9vWlBXTFVVTmZ1SUZibUxfcHRRTllMd3ZJamRWWFZjMlB6X3VPSy1PRlNXU3NPWEE2eFpjZXFvd3R3WGdfQmU3RG9v?oc=5",
+          "published": "2026-12-08T02:17:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.882,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 체코 신규원전 건설인허가 준비 본격화",
+          "publisher": "충남일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tbkEwM0I3SDdieXBXcmtJRGowNWlqb3BjT0traGFzR3BJOFlONkFYdV9CMkVtZlhtaU43TzZVYmRtMTgtNGxNa1NnV2VIaWprNzk5WEY5U2hjenRlWjF6U2dpbm1YTUx5MGRhNVgwNmtVM2s?oc=5",
+          "published": "2026-12-08T00:45:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 체코 두코바니 원전 건설인허가 준비 본격화",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TGlFS2hESzduQUJNN1JTMG9lYjB1SldBek16amhPQUNoWjk3X056ZDlnaXRwSURDQzIxVk1qNUgxN3huT0pGRmpQRHJ1WC1iU3BZWWVBNUtHZGVlSDdmQzVUc3pqSEhuMU5hS3dKREpRdw?oc=5",
+          "published": "2026-12-08T00:47:06+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 체코 두코바니 원전 건설인허가 협력 강화",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wRlczNTZJZVdlLXRETk94UHRfb2dzMVhsbnV1RWpCYTk0alBrN2cwYXdiOHVOTm0tRWgtT0xiRkgyZnZiSERidnN0UUNuT25VdFlxTzFUaWZHcVk4YVpieVAwdDQ?oc=5",
+          "published": "2026-12-08T00:52:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 체코 신규원전 발주사와 건설인허가 문서 검토회의",
+          "publisher": "이투뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIajEydUg2MUNKZEY4eko1R3k1WGFZdVRRNUYxVkN1S0hKSG42cEUzalZGdXVtcEswRVVzWWc4cUctQVcxOVQ3SmdpSU8tbThFTGg1OGY5dDRJTHlrSDY5NGJpQ2tsSlHSAWtBVV95cUxPWjY2Y3lTcWx0YWNyc1U0aXplYnk1QURmZjNMUUthbF9SQUFtT0ZIbnZJZS1XMVJrY1hVOU5VSWlKWlBOcU9OeHJOU2d6S0YwdkNwRnJGcHVNdW9sNzdxUHRFQWN2Q0lIMjZ6TQ?oc=5",
+          "published": "2026-12-08T02:08:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 체코 신규원전 건설허가 문서 완성도 높여",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRa2ZsVkxBRW1paVZlOEZjNTQ3LXV3aXdpcHhnTDByRWxWWU5FVkFERC1iM1FkQ09GelVfTmdPb0p6UWc1dU5ydUJ5cUxuamFRdm5KeGxJWjdCZVpWQVRCVdIBeEFVX3lxTFBTRjRqMEsxUms5M2F3ZXoyZ2FBTkxGRExVeFdsQmlLNk5xc09hLXNQeEtHNEJabE5KOTVhSXRFQ3JzQ2RrR25fVEo4cV9nT1FVYXhVNml5cEJpMDJQNTV2WWZrampNaTIxcDh0QzA0RW5UN2JyMnkydg?oc=5",
+          "published": "2026-12-08T02:17:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.882,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 겨울철 전력수급 대비 전국 15개 원전 안전태세 점검",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4UE1QTUFuVFNBWk1vam5RdG9TcENrUXN5VTJ0R1pmMVktYzk2MG1qbEd1WVdUMDZzeThUWnFsSEsxU25ScEFIZTVBOU90QzlLck5ELTdFWi1qZGdJTVJ3UC0wZmI?oc=5",
+          "published": "2026-12-07T07:50:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전점검",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVnNZTV9sX0phb0lMWTQtblEwcklWNndMeWNJZTZLanR4bFZZaUdDUFdGc1lBX2hKbWdxZ1REZ0ptYnVHTlFLcVhfSmNQcXZnMTFRZmVuclQ5UTJfUWZ4WFhjMk51Qmx2cmdjcjZJRdIBb0FVX3lxTE0tVnNZTV9sX0phb0lMWTQtblEwcklWNndMeWNJZTZLanR4bFZZaUdDUFdGc1lBX2hKbWdxZ1REZ0ptYnVHTlFLcVhfSmNQcXZnMTFRZmVuclQ5UTJfUWZ4WFhjMk51Qmx2cmdjcjZJRQ?oc=5",
+          "published": "2026-12-08T00:12:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전운영 총력",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kTlhOdF83X2ZtZEVaZFNUcm4wOXFTVGJUWkZXRVpaRC1HLUxWTkZlRmNZZVRReUszTVdMNUVzSkVuTEwwV2FqWUtWa2pQUk5vNzByWUNHTjI3R2JkLVJDR1F4V0k?oc=5",
+          "published": "2026-12-08T00:17:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전점검",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lZGhGWTN4V09EWU1GZ29aakIzT2ZfV3BNc0ZUdVJ1THFoWWkta2FfWVRXOUlDMjZkZldRbE90ODZSYlY3YkNUYl9sVXFTeWFUZ1ptZ1BiNnVnVkYzdWF5c9IBYEFVX3lxTE1lZGhGWTN4V09EWU1GZ29aakIzT2ZfV3BNc0ZUdVJ1THFoWWkta2FfWVRXOUlDMjZkZldRbE90ODZSYlY3YkNUYl9sVXFTeWFUZ1ptZ1BiNnVnVkYzdWF5cw?oc=5",
+          "published": "2026-12-08T00:28:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 전국 원전 안전운영 대책 점검",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1aUtKY2NsamR4ZHVUSGxZV2N4SG5FalpZRncxeVg3aHlUWC1wM2RJLWVMSGFVZFJSQlB6OHd4ZzhiRmhBNE9BR05PX3BRMTcteUlOOFRiQmtTd9IBWEFVX3lxTE1zYU12Y2ZORURRZWhxbGEzWDc1bTJKcVhhcWhaRS1IQlAwdjV6aU5neHVOTVIzczlybEtET1dVZFNzV2lSSHM4SFpVUVQ0RWJlS1BISnhMcVk?oc=5",
+          "published": "2026-12-08T01:13:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대책 기간 맞아 전국 원전 안전 태세 점검",
+          "publisher": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5feFI0V0VBNHBpN2hnZHFKYUNoak9fSFVzTm5COHAtcFNEbHljU2JzQzhLcUR3bER4NVh1OEZvTS1TeVk2cjhFbW9CYk13Y2t4c0Zlb05KNEVBNktqeGtYOW1KQkFMWnRU?oc=5",
+          "published": "2026-12-08T01:35:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 총력…원전 안전 점검",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnYnR6Y3BEczM4MXJneS1rNlBsckQ5dU1YNElmMktmMFFybUdlWERQTXRuVlk2ei1mTDlOeFkzdjN1MUtWQVZsYkdSR0w2UEVMbnlJYi1zbnRsSFlOTGdjTWZGMHI4QlNhTUZ0Ql9WUlfSAXBBVV95cUxQZ2J0emNwRHMzODFyZ3ktazZQbHJEOXVNWDRJZjJLZjBRcm1HZVhEUE10blZZNnotZkw5TnhZM3YzdTFLVkFWbGJHUkdMNlBFTG55SWItc250bEhZTkxnY01mRjByOEJTYU1GdEJfVlJX?oc=5",
+          "published": "2026-12-08T01:59:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전 점검 강화",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1teEw1dUZ0amM1N2h2ZVZCODlNX2M2bjRRX2lQelNWeGNqZ0cwZTVoellURHRLby0xdFQ0N0JfaDVkZEV3T3NaLU9LSkVlR1l2Y0NzMEh2aHdUZw?oc=5",
+          "published": "2026-12-08T02:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.87,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "KINS 명창연 책임행정원, 국제공인내부감사사 취득",
+          "publisher": "충남일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWUlvaW9BRGJKRlVGbUZaSC1XdWhTTG1sem5Sc2FwT2c4cVhnbzRLdXRsNWxGNWt0ams2ZXhYU3ZjUTlndEZTbkVnUzN4NTFzTHhiWVJXWkpXbkg5VTBYallrbjU1Q2FxQ0wta1I5UncyOUE?oc=5",
+          "published": "2026-12-07T05:08:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "KINS 명창연 책임행정원, 국제공인내부감사사(CIA) 자격 취득 ‘화제’",
+          "publisher": "한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ibDZnNWFuT0Q3ZjgyQW01WTlBQW5uVU41ckdjY3B5UmxtZHZXaGFyc2VScVpKVlJxV3ZCQ0I3YUt3b1hRZkx5dFhJQ2t6QnlMemZMN3c1QTBkSjE4UlpFQ0N3M2xHRXPSAWtBVV95cUxPYWhhNTZGN0ZzU3BTSjN2VWFGZDZaQnNhWHV0c3VXeGlHRkZDVHlYRUxyNlBveEh6RUhNQldLQmZaeTZFSnlkajFVRXBIZzRKbndob2pXeWpvUXRSeHhCZllLcldnMzBEYUEzdw?oc=5",
+          "published": "2026-12-07T05:58:46+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "KINS 명창연 책임행정원, 국제공인내부감사사 취득",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84OHZLLUxVWWZ0Z3FwcUFyZGNLR2NHS1M0Smg1Y1NEZnZaXzI5bHhmWm41Zk45d2VQMXlxS25CdGduSHdXZ2dvdFRTX0pNdVR5OTBIMzM0R01iZXBjRC1PTEhPZ28?oc=5",
+          "published": "2026-12-07T06:55:29+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "KINS 명창연 책임행정원, 국제공인내부감사사 자격 취득",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ackZHa2tYdTZXLXFDQkxfNkZFWEV3ZE1WdVNVNGZGRTJiT2hUODlnQzVXVkF4bGxJUUtlS19sQ1JBcGlBWmR3MXpxOGFwZjd2WDNGczhjdjAxZGJjRGllRURTUUtWMnJxVHNFcEpn?oc=5",
+          "published": "2026-12-07T07:57:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "먕창연 KINS 책임행정원, 국제공인내부감사사 자격 취득",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pUy1kVUpnbm8teEY5UlpjSW1YTFIwdWVlS2pBVFpJNWszTWd0RUh0dnlYcGh1Mks3V0V4QlY3bUdxci04UUMxOTZ5elV4U1l3RmZza21XaEdDbFlEeHFBSUlBNmpmdw?oc=5",
+          "published": "2026-12-08T01:31:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.85,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "유성구, 관내 원자력 시설 방사선량 실시간으로 확인한다",
+          "publisher": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pVGdkYW1mZFpNc0dPYkR0dk1BU0FJcERLZjNyWWpvV045aXpQZ2dIbm14U0xlREQ5aXgwV05ZU05nNVJnNkhtWjk4Vl9SVmdyZW84d3R0RFRpTFRmQ3B1dG4zbw?oc=5",
+          "published": "2026-12-08T00:58:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전 유성구, 원자력 시설 방사선량 실시간 확인체계 구축",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85SGtOMm9wcVFFa3NvOV9ZX3Z1RlVhMWpCOUdTbjZ1R05zZEhYTUhuSC1QempTUzNkLWFkMmFKNzBCckpaVmVjWXlSbVF1R3VadC1rd0h5alVsREd5QmViYQ?oc=5",
+          "published": "2026-12-08T01:21:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "유성구, 원자력시설 방사선량 실시간 확인체계 구축",
+          "publisher": "대전일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwd2JmdjhiVEl3OExRREd5UWlHNERCZk1SbWpRS1RDbEx6Z0tvRVNJTE5XWXF4MHRQOG5EdHBULVRHYVFCaTlQQVBGYlJlQm02TkdpaE5aVUQwS0U4NkFVaVVFeC13R004eEk4aUtXSdIBc0FVX3lxTFBnQ0E2UHE3NTl1eFRfT2lFMTV6WUtDSEJUdURXVk8wMHNaOERWWTdlNENHMG9qNWU2ZEhDY3pydHJab2lvTmNnN2l2UjNxdV9EWVJ2ZFJXaHlvYnY0NkFSUW4wTUsxNTA4Wk9TLWVteS1HNm8?oc=5",
+          "published": "2026-12-08T04:21:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.968,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Limerick nuclear plant to conduct emergency siren test Monday",
+          "publisher": "NBC10 Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGJwbVo0ZUxYZkZXWmU4VmNUSGlYci1UTWs0aTA2VWRsNXlydW55aGxoMDBCdk1KLTJJbVFoRGFfRzlWUm8zc0hYRmE3aWVxTS1GcndsUTZrdHdmUlAtMUxMZU1QcWFXNlV1Zks4SmE5YTdudjJKbVFSczVmZDVjZER5cGthYk9tUHlsalJUT1VZUFVZcWFYNUdFRjJGdDJDR1F5ZDdQd05IZmxhb0M2N2Z1aGfSAbwBQVVfeXFMT0JsNmJURjljWVctQldGQzc5WkRyZktJSEJMRXI3U1M1WS1rZERoYnBMTnRSSHhxbUtUSzg5TXJmbERGcl9RZTlXdVdzakpWTjU2cFVBTXdRaWRSV3Q5b3hUZEtVR0VjRmlQXzBkdGNYRTFWOVVvOS1GWFdHUkw4QUNOMWUza2ZGTF8zOU9CTTZ4aTZJekRTUDdocW80bU5wd3JXTDFHanUzS0hTN0dSR0duS3plaHdoUlpaalY?oc=5",
+          "published": "2026-12-07T16:36:26+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Limerick Nuclear Plant To Hold Full Volume Siren Test Monday",
+          "publisher": "Patch",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTJSN3c2eVZXQXNPVWVNYjJGdjVzRmtHVWlGc3ppcE1RZXVOVEtNVmtRb19NV05oSDRnVGRDYjMyV08tcUw0RFBOcWhVX3Z5bUFTLUxUMWlFUDFRLUs0YlE3aVowcDFzcnYtUkg5d0Q3OHNRSTRzMC01QjRReS1CbTZ4b1Z1d0g0Y25sWElQNlZVbUlROW9pandneVg3UdIBswFBVV95cUxPdV9EQzZTLTBLSXpnTmJWUXpaVXRLVmtVQXpVaWdPNWJyVi0zR19CQVhWT1F3bHRJTVRQRkQyY3I3UHE0cW11NURZcmdoNTVPcmdSNUp1aGhfTDhNd1BqaXBDaEg2aEpmb1NrbXZnLUJqbTFDdXc3bXRrdTZWNDlTeGNTdmt0MHhuTDhHcnBxU0Y4dVZyUnpkcGhWRXpsanhxdHRhMFl6VXVmMk0zLS1hdm55NA?oc=5",
+          "published": "2026-12-07T17:12:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Prairie Island Nuclear Plant to test emergency response",
+          "publisher": "kaaltv.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajg1cnM3QnNnZXZpUjBMVUVBRzJEZXBicFB0SkVvUWwzeUxtRUFnWDIxN2RYWDU4UlVCU0F3dVJyLXNxV2ZaZFF5enBJNS1INGl2aG14eU5xTm12d0JqZGprc01wR1dONGVlSlhTRTI4c1M1YzJFaWt0emVQWWdnUUNydUZTVWR4NFU2azlkZ21qM2VUcUJ5UA?oc=5",
+          "published": "2026-12-08T04:21:16+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.968,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전 유성구, 원자력시설 민간환경감시위 정기회의 개최",
+          "publisher": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIeDdlLWJrRWdkRnUzVjdma0hvM0F5YXJobURBQ1lYRHB2d2huS3lIODhhZGJVTThNWG91YzdyOWVJR3JCdGNLWllZejRwa205UHByWFFKOUktMGNNVkh4NkFwc3FjM0JS?oc=5",
+          "published": "2026-12-08T01:28:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전 유성구, 원자력시설 민간환경감시위원회 제20차 정기회의 개최",
+          "publisher": "글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wRDFCcFVCTV8yb1doek1QRUszeFJfMFZBa2hEeFZsVHhLdkVQdXJIdmlYZ0dMM3VqbTBlSHdQMVVUdlVKMmxiVm05RzJmTTRoWnZLcjd2ZWJfQkQ0cmF6TElFUmI5NVNWQm5hcXNua3c2X1pX?oc=5",
+          "published": "2026-12-08T01:38:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전 유성구, 원자력시설 민간환경감시위원회 열어... 방사선 감시망 확충 추진",
+          "publisher": "충남일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPbHNRdjNJZFlrak00NU5lRloyQlA0cThBZTBsZ1ZsNWVrWGZFN0R5cHZ1RXd3LWw5bXdFQy11VVpkZ3Y0VVVkcU5uc285eDFDOElRRG5xMnV3ZUFlM1ZETk9xY0phUno4X1lSeXVhWTlBa00?oc=5",
+          "published": "2026-12-08T01:49:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.863,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전 유성구, 원자력시설 주변 방사선량 실시간 공개한다",
+          "publisher": "디트NEWS24",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0OWI1dDBEN0VDNFBRdHg2QUpFdE9OcHNuZnRYa1Nsa19vNjlHbnhPQ0xORk9UNFc1SWhVRnVibU42QkhFbGs2Q2NoQ01QUFlKWGV1Q3p0T242TlF6Qlhici1jdjlkZk5LZHkw?oc=5",
+          "published": "2026-12-08T01:04:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "유성구, 원자력시설 주변 방사선량 실시간 공개",
+          "publisher": "투데이충남",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wUlRYZDJJMVdCUTd1Y0lHYWtGSGtPN3ZOOTRwSmRJeklOWmFsUzA4Y1BaNzdmU251bGsyZXFPRGJBTm5KVXdsN0NIdjR2RUFjY01ZMmJUTkdOaHFPOTJqMVRJMDJ6dGZBbE0wVGQ0SmlCQQ?oc=5",
+          "published": "2026-12-08T01:10:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시 유성구, 원자력시설 주변 방사선량 실시간 공개체계 구축",
+          "publisher": "뉴스홈(newshome)",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5c0kxNENqMXJONElyTVNERzB6b0c5cFRxYmRTWDZMeHdpLUd6UmhvQ01nUTZyQ3VHQ2lQMV95MWhjdzV6bWVqMDJKMjZabkk2QVlaWFpIM2J4VWg0dDlhcS0xbFl5dllEZnVBbDRB?oc=5",
+          "published": "2026-12-08T01:41:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.857,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, CEO 주관 겨울철 전력수급 대비 ‘원전 안전점검’ 시행",
+          "publisher": "KNS뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oRE5CdUVjb2tlZk9vaTE1anVRa182dnI1R1hPdHl6Vm9YRXptMHdyTVB3ckJCNkVudnF0dWxZTV9zTVpoNzN3RTNaeUVuTDdjZ1FVY3RRNjZfZms3c2NqdGNjTl8?oc=5",
+          "published": "2026-12-08T00:26:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, CEO 주관 겨울철 전력수급 대비 원전 안전 점검 시행",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSU10Wm45eUlVZGpqTjMteEhVTlpTWkhEV2Y2TjFkbGYtTWo5Um5xOFpYSnVLLTVleTl3ZmNlLWpZSF9tY0tKTE9yOFBvenU3TExzS0NwVU5OcVBVbWplbHN6OElvX2daNDloTFRlbU9ZSW9DLWh5UXlHaElTZDBUbS1RNzc5bjBYdlZDOUEtR2JjSWotdzNMMWpkczkxQkFidHU1aHdNOXdyTWx2cG1XOHotaDg4SDV3bm9TSVJNajdHVE52SDdjUUJsOFczLWFIUzNzNmt2ZEdrSE93bGFYWUxOeFk4OXRzSGlkbzZsMmkzZlVyaTZn?oc=5",
+          "published": "2026-12-08T00:32:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "김회천 한수원 사장, 겨울철 전력수급 대비 원전 안전 점검",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kbUFfeXlnS0hvYmR6ZHNJYXRlME15aFFodDdGeEJubkhQVG1FTzB1T0FKU24wa1RFME5oOUZFT3lpZmZFVnItZVdhMkRBRjc5bG15X0tUUHJheHJ0Ni1Zenp3bnlZaVgza0tSTXY4NHkxZTTSAXdBVV95cUxQRmVUeVRBb0dFWEtoaEVvejR5eEFSd1RmejF1Y3I4bktna1lmb2VvYWRpQXhDUGJpZVZMRTFoOHAyOGM2VVo3Y1NuQ0xfdGxDam5tYmI3bndGNE1BdlI1dS1FMTdIakVPR3owQTdleHo3TENiS1hwbw?oc=5",
+          "published": "2026-12-08T01:38:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.855,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA hosts symposium on nuclear energy R&D",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-07/article-8642/iaea-hosts-symposium-on-nuclear-energy-rd/",
+          "published": "2026-12-07T21:53:55+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.699,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "U.S. Center for Maritime Innovation launches nuclear R&D projects",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-07/article-8641/us-center-for-maritime-innovation-launches-nuclear-rd-projects/",
+          "published": "2026-12-07T20:13:07+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.629,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Supplier Showcase focus: Human factors engineering",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-07/article-8640/supplier-showcase-focus-human-factors-engineering/",
+          "published": "2026-12-07T19:34:57+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.602,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Disa Uranium to build mine waste recycling facility in Utah",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-07/article-8639/disa-uranium-to-build-mine-waste-recycling-facility-in-utah/",
+          "published": "2026-12-07T16:39:01+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.48,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
+          "published": "2026-12-07T16:18:20+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.466,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이란 원자력청장 \"최고지도자 핵협상 승인 안해…협상계획 없어\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VMlNlNGJrVVl4aXR2N0RwN280WmhsVjdNTVdhcFF6MU9wZmFrcWdDS0RTYmZnOTFkdDFlWFpoem83dTBHTzN4c2JUUGVNb2dsS2sxbVdXRVYtcG_SAWBBVV95cUxNN1M3WDA3czNhZ0gwUmNRT3llbElxeHE3YnBoMmpENUxqSWxUUWNublVwLVNzRVFGUXI2TW4zOUdaRDEySlJNUDRpcVlmVXhCcTVwZUxXT0FqRGlFVDVvekU?oc=5",
+          "published": "2026-12-07T14:09:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이란 원자력청장 \"최고지도자 핵 협상 승인 안해…계획 없어\"",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rN1VqazFWUUwzZGs0dDQtVkxjbXFrd1Q5TE5hN2ItczFKRFlkeWZVQzgyY29aRHp6Rk5oTHU3YjYzZF9uUURVelFxbWVGbTk3ak9JOTFJb09jWGl5dkNMY2tzNzhaVG8?oc=5",
+          "published": "2026-12-07T14:29:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이란 원자력청장 \"최고지도자 핵협상 승인 안 해…美와 협상 계획 전혀 없어\"",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TS3Rsd3YxaHhXdEdmc0dmN2h3TkcwbmNPZExMYWZNdmJXX1NCcDFJNmJ4QTBNRVVYWXpsMTBEZ3dxWWk3by1pS2dXTk9ELTdJeTZ3VXRaUC1TZw?oc=5",
+          "published": "2026-12-07T15:47:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.444,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Kaleidos microreactor to start up at test bed 'in days'",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+          "published": "2026-12-07T15:36:33+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.437,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First delivery for industrial use of Korean robot",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
+          "published": "2026-12-07T14:29:09+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.39,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC withdraws AP1000 DC renewal final rule",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-07/article-8638/nrc-withdraws-ap1000-dc-renewal-final-rule/",
+          "published": "2026-12-07T13:08:49+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.334,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear-powered icebreaker Leningrad launched",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+          "published": "2026-12-07T12:28:57+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.307,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zaporizhzhia's external power supply restored",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+          "published": "2026-12-07T09:35:01+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.186,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 겨울철 원전 안전운영 점검…안정적 전력공급 총력",
+          "publisher": "중앙뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9idU1zX2VtbjNDdklWS2s4Qk5BWkdWSG8tbkRENnhlb2c0SGd1YloxbVJPS0xLTmZmVG5lZE5rLUU5ZHFvZWJuT0l1SU9mUGw5LWdRaU1JUGlvdFVncWU1TzBoM3JKSUR2TERwb9IBcEFVX3lxTFByZFFObHVnTlFILTZnNlg3YVZkRmF1YlQxS24wbHFVUWI2OVNLdHZLVEdfcnZvTTlER2lYZ3ZDUHQ1OWgwejE5ZlNtTG1hNlpGQ1FUVEZzb1Q2QnBkVHRfYTB5WmZ4WHV2RmVGdHVjcmU?oc=5",
+          "published": "2026-12-08T00:40:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 동절기 원전 안전운영 강화...안정적 전력공급 총력",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1R29UOWVOUFZjSmsxM3Q4dDRjUjdxc1RVZmxtOE1oM1lTOGlGSGNpb0FjRWlpckk0Z2lpQVFsVG9sTWZZNG5kdEdGeUJCNlloMjdzeGYtRWUtWUppUko5QTdPTmpidWNYSEE?oc=5",
+          "published": "2026-12-08T04:50:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.988,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "유성 원자력 시설 방사선량 실시간 확인체계 구축... 정기회의 개최",
+          "publisher": "비알뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRFh6QURaMWJPU2FLcEhIalFLdmdOc1J3NXpnektZOFJuNzhuZHllenlKSlh0UEM5eENLTHNqMHE4dzJfOFFfalZjNXppRWRuN042amhzRlZ2NXN5SGZHV0RMclQ1MXlkNUE?oc=5",
+          "published": "2026-12-08T03:38:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시 유성구, 원자력 시설 방사선량 실시간 확인체계 구축 - 보도자료 | 기사",
+          "publisher": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90N1lUek1QWFJrY0Fpa1R0U3h6d1ZKb0RnVGhTcHp1VzhTZ0RNMXlvcFJJcXAzZERmQzJ1dG8wdEJ5b2lBT1VHZUdQai1SMHNBMGlsdEtNSktJaDkya1k4?oc=5",
+          "published": "2026-12-08T03:50:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.947,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 김회천 사장 주재 겨울철 원전 안전운영 점검…전력수급 대비",
+          "publisher": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95cmxGR20zNU01clFvQXFXNFlwY0pFUU9lNW5FYkpmUDdsWWZtbktpNVBMY1pDRG5MZEZjcm5pczZ0RnpMQVNGQkg5ZTl0TVl0ZldUdTlLWDBVUkJxdVFFNlRLTFRHRmZabnZR?oc=5",
+          "published": "2026-12-08T00:37:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전 챙긴다…김회천 사장 현장 점검",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WOERnb3dPVHRHWmNZSVd5dTdEbDRaZWVkeU5PSm8zMGJxYkVXaW41VFpvQWFNM1RCMDk1Uk5aSEVIdHUzX0NXemlPOWpuQzJlZjhpMFkxd3RTQk5xaVd2ZHQxVdIBbEFVX3lxTE45RUVpS2N1czk4VXY4X2ppX09DX2ltWi00SmYtMS1tQUVPbW01UzVHMnFTVXExdXFPbi1meUNWcDZaQ0RWU0xWOGh6S1hBczlCSEdWbndKb1FTR21HYmsxSHBPWGVjODM4MVdJUQ?oc=5",
+          "published": "2026-12-08T01:22:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.844,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 체코 신규원전사업 발주사 EDUII와 건설인허가 문서 검토회의 개최",
+          "publisher": "KNS뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yM3JIMTB4OWp2cWRSdGR4NXNsMUh5RjlmN04yUTBFTkxpRzlobU1PNWtLZnRsb29taEpjR0hRR2ZBQS0zR0tXMW1oR1NPMHA2MVVPUmpKMTdDWGw4NlNwNWN1WTI?oc=5",
+          "published": "2026-12-08T00:47:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 체코 신규원전사업 발주사와 건설인허가 문서 검토회의 개최",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYjlxMC1NMms4OUwyNHJNWTc4Y1lHcTYxQ25rWEFzY2UwdUU4WWFKdmd4SDYwT185M0EzMWpZbzk5V3VtUGp2d3g4anNweGJ0Y3pMVUhoT3d1aGt6S0JEamN4QWtOYzRreDc2Q2RxRm03bEU3TWRxbVJ5dEpQa2FESnhNb3NYdUhGVEFwdjJSd084TFNCUUpLbHVUalRZTTFIOHRjVmpwOGpKa0JGWFVRTDBOMjEyb1czWUk0MkVBMEM4SzFaU0d4SGZHZmVUbkdSTlAwVjBxQm1ydThvZnVPZXZ4VVFZam9iRjZ6WlAxc0NFNXVLUlctNlpoV1FXdkNSWU5fUzRnTmsxck1RQ3dIMTA1UC1GZ1pkMkFxQkd4RUs5SWREa0hQUFZua1haUQ?oc=5",
+          "published": "2026-12-08T01:17:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.84,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Iran advances work on Darkhovin nuclear power plant preparations",
+          "publisher": "Trend News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZd3BwVlJ0alNUQklPRGNPc1EyeGpKNmxDMk1NQjZRcnpnUFR1M0JHRk9mUFFQZHhpSmt5azROVWlzNVBJYkpqYUZUS2liTTQ?oc=5",
+          "published": "2026-12-07T13:35:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Iran Advances Construction of Darkhovin Nuclear Power Plant",
+          "publisher": "اسلام تايمز",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBWeWZnamM2c1FLdEdFX24xTjRuYlBQdWRweTQtWkFVY1lPOHRFUUV5LTFMN3JONUpYRXZLRU91M09BWi02X2M5bFNVRXJjUG5ZcnlJRHY4UFdRTE03SjdjS0NVMHlUM3ZxTlp6TEkwX3MzdWE4Tl9aQXloTWhOR0Q4cV9SY3lsVEJXQUUtejBHOUtSbmJDb0pIZGE5NWdOTlNQdw?oc=5",
+          "published": "2026-12-07T22:09:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.71,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력연 ‘하나로’ 활용 원자력 계장 기술 실증 시험 착수",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MTnVIQVNNTDhpRHM1M3ByQ2hrWS1OZmZBMGpSUTBUWjFjbDA0d2dnZmZHeDg2N1ZJN2Qwc2RxV2NrWndyaEliUDFYMXpTd1hfOU5GSWEzTTl6WkJCSkliY3E4WXlVc01RRWwtX3J3?oc=5",
+          "published": "2026-12-07T08:16:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력연구원, 프랑스와 ‘하나로’ 원자로 활용 원자력 계장기술 실증 착수",
+          "publisher": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IX2FrMUFUcWlDNGhYS2FLaWhaOTJBSGYyU2piNzBlZEpYWTdvalpuUEptZnlWZWZOS2F6Q2s0NHZLSlNOWHA5MFRzUWthb2U3eldjWHdJc3dHRjVHVXBWeGhrRQ?oc=5",
+          "published": "2026-12-07T08:41:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.149,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한빛원전 1·2호기 멈추자 영광군 세수 100억원 증발 위기",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zdXd5NzJwT3c5UTYxRWYxcHJYanktdzFKeHVqVnpmam9XdUZpdGthQkZLZEkzUDhkcDd5WGJOZVVGckRkcW81TXQzN3ZJNmhYS0ZlT1JfekFxcGJGRW81dg?oc=5",
+          "published": "2026-12-08T05:05:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.999,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Palisades nuclear restart critics increase opposition as Holtec announces cold shutdown",
+          "publisher": "The National",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGlObXRpajVpQTNSa0RkODlOam1MNW1YcmdfUGtaZF85cmFBRWNNT204TW95X1pIVVBjNUdNem92b0NialdMVzF1SV8zRHo4cUpnS082Q29mVDZIREhlTDU4QjhsckR6VEVzTjBHUklPRTVuVzU1TlE4SUJBMEhrbmY4cHdNU2huWk5ZMjVIVTgtWXRNWFN1ZzFsQ2IzU1VnMDZpR0ZGc2o?oc=5",
+          "published": "2026-12-08T03:26:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.93,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Preparing infrastructure and human resources for the two Ninh Thuan nuclear power plants.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnByN1lpaTU3R1FPY0xya0NzcEZkc25pekpoeXVheVVkYnRpamM0dUVYdEhGX3A2Q0ppSndqaUc5WDdFdktVOWRLUEpYRWMzWW9FenFaSGZCNmhNQXdlbDhTbG1qYUhnbllwYjVKX2NKQ1ZNTkEwNzI5OWNsUjNVTGtaN1F3bFUyaEJ0SWxKcnc1Q1h1NFI4?oc=5",
+          "published": "2026-12-08T03:16:58+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.923,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ABS, DOE-NE sign maritime nuclear MOU -- ANS / Nuclear Newswire",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSS3pZSWpSN29BQnNYSmtBZ2N4U2dLamNvbzl6dVFNXzFMLVJ2UFFDTnZpNUFwYzdPbDRVVHVmbHpSN1BqX2hnek9wYVNoRzMwVWtwa29jZWNUU3c1bXlsWF8yZ3Q2UHpFb2VIUVc0cVhaLWRLaXhEUlNvYV9uQzg?oc=5",
+          "published": "2026-12-07T22:30:22+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.724,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 95
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 48,
+      "kept": 14
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 54,
+      "kept": 46
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 173,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 5
+    }
+  }
+}

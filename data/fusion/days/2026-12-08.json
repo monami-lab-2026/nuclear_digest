@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T05:07:30+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Small Turbulence Structures Stop Large Destructive Eruptions in Fusion Devices",
+          "publisher": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYmRKZjJxOUVQLVFLOUJrbk1IYnVxV1hGUmp5Q1JEZ3dVYUV6cXBvMDRfR2JyQk1Lb0tzSUM1NFFnZkI0Z0Q1NXFrRDBabFhqaGRyZGx5anRaXzU4OHZ0OGJDdkY1NGlhaURrMzlqejJHR0R2TzhfcWV6cDJiTlRwNEhuQzF5UGhidDdsN2pnYjJDNFFwakhrNzVaUXJYUEc3YWRkd1NkUnY5QjNYV2dhVTlWOERsbnZOaXhWRGRKWGo1dmJGTjJhc1QtQUVkd9IBzgFBVV95cUxQYmRKZjJxOUVQLVFLOUJrbk1IYnVxV1hGUmp5Q1JEZ3dVYUV6cXBvMDRfR2JyQk1Lb0tzSUM1NFFnZkI0Z0Q1NXFrRDBabFhqaGRyZGx5anRaXzU4OHZ0OGJDdkY1NGlhaURrMzlqejJHR0R2TzhfcWV6cDJiTlRwNEhuQzF5UGhidDdsN2pnYjJDNFFwakhrNzVaUXJYUEc3YWRkd1NkUnY5QjNYV2dhVTlWOERsbnZOaXhWRGRKWGo1dmJGTjJhc1QtQUVkdw?oc=5",
+          "published": "2026-12-08T03:15:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.922,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tritech Showcases ‘AI-Based Virtual Fusion Reactor Digital Twin’ at KoVAC 2026 Global Media Interview… Seeking Business Partners in the U.S. and EU",
+          "publisher": "에이빙",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13TjZZXzZoVW5yWENldE9UYUF3VkZORzZrVmNFb1JQVW1MNG1XYS1qYzVBYUZVZ0ItUVBfOXhtRDJOTkgyUURsX0RRSjBQR3laYkNfREVwa092MDJhMFRnd3RSYnhKUVpqem0w0gFrQVVfeXFMTXdONllfNmhVbnJYQ2V0T1RhQXdWRk5HNmtWY0VvUlBVbUw0bVdhLWpjNUFhRlVnQi1RUF85eG1EMk5OSDJRRGxfRFFKMFBHeVpiQ19ERXBrT3YwMmEwVGd3dFJieEpRWmp6bTA?oc=5",
+          "published": "2026-12-08T02:03:51+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.872,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "엔비디아, 신규 핵융합 기술로 제네시스 미션 협력 확대… 신에너지원 발굴 촉진",
+          "publisher": "미디어픽",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aLWtYYkdKZk5sSDM3LUJTYmllX1dzU3J2S0hvYmhqSjFVWC1iWDdHcFhJcnAtay10X0FOemRRTVdSZ3h1N1VzVnlvQUZQX3JjRDhqRTRTSWQxTmxzQVhSQUwyYmxNZldBU3V3?oc=5",
+          "published": "2026-12-08T00:27:48+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.806,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "잽에너지 핵융합, 마리아나 해구 22배 압력 돌파",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iV2tfeTdqWGlWOVJEQWVoYm94eUJoQlBHRTNrUWQwMF9mbWZPdlVuTENuRUtnZzdqYjkxT1cwckc5RWQxc0pJdTNJQWphN2UzQ215czZwbEFJM1FrcVplVHhnVXo?oc=5",
+          "published": "2026-12-07T20:38:52+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.647,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Desperate Trump Media pivots from Truth Social to nuclear fusion",
+          "publisher": "Dagens.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUpFbzdxMmJQeTlHaHRVa19VLWpWOFVNdG00Z08tdEExeUR6cXJ6cWhmMFJ0RzVOaG8wMDR5cm1xOGc0c3lvcjRaNC1BXy1Qc2toRlduX0RHaURNa1gzeWpWbXg4enFFdlRXdHhNX1hNTjBsSUhZdnVYM2pZdVhQV3AtSTc0Vk4zSEFGa3BEcVZvOU42emNnVnZrMDU?oc=5",
+          "published": "2026-12-07T16:20:21+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.467,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "European Union presents first fusion energy strategy – Aiming at commercialization by 2034",
+          "publisher": "eKapija",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVhkUTg5cEF3WUNuSHJ5bUN1aE1GUzRnbUg3dEwxYm40c1ZjSkJTdWE3VXpaSDlXZmdqOGp3NGRMSHl2MTdEbnppYWdyU3FWY0JVd0I1SkUtQThjRllabER5VnctUGlnMHQzbUxtNWJ6WGR5ZUUwUGRVWmhLSlUzLXh5d1VmUDB2eHA4S29VM3lLdk9EcnRaS2R2bmpyNjlHSy1POG5QR3F3TEZOUldkYzEyWVZON2FEWHk4dFgwVU9KUE1HRHJF?oc=5",
+          "published": "2026-12-07T14:34:24+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.394,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New European fusion energy path laid out",
+          "publisher": "Innovation News Network",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmNjLUZ4NExBalZ1alpTZ0oxbnJhUzBwQWFqZTI3YnAyRDhvTy14Wm5UNVVmWmRyLXFRZnRBN3NIcmZ6VzJYWTN0VmRuSHhhVkxmblZYQmdnbExWRlFqOVYwMzR1RmNBT2NKZnluU1B5cGM4Q3JFMDc0NU5jcDJqNEZ1LW56RmJvTnRJU0VB?oc=5",
+          "published": "2026-12-07T13:55:02+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.366,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New Pacific Fusion IMG Removes Compression Stages to Drive Target Fuel",
+          "publisher": "Geeky Gadgets",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CRWNlaUV6LVRtWllQbVFGcXZ0a2xmQW81VFpwY3RUMmZwRHgweGdNcVUwS25JMFYzbEpLOVN4TnU1XzlTOHBNWjVpYWhhdUNoRjA3cFh5cFQyOHlxVm5XXzNqdmFaMmJBb2x1dVMyMEQzQ1U?oc=5",
+          "published": "2026-12-07T13:13:57+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.338,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan's Taihei Kogyo and MiRESSO Sign MOU to Commercialize Beryllium for Nuclear Fusion",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWW0tZlJrWUVuWjk0NzhGZ1oyLUNoeG1oQkJyT1NaOHRhcHFQcUxPVTktdi12dEVtQjdRNkVwTUFHNW1OXzFxRTVPRl9odjN4VmQyWmxfbWtfOFgwSk5qX1Ewemx0bXhrRldVaTJKZlFHSEtDaVE?oc=5",
+          "published": "2026-12-07T09:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.165,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "European Union aims to set conditions for fusion plants by 2034",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0VMUUZUVGlFUExsS2M2cWhVeWdud0YzbktkZDdGVGVvZ1VHSlZ5U21QU1QyVjBXYlVXZHJaa3QwZjZCNDZvZ2VZS2Y0dDAtRHlVSmNlZkdYVjVPcndPZnZtclFsOGdZRzVFRnBkU3N0bUYwY0JwMXZCTmlETDIyU0lRR1VRdFkwUWROWG5nWnQ4MEE?oc=5",
+          "published": "2026-12-07T08:46:47+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.152,
+      "id": 9
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 5,
+      "kept": 2
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 19,
+      "kept": 8
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
