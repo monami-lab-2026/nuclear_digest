@@ -1,0 +1,763 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T01:54:52+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대건설, 美터너·獨호흐티프와 원전 협력…북미·유럽 공략",
+          "publisher": "마켓인",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pSkNKbXUxcjNNQnN3Zi0wME1TNzlSMjZsWEUwclVUUV9WR1E2VUlaOFd4RERxZmc3RzB5SzJENmF6WkRxdk5LNHNSUFA4blpHd3Nka0JqM0FIVTBhOU03WHc3SS1LaVlJZWpKNUVfUks5YWc?oc=5",
+          "published": "2026-12-09T00:50:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 북미·유럽 원전 공략",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LYjY1X1NKN1dCcWNIWUx6bTNqYmRvNG9xeUk5MTBGR1A4cmRCUExaa1E3YlV2bmctYnNwNHJqdmJVNmJRNDREdkJuVGJPbFV4VGo0LWF6bzM1QQ?oc=5",
+          "published": "2026-12-09T00:54:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 북미·유럽 원전 협력",
+          "publisher": "코리아리포트",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TLUR1TGc3WkNheHVIQWx4LTR1MVFFdTB4cmNhZG15LTFlanhRZ05BUlpXbjIwdUtBMFh5Xy1ROFVXT2xwX2ZIUXcyOVVsMVhCRGpMai1meW93bFlDWlFoWm1TeXZvMWhZTWF5NmE5UjE?oc=5",
+          "published": "2026-12-09T00:55:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 원전 협력… 북미·유럽 시장 공략",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbWRJM01GcHduQ1hIS2dYb0VKWDNLN21xNUxmWGo3b1lGNEJqc0dfSzYzNW1IVUwzV0ZHTXI3Wkg0WWZMVGUwdk5lSkZpVEhGZG1sQWYyd0NSRUtrbUl6RTVQdGNmS25FVzBPb1JiNEFlZVlycmpvTzBkX1ZEWndWSFE4d0F2Ql9pN1AzdTdfaGt1c09xUmpvcg?oc=5",
+          "published": "2026-12-09T01:12:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 원전 협력 MOU…북미·유럽 공략 본격화",
+          "publisher": "엠투데이",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kc1BoaGFHNVEyOEdhUjlqNUxiU21ZY1VQQWhlajRkRTFlN2lrYUQtV3p0Rm9CYy13NG5VaWdjUkZnUWRKMi1mV091WmFoWFkySmNHVC1IRHpacWFTYi1tZ0U4NE51X3lEZzBmZFl2Zw?oc=5",
+          "published": "2026-12-09T01:13:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 원전사업 협력...북미·유럽 시장 공략",
+          "publisher": "뉴스락",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ERlJNZWRpLTh0WENKRmpTakFxWVRfYXVnZkN2dy1qVzdUZXN0czZFY3JyQU9ma1plMFhLc2xoX3ZoX0xWZ0lHZlRPWW5xRlhIQnBSNkd2Ykl3aVItWHBDcnIxcnRkVmx5U1VXSw?oc=5",
+          "published": "2026-12-09T01:14:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 북미·유럽 원자력 사업 협력 확대",
+          "publisher": "인더뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UE9kVk54cTI4TlgtVWl5bHVTc3U4Y1pqamxHWUtFbWF2dDF6dVJDMEFlODBKS3MyejV5Zjh4THZjZXdWS19US3g0VnBQUG1TU2twQTBiZzBOSjFKZkdSY2RxMWk?oc=5",
+          "published": "2026-12-09T01:17:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 원전 협력 MOU 체결...북미·유럽 공동 추진",
+          "publisher": "이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBodzFhMUlWUW0tWVd5SXRQSkFxUkxnM25sTkxseE9fREVrYXg2dWE0LWlqbVpfTHBJTjc0VVBmTXlMRjRnTGFhMU1KcFB1ZEFBVkw2aWliNE8xNnctYWxhaFpZUE00SmtNbGxMRnNIMA?oc=5",
+          "published": "2026-12-09T01:17:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 원전사업 협력…북미·유럽 시장 공략 속도",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bkFWUlZDNV9fOGJKSXdPdVdIcm5ENFRHS042RVpkN1lJc0poakU4LWxRUk9qd2pjQlRJRWdIRWtvM3VkZjVOU0JLSmRXaTQxTmRxbXlCZEJnMml3UzFfYm1raEZzaWxwYUw00gFvQVVfeXFMTTFvNldKdlNVVlpxUHJ2dHU0dzFXbE9CTTFkOTllV1hEUmlvVURUU2g0MWJTVE4xY0FGTTBWc0JpZUtFSzlHYWEybFI3NnlJaXZscWlZYkRSazlrYkhwVER5WlNIbzhrRndQbl9NOE9z?oc=5",
+          "published": "2026-12-09T01:18:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 원전 협력 MOU…북미·유럽 공략",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wYlhaMU14T2dnSTRnQjFValdFLUF6Q0p3bnJqTlIwMDNYYzRPQXVCZjVrVV9EOWFDTGpiQ3UtSEtaa2VFX3hzenZ6SXYyczQzZ0VWRmo5dThoVU5xQUFnUkx2TjVfdjlnZVE?oc=5",
+          "published": "2026-12-09T01:30:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 터너·호흐티프와 북미·유럽 원전시장 공동 진출",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1WmpZQ0p0V2JmWGRQUDV2Wk1WdzFrT01ER0l5YnF4LU1LVkN2T2JORTFmai1MenlxQXBKblBoODJRQy1oN2ZablJUYWxUdmQxdEhKN0VLcXhDSXfSAWBBVV95cUxPZjgwSVJMUC0yQWRLeHRTS3UtV3IyUTNaOFBvSmVzbjRpY2R1VUo0VElQUENLOGgxY2xjbURNVWdwbWxGWVBDalhMMTZRZU5rMWpqamxkTGhZTHRVZ1JFMGI?oc=5",
+          "published": "2026-12-09T01:30:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 원전 협력…북미·유럽 시장 공략",
+          "publisher": "이지경제",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9USURLLVV6TE10V0NHMFZKWHlPajVqbVU1bU9pUnRGUi1NZGlvX29KVm9rVnBJQ3pjV0JiaEt0NjZHR0V6LWE0S2NEY2dmTWl4VDdGLXJ5aXRKaWYzRmlUSlZFblY4cDZENjVKMFhn?oc=5",
+          "published": "2026-12-09T01:39:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 원전 동맹…북미 시장 공략 본격화",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sYm44WTV6Qks1M0VjTDNDYWdaZ3A5M1F0d0FFamt3OUVrSFNPMGR6TnQxckNjY3FBWUhrenRGWDJpUk80akxnUWwyR2wtcXdNWUt4cDFzTGpWZw?oc=5",
+          "published": "2026-12-09T01:41:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 손잡고 북미·유럽 원전시장 공략",
+          "publisher": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybVA2X1ZiUEtqWmJzYV9wT0FWZGJ0VWh1dlR6Y3pIdFVNWFdOMUJycnlXSWRyaHRqdFlKZlpuaXVVQmhKa21xV0FPa29naFkwVFRzLUFOenpoMEhCSkdXZElB?oc=5",
+          "published": "2026-12-09T01:43:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 美 터너·獨 호흐티프와 맞손…북미·유럽 원전 시장 공략",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TbWJXWnNyTWVHNGQyc2ZhR1MwUUFOdWxmU1J5Y0wtdV90RHFJaVo2NnJ2Zk43ekdhMEdlZTJicU9pTWQ1Qk56VldpWE5wbk92YzNDdFRfMzlYbU9J?oc=5",
+          "published": "2026-12-09T01:46:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.994,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 체코 원전사업 팀코리아 CEO 간담회…원팀 정신 강조",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OaEg2cWRmQ1kzd1R3Ny13SzVVSzFYTnRMNkMzYkdLR0dkM3FUUHRGell5YVZ0dzk3UnZUZ1FESDBUaFNiVE5lT3VaNkdLdFBzYVE?oc=5",
+          "published": "2026-12-09T00:32:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "‘체코 원전 팀코리아 CEO 간담회’... 한수원 “성공적 사업 추진”",
+          "publisher": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVG1TcUktZWdwYVp4ZFpHQWtjUzUxbVFlN1lyQVBEX1B1aU02NUotVVZOcVdDaXN6WHdjQ0VhbFctUmdmbFNpODdWX21Bem1O?oc=5",
+          "published": "2026-12-09T00:42:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 체코 두코바니 원전 사업 ‘팀코리아 CEO 간담회’ 개최",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nWmJQSTBZUTlqX3o2X2pCSzJoaUdnd0Exd3Itci1XaEtLazluZUZZdGh2aWhJQnByRGNuLUlyWmwwQWc3anpSa01hbC14UmZ3cWZvTDFzOGxDOXpLTHhLM1k4ejYyTXFXVnpyaklUNVk?oc=5",
+          "published": "2026-12-09T00:52:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 체코 원전 '팀코리아' CEO 간담회…\"원팀 정신으로 소통\"",
+          "publisher": "스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZd2xjNlpHcVh3XzJVWllub3hnSnpMWjdWaVdiVlVRdzk1QzBGa1lnOTd3cjI0NmNNTUtlNEdhWTlXR29EQXZITzMyU2ZxUi1TOElxZU1nTGQ4Q1pxNHBhZnJHb0Z6VmlPSDdWUzJSTDJFU3M?oc=5",
+          "published": "2026-12-09T00:58:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, ‘체코 원전 사업 팀코리아 CEO 간담회’ 개최",
+          "publisher": "시사코리아",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1mc0JnSlZXUWJyZjRKQWstekFWeVVsU19nU2ZCSUtSYUtNWlNHU0xVb0ZQQ3Q0UXY1LWh6YU1tLTY4a1lfZ3c?oc=5",
+          "published": "2026-12-09T01:06:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.966,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Work begins for Russian Far East's first large nuclear power plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant",
+          "published": "2026-12-08T12:13:26+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "Work begins for Russian Far East's first large nuclear power plant",
+          "publisher": "World Nuclear News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYk1Rcl93S3dfQ3Q3YkZ6cE9aZHZEU2dfY0NLaV9VWTdEcVRXLWZBNjJXMmc3RnNFbWVRcnNJaGF2S1R2UXVROHppRUZjVEFoUFFtYkJIbHNtVURVYU1KLWdUdWljTjNsR0NqR3ExTjM1eUg5TnQtRHBnVktDT2NuQk5DUEdTeEREejh1RjNkLTBHUHprNlhLQUFkdU1YbFFwSlgybUlUaTM?oc=5",
+          "published": "2026-12-08T17:03:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.631,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 겨울철 전력수요 대응 총력… 전국 원전 안전관리 강화",
+          "publisher": "Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FMks1dG9KNXE0cFJ6WkY3VXpiTGU4ZW16ZUQyaXA1eS1jemd1NjF5VldSQUxNM3Q5Sm05dnNCMi03bWRGMldDVXp0cHd3R1VKcXZwellSOGZvdHIzSzMtRHJrS21JVWNKbFdGeE5EYkQ?oc=5",
+          "published": "2026-12-08T04:19:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 원전 안전관리 강화…전력수급 안정 총력",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlRZaUpscndhTU9hblNsYi1IWlRKZkR6S3ljaHJNcWZoQmdjdElyYjNWelczUkhBTjJsaUQ5Q3ROTkFVMGJKMXBnMHgwdXNfd0R2cTl2RGRBU1ZOdWFSdjNLaHdOUVdsTWVLajdOY0FJemRUcGRLWTVJaXRxVXhFakp0Tzk?oc=5",
+          "published": "2026-12-08T08:12:12+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력공급 위해 원전 안전관리 강화",
+          "publisher": "뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aQjF4WE93Ul92US1rZTA0YjJNVWJvcm9ZY0RMbTVucE9YZDgwdzBpbUtBeDFkZ05jMHU4RXZNSlBWamVTYVRzeTgyLVdLeUxfOFA1QUptYWxGWTl2NG9yOWRqemJ4U0l1WUE?oc=5",
+          "published": "2026-12-08T08:19:28+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대응 강화…전국 원전 안전관리 점검",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52V2pSX3R5NGl4Szd5aWtiYVFWWmEtMUR5bTYza0hkT2VTcW9OUU9iRlhiZllfZlNZU2V2elFuaGZCWWVUdjhRcExBaUtieXl2RWIzX0VOOXZraFdOUnc?oc=5",
+          "published": "2026-12-08T08:23:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.27,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Texas makes two-year strategic plan for new nuclear development",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-08/article-8646/texas-makes-twoyear-strategic-plan-for-new-nuclear-development/",
+          "published": "2026-12-08T22:29:29+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.857,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Missouri S&T, NuScale explore microreactor development partnership",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
+          "published": "2026-12-08T19:08:53+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.718,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New Mexico begins process to revoke, reissue WIPP license",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/",
+          "published": "2026-12-08T16:56:44+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.626,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Hartlepool project accepted into U.K. Advanced Nuclear Pipeline",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-08/article-8643/hartlepool-project-accepted-into-uk-advanced-nuclear-pipeline/",
+          "published": "2026-12-08T14:44:51+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.535,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "France set to expand new nuclear programme",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
+          "published": "2026-12-08T14:27:23+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.523,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Centrus accelerates enrichment expansion plans",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+          "published": "2026-12-08T14:22:00+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.519,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tesser maritime technology placed under civil nuclear export rules",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/tesser-maritime-technology-placed-under-civil-nuclear-export-rules",
+          "published": "2026-12-08T13:34:13+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.486,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bringing Legacy Motor Technology Back Home: Westinghouse’s Acquisition of Homewood Motors Reconnects Decades of Engineering Expertise",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-08/article-8598/bringing-legacy-motor-technology-back-home-westinghouses-acquisition-of-homewood-motors-reconnects-decades-of-engineering/",
+          "published": "2026-12-08T13:08:46+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.468,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ukraine signs uranium extraction agreement with Germany's Hades",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/ukraine-signs-agreement-for-uranium-mining-with-germanys-hades",
+          "published": "2026-12-08T12:50:05+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.455,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력연 \"비경수형 SMR 설계코드 국산화…지재권 분쟁 막겠다\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTjlXMTM4bU9fMS14dTc4djVDQnNMTDRqWEN2MVRpd3RuTzQtVVhRa3Q4R1pYN1VDWlJwUDIzOUFVbWZKYnliLXQyNF9xalFIWmhCNzF2UVBpOXfSAWBBVV95cUxPYmdkU0dVN1I4MDZuWW92dWJQdm54WXpoYUdYWlhyYXQ0aVF1R29oc3lQeWVDTUZIcjdUZk5TVnVjSU1BYS11czZIcThmRjRLbG0wMGJmZWROV3pfY1UxVms?oc=5",
+          "published": "2026-12-09T01:00:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연 “비경수형 SMR 설계코드 국산화”",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpVm8xYWJjNXVuQnQ4NzFYWTU0b2VhSUFtRFlZNWZkM2dfS0dITmQyS252WXRpcUpCYmlmUlRGOUJudXdSejZxLUxzVGVUQ2hKRmNFcmpJSDRfbG8?oc=5",
+          "published": "2026-12-09T01:29:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.982,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 체코 두코바니 원전 참여 공기업과 협력 강화",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zaDhpLUhiY09VR2JvQjRITEF2WWZlME1DWE0zaVFLZlB0dEhwcnRyRllRSnZJWVNRWlZWeXE5NUxXMGFIY3JackU2X3d4anZDSm5BTQ?oc=5",
+          "published": "2026-12-09T01:04:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 체코 원전 사업 참여 공기업과 협력 강화",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzdWVkUkhTd01nOHM3UXJOeHRTVEdtaUNOOGlKcjduYndWa0dWMXNVdVJ5ZG5qTjdBeVRjOUdlS2U1ZC1BdHphczhyTC1UajRYWkNNSk4xdFdVQdIBWEFVX3lxTFBIbVFJVnlOQXFQUDVqUE5rM3FJd3VsMEVtcUF5SkpOMlNFZ2tEazNsMUpLTFBnLWo0RGlicF92cmhmSDN1MUR3N3FwYWxENXFnU19vQ00tYVA?oc=5",
+          "published": "2026-12-09T01:10:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.969,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "체코 두코바니 원전사업, 팀코리아 공기업 협력 강화",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hTHNWankxcjRwTVVEaEwya3haaHc2bUFRZ3RhNE54LUQ1TS1leUVIYU45aXRWZEc3NlJlZHd4Q2ZDNm12NXRheFdMUjJKbnpYalNMalo4RUozMllCeENfckxvNVc?oc=5",
+          "published": "2026-12-09T00:21:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 체코 두코바니 원전 사업 ‘팀코리아 원팀 협력’ 강화",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JVEZzMVRSZTZaRndxejdHMjZ1TmNtbGkwOUdTWXpBdmZ5d0w0b2xMVzVHa3R4QlRLdmJRenE2YmtqZ3pOUlBwd2NTcjZmck0xMU02blFrc2xzeVlrN2I4eVdLaWZfbzgxQzRmM1NfWWFEZw?oc=5",
+          "published": "2026-12-09T00:41:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.949,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 한울본부, ‘희망2027 나눔캠페인’에 1억 894만원 기탁하며 따뜻한 나눔 실천",
+          "publisher": "전국안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRdWQxd3VhTE1aYldQSmlkblJkUjJSNlUwalUwMkxBUGdfR0ctRENWNGxETGJUYmhiZzZ0TXRtbnVmQlBtZU1idVVabzA?oc=5",
+          "published": "2026-12-08T07:53:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "희망 2027 나눔 캠페인…한울원전, 1억894만원 기탁",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxcDVRZHpKZFdXMk9XaEt1QmcwZ1B4WW15QWtmTVE4WVdETm8wcTdPOWVLN0NoUWRIbFpkZDZHQnczOUxSMFdSbWxkUVVQTWFKd2VQRHFrTE9BSTlXNTEtcWxmVWFMVXE0SHpRRA?oc=5",
+          "published": "2026-12-09T00:06:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.924,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "South Africa's R1 trillion nuclear power plan: Can we afford it?",
+          "publisher": "EWN",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVpIQkJDX0xaRE9Ca2c4MmVPbTBPcjF3Q05XR00tZVBfc3hSQnVtdkJDYUF1RTg2RV9aeTZBeGZKR2ZoU0JtclFaem5vZHNQcnk5ZXZmd1R6bGlIRTY2QnlGX2l1OXBwYXp5Q1FhZTVzTXhQeUg4d3B6R2JFMVY0YjE0MTlidzVWMlhmaWo4b1pETGRETnQxX0dR?oc=5",
+          "published": "2026-12-08T06:10:31+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "South Africa's R1 trillion nuclear power plan: Can we afford it?",
+          "publisher": "EWN",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0sxSTFoLWs5UTgtaHNLcFVkOFV3UUs0V1JVSGdsTHdFaEw5Q3VidXdDTmp6alRydHl5ZS1HOG1xVUF4RHMxdUhXWHNDRjVxMndMZzFSaHpPNnhLVVlaSFJGdVVQazF4QnVySEVWWGl3cVdnT01OVTNFcmJhYVRHUEJsSWxVeWlseDdiRQ?oc=5",
+          "published": "2026-12-08T22:45:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.869,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "One year later, plans for Kansas one-mile underground nuclear reactor are still on track",
+          "publisher": "KMUW",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUZva0p6WFhTRUE5aS0wWExSUm5na2RXSVRqTUpmMEp2WnhpQ2V5U0szOExrelJkMkZKYTJSQlppSDl5ekhhOEc2VEFuczl4VVdCcG5wSzhaLWhROWlfczZCY09MaE1RNkFuWmhLWmJzNmtMODlFV0RjQWdUMkVxV24tTjIwVklUWFZBT0ExZWFPVVhfMmdncVFPUDNoX3VWeG1qQ1c5dFpTU0NMNGFmMWUzZ3AwVXA2R3pV?oc=5",
+          "published": "2026-12-08T08:04:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "One year later, plans for Kansas one-mile underground nuclear reactor are still on track",
+          "publisher": "The Iola Register",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXBwMG1MaXVzZkZ2dmxFVEdGa1lTLUVWWHBVYXd1S2dBSVNWTDB5dG01cXFvb0pEdzF4NzhSSFppQmxQM01hS3haZ0lYWXh3TXZWaG84X1BBVmxMMWF6ZkM4M0E1MGgwdjZ0ZjR6Ul9hVk9ZRUVNemtjVVdzOUxoTEs5bkp1SlNVOTBBQ0VwSms1a3Bnd1l0WWdvU0ZKMVVvWDRSYTJMOHNXWXpURXVtbWlBM2JHV0FOYWp5REhNWlhUSTZWUVh2Mk9RY2o?oc=5",
+          "published": "2026-12-08T22:41:41+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.866,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "미국·프랑스 꺾고 이룬 유럽 첫 원전…UAE와는 또 다른 도전",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOU0pvSFRiNGs2LXVuZkdtb3FRbTBlcDQ2S2RqbFJtcjBoZzl3eTFGdVJONHZ1UXZnQjBIczY1Y2dxa2NSZUtwSFlkQWlVV0FlZUJLOHlVcDFxcFRLZW1rQUFpQzE5MGF2ODNj0gFwQVVfeXFMTW9yeTlqNC16WUo3MERjanF3S2NJTTNVakMyZnZyaUJfbkh3bHg3bktNMHlxMmtJYXA3N3UwUTJDWlVCZ3RMMEVmODY1RHVJam9Va29idDltM2ZDVDFfbVkwWGZfWlJhRGl0bWJMQU5Ubw?oc=5",
+          "published": "2026-12-08T19:05:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "미국·프랑스 꺾고 이룬 유럽 첫 원전…UAE와는 또 다른 도전",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vcnk5ajQtellKNzBEY2pxd0tjSU0zVWpDMmZ2cmlCX25Id2x4N25LTTB5cTJrSWFwNzd1MFEyQ1pVQmd0TDBFZjg2NUR1SWpvVWtvYnQ5bTNmQ1QxX21ZMFhmX1pSYURpdG1iTEFOVG_SAXBBVV95cUxNb3J5OWo0LXpZSjcwRGNqcXdLY0lNM1VqQzJmdnJpQl9uSHdseDduS00weXEya0lhcDc3dTBRMkNaVUJndEwwRWY4NjVEdUlqb1Vrb2J0OW0zZkNUMV9tWTBYZl9aUmFEaXRtYkxBTlRv?oc=5",
+          "published": "2026-12-08T19:05:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.715,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Westinghouse Proposes 2.3GW Nuclear Plant for Saudi Arabia",
+          "publisher": "SaudiGulf Projects",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMi1ST1Rlc3JSVmtzVGZ6Ym00alpSZ2NfUVN0UUpCcVN6VHM3Rk1LdGQzVkZPQzByNW9IYWR3aTk0WEJJeGhRWkpNYUFKeDdkdHktQXhJdHIyc1lIVHNmZXBMVU85aGxXOTJGSXJGcFVGX1UtQU5DeXY4a2VGN3M5UXhiVmxhVV9WRndMNDJfWUNMeHVCV2kxT0Iyb3NCdw?oc=5",
+          "published": "2026-12-08T16:14:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "2.3GW Duwayhin Nuclear Plant: Westinghouse Advances Saudi Arabia's Nuclear Construction Plans",
+          "publisher": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFNJRXhFOVFyTXpkT29VcWx5bVZ2WnpRQUhHQ3ltR1BBYUhXOFBLc0ZxdlF6aG1vMkNRb3V5MHctdWZjMFB5VGVucFp5enRvUDhaNFU2ZG5Mc2FzMmwzR1prN1NPRXRJRWRWdXJyb014TURWbERYX2wtMXhLNmhSdVNDRTNMaVdORjBEMW1VRlczc3pndk9wMUdpY1RTUXhGOXV5bzN0QWgzblZjeTRodDBtUHNWbzVIZkw4SlpldEJybzBqb3N2eg?oc=5",
+          "published": "2026-12-08T18:01:52+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.672,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "France announces plan to build 8 more nuclear reactors",
+          "publisher": "Laodong.vn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnFZZUFFajBlV05ZYmxyT0c1dzlFa25MR3VjVThOeFE3LUgxbTJoTUlOckhfUllxeHF6RnR0enkwbURqRUZ5Y05rbTVzb3REVzh3Q3Q3RmI5M1Jhb0RkQV9SdnB3dFZpMjIzR3d4anY3d1o2bkEwRS1LLWNiY0FUcTNtay02alJ4S2V0TkFVVzFvU3JTQnptc2loNGdzV2M?oc=5",
+          "published": "2026-12-08T14:00:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "France plans to build eight more nuclear power plants",
+          "publisher": "blue News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGhrVmNjYUFWTnJka2FvNmxOLVF1MkxGcGdnZ3B4R2tZZG5TaTFCRm9jaFdYVnNEeUx4RzhzSkN0YTktOG0yaEpUTjhtVFRwYndJY3A2SUZ6bmxRTmtLRjVHSDJZR3Rwd0EzWWFEbmY2a0tJcFZGOHUxd1Jpcl8wSjl4QVRKRnhYcGtqWjZuSlQxYTMwTDNLZjNrQQ?oc=5",
+          "published": "2026-12-08T15:42:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.574,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 한울본부, ′울진군 성금모금의 날′에 1억894만원 기탁",
+          "publisher": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlaEJZdVNTOF85d2p4YzRQRjFOT2lFbHBZQ1pHdkJZQjB4YW1wM2ZBWnJCTjdoX29NaTg2Tm52X0k4bVFrZjdqUWpjYUliLWw0Y0dmQ1RMRdIBU0FVX3lxTE16YXNRSlY5TC00bGJIWXVMUTVoclBwcGExQjc1YmZMcDV0RXYxdFYybjlhSG1kWkJtbC11bVFHSHlTeXpSTHBaWGowYnFmdW5NUmlV?oc=5",
+          "published": "2026-12-08T04:49:43+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 한울본부, 울진군에 이웃돕기 성금 1억894만원 기탁",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrSi1ISEkyVDk2RHNRWmdaUkhVdDd3UjJtSFVUbW84bzBheDdjcldMZVk3MWRRazh2QUhBMFV6OVZfcld2bV81NWxYbWlxRHViaHk5SG9kZFk5UQ?oc=5",
+          "published": "2026-12-08T14:17:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.515,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 겨울철 전력수급 기간 원전 안전운영 점검",
+          "publisher": "미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKWW1IVTdZaUptaFpqLTJfbG1xYmpKX2N2dnI3R1BLMnJCaWdzWkFjZHVETTROalpwWXRBSnBReW9BTFpsNGNVckNFWC1hU3d2TmFFYtIBWEFVX3lxTE5vTzF0V25rTlRUY1ZyX3ZxeDVFeldMaTMwU2ZFTHRXQUxsblFFYU5vREFKMkhBclcwOVpWSjhVcUhET3hLQjNwYnI1Slg5bDJMV2dQc1k3aDg?oc=5",
+          "published": "2026-12-08T02:09:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 겨울철 전력수급 대비 원전 안전 점검 시행",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FTEhfdGxqUjRLNXN5OXBZNlRTcGtmaU5fdTlLUmVFUGFlS0N5UHN0WTc5MnVFUGM1Q243MWYxNjZEcXBFUDB5b3BycTJpZnBQWldnT3YzZmdEX1VaYy0xSlpqTjlXMFkwRVA4eE9QSQ?oc=5",
+          "published": "2026-12-08T03:21:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.06,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"SMR 상용화 속도 낸다\" 원자력연, 사업 전담 부원장 10년 만에 부활",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2JjZ0RQaEp4TU9tNjJPTWRXWElLVDJJMHJtUDZkZzFSZ19qeFNGMDcyTDI0NHl1T1dRUmlGeVU5RmJpelhqS05kWXQwYkNQWXMxVF9PWnl1UkhpSlVVSlJPTXAzUXZlSC0tWDVhUUJPLTJzaGF5ZUVkc01wNkROVm1ROA?oc=5",
+          "published": "2026-12-09T01:49:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.996,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대건설, 글로벌 원자력 시장 '적극 공략'…해외 기업 협력 확대",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12LVNwU2h5N0pwNC1FSVVzZnEwdmpLZ18wRmFtQ0JvMm5pR05IQjctWHdNUzh1RGN2ZzNCUE55bFRiVFptZVNSblNqMi1YSWhTS2dCNmQ2X0FNZlQxemQ5SEFXR2RTUGFWMlVqWENTNzE?oc=5",
+          "published": "2026-12-09T01:43:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.992,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력의학원, 한·중·일 붕소중성자포획치료 세미나 개최",
+          "publisher": "메디포뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KZ1hiLTloZXdaZlRESHZjU2VnZHRyUTE0dnBxeUpVLW4tNHN4ZWFKMkk5MVlfX1RNbEJXN1pBel9xeVV2aWxHeEhIZ2NKeWVPbFZob2d6X2pjS1I0aXRPdmdwRi0?oc=5",
+          "published": "2026-12-09T01:37:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.988,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "체코 원전, 수주 넘어 성공적 완수로…한수원, ‘팀코리아’ 역량 결집",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12QjVINW5JbENDQUZyZ21ab1hROG85dVhvcmE4TERvLWx0SHg3VDdpekZzTEdEa0hGaDQ1dFYyT2hwS2R2Q1REb2I5ZUNTUGF5blRmdG9ScGd1MlBKQW51SXhXX1VwMk5XOXBGSUNjYw?oc=5",
+          "published": "2026-12-09T01:32:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.985,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 체코 원전 사업 사장단 간담회...협업체계 점검",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mTEItazhONTJIa2ZPU0ZtRjlQYTE2bkxocjlpOXRSUHhIaUZRbmYxbHFNNTdxVEVWVmJ1eGZBVDU1ME93bmsxZmVCN2Y5TFM2QV9qWU52TmZQYVU2bEpReUk5eG1oZGtvZDRMLVpuUDg1aUXSAXdBVV95cUxQMXJtd3BfSklJblJ6bF91YWtXdlN2eFV0TndnVDhFQkhBV09hRE9LOEhxYVYxcEtoWWVrRGVYTkdRNzNtUzAxVmpPVVYzOWdkakxHZ081UkVCWmtJd0Q1RFpxNElaX2ZkdGZia21tcDJZUTF5Yjhwaw?oc=5",
+          "published": "2026-12-09T01:31:48+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.984,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Korea Hydro & Nuclear Power Moves Up Czech Nuclear Plant Construction Bid Briefing to Dec. 10, Proceeding Separately From Daewoo E&C Agreement Termination",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtNkNEdkgtbkZwalFod1JCcm4xS0RMYXQ1M3drUy00RHNSR1VXenUtb3A3OXltQ1ZUV25KQTkxYU1ZRTlGWE5mcnVZcjI1UUpGRnlKY21xMlpMMlFZdVpmQWJNSklxV3V2ZXozTlBqbUZRVGtKS3c?oc=5",
+          "published": "2026-12-09T01:26:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.98,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 94
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 51,
+      "kept": 30
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 74,
+      "kept": 65
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 164,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 5
+    }
+  }
+}

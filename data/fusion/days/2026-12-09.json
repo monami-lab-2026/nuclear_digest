@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T01:54:54+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시, 인공태양 연구시설 국비 1631억 확보…사업 본궤도",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iVnEzLXdiaUluU1NkSU5XSHpmaHB3cVBUX0FfQ1dfdnN3N3BpVFA3RFZ4MksxWWtTVWJHM2R1ZHoybzgxOTJIbzBsTXZOS0JCRkVIcDdJeVBPOGZfZXYw?oc=5",
+          "published": "2026-12-08T23:46:04+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시, 인공태양 연구시설 국비 1천631억 확보",
+          "publisher": "IPC종합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdDV6VVBPMDRXeDNmdXNyM09XS1RhUTZGcnRIYkNGbWcxY0Fra0Fja0Vod1NQeVFOd1dvYUl1dG1iQ2xGVG5FY24wSFpVWmdfV2JyRVJja0Q2RDRDQWVUY0tNcHNvT0xE?oc=5",
+          "published": "2026-12-09T00:10:59+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설 국비 1631억 확보",
+          "publisher": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRdnZnYnVSUzE4bWliMHRON1lyN0tZVDdfdnA3cUJLRl9kZmh4VHFVUHNGUm5ZQmFoTmlTSkdtZlRwSkd3X1JRV2s3NEhiLXdHeXdmTmNkRk5jelE1LXlod0lyM2xWU0RudGlGNUN4MA?oc=5",
+          "published": "2026-12-09T00:20:16+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설 국비 1631억원 확보",
+          "publisher": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQ0FqeTVQUnlHNzVZUEFYTldSeWRjV29kTlByY3BiMXFHMlF1eHZ6SlA0R3dldS1zWXdqa3N2cWUwNmNQNHlBdUhrRmlJdVFGZXNDNVUzMlFoSW9ub2hjMXpBc090VU12OXJaSA?oc=5",
+          "published": "2026-12-09T00:21:41+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "광주특별시, 인공태양 연구시설 구축 첫해 국비 1631억원 확보...사업 본궤도",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15RXlpMDk3QWo0UWdGVUZrR3lCX291LVJpaG55Z3k0b0ZFMXFIR0Z6R3kwSXRtT2Z5STFLRUJzS0diRDgyUUJrOTJOdE05c0lENHNMdUR4RmpFdw?oc=5",
+          "published": "2026-12-09T00:21:52+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시, 인공태양 국비 1631억 확보",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04N3Q4QzdtZG5mQ1lNWmdybkVnUWs0WFNEcmNWSFZTc3h0ZWhSNW9LeFlLbkxONWd1MmdqVVBvMXZ4dWZ2QjY2Y3RVbUlCS0g4SEQ4LVE1WHpKT01K?oc=5",
+          "published": "2026-12-09T00:25:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시, 인공태양 연구시설 국비 1천631억 확보",
+          "publisher": "데일리스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RUHJrbXUtSWQzdDBsdkRwOXpSa0V1YkJmQ01KR1hHNGFISEdXNnNHQVNaNTEyejhSckljb0dubU9YYjNfTFNZVENxVVpxeXA0VGY1dW9rODUxYXItamdSU0F0VENqRG5DdWFKZHpmRlBHdEYxT0RDa0ZIONIBf0FVX3lxTE5nenNRdUxlczl0X3NfZTk0YXh6OHkxeGZSa2pDUEJmdzJ4emlLTXhLYlBnUjQ4YVZtTVBrS083WXZ3bXNLenpTZW9zT1hlbGpyQjJURElFbGhxOUk4R0VubVY0OWUxYzJLX1JIRXBnZFg0TmRpZ0tkWFRrcFdkUnM?oc=5",
+          "published": "2026-12-09T00:30:01+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설 국비 1631억원 확보",
+          "publisher": "www.sidae.com",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tbnlmYXZLU3MxbnJpY2ZiT1pWRGk0ZzRNUXdCUTZYTC14ZzYwaHVaZmRlVXJHQlprLVhkamFIc2NJbEtxemVFVFJNY21WOG5IRmoyTjNCSjdwZUFYQ0E?oc=5",
+          "published": "2026-12-09T00:36:34+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주시, 나주 인공태양 연구시설 첫해 국비 1천631억 확보",
+          "publisher": "LG헬로비전",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzMmNPV2RzUXFIeGdTNjF0dVRFcXBOQ3dvY3d1M25XLVlqTHRoUDFnaVJLQlRvOTY0SDNRdXFKQ0ZfSE80QVU0cXBlQXNwQklydHdUbjFSX3VXUWdwdFRKOERxelhnZk5GSkRQYWJ6Mnh4QdIBdkFVX3lxTE5zRnA2SmJFckxWd2FHQkpuTVRLcUt6YngxZGF6bWJ6enV3XzdkN0NPeWltVVdOZnVxQWJwUFFJU2Zzc2RXOXBreXJnd3JaY2ktaTd4Z2E3OG5Dakc3bklvMk1WZEJ3YzlvSFFJWXpqSm5vWmVWaXc?oc=5",
+          "published": "2026-12-09T00:38:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주특별시, 인공태양 연구시설 국비 1,631억 확보",
+          "publisher": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53T1I1UHlPLVA1R2pmTEZqdU5JbGNhZVQ1OHJDWS1tLTVWRWd3bmVQWkRpRjBINnZVYkZHaEJxbnJQenp5MmtRMEpDbkI5a2VxWTUzeFBiTldoaGN3OEtuOA?oc=5",
+          "published": "2026-12-09T00:41:29+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주, 인공태양 연구시설 국비 1천631억 확보…부지 조성 속도",
+          "publisher": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Pbkkyclk1SVJVWVJoNEx6emJMdklPeEx1TUNwcHRrOFpBQXBqdWJVUmdpTjNaUW45V3Jrd0t0MjBrYzFXTGM0b0QtQ2stUnE2T2tvR2tFVlpESzgxZmJ0bmNBU2RGV0ZMdkNJ?oc=5",
+          "published": "2026-12-09T01:04:49+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주 나주에 인공태양 연구시설 본격 추진…내년 국비 1631억 확보",
+          "publisher": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kQlN1dnExSFJkdlpJVFE1X2FGV1UzTjFOaXRTUjRTelp4a1RlWDNLWFA0em1yUjd1dzZQMEozM2tBR0hBR29reWxxanVWaEZT?oc=5",
+          "published": "2026-12-09T01:05:24+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주시, 나주 인공태양 연구시설 국비 1631억원 확보",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uMEVlWklBU0hRR0pZeEVKenlXb1M0WWt4YkNVajhJQmtteWxrRXhSSUFTdGVPZFpzOEZoajlZVkhoejBySm1xamw3VHR2ZTc5ZkpHTWhuTFNldThpOWhtSGFFY3h5QVFtUDN3?oc=5",
+          "published": "2026-12-09T01:17:52+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 3.974,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 내년 국비 1631억 원 확보",
+          "publisher": "https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dDc5MHhlT1FmTFhrb1Bia3B3S3oxVlJScnBCMjNqZ0ZtdWFLVU1BUGZ5TzltY2FDX0cxc2tWLXF6WXZMbG9KWEl1a0tmMzNTNXBZcDZCSnNOTXhtSVhLcUVMR2p0RE1U?oc=5",
+          "published": "2026-12-09T00:04:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설 첫해 국비 1631억 확보…구축 청신호",
+          "publisher": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UNFc2Z2d4VDdwNDl1bjNMX2pSQ3NXbmxCMUFZVGEzYThqNElITXY0SlA5WTVkUnBMems3RTNKTWs5NjdnVTZGRHpqWGVKNGdpRURGUzNfZ9IBU0FVX3lxTE1PYkc4dVc2YzBVWk9xR1dYR21RSHJSMHRwMXBOZTFoY2RrQzBlUFYwLTduLVZOV2htWTF5RnpNSmVFZ1hPV21lME5MNjdpSHlUNHg4?oc=5",
+          "published": "2026-12-09T00:25:10+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구 시설 '본격화'…예산 1631억원 확보",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0NEJmNEZjeWZ6aDBsdV9JN0VTX0x3ODJhaDI3NVR5VTYtNXpMWl80VGlzNXc5UWJGUUxTM1pWYVQ0Vm9mOV9Lc3FwOV9YTm44cGN6a3VMckY1QXJQYXdKTtIBeEFVX3lxTE85WmQyZzR3SFlvcUtwa29YSldxNXBIZTlpc09weUhwSnpLMlg3ZXhfRmxUUGRnZmVDSnM5TDhoMS1xM2gyaUdlRm9wRGJSc2dhRXV1M0d5eVFUclQyWk1Gc2UwbTA2bHBEa2xFNTNuS1ltamtMdk5QYg?oc=5",
+          "published": "2026-12-09T00:35:58+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설, 첫해 국비 1631억원 확정",
+          "publisher": "MTN 머니투데이방송",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMbVJvR3hkR0V5YjRvem85bjhjTUJ5ZS10aGoyMTdxcGN4eGR4OEZmeVRWa2JTclpkWFpmNnRhei0zNmthSWF6X2Jid3NteXM4MlZzSTZLNGktUTZPelBj?oc=5",
+          "published": "2026-12-09T01:08:07+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 3.968,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주통합특별시, 1조4813억원 규모 ‘인공태양’ 연구시설 구축 본격화",
+          "publisher": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyYzlSdDhEdTlVMG8xdTZ0SU9EV09xbGJaT0hCY2xtZWN4eGN6RzduUWl2U0tabkFJQl9TZ3JtUUNWQ3N2YWhuZXl0UGFidV9fWXhKRnNrWVNhcmhDSF91YXlqZVU?oc=5",
+          "published": "2026-12-09T00:39:18+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주, 1조4813억원 규모 인공태양 연구시설 구축 시동",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQZ2JxcFpCWnVfQkxySlZwTElFU1BpNFRQMkdRNm45YlJLb2c0LXRmOWo5MU1zeUt5RmtGM2FfNmxzWmVqWG8xT2lqYU1qd2wwUUNNZERLTkpkT2Q0UnFyM0JoRU4ybHFyb0Y3cTg0R1U?oc=5",
+          "published": "2026-12-09T00:42:10+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시, '1조 4천813억 투입'... 인공태양 연구시설 건립",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YkNZSHp0dUtmRHRfRmF6T3g5NkRFNGRSNm8yNjhwOXBQSVJ1Vks2Nk1mVzlXMHMxdmhwM2NqQmVKS0xJX2huZ0szN24tR2s0Y2tBYUNuY3E4akpGUlpGYUQ1YXBGVGtqMzBRd2ZWYzDSAXRBVV95cUxNVnNBWS1USTBTaUQzaFBOcnB5RmtPWlhVU2dxUkZDMVdDVTJ2SDdmY3JreTZVTEVsSlJ2ejJHRnBBd0NuR0ozOG5QMU1EOFNaTmZsWlhZNDdNR1RzbzVjWVh2SkJQMFlsMDlubDNtbm16NEl2dg?oc=5",
+          "published": "2026-12-09T01:23:20+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 2.978,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설 국비 1천631억 확보…2036년까지 1조4천억 투입",
+          "publisher": "남도일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RRUE1aEEtby1XUXFoaW5RWmY2OFFncGo4Qk9CZXZmR1llQmIyaUNTcGIyNjdhbFptbC1HMHRSdFdmLWM5Z1o5RWYtZUl4Q0E5elRFZGw2NkRQQlRPZFpGbTNFNGNmcnBzXzN4dNIBcEFVX3lxTFBMWGFXcVRzZXptZ0dUcWc2bUo5bHRBUUd6aUUzNjI3dUlGMHdTZlB1dVBoczJfeDJaeThvTVZPVkxfZ1hRaTZiUWNpRDlOVjZyVVUzNlJ1aWZpYXNKM1lsZTZ6UFdNSi1oXzFRYkNoYjY?oc=5",
+          "published": "2026-12-09T00:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 인공태양 연구시설 국비 1천631억 확보…본격 추진",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSElYSmdhNDRQbGNXUWh1NkhUN1l5YmVmZzNJaVJadkpmQTgtYkxPaFlTcGF3WDRGckRvTHBpdjlMenBzai0tcTR1Tl9yWmtkQ1NzT3NRSWFsUHPSAWBBVV95cUxQaXl0VU5Da3lOazJTYTZWUjdWUC1CVnFtZF9TUm1iX2VYOEZURFpDOEM5OHBhTXZIR19BQ3lka3FJSU5XQ3NVa0p3dGlIY21WS1U4a0lGS25oZzV4VjJyZ08?oc=5",
+          "published": "2026-12-09T00:39:44+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.948,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인터뷰] ITER 사무총장 “AI 도입해 핵융합 구현 앞당길 것”",
+          "publisher": "미주한국일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkQ3BSOVlWRVhEUTZHbGRsME1Vb051NGtZTWNJbXlqcmlWRXl3TnVnaW9JbHVKWmFkbWFVZTFrTUhjSkhldUU5M1RhRkdnSHBHQWx0ZzFn?oc=5",
+          "published": "2026-12-08T05:41:06+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94NlRHb0cxOTZkSnBFMGpHOGctU1VPeXBRRHlpTmZYT05MR3dOZk5PTkx1bTN1czRDTGhUMzI2enhfUmxBN09YTVNjY2pLd2hLMGc?oc=5",
+          "published": "2026-12-08T22:00:04+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.837,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "정부안보다 더 따냈다…나주에 뜨는 인공태양 국비 1631억 확정",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85SFkzOU12ckxGUy0yWGppcm42NWtSUGdGQVN2TkRjd29uOVUxWUJEZlNZLTZvamo0MjdxRG8yNG9sY3lsLU5XS0lYRmg4RG9rQnfSAVNBVV95cUxNdGU5WVc0TDkxb2JpLXY5eTJESlc1TnZ1N3BnOGRZOUhJRXBXaHV1NVl2RlBGVHI0WGo5VW5RR3JlcFN4RWhtVXRMOERzLXpNdmN0NA?oc=5",
+          "published": "2026-12-09T01:09:23+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.968,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 구축사업 내년 본격 추진",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sNDZnXzY3VTEyVi0zelNuaVVPS2pZYWVyUTZpc0VPclVjZEZuT3AwWEgyWlNpb25HVkFrcTFyNVRhNXRZNENTX3hxSE1vaWI3MmxEdnluZjVmZ9IBWEFVX3lxTE9ycnFKRG90TXd1OGJ2b2tMc1hjQUR2S0hfakxIMGNLZlNKalBZVktXWnl2d29MaVZIUy1FN3pGV1BXN29GbmZCbGFVTGJIcXNBTWVISGxkRmY?oc=5",
+          "published": "2026-12-09T00:59:41+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.962,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "1억℃ 견딜 부품 시험한다…전남광주 나주 인공태양 연구시설 국비 1631억",
+          "publisher": "퍼블릭뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91YzFyMUdFemxwV2RjZjFMcEZ4OF9XUmJ3bVNtQjZhaGxEN1pOVXBHQ0pnS2d4clZjZ3VzM2tVY0tIWTJZLXBrUWFsN1c4X0ltNFVnVjJJYmVEYWV2U0RYdWszRE82UzMzZl8w?oc=5",
+          "published": "2026-12-09T00:31:34+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.942,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER to Accelerate Fusion Experiments with AI... Targeting 2039 Operation",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wNGdJMTVaTTcyYlFCdHVRVjRPQWpibUVJbmhVaFV1OF9HV1ZtNFRxODVNUnpBRzlyUk9YczFvUDhUMlF6YmcyOXRTaU85ZmVLM0VUSW1FWWtTSXlXdk9xRkN3?oc=5",
+          "published": "2026-12-08T23:40:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.906,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "ITER, AI로 핵융합 실험 앞당긴다…2039년 운전 목표",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8weXkxWFQxVF9TNzZ4dEEwMHJNTTI3c08ybXhvc2l6OUpvdHdPQVZ4X1A4ODBWdjk2ZnFMalotX2k3Qkw1T055RkdvMA?oc=5",
+          "published": "2026-12-08T23:08:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.884,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "인공태양에 AI 심는다…ITER 속도전에 국내 핵융합주 들썩이나",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QYlJXZFFVUEcxMGtKRXQ1XzdyVC1XWjN5OFhjY1gxb0RKLVhkYnZ1blNBNktrQzl1aFJ0MGZMLUhIM3JrTGJWSENOUlgzY3VoTGFnazVNTld6cWRnMk5fdTRKdTRLelE4ZXBVaGhsLVAtejdVdm9F0gF3QVVfeXFMTVBiUldkUVVQRzEwa0pFdDVfN3JULVdaM3k4WGNjWDFvREotWGRidnVuU0E2S2tDOXVoUnQwZkwtSEgzcmtMYlZIQ05SWDNjdWhMYWdrNU1OV3pxZGcyTl91NEp1NEt6UThlcFVoaGwtUC16N1V2b0U?oc=5",
+          "published": "2026-12-08T22:14:51+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.847,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美·인도 핵융합 기업 및 기술 결합…상용화·공급망 협력",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhYVEwWk5ld2k4aEtvXzI5ajVZM2VIbFJJS1lZSl9qM1IxUWY5QnJ3VW1MQmR5WHlEalFrRWktWW9jbTNZT3VvS0NlVTJtVVBRVXZDWDd2QnlyTlVEdUQ3Z3JrYno?oc=5",
+          "published": "2026-12-08T20:49:16+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.788,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전기국가 2035⑭]",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QY1dlYUpMcEFXN0tvdVlsNVlyc3JRWGg4VG5MdkNtWmZhaGxhclZVVTlmb2V4Zk1KYUVyMTczMU96YVBlZDlVZXN0bEkyc1l4Tm9kSw?oc=5",
+          "published": "2026-12-08T20:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.754,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Liberty Fusion and Pranos Fusion Sign MoU to Advance U.S.-India Fusion Energy Cooperation",
+          "publisher": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoRUpzTTZtTko2S2h4aUpoSGZvcnlpbk9pWW9PX2xZaUNnanRQWmJPZjZUaUJ0WVVoVG5pN1VuZ1lfc3BjZ0JsN0g5WTlOZVNGZnJYZTM1RlFvM0JhUVRZT1BnRQ?oc=5",
+          "published": "2026-12-08T19:52:30+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.748,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Shanghai startup says its HH70 tokamak held plasma for 11,339 seconds",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGxjaEE3YkIyYTE0Q1g4NmtRcGdJbGR3VGVYaUZBSmt1d1NtU3ZUQ2pJd0Nfc01aNHh0a19lU1dLNk9mM3BsMTV3Q3pzSThzeF9yQUFMTFNYZ3dzS0Q3WmxwT01MTGVDY2F4RHlBN24zT1RndEoxTWNVT2hwb1VQWEtpeURScDUyOUU0SjVEUGpJN0U?oc=5",
+          "published": "2026-12-08T18:22:07+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.686,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
+          "published": "2026-12-08T17:40:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.656,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Britain leads the world in nuclear fusion because it is not in the EU",
+          "publisher": "The Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeE1QbTNzcmJPcGgyOVFRR0g2VHBZTVBGLVd3bzdRdFZ3Um1zc2dyVkR0WlpCdzd5ZTZ1T0p3S1c0NGFNZ2ZfZ2RMcndYOW9mTHQ4T3VkcUQ3LVpOeVRsMTR4dWU1bnA0aklCejY3LWxVdmI5VlppWWEtbjFjTFQ0b0tmTkpsRE84ZXNTM2ZKSkh0eHVtZkNuX0M4eHVaRl9Ec3RBanMzOA?oc=5",
+          "published": "2026-12-08T14:27:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.522,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion energy in a crucial transitional phase, IAEA reports",
+          "publisher": "Enlit World",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJESnNfMUZJUmR1YjBCcEtnVTlNVC0xU2RNeDYtTTlQcU5SZGhBakJvWG9jY0FWNjFOUlBJMDFBMEtnMGFHMHpwZVVncDVFOGRCLW1vRFY5eGFiZ0YtMmpGMzJ6T0p6WnF4ODhoZ3hFS1NaUjlHdm1Xc21sODVPNlFEUkhhZnliUjN0bEZ5NXNQWUg1?oc=5",
+          "published": "2026-12-08T13:27:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.481,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Why Does the Sun Never Run Out of Fire? ☀️🔥 | The Amazing Science of Nuclear Fusion",
+          "publisher": "YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0aTF1TWtyZi03TFk5RkZXRlMwNU53NGpSTlE3VFdGTUpwc2JNZldtWjNGZHlWenBPSkJIeDFMcnB6SW1mQnNqY0JtOFRZZGFfQmJqR055UHFDTDFa?oc=5",
+          "published": "2026-12-08T10:34:55+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.361,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Helion Energy Fusion Reactor Faces Physics Doubts Over Energy Loss",
+          "publisher": "Geeky Gadgets",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54VWk4dHFraldIQlE3NGtZbGdqQUR5dHU2d0VwTFhjU2ZJZFgyTGZYYjIyQzBnMGk5RFV1MUNoSEtubUw4c3F3ejVwajJvaGNSbFZSMFFvdW1ON0xLM1hIRnhUcDBwRFdmWVFDdTNlMzZieDZyN1gyRWxyNTJtUQ?oc=5",
+          "published": "2026-12-08T10:14:03+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.347,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Key 'Artificial Sun' Component Delivered; China's Controllable Nuclear Fusion Concept Stocks Surge to Limit-Up",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BNkJoR3dGYjBub2dsMVVjWkVLU0swWUtFTzctczVha1NEUU1vS1pqLVl0R0dJZy1LX0tGckwyYUFKcXBPMjk0MFdla0VHSDQxQXd0UERXVzJydzlOTXp6S3JyRFBHdF82NWt5aXByVmZnOG5fekE?oc=5",
+          "published": "2026-12-08T06:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.174,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[이슈분석] 나주 국비 149억 늘었지만 인공태양·SOC 제외하면 493억 감소…생활 분야 사업비는 10.5%",
+          "publisher": "세계중심나주뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iaS1UcnFZZWgwSFczdGtIbThiNXRCWVdFSkY0dVpjWUtWQVRkNzdjbGhHaEJXMzhNMTZ1Z0tDQnNTTFJDdDNhRGxwaFJiOHZPemJlR1VsOVR3R09JTDEzS2k4dUNpTDBhbkE?oc=5",
+          "published": "2026-12-08T05:47:38+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.162,
+      "id": 21
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 32,
+      "kept": 32
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 32,
+      "kept": 9
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
