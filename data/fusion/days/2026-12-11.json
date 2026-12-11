@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:06:28+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"인공태양·반도체 일자리 창출\"…나주시, 175개 과제 추진",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CdHRkYkc0UmNKellORno0UnJFcVNHdy1QSFd3UFhfc2swYkI3NW9OVGN3U2dET0xaYTJQVERuQktGTm5BX1d6ZFFodFl4TDl0a1hmaHlVVVlNeFVPSlBGStIBeEFVX3lxTE5sWE1mbTVIb0xPZVM2U2lEZkVBMnZBNDhTSWg5OUxvWGdkaTNwV2pldHlkWERWeEU1ZUtBSmdQblA4QlVsRURRQzZONHhGdHd3bExqV1FMQ1N5YXBMRV9zZXJaWVEyeEItNWNkU1NKMnV4QXpMb0x2Vw?oc=5",
+          "published": "2026-12-11T06:26:11+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.93,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification",
+          "publisher": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3BpbTJSOWZUMl9MTFQ0UjMtVXVVNkhOM0NGRVFjVXJNRGJMeklreXVwQndmeFB4dFRTLVJjeVFiaXVBY1BnRm5rdFctRFZsb0tra3lSMS1tMVFmR1d5Sm9uUVNPVmo0UmFQdklaSjdFc3hISTVIVnM4WFJPN1pOT1VJX0hYWjdyTEdocFVqdFlPVlhiVDBPbW5rQWJJdUJEbzdqeTVMNA?oc=5",
+          "published": "2026-12-11T01:02:10+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.705,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "프런티어 AI ‘STORM’, 34초 예측 넘어 핵융합 정조준",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81UThDcEFBR1g4QU15Y0swY2Y5aFVtZEwwYjdOX0RKbmxGdko4VEtVMWFISVotNmVRbVd4LUVJTm1NamFIT0FPdzJYeDNTRUlVNlFpRmJUei1yanRmZVFhTkhvYy0?oc=5",
+          "published": "2026-12-11T00:20:13+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.676,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "PPPL: Unlocking a Decade of Data from Fusion Energy Experiments with Machine Learning",
+          "publisher": "HPCwire",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWFMVk5kZGwtQmx3TTYyVURUUFBhcV9XU1FHd1Q4Z3F4X2RIQVBLTk1BTkMzcm5kRnBVam05S0doSndZLWVMZDktc0V0UzQ1OWNMbHdLYTBubVdfQVdoSWthUWtNQ3pMN2h6UXIwRkQtZUVpTnhjaHprYTZoNzFCdkVlN3dmb0s5d1hHZGM5NnRjWjNCbTV1ZUJDUUtKa2lyRGVxWVN0WkZISlFqYmhfZllKSGxsRDQtQWtMNU9lbw?oc=5",
+          "published": "2026-12-10T22:23:08+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.595,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Shareholders to Vote Monday on TAE Technologies Merger",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ21CZ1p4R0NyVGdKOEp2dzhUTXBLZHNoM2NnOUszZVh6TVgtaHlmNW9hTDdDQUc2MFVuSGFINEtGWnN0YlBXUmdmZzJFa2VLQ1k2dk8zUHROeURUZzdNNXhzUGYyYXNXeW5jLVppUGhzRGxMajVxY1VZZGF4YWlmd1N1eUs3TXhF?oc=5",
+          "published": "2026-12-10T21:22:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.552,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "日, `핵융합 상용화` 57개 기업 연합 출범…철강업계도 대거 참여",
+          "publisher": "에너지프로슈머",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42Ym96eFZHVXNoLV9sb04xOEo3bmVJcFNLa1V3eGwxZkNuZ3J4cWZkeHQ3SGxjaFlLTG9hb2JYajZidHZHSXpqNmk2VF8?oc=5",
+          "published": "2026-12-10T20:57:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.535,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Claire Ward marks West Burton demolition as STEP fusion site enters next phase",
+          "publisher": "www.labourhome.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHM3aUtVTGh1dGEyZVl1dnVLQUpfV2ExMG1sUWNHMVBkdjRDTE8zOTVvazdmUUNDMkxvNFJTVWMzbmpzYXNLVVo5bVBKaWZHVWcwTVV6Nm9Vcy1GT29NczBMX25xeGlLZTlhNm4yWElBNFZMMjV6M3JibXM3bkJXNGlBOXpoN0UxQlRLYjI2U0Nsb1BWMFQ4d2g0WVhtb3lTRWdDRC1YUmJubVk?oc=5",
+          "published": "2026-12-10T16:46:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.361,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zap Energy Achieves Two Major Milestones on the Road to Affordable Nuclear Fusion",
+          "publisher": "SciTechDaily",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmFzSEpkVWJVUXF2NHlfMVV0TVVoemZUUHVqTVRuS3ZfVW4za0k5V2ZLY2lITDFIYXpnSFNoOHRBZTRadkgwYS1TLXhGT1NjTTlYRDNDTEtVbm5jVHhXT1JYVXJkaDlWZlViLTBlYzR2SnFKZmlodmcycGN2U0lMbHlvWjUtNWFjeGJGdHJoMHlFZWdYVXJPVmVITWFlODFjT1BBUzlzcDBaX1E?oc=5",
+          "published": "2026-12-10T16:01:12+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.33,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU spreads fusion energy bets beyond ITER",
+          "publisher": "Science|Business",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
+          "published": "2026-12-10T15:51:54+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.323,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "영국, 핵융합 상용화 기술에 500만 파운드 투입",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OOW8wbjRPVWRESW9KWTJvVE14UmlsTVgyeGpuMHMtbGNjWmpzemRxOHQ0U3FpZWljV3hxY3ItLVJuM25FNlFZdHdQX3BOLVNIMnNpc3hKMTRwbHVDU29FVlo5YnI?oc=5",
+          "published": "2026-12-10T15:13:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.296,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Energy Singularity Sets a New Nuclear Fusion Record",
+          "publisher": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSjcyVnNqWkZoT0xGd19SdmxWSUtPc3hPeExCY2doakliLTR1WDNDbzgxMGlLNlI2Sm13NUtGbHNXSUhiUllobVROVUxuM0JRRHN0QWNxOTNUR3dfblhKVkJhQ1I3MEZhMjdkY3dUOWxlbzFYd3VrdUVhcWY4RzE0TnRaUlVxekF0TUpfVHJoWnh2NXBDSnJETmdSZGdvSUN6VDg2LTdvZmdPM0JndkdidG5MSkVFRjdzdDFkd1Bn?oc=5",
+          "published": "2026-12-10T14:25:31+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.263,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "£5m fusion energy research hub to open in South Yorkshire",
+          "publisher": "DPA Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2Y2VlZfcGxlR0NTLWE1Q1hZNEdpSVdIdXBVVnpKMmU2WTFTam5IaGpCeGV6azhDZURZQTVObV8zRkZ2MmtGeWdoNkNtbGxhTWhXU3BPM1RCbGJDcjVFX1FRcFYwZnp0bkpCQ1l3MHVkc3BRbmhORjJvaG9xRzFsaXJSMlJrUDRvczdnelkyTXYyaDd6R2FqeU56UEdFR1VKSExJVmh3Wkg?oc=5",
+          "published": "2026-12-10T12:20:02+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.176,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[뉴스분석:나주 인공태양 국비확보] 핵융합 산업 생태계 구축 박차 가해야",
+          "publisher": "https://www.theleader.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nNl9hejVybFpIX2xLdzdIMXluMXc4bmNwNzBRLUczTHo2WnFmTHVWR3VPUkdJUVN1NHU1UzhsWnlyLUtab2ZlUlR4Z1NDdEcwaHVTWlNpZHNrOGQzYkRZVzhnQ0JSX2wyT2xPdS13?oc=5",
+          "published": "2026-12-10T12:04:18+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.165,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Advancing generative design for next-generation nuclear fusion reactors",
+          "publisher": "Innovation News Network",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFFJUDRseS00U1VCQ0kxQnc1QUIwZ1JLYmRTbUU5c2ZId05UbktsMXJxdVN4a1BKWjdwOXJlbEh0MUpHX1JDU09CY0V6Qy1hR2pzRXZhdlJPTm5HSFRVSU5PR1JmdTVLRV9ZUGYyS2ZCTXZxU3k1akR5NHg2UGVlYVV5ODBPS3VlU1JFa0U3Q2xSWkczMlRNcXFqYWhxbVFyQmh3Y2s3WlpKdGdMUk9aWnhhZzcwdkF0TkR1dVU3cVVHQQ?oc=5",
+          "published": "2026-12-10T11:42:53+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.15,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ranking Member Jamie Raskin Probes Failing Trump Media’s “Suspiciously Nonsensical” Merger with Nuclear Fusion Company Ahead of Shareholder Vote, Says, “Like The Rest Of America, The House Judiciary Committee Is On To The Trump Family’s Gam",
+          "publisher": "Sierra Sun Times",
+          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPQ1l0ajJQeUgzQXNPSDN0cExtOE4wVERaY1FaM05WdzhPN1RRTXRtY1ZsNXFoV29EdmtpOEpEOHhILXFFVi1UQUpCa2ttRHU5VUZJRC1tdlhUR2ZTT2FlX1RyMWZVZmFDQnNlSzIyMkkyb213c1IzUUlHNkVFaC0tM01TbXBqVi0wYmJJaGtPeEFWWGtlYS1nOXVlT1FCeXRvbVRINXJkOUVLYUFsODloYVNpTnNrbTk4QlAza3Z2dUV5akZjUlNRWVFpSW41dnV2OC1SSExDRVRzRm8xdmlvRmdlaGFMWno2UkxyMVU4TXNsallQUC1leEY3XzFfRVd5LTF5OVdrbktaUDREM0dJTWliWGZxcHJzWmY1ejVoQkZDS0RrR3R3ck4xNnhzM21mREVqNlUyaWtuMVB5T2lVTkVXSGFidTJ5YkZDaFZITHdPUU0wXzk1ZUtxTkJ0d1ZGM0w5RkJmUXdmZHhkS2JJU2Vrb0NBaVFDUldtRFd6cGd6aUtvRlI0LS1LRUhzRVkzN2JDc1Y2YktZUTUtOHBiNUpZdnBHbmcwSExnZ2tzWlRzN2Nq?oc=5",
+          "published": "2026-12-10T11:22:54+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.136,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zap Energy Clears Two Tests on the Path to Fusion Power",
+          "publisher": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sQVBpbG10RmtGNU52OEhDZ2Z4WHF0a18yMmNkOGlhdEMzNUNYNFRpcWpOc1hzTHpoRVk4SW0xc1BsUkctZUVGY3FoOHRjYWw1cmFZQ0tibmpDWEtHRk45b2JQMDhXdWVQNVNBM0xhVQ?oc=5",
+          "published": "2026-12-10T10:47:29+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.112,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "In Search of Resilient Materials for Nuclear Fusion",
+          "publisher": "KIT - Karlsruher Institut für Technologie",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZk9pa3lkNkJXc3lya0FZZ2kxT0ZOZkpXNkJjWjdqeGt2X2xNUzIxZ21ta3BVZW96Q01tZWN6RFd4dnlUclR1cTdqN1d3ZGNfWWlZVHMzQkdxOGxhWW5WNndRbTU4aFlUZkZjbjF2aDBLOWEwMHJKaHBGa29pcGhJZUxVT0dWZmZRNzVZLTI1UnZnXzZBZkRESGRR?oc=5",
+          "published": "2026-12-10T08:51:56+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.032,
+      "id": 16
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 11,
+      "kept": 5
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 32,
+      "kept": 12
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
