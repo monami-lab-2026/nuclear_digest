@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T08:15:45+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "WHAM reaches ion energies greater than 2 keV",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8656/wham-reaches-ion-energies-greater-than-2-kev/",
+          "published": "2026-12-11T18:05:14+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.409,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "'Artificial sun' reactor fusion reactor sets new world record",
+          "publisher": "Daily Mail",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEVpQmpPbDNoTG5UR0xycmlxUGhOOGRqbmtiQWozdlpuendrZy04UThHLXpJM0RPSEN2Wk9DSjUyRldRS29QYklwTjBqQmVwc3JiT193NnR5WW1PUXI1Q29nX0lOOEpQYjI4anZSenlSYnlqT0Jsa2NKS0dmSDdxTTYwUmUxT3ZVTDRXOG9wY2pRWkdUdUtkWENCM2lVQjFyaGc?oc=5",
+          "published": "2026-12-11T12:54:22+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Nuclear fusion world record smashed by 'artificial sun' reactor",
+          "publisher": "Daily Mail",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13U01xaXBpX29kWEVTa2VCcW5udFJlajdJOFE5bTVUVzNHRFBLcXpwLXZBNmQ3Z3VaXzVIOTdvSW5sc3BxemZwSmRIaEljZ2FkWjNpdDM2U3ZNN2Z4bkZB?oc=5",
+          "published": "2026-12-12T03:07:29+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.786,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Britain plans to convert West Burton coal plant into a fusion energy facility",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVdISGNoR2JvTlZiSFU1MzFvZWpITXVMZzZBZnRxMEo0YlF1NnR1NV9SYUpWM0l2RmdUaGFPVl9KZ3JSWHlkX2c2OXFhUXd5aTJLeFVaTWlDUTJhQ29fRjRzZ0NJRlN3QUdpTHV6WHMtQmZkMmwzZkJKOThFcllSeFNfSEtNdTVqZVpUcUFfV0ZxdS1vUC1jV0RvZjlobzNIWWtxNEVzNA?oc=5",
+          "published": "2026-12-12T07:51:44+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.983,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media & Technology Group (NASDAQ: DJT) Faces Defining Shareholder Vote On $6 Billion Fusion Energy Deal",
+          "publisher": "Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzhwYW5CaHQ5Z2REVFlCZkdUUEJDSjBHYnZZUU5DNDRZc2VCMUZ5UHp0bWdtRDhGOVB5bEF3djBKRlc1WVBySnhybW9KT2Y4OFdDaVExQ1NyMVRvLVRlVGd0Rm5YQ01IM05sbDlDekVpOW9Pa2lfWUtaazFTN0o0RldNamZBNnhpdkZoNFJkWklkWHVJa3NkZ05pY0FyN2ZkN2NlWTBQeHE4cFlVNjA0bkM5aXd4T3BtYnFxZ1dBejBHeGt1Sy1oZWRGTE14ZjdiYk1oVHpNV19GME1JV0JLdUs2dmFmUUE?oc=5",
+          "published": "2026-12-12T02:33:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.762,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Researchers Get a New Computing Platform of Their Own",
+          "publisher": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1JXTERxeEtMaHhSNTFLaU9ZaE5nVjhWakI4bnpwODE3ZkhvOEhQUTV0cWRVZjd0TFdVN0tSZU5rZ0ZkUFlJXzVEbTF5cHZMaFlfelA0MlotdHNwYkFZeTFPUzAwZXNqUDJrM1l6d1RfQ0pINDRnem1DUEJrRjRwNV9sTFJoQjZ1MmpyVEVJcmVSdEVJd3JGaVBwWGJCQlhkT1NkQkZnS01PS2t3MXhUTjdnVlk3d9IBtgFBVV95cUxPQ1JXTERxeEtMaHhSNTFLaU9ZaE5nVjhWakI4bnpwODE3ZkhvOEhQUTV0cWRVZjd0TFdVN0tSZU5rZ0ZkUFlJXzVEbTF5cHZMaFlfelA0MlotdHNwYkFZeTFPUzAwZXNqUDJrM1l6d1RfQ0pINDRnem1DUEJrRjRwNV9sTFJoQjZ1MmpyVEVJcmVSdEVJd3JGaVBwWGJCQlhkT1NkQkZnS01PS2t3MXhUTjdnVlk3dw?oc=5",
+          "published": "2026-12-12T01:25:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.715,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Building Reliable Measurement Technologies for the Future of Fusion Energy",
+          "publisher": "UC Davis College of Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHpGb2Jpc0JQbnJKbnFLU0M2TzZLbHV4YTdqZ3pQdTFXUU1sdC1fbktNaUNsT3hDS0hneEhwcTBGbjlIZUtQVlJRMkp5eXFOZ3YxMFo3X2I2VmFfNFVjTk1KU0tRQlJtNGttRFNtLVp2X2tLc2VqSGtsRHkya3JHVlpjYllqSFRiejF3cUM4Y3k4UnlXTnZMWDUwNUdFNEhYdlE?oc=5",
+          "published": "2026-12-11T23:58:17+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.655,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion reactor in China smashes duration power record",
+          "publisher": "New Scientist",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanRla1llU2pzVVVLdF9MQV9sUUtMZWhiVFg5bTNKNXVaT0ZuRkFRVjlmVV95MFZLY0hrNTd2Z1VDelo1TWRlZ0pzbld6V0ZTTVlvMVdsUmlhNENaN0JzU0NTb19ZVVBxdHcwOEtPYWJZZXVXSHhONXFoSUdOeUhoZnd1bUUtbkdfMEFqNTJEZWl4N0N2SDNoWUd4ZXVOQllF?oc=5",
+          "published": "2026-12-11T22:01:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.573,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China's HH70 Fusion Reactor Sustains Plasma for Three Hours and Nine Minutes, Company Says",
+          "publisher": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLZlV6akpWNUhGQ1JnQWd1REoxdjA5MER4YkdGSjJjbWZtdzMyRzBsajlMZl9ITFhrQVVYZF9fU2g5ekFuakJiR3pGaVVhRUlmN3d6YkotSFJHZWNvX1puVmo3amNxUWUyd3ZKVXpBQWJGNVljc0lWa3RvNlo?oc=5",
+          "published": "2026-12-11T16:10:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.329,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Can nuclear fusion power rockets?",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTBfakM1bEw0SG0yWEpKcU1La0xpbU84R05SOGlKek85SzVzTE5mN0RNT3dUWi04RjBGTGtlVnl3MmVtdXQzdW9XU0R6dXZRUVd0NjJnVE9xS1FVa1Rlel9uYzZnY2VLOEpyM3JpQk1uUExoNkN0LThNUjgwWmMzVm44aw?oc=5",
+          "published": "2026-12-11T10:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.072,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China's 'Honghuang 70' Fusion Device Achieves 10,000-Second Run as Industrialization Push Draws Capital",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zV3h2MV9mbU51TENGRVNxRmliaDljM1A1NXExUGFKYU1ENS1HZnZ4cEViMzZfLVNGMGlnNnRnOUdJMnlKQ29YWEtISlNpcldjT1Z0VGpXa2JDTEU4UFBSOWx1eWZEbE96QkFONGp3dzJ1aTFSOHc?oc=5",
+          "published": "2026-12-11T09:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.034,
+      "id": 9
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 0
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 23,
+      "kept": 10
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

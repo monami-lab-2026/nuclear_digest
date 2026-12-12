@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T08:15:43+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIUWplSUxFUERCMEZ3WkhmM2hfRVRvQ0NaeVh4UnFDbUV5eEVDVkZCdDF1MGg2M3g5SUVMa0gzanNPbjYzelZXNmZhVWp1N01ucURSM3FHRGJOa03SAWBBVV95cUxONmpUUzBoY3U2TTdqWkM0N09PWnN6RE9yTUcwSHZrcHhOeEtPVFlKVGhPeU1PWlB1UmtsNjhFSXlXQ1NiREtEU1lLUHB4emlIZ2FMUEJEbGltTjN4eGNOSU0?oc=5",
+          "published": "2026-12-12T00:05:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lczFFX3hhUkZuVm9CZURRaTlfeDhIYU04X1BLMnRTTHYzdTRsNlo4blFSOGR2OWtPTUpFMkpGam0tcEwxcU5VTjhaNjZfYmRzYmc?oc=5",
+          "published": "2026-12-12T00:05:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원전 '팀코리아' 균열 막을까…이달 원전수출진흥법 발의",
+          "publisher": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JM3pGUzZLQ1FzNnBvNmR3SjdtbU04WmdYNU9TMndvaEpaN2dMMUZkdkREYTdYQk5ITmltbzFFbGQ0cHRGODZOQlVUWEN4SVRaUGtN0gFYQVVfeXFMTkNNM0FJSWJmWUVqRDhFS3BaTTNNMUM1U1l6aURtYWVQNmw2b3ZuYzZTMXN2ZEVERURkVHV0RV9RVUNodll6SVlJNTRjdEx1UTJLSlFSdVcyWA?oc=5",
+          "published": "2026-12-12T00:59:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전수출진흥법 이달 발의...팀코리아 균열 재발 막을까",
+          "publisher": "M이코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laHZkRUtUVXd2aC1MWERYMzNPZHF0NGROUVZyMjFoOVN5M01aZ1E1NXJ1eGhUSDBRUEFwNzBDekdxUHo2bzN4VmJDTXpKeE9FN1l6WDRKOVQ2UllMeGQtOWxPMTNVVVk?oc=5",
+          "published": "2026-12-12T07:02:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.949,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인사] 한국원자력연구원 ('26. 12. 12)",
+          "publisher": "산업인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYWJrejNZbDk0TmNzNmZsWG9fSDRYUVBTNms5Z3hzanQ1NTZTbFlfSmhsRVF3NmV4X2FNQjBNMHkxU3ZkQUpFbGp2QWMxTUQ2MHpiYjI5ZV93TzVHVkZFMVE5LXBMdjVLWGhrN1dn?oc=5",
+          "published": "2026-12-11T08:27:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국원자력연구원 ('26. 12. 12)",
+          "publisher": "산업인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pTTZ3MTdVMmF0dHBYSjlZVmlkc3hvTVhYREdNQ1FaUzYxcWFhaEFpcHg4T25XZkVnM0tGbTR4QWNGemdvbzE4RzJDSkgwUlV0Vi1aN0VaVUpFX3oyTVZ6ckZfeFJXNXVmVXQwQWZrYw?oc=5",
+          "published": "2026-12-11T08:27:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국원자력연구원",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nbFZjc0h4TFBlN2pUV0ladkpQUC1wZkh6ZE5oQm9uV3pXUGhacXBvdWlyWDZIWDNRR0NrZ2NkQktXajZ1RjBzUG9nLTB6aWhaRGZqbkhwZFJTOUs3MXFiZ0dwMnp6SmRi?oc=5",
+          "published": "2026-12-11T10:12:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국원자력연구원",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzbnY1Q25ST3lpVk5SdTV0bVhQbXo2dHA2b2FDcGpsemJBQnIzVWxDR3FUTmhudXg3THd6QmVvbjZ2MDdOSWprQVZ0bTByQ3RXdS05Zkx5Ukh5akRvRmpfdzhMZFJHQQ?oc=5",
+          "published": "2026-12-12T03:44:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사]한국원자력연구원",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUXB0WkdLeDNRVm9fQVV5Z2dzV1VFb3dOQ2VjUDlZRXBxNzgwZmIzSTdRQUw2dFpvcDQzRW1yZ3dNZlEwb21Md095cFdmTlN3YUJfY2JTbnVNdDUzUnRVWU9DVlVBaUnSAWxBVV95cUxPTE8wbEMxRlVPX1pBb0cwWTlGemFnYy1tc09tSWFwNmlweTdZOEplbmMtYl8xQmRhNmNSZl9yWXU5OTBoMDFOVl9tamVObVZ4SXJmQkh1bmgtUGtWZUMyaFRITDg3OG9ONEZzNG8?oc=5",
+          "published": "2026-12-12T05:08:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.87,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프, 빈살만에 약속한 원전 지원 보류…\"이스라엘 수교부터\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDREZnaURtd1BiTWJ3NkZGUkh2MnVJSnBEMHRGUERDY1Rxam5KLTdqVmYwdjRFNkhiMTJ3TVVMZXZFSm5nS0lpaVBaWEN5U2hSRnM0M1pxVjdCSHPSAWBBVV95cUxQcmpYUVFQYlBuUkFnRWdzbEhSckVxLXdfUzE3MlVFUm01YURpSjhCSnM1a0NEQVpoY3hOWHl6NnBBZHlackpwbWNweVZKMVBRTjNUbVdKR1Ytbk12bXBVNTg?oc=5",
+          "published": "2026-12-12T01:39:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "트럼프, 빈살만에 약속한 원전 지원 보류…“이스라엘 수교부터”",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JaktPZlZjc1JCOEdPNU1jSTRtUjlMZFdVWHZnZWxFQjdDVDVvbV9rRWZZWFNBbXUzaWxqUUFhNUQwclloRWc2OTg3bWpFdl92WEpRQ0pBMncwelNjeXF4djhvQXYxQQ?oc=5",
+          "published": "2026-12-12T01:47:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "“이스라엘 수교가 먼저”…트럼프, 사우디 왕세자 빈살만에 약속한 원전 지원 보류",
+          "publisher": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByc1JkZkFaWjdhZU51LWtoR3puYVpaRGdrS3JQc3l0OU5EaTZvamkyOFpaRW91d25HOGtBRENSbHlnRnl4TmhKOEJMNlhZTDFJNHNxTnBn?oc=5",
+          "published": "2026-12-12T02:04:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "트럼프, 사우디에 원전 지원 보류…\"이스라엘 수교부터\"",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lNHhoNlRBT2hTaHVMWkJQWmU2emkxNU9acG5pSXdVUVJSbG9BMHBHSlppdl9UNFk4SXZMYk0xaVZnV2UtbDdsa1U4ZGtYV2JNRmVvY01QX21wdGNxVGpVX3hoWS1jcEU?oc=5",
+          "published": "2026-12-12T02:31:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.761,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Preferred location for new Dutch nuclear power plants named",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+          "published": "2026-12-11T16:27:31+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "Preferred location for new Dutch nuclear power plants named",
+          "publisher": "World Nuclear News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVV85LXphbFljam1zMHBaVllLb3RTbzlYTU9VTXcxQ3lxT0Z2cW1PSlBYak84aWtWRmVHeDlETjIyVDJYaUtoQ3pBQU9fUmM1U2hENzF6VGpxTmg3czN0OEV5UHotNGJfNDlackhPVUxibGQxbnZjbG9yYnhYbUktZUNBdlo1eFlRYjRFWllqeUFjMHB0b2lqajA0Y1h1R2lqZnZTVGNB?oc=5",
+          "published": "2026-12-11T18:50:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.441,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+          "published": "2026-12-11T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        },
+        {
+          "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+          "publisher": "International Atomic Energy Agency",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUndQZ0ZzaERlaGllTENxa1FGUmFZZEJ2aVB2eG5mNEdZQzR3a1Qyc0RHNGlQbGV3WExFZ21UR3FxTldpa0h5bVdMMWVCNFdPOXB4VEZRMHBBRmk2XzZ0YnkyTUszMC1pbGswWFE2VzJsUHNPZ1pYQjBRdlBPazA1SEN4MUNFeU9WUFV6UjRGQkVhZmpUNnJLZUREeFVwc2NWQnN2SVAydElQdV9uSDlhekw1c0JuUGo5ZzFNUkdTNG1fN0pScnl0NGRmNEVONERQQzhMQWxjSDVPN014?oc=5",
+          "published": "2026-12-11T15:30:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.302,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프, 사우디 원전 협정 발효 보류…이스라엘 수교 압박",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmRVZsTVM5T0g2UDNPUkJwU0xKOVV1NElnRWxWQVVzc0RsaC1UX1pNTGJ3eEN2aWtFR3pucXlpNXdaRDNDTXFMbFR3cw?oc=5",
+          "published": "2026-12-12T01:47:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "트럼프, 사우디 원자력 협정 발효 제동…이스라엘 수교 압박",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ejBGb1VjaElPNmVhTGd2emhtWXd2NjhYQVRqbzU5bTJZc2NDVi1qUFN0bGhtMUl4RU9fQjJGdDhvMXR2aHlpczZUMW9BWDBYMlBNWU9qOFQtSkdjdHZONVd1eWVGNG12dE5Icmtn?oc=5",
+          "published": "2026-12-12T04:55:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "트럼프 \"이스라엘과 수교해야\"…사우디 원전 협정 발효 직전 제동",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zWkpYRm80RmJVQTdjdjZzbWtkT2F0TTMwODU3XzZObWtrYjR5X0M4YTZQRVBxZk1MeFRVNjFpcVNMbTR3N0Fld3VnTUJZc1dmYm95Slo1VGs?oc=5",
+          "published": "2026-12-12T07:06:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.952,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경북도, 원자력마이스터고 전교생 184명에 방사능방재 교육",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJeHR5RzlVZnpJaTZBdE5mWl9GU1VwdWZqclpQeUtIakdjUVAxM19kNl83Y0FUTGpWMWpvMTJlUEwyZmdqZzNHZEFhc2xHT1RaU01BVEdRaFZlQnNZRml4ZXVsNmZtQQ?oc=5",
+          "published": "2026-12-11T08:18:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "경북도, 원자력마이스터고 전교생 대상 방사능방재 교육 실시",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YSmxnNGlpdVN2NG5JMHA4aTdHR21vbjlxbWV1UFFLcjFlRXBSX1BJRmNDYkFqNVpOZ1U3Z3FWSC1uM2VtRlRNX3FMNVdpNUY2N0tfSmt2bHN3cVoyQ3ZzNjduaGxsT2diRkRrOWFOVnhyQQ?oc=5",
+          "published": "2026-12-11T08:31:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "경북도, 원자력마이스터고 전교생 184명 대상 방사능방재 교육",
+          "publisher": "OMATE 시니어",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SUlB4ZFNNVEdHcFduOEV2bU11dTdiVzJzRmU3LWlTVmQ3eVk2UnNlR2VtT1k3WXZVOWJQcTh4Q0ZNUFRFUWYtNnJVYW5LdHUwRlpva2dJNEh2V0FJejJfRV82MlY?oc=5",
+          "published": "2026-12-12T05:01:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.865,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What the mines left behind: Understanding the past to protect the future",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/",
+          "published": "2026-12-11T22:54:13+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.61,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ontario Awards 10 Contracts to Southwestern Manufacturers to Build G7’s First Small Modular Reactor",
+          "publisher": "ontario.ca",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRjMxMTBPd0dyY0cyS05RRGcweHJMMXJlOWhET3h5MWllUnZ6WGdXTUxHYTM4QVB0bmFmV1VwbGhjbHRmUmxubHBkUk9FdDM3RTN2RFNoTTJwWHRVcE82cVNvSWRfalYzQkVtbUFVaUFSN2hZdVJlQm9KcmtaaTdJM20yOGstb3dYSGRMUlVOM29pRVFCSHRwRnJVLWdLZXFaT1dKYndfeVh0aHZpY1JydklYM0hpSkZ4Tk9HYV9ncl9xcEVEdDZQdlpYczRSV3pvRG1jOExCNldPV3JrTG9j?oc=5",
+          "published": "2026-12-11T16:22:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ontario Awards $8.9 Million Contract to Newmarket Manufacturer to Support Construction of G7’s First Small Modular Reactor",
+          "publisher": "MPP, Newmarket–Aurora",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWVlKREZrSlZpaDB0VnJZOVlmQWhwQndad0t5cWNYWlRqVGN1UzNUSWxoLXJLUHFrWU5BenlxMEo1SE1ib0U2MGs5WDdIaHU0NVpjaWpIZFBBRy1HY2F6SnN6VlF0b3ZpMnFPSFdqUUF3ZllvQ1RtcHo3OTVKLXhpVlNxN0hfa0JUT0hhaGtzaC1mMmZmSDhKNGRUZk05Tk9FLVdaU2U0RTNsM0NuMC1zeHktdGU3cjlBQ09tN25BSDVxYjM2RVJQUVNKbUpDQmpmamxWYzlSVTltbW16emgzUVJGa3FabDdHak5v?oc=5",
+          "published": "2026-12-11T18:55:58+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ontario Awards Contracts to Southwestern Ontario Manufacturers to Build G7's First Small Modular Reactor",
+          "publisher": "ontario.ca",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaE5TdktUSWNOQzN0X3A1Nnk1d1ViZ1NJVkNxQTM5b2VFWW4tQndCcHN2X3dOV1YwTmlIZmpHTWZPZ09oaWd1c1NhU3VRVDcwb3VFTl91b1UzYWUzbUUwRVBMT0hlNXZJaGtuM1ktb1Rkdl9ZaS1pblFzQURIbFJFRFV0N0M3VUlSQ0Zmd2ZTMWQ3UW1keWF3YVRNSnZUZHJCWHFQdjBBcjFMVEttZ3RpTksyU0tHYjEzUUdCbFZHTHdTQ1JzMTdjejd1Z2t0SGtuazVLY0tjVjR3ZS1TU3RF?oc=5",
+          "published": "2026-12-11T22:49:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.607,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ukraine signs MOU with German mining company Hades",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/",
+          "published": "2026-12-11T20:52:11+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.525,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
+          "published": "2026-12-11T20:03:45+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.492,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "WHAM reaches ion energies greater than 2 keV",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8656/wham-reaches-ion-energies-greater-than-2-kev/",
+          "published": "2026-12-11T18:05:14+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.409,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Supplier Showcase: BCP talks human factors engineering",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8657/supplier-showcase-bcp-talks-human-factors-engineering/",
+          "published": "2026-12-11T17:53:23+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.401,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EDF takes EPR2 programme final investment decision",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+          "published": "2026-12-11T16:08:03+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.328,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\"",
+          "publisher": "프레스뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11YV9JbHB2cm9GcXdudWEtb0tBTW81Z3BOMkZUUWxJbVB2eDNja2FqYXIwSThodUdKcEpuNG96Mll5X0FNanFzdW1WaG16ejlkaUHSAVJBVV95cUxNdWFfSWxwdnJvRnF3bnVhLW9LQU1vNWdwTjJGVFFsSW1QdngzY2thamFyMEk4aHVHSnBKbjRvejJZeV9BTWpxc3VtVmhteno5ZGlB?oc=5",
+          "published": "2026-12-11T10:45:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\" |",
+          "publisher": "시사파일",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nMTNaQmlsaF91SmNwZUhhSElXSkpheUdFYlVDYjJYS1Z0TFYta1RKNWNsZTZjVm92clpJa29RN0kwd2pDYXREcW16ZzNhbFg2U29wa08tbkF0M2I4cnJCT0lZdm5zWmJEY3NPN0F2SGdidw?oc=5",
+          "published": "2026-12-11T12:08:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령 \"두코바니 원전 차질 없이 이행…체코 신규 원전도 협력\"",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKd2VLOGttNzA5cFNaN3pVXzR5T1lqMkRneXBvUUYtajdZaFYzNlozWC00M2hvWGJ5RWxCblpsNmdrRjdKQUdzSzlWYWw0SHhYdUJSQ0hWbnQxTm1MRzBEZmpVU0RuaXNaOUduYg?oc=5",
+          "published": "2026-12-11T15:19:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.295,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Dukovany project remains on schedule, say ministers",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers",
+          "published": "2026-12-11T13:48:20+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.231,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New systems, equipment support cleanup missions at DOE-EM sites",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-11/article-8655/new-systems-equipment-support-cleanup-missions-at-doeem-sites/",
+          "published": "2026-12-11T13:15:44+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.208,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Westinghouse, Hyundai E&C sign Kozloduy contract extension",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension",
+          "published": "2026-12-11T13:01:48+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.199,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Hot tests completed at Lufeng unit 5",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/hot-tests-completed-at-lufeng-unit-5",
+          "published": "2026-12-11T12:51:24+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.191,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이 대통령, 체코와 두코바니 원전·첨단산업 협력 확대 논의",
+          "publisher": "대한뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zLUZtcmp1NTEzVE8xMVQ5WWNyOGhHa19sMFg5YjF5cDJWQ3NFY1N5blZfa1ZRSUFLQ3kyS0FmaEVObFFqRXVxQ2dfTENPaDVPd3JGbUYyZw?oc=5",
+          "published": "2026-12-11T13:50:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이재명 대통령, 체코 제1부총리 접견…두코바니 원전·첨단산업 협력 확대 논의",
+          "publisher": "뉴뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTE1GZDd6SjUwWkpkbzVkd2hiWVZwQXZZVHdXLUdncEM5UlppVGJ5NUhzVW1IemhxR3hNakx3eXJxZ2tnQ2pjb1RUMy1YT3Nnamh2UEJ2akNkT0EwWW4wQWdkNGw5dw?oc=5",
+          "published": "2026-12-12T07:45:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.979,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 기후부-산업부와 '재난안전관리 워크숍' 마련",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aOTN3RHFNUGVmT1MxdXpyM0hZM2JYWDRxYmZndDF2QVNpaDhCWWFiSnRXd2FNNUZUM3o3angxSXVfRzNZZUxodnZrLXd5U3BPWlp3b0J2ZGhBc1VmdENQSzMzZXdhZw?oc=5",
+          "published": "2026-12-12T04:59:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 기후부·산업부와 '재난안전관리 워크숍' 개최…재난안전 역량 결집",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1YmRPRnQwZ2lhdTFROGl6c2VLcHVLdTZRYU95VjFGNmNhNEhhbG1PNUZuVmVsanZ1NS0yZVVnT3lxRW5zeGJJMXBNMVg0T1hINjNnZ24tMGNFRGF6anQ1TzJLbVZ6ZlhfTHc?oc=5",
+          "published": "2026-12-12T06:52:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.942,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vietnam and Bulgaria exchange experiences on nuclear power and flexible power systems.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0RYOEtObXJfZEhUbS10OVJ5ZVpvQXdQVXotdXRtcXItbDlzNGpWTjhueHE3T2c1b2hhakJHMEtVdmhPbGg0blNhVEVoTVVVd0RHT2VNWENjTFpSemxvLTZDbndOWTZHWEMxTjlnY0kxOWVTUzN0S1Q1RURZaEZ0dFBjbVNzMk1OMkVRbnByb01zdVdlRmNza3dLODVVTUI2ZEFQQkd5TWs?oc=5",
+          "published": "2026-12-12T03:55:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vietnam and Bulgaria exchange experiences on nuclear power and flexible power systems.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGxBcURtS0c3N1R3UEM0a3A4dmtQTGk0akNiaUlYN2k3ems2YW9PRlozWnJscmZoRzFabE9BZVpISExuMmNheFdxZmNWclRoWFFZeWdBMHpxMlZyX2pVVVh1UXM3ZHh6YktBaFdkZUlQWklwLW1wM3pJZ05BR0xFbTBTdFZLM1RGNTBnTjZDXzNEZEk5RnkzRzRkcUR5azAwN1F3Z3NzWmtFeTR1?oc=5",
+          "published": "2026-12-12T04:57:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.862,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Netherlands places near Terneuzen its two new nuclear power plants",
+          "publisher": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdC10M2dTWm11a2p4RjZvbUd5Z3dycTVRVFpGQVhSNWdRYTh3UU4zeU9rTzVkb0ZnUnFrT3NLQ0RZV3RxMFZiT2xZMDgtbWFtaVlJdlFwbHo4a0VRbVRjYVZEVXhGMmljdGJ0VURPTC1vbUdSMURvbVZWRC1sMVEweGMxOTBmbkpoZmV2cTA2NkZtQ0tMdFRWYTFVbGc5cWdtWTBxSHJNWkI5dzFodXoxTkhFQdIBswFBVV95cUxPdC10M2dTWm11a2p4RjZvbUd5Z3dycTVRVFpGQVhSNWdRYTh3UU4zeU9rTzVkb0ZnUnFrT3NLQ0RZV3RxMFZiT2xZMDgtbWFtaVlJdlFwbHo4a0VRbVRjYVZEVXhGMmljdGJ0VURPTC1vbUdSMURvbVZWRC1sMVEweGMxOTBmbkpoZmV2cTA2NkZtQ0tMdFRWYTFVbGc5cWdtWTBxSHJNWkI5dzFodXoxTkhFQQ?oc=5",
+          "published": "2026-12-11T17:04:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Netherlands chooses Terneuzen for two new nuclear power plants — Tagesschau",
+          "publisher": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUZUbTBvZjMwci1XbFIxdktFN0RWY19Fb0FFRWprTXdfREpWbVV0akM4TjQ1bWd2YkZ3ajBIOTFKdXlWeWgwZU9ORFZoXzJtYWhHSE9mVlZPVnJRd2VjcmVCSzlZTkUycXVPd3k5SUR1ejFaeUZEQkpJNnRPblJuVDFiLU0wTTV5YWNBNVV4a2tnOFloV0RsTg?oc=5",
+          "published": "2026-12-12T02:33:23+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.762,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이재명 대통령, 체코 부총리에 “두코바니 원전 및 신규원전 협력희망”",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15cFpTd0lOaFl4cER3SVB6aXJmYWluWXNpamQxaTlRSnNxUlNpdHpWeExnRURXa1lnSnE0ZlN3UnVhUkRoWUhkNGNSb3lybnRMTXlfUHVR?oc=5",
+          "published": "2026-12-11T08:39:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이재명 대통령, 체코 부총리와 두코바니 원전 사업 논의",
+          "publisher": "K뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9peDBIaUo1MWY3MEZzOE1weG5rQl9YYzctNDJVc3lUdGVnaENDQnh6MGJBaEpyclB2LTQtMXdEa3ZqZlRXckNjTUFnQlFBaEdXSThGWnM5QnBlQXl5dXdmZkNNZFdIV2PSAWtBVV95cUxNeXNsc1E4MkxMbFFXUjlhWFdqMnBGSWVVX1g3a0sxd1llSDFNTTJtQ0kxUUF2QUxFcFFJWGRrSzdvanB5WTU2Vm93b3ZHaUZTWG9PZi1UcjVVb0dtRW9kcy1FOWo4ODVkVkZLTQ?oc=5",
+          "published": "2026-12-11T08:55:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.027,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "2040년 원전 비중 “공론화 시민참여단 무엇을 근거로 판단하나”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YYlNvaUduOWlNdGlyaGhZSWhfd2dwVDFjZ1FZREhPdTJHSmtzcVl5NEw5UnZ2ZlhMVW9leGwwZlNqU3lRTnVkUWFLNktRWkpPb3FNVDNoT2dBV1E1OEdWNVdtZzB3Zw?oc=5",
+          "published": "2026-12-12T06:24:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.923,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "베트남과 불가리아는 원자력 발전 및 유연한 전력 시스템에 대한 경험을 교류합니다.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaTZrZ2ZuMWpneGJjUjRxZjRBdFdOLXhXeldza0huTC14ajlocmV6U3pFeUVuYmFvMEhxUWROWmk2eXRSZ0JJU2JJaUJocW1kbWpYTmdWNlBxS1V6LXFLXzZOSU5Ebks0NGx2X1pkNmVISXBLaV84ZTFPMHNVOXZYcGxRY08tWGJzMGhwanUyNEJYSkRnS2FTWTlScG1fODk3cTRfYWVlSkJOaEZZ?oc=5",
+          "published": "2026-12-12T05:16:48+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.876,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경북도, 원자력마이스터고 학생 대상 원자력 안전·방재 특강",
+          "publisher": "OhmyNews",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrTDJPQVlQY1FONmZkMEpSUkUwYXdlZ0dSVUlIaVlIMzRrbDNpRWxBLUFPRVpJNEdLNUlVODgzQjRxd1VncWVnVGJ6Z2NsZkdLUTQ5VTZ6dTcweC1QVU1mSzZPWDQ0UnBFUXNFalEtaTBMU3JZN1hz0gF0QVVfeXFMTzM2RVRFODBjVk1kWGxzcVNBODFNNVRhTnVrbTlDSi12WGhqejRIdmxPaGl3dWdjaUtpaWVRcnh1b0Z2YnFhSnhNaTVtcW1IWk5xZmlLdzFzakQxZlgtQ3cyRS1EdG42WmFoXzdKSTg1WW1OX0M?oc=5",
+          "published": "2026-12-12T05:11:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.872,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "李대통령 \"두코바니 원전 사업, 차질 없을 것\"…체코 부총리 \"협업 만족\"",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ZzdVbEFEZDhPQlplbnQ0MWJISHRVSXFUaWJ1c2tzb01DdEd6YUVzTGVzZ3RVVy1QTEE0TFlySHVzNGtUNjBrZTVYV0d0aGZoVkNNZ2NUVFhzUjhIcnZSVnZ4VzN4aUtrakx5T9IBckFVX3lxTFA5cjhST1dMYU00Y3NpS05VWS15dk1xcXgtck10WnBlWHViNWtNdUhDZGpXNHlQSWhJUGs4YzhjSjh3MF9vSVJUcW1oQWkzV3gycmRHSTZEY0Z6a2pRNk9LTnZON2Y2MVVfNDMzSTJpWXhUQQ?oc=5",
+          "published": "2026-12-12T05:04:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.868,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"복합 재난 시대 빈틈없이 막는다\"…한수원, 24개 기관과 맞손",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8weXlJNHlFeDhoa2ZDWlVNendnLXRJVnJzdGFNazdCbHRJUDJKQjNXeEhOMDZOaTczenVRMGZxbFFncU1rRHdpZkhIeWxTUXFEREdfNEFWanB1UUpVcF9kR3M4aUpRSnZEcFUtWUtn?oc=5",
+          "published": "2026-12-12T05:05:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.868,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 2026 공공기관 혁신성과 경진대회 우수기관 선정",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycnR6VGstYVpyVzhWOFlvTXFuekQ0VFlTSHRHaWdPOGlsaU1oMy1oVGZqVHNyeXFMZlJMc2UtRC1QOGt6WVp0RlR3WDNEUHp2ZXg0ckZheU5XdnlKbDFmLWJsc1JTSGd4RmFVOFhn?oc=5",
+          "published": "2026-12-12T05:05:48+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.868,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 83,
+      "kept": 74
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 32,
+      "kept": 12
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 57,
+      "kept": 54
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 3
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 173,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 6
+    }
+  }
+}
