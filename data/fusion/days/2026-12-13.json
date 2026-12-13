@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:29:16+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "미 프린스턴 연구소장 ‘핵융합 상용화 땐 원전 강국 한국 유리’",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Xa2FPaEU3N3c5eEpzZkEyZTRTeW54R2hndHNFZ3Y0YTJua2VaQ0VIa1U4VVNjMHhnTlVZNlk1bHIyUFp5VTUwb0xGYWgwWDMzMV9wSGs5RHlRODhMMjJPSnpLRTI?oc=5",
+          "published": "2026-12-12T10:36:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "美프린스턴 핵융합연구소장 “인공태양 상용화시 원전 강국 韓 유리”",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RVllFUy1RTUZDbVFWMUlPTVBKVzB1SEhDcWNOOVUxVTNZc0c4dGFaNG5iVUFveHQzRGVZTzdKWTM5Y1dkY2xzb3dkLTFIODMwZWc?oc=5",
+          "published": "2026-12-13T03:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.855,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UK nuclear fusion agency hit by cyberattack, blocks Microsoft 365 amid flaw warning",
+          "publisher": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVFhNXkxWDBzdXI4cm1SczZnNGZNelZLVzdTYUplU09GeUJ5QmNZN1VlaGtObXlOc1N0RHRQa0ZiUVhOWENLaDd2Q2J3Tm11VEU3dFB5azEwY0FSUFFZMjdTX2ExbXFPNFUyMXFaT2RDT2pGeGdNSlZzbjJaaDF1QjhEZUNuU21TV2lRN1Q5b09HQXNqYzF4SldNbm5QZ2lmRlE?oc=5",
+          "published": "2026-12-12T16:23:20+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "UK’s Nuclear Fusion Agency Hit By Cyberattack, Staff Locked Out Of Microsoft 365",
+          "publisher": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmdYV05QdFZEQUtNa2djZEpqOTBSaXNmT3JjRlhLZk84X0gtQUFzaVpfeENKbkJNUnd6czBBNUlsMXRjYmkxUExuaTFHc3lYNHNrQ2k5ZVBMem1XbFIzc0RRZjVENFFSeF93TG1TYXI3ZEZyQ2ZmNkowX1hzcDhSN3hPMkJfZncyUkRnM0dxRnpVNzdmYVFESldYaUd1eXpaaHUwc2p4UUZkV2t3UjJPei1XQkJiWU5KMWdRNmZ3?oc=5",
+          "published": "2026-12-12T17:23:48+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.455,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Cyber incident hits UK's nuclear fusion agency, forcing shutdown of Microsoft services",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcFlJc2hTSk41UGpPbi1KS1FiQlI0Z21IS1JsTU4wZF9yT2NZN2N6ODVZQlAyZFpiaUZoNzJXUUw2b3N5bk9kSE9EQVBMY3I0UTVzSjBaWmxqc3VfZ0lTTVNUWWRtX3M4RUxTTzV5RGFRNUxJclI0VnREUjVYb0lfeV9iS3gwa0NrUnlqREtHd1NvR1VYMHhwNHp0Y00ySVRNVlJqaEFzU3RzaWswYWtFSkpFSzFWSXdGVDJxSm5NZnVJUEZGRnk1MkxiOU01eEM2dk5Odl84V0FBNjN1cDN6Z1Roak5UamlxNzNr0gHwAUFVX3lxTFBrUDZ2eFBNamhzQjlaRWktX1dQSEVzWEdadzdxOG45UUdiaVlIXzhGU0JNSjg5Q1NBOG8yakNNWUZpMlRiQkpHSXhFbVI2R3hZTnhKMHhXaFE2UW1DWEF4YXZSS1NEaFExZUp0bW1YWTBMWFdReHZBRmhjT0hlSmJwY3VqTklhMURrZFp3OTlGN1QxdFJsekJIQWwtd2dRdUdLdEZNVC1pY2dfUHZUckRWNFgtVXo5YXU1Q3RKemlSVkdEVWViTDZvWVc5ck5COEY5LTlOLUhidGl0bU1hOG1fc2czRzRCZWZZYjNsbENlYQ?oc=5",
+          "published": "2026-12-12T13:01:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "UK nuclear fusion agency halts Microsoft services after cyber incident",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0sxbjF2bW1Tb29wLW0wM2p1YkdSdUplSmY1QXV1SXNqSmluWWR4ak1pVzFNa1RMSTlMa2RHNk1QM3dmSUF4eVRwS1I5OENRNzR6eXhqMnJoYjZtcFkybmt2dTFRMzVsZ3JObFhUNmFzYUtzbjg5NktyMXpHUnd0a25LRFl4UWFKeFRuanZ4NGZqa1N6T1ltMU1Ydk5KZw?oc=5",
+          "published": "2026-12-12T13:51:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.307,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China sets new milestone in race for nuclear fusion energy",
+          "publisher": "Daily Times Of Bangladesh",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHQzZVVYRUpHNTFtTXhXMEdzenU1QTBpbW1zY1RCR0JxUWxRTzVxNmpadm10eG91cjBvbFVmWVd0VnJONWtVUkFrZ1VoTHN2TFVTei1oSE5qYUc2TTU5Q2FaT1hKS0FsWU9EVTVhZE9iS1NCV2FuUUJjUVF2LVBhYXJn?oc=5",
+          "published": "2026-12-13T05:19:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.951,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI 전력난 풀 ‘인공 태양’ 언제 뜨나… 美 핵융합 연구의 심장부를 가다",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORk9YOUdzR0ZTS2hLT3FsVENESVBPcnZfRGhGcWJvdnZodW5OWTVXMTc1Rm9UZjlCOWd0dVlNTUpYTEhQUE1tMDhKT2U2RGVaVkdlNFhYWUhtRHJsUzhHQjRGb3huY3JSdUtWU2dsSWxEM0ptN0VhXzVReFd5YkZVN0pSaDlmdVN0?oc=5",
+          "published": "2026-12-13T04:19:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.91,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"핵융합 시대의 사우디는 누구…韓 원전 경쟁력 주목\"",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83T0ZMWVdnYk8wclRCOTZuUGlyanJkT3Fud3VPUWtuV2s0Ym9GcEkyXzhyXzV4YktRRUtRczRNaW41elBLUU1vXzlTTno0OEUta2c1czBESHc5UQ?oc=5",
+          "published": "2026-12-13T03:30:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.876,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "카울리 소장 “한국, 핵융합 발전소 산업 참여에 유리”",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56dUpuakRzb1VUNWNHYUU2QjVlMVRmZW41elpNdklfMDZDcExrd2QzWkRkeUFyN1pwZnI5Q2xjb3cwRlU0WWF3di1iVQ?oc=5",
+          "published": "2026-12-13T03:28:34+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.875,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "인공태양 10년 경쟁 불붙었다…\"AI 시대 에너지 패권 열쇠\"",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxQnVIdU0tUHROd3FvTzYxSGRQdEttTFRFV21PRG1NLUEtTF8wWGFpVHNkUlJfNzFiY3pTazFJeG9WV01JRllwOHFKZEpjbXV4WVhUZUxuY091WndVX1JKN056ZGsxOEo4?oc=5",
+          "published": "2026-12-13T03:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.855,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"핵융합 첫 전력, 10년 안에 생산…AI가 설계 속도 앞당겨\"",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zM1NacEtIWnBmckxDSWZFS0p1d3UwNnlKWUVRUTJrbVM1Y0taZE1aWnpTVURFdWZlR0Z0SWlDcFdrU3VZd1BTZ055Y0JmblBXTXBpZF81a1RNQ2JmZWR1Q2FEcjg5c1pa0gFuQVVfeXFMUFM3TmxKaGpBUmhDX0RsZFpIdXVRN1VkT2tqeHVRT3ZfMDNKdUp1b3BzV1ZCZW43OVJveFAyOFBwZHdyeG1TOWtTNktOMm9hMW9oMjZGbE5OeGM3OUw5RmZ2c1NET1VZZ2VwSEpfOHc?oc=5",
+          "published": "2026-12-13T03:00:01+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.855,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "일본 치고나가는데…시험대 오른 K-핵융합 전략",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jQkZFN2FoLXJjNl9qQ1E3dFJINlNJWS1rSXhXMGRxUTV5QUstNXlNQUlheFlBSTF0MGZMdXY0Qk5RbktoQW9nTmJXVFJBNHVMWTUwYVdCRlZRQmlQLTlRaU01aFMwTEQw0gFuQVVfeXFMUEg2QkJuRlZneWd2Z1FMN0JUTXZxM1hZYXA1bEswdXMxZUxaV0JNRFBoTHlYb29CWFBNQ2RDV2EtbExNVThXR0dSY3dUTHZVZGVTM1BmYnB4Q2k2TS1KNFI2VlZ6YVNLNXk3RGNkZGc?oc=5",
+          "published": "2026-12-13T03:00:02+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.855,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"원전·엔지니어링 역량 갖춘 韓, 핵융합 상용화 유리한 위치\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qbWRuckxvWFR0LVF6RnYwQXN3eUJxWFoxYm1Gd2JRWWo2ZXBEbkFDTzBham9ySHJJMmE5LWR6R2pHVVM0YUZza0hsQjlUd3N6ZVE?oc=5",
+          "published": "2026-12-13T03:00:03+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.855,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "WEST Tokamak Sets a New Record for Plasma Duration",
+          "publisher": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRDYxVUppdWw4bVpJcC0wRTNLYkltUXZuQVE5Qy1tQ09LUzYtcGlpdXlJVlBZbV90TVdzZ0pKNm1ld0R1MTY4ZTF6cUM5Vi1VRUtieFNtdGdqcEl0dm1WTDN4cmpXZGxwY3BsYy02MlFlU0s3ekYxc1dObnFGMllSOGNsY2JIcFFtUEktVmV3bHlNd1F5Vzg3aFBtOG1jTUZVTnZYMEdlSkNySTJJSTlhdnplb2N6czBjUlh0U1RB?oc=5",
+          "published": "2026-12-12T18:18:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.493,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What The Uk Atomic Energy Authority Cyber Incident Actually Means For Fusion Research",
+          "publisher": "ИФЗ РАН",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR19peld2R1NSdTFYWmh6ZWo5UjRzc1NrQlQ3QVQyYXQwdWttenBneTVhSy1qUEEtVXVIQUZBN2dnNXFQb05ncUFRdXB1Q1ZEV1FpSVVQLTlCYnlkYkRrSTdJQnlPZ3RFNTdRMWVJdko5bUVhMVdMUm1jQUpLUkhjNXNCQm5zbXdqNURXdHRKWDBPc0NYZ05TX1JKVmRhQQ?oc=5",
+          "published": "2026-12-12T17:57:24+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.478,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "영국 핵융합 연구기관 사이버공격 피해… MS 취약점 경고 속 365 서비스 차단",
+          "publisher": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNhSjc4eGR3dW9NOFIzajJhcFVwQWx3Ml9NWDlDbkVaSjB4d0w0MjR3cERLZ0Y3c2xIRl8yY2gwZmV5QnFvWnFXb0huUGJqdkZnWVNaZW9YbGFCd2lWaWZMcVFfbWUtVWhLSHR3emFoWktNNzdNaFkwdU1pTVhaTmxNb0JKV21rM2FfWDJaME1fSzdzTG9QQUJOTE9KZVoydmlPeWlFQm03REt1?oc=5",
+          "published": "2026-12-12T16:23:20+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.413,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Cyber Incident Hits British Nuclear Fusion Agency ᐉ News from Fakti.bg - Technozone",
+          "publisher": "Fakti.bg",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaU9sbEEzeEJNZXpSUm1KbHNYODhZa0tacTZ0NkVjcS1DMUU5bVR6RHRValZIREVBMnB6TjB4R3pYVDQ4dkdVTEQ3Q3ZGSkU0Q1N3TVEySHJjZVdqU1ZKVE9KUDRaZWFqSGdpQUVHbkZtdkNyQkZMZ203T2J5S0tyVzRnRzBXQ184ZTZBWWlvRjNiSVJTdHlr?oc=5",
+          "published": "2026-12-12T16:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.4,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양·반도체 육성 지역 일자리로 연결",
+          "publisher": "중앙이코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xdlRsR3luU2YxeXhKVGtxa2g4V2pDU1J4QkRCZEVHNzhfX04wa0pXTk5HZ0s4SEhKN2tKMXAwNXlvUjNfc25sQlhsdmF3cEJmZ1FIeVVjaHA3ZDBHam4zZVVYZjZtVmFBR04zd18wQjFmdw?oc=5",
+          "published": "2026-12-12T11:13:10+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.197,
+      "id": 15
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 15,
+      "kept": 11
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 30,
+      "kept": 8
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
