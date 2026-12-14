@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:29:59+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 속도",
+          "publisher": "포인트데일리",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bHBPZWVwZlB3MXNuLVlUQ3hnNk5CRGpTYlIyVWRtNWtIdjJWOGcyb2gwcldHRUxUVDFVVzNSVDlUaElQVkgxZEZuLWFjaWtGNk9LMy1qVjU4TmRkMmx5eGtWTWVEVV9UT0haZXNHN3fSAXRBVV95cUxOWnI1LTRnQ3pMVVJRejNHbUdpY19CT0NEUmUtNmFmVmRGWXNoYWVJSFVWOWl4YmJPX00yS1BwR1hvUmhuWlg5NURZSTdZQUkwdF9BZFdTdWhnRVVlcW9PVGwtYUJnRmUzWEM1b00yWi1OcUFLTQ?oc=5",
+          "published": "2026-12-13T15:23:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 추가 설계 계약 체결",
+          "publisher": "서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZLXN3WkJSM0pRZERFOEVSY3dvUzJkQk5HanNxQXg4WFlvZThNaXNFYXB4TDRmMEhndTg3ZnN1bWRvbUNmYy12NmQ4SS1hZTJMZDJVODN2R3JpWVB4Y1g0VFRYdlU?oc=5",
+          "published": "2026-12-13T23:39:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 7·8호기 추가 설계 계약… 본공사 발판 마련",
+          "publisher": "한국아이닷컴",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuQ296NWx5M1MzVTZTNXlxamNkN2FKN184NTR2Xy1XTlFZVVNDV2pJdkNOOGE0YXdCM0tfTVplOFYxa2dxbHBRYlFsZG4waE40emhaUnZlYzk5OE9uZmJ5RndhQkhhTTBYQTNN0gFvQVVfeXFMTWZybjRJRG5UdkFJTU1fUmtrVm50NEkxUjlRN3E2U0FVOFRqNVhvX05OOU8yWUVESE1RWWZaTzNuelZ5aEFuMkpmNFJJMDhVQ0tKQmpVdjZORXRRVFAxN1k4M0hGZ3lockFaaTczTnBV?oc=5",
+          "published": "2026-12-13T23:51:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 2기 추가 설계 계약",
+          "publisher": "CNB뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96X2NYOGlfN1J5OURidTdiLU9sY25CZndSN1VjY29sZ3dodHN4SEZWbThRUEYtWlF4eGFmMVY3b2hKYThkNXMzS1ROQkoxNXpVcm1BeDJibTRTVGJNdUhrQUxuRFZSeU1QNTQw?oc=5",
+          "published": "2026-12-14T00:38:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 설계 계약…본공사 수주에 시동",
+          "publisher": "메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oRVpIa0xXOFNZZ3E1YnJiMkxieV9sX184Q2ZvU2dtX3lpTzZzdHl3NzVBRHhzZE92UmFYakNrV2JPZWVIa05PbzNURC1oc1h5ZXJNVjMzQ3NGNDhDZGlsX21GY29KSlp1N0YweA?oc=5",
+          "published": "2026-12-14T01:48:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 추가 설계 계약…EPC 본계약 '징검다리'",
+          "publisher": "FETV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HVWJhVGZjWC1IUjNGUGNmcFQ2a1IzblgzdTg5N0RIMVBValZEdjFub0txeHdBMTdZZWZPZ1NZeU1pZllTWl9TQ1N1Rk9iMlhwOU94MGdzbUEzQ2xsSEFFblRwVUFmU19K?oc=5",
+          "published": "2026-12-14T01:52:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주까지 남은 과제는",
+          "publisher": "오피니언뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LdVFYZGpscU5oVzBVUWtaS1habDBVdWRYcV9oN0RJWjRvRmhjejJfZEpuSTR2dXRySFBYaEh1MlZ3WWluYm9OdU5DcjNQcXV0UUJHZ1hfVy1RQzVpNzZ4dTZkUkZMQVF4anRmSTNGdl8yUQ?oc=5",
+          "published": "2026-12-14T06:05:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.983,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한울원전 6호기 발전 재개…설비 정비 마치고 100％ 출력 도달",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xMk5PUEd1Qi1xMjhCRkRxVUJhX05pU0ZTTVU1S0VhRnBpd0dzTHpQT01CV2dBclhJeHdjbUVkV0pFSFJNNDZxN1VPZGhWYXlOZWlSRk1iUnZRdFU?oc=5",
+          "published": "2026-12-14T01:22:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한울원전 6호기 재가동…설비 정비 마치고 100％ 출력",
+          "publisher": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qNkFZM2xFVTd3b3otOWVSdTdjc3V1QjFUZVFPclhIQkFRM3NFWjJzMkNNbUQya28wLVN0SVRVWXRJUmtiQlYxenB6LVF0RFNlM21R0gFYQVVfeXFMT3JrU0FYcnVxZUtqWFlZSW9HTTY5eXZLZkJQZUNWd0JmTE1idXFPZUJJeV9aS0ZSUV9Zem5QRHJaaDlZa1NRd2xYSG8tbENvRVVGalMwaTFDcw?oc=5",
+          "published": "2026-12-14T01:30:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한울원전 6호기, 정비 마치고 100% 출력 도달",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ed0RNSFVabmhZdng1NjBCVURqcm1xQ1V5dmhvc2w1c2JjbC1tZjd1MHVlSGJPQTlHeDAteXpLeDFrQXBYZDhubkV6WDhHQmZvVU9vWjJ4alFzREVW?oc=5",
+          "published": "2026-12-14T02:59:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한울원전 6호기, 계획예방정비 마치고 100% 출력 도달",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4UDJ1N1hwdmJISUdkc0xORHIxQ3ZNQzRJSjZKakFrNUxCeXY3emhLYldvSTlqUFpjekV0bklISWNKWGtkWlJkdGtMMm85YjZaLVRwZzNsRTJrNVhTY0tqUGtzTVM?oc=5",
+          "published": "2026-12-14T05:59:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.979,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "화우, 원전·에너지 전문가 남기돈 외국변호사 영입",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HLW02alhJR2dhbEFkMHJDVkt3VUN6bFNMcFRmMnhkRkRqQkEyWTBBck5NOHFvaFlBdk1CM2lfaFB3MHVqdjNiTGpkcHpoVzVVeXB3NkJYUmx3YlhvUmlKNA?oc=5",
+          "published": "2026-12-14T00:49:51+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "법무법인 화우, ‘국제 원전·인프라 전문가’ 남기돈 외국변호사 영입",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MOE5WWjRBNWs2YTBsUmRWMGNJVDF0TEJfbWZuWl9FZWJvZmFKYWJNNEVOU3gyZ2l1ZGx1UkNBMjdJRTRfWTY4R1IxTUdVZ1NING52eQ?oc=5",
+          "published": "2026-12-14T01:06:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "법무법인 화우, 원전·에너지 분야 남기돈 선임외국변호사 영입",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTV9waVBKQldsd0lXY21fSFNFTVFQOWdkR1JnT09xMWtiVVVCWnBaTDhCT2lIRThXeFNXSzJMSVR4aTE1c21Nc0xBOElGWXBhczFWUWxUSkpGLWFpUGkybHJpS3VHZG45dUxvUTRVR3NyaVJZVktXWXZYMWh0SVNYdTFnd9IBlwFBVV95cUxNNmNxTnByVXBnX0s2NnBZSHpDbnM1dmlQVnk1Z1RQaHVYYkhFMGxueU9XU0diXzhoYjhoT0IwQ3JJbFBQTlY5RlVta2xPUUY5Q0FYbWVuMXAya2JSTnBBaEVQN0JzTGxXd3NHSGRBdGs5SEsxeHNxU3FVTFZvcy10YTdDNjJ5WFFpcll1ZmRucHYxV1dLUWRv?oc=5",
+          "published": "2026-12-14T01:33:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "화우, '국제 원전 전문가' 남기돈 선임외국변호사 영입 [로앤비즈 브리핑]",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NZ2tIeGhiYWI4UG1UOW5USjV2UlhtaXdDd1E1N1hEaEk5bm5ITTZEMXFpbUx3U0Nsbi10NHI3SkxIZnA5eHhDWHgxWDhhZkpaRERJVlAtRFY1Zw?oc=5",
+          "published": "2026-12-14T05:53:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.975,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "우진엔텍, 원전 해체폐기물 대용량 측정시스템 개발",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Oc2ZIdTFWaUlzbHZYeWRlSFF4X0I2ZWkzRlJrcGlzek5iTS14bkk1N0oxWVpGRkY5eF9JZ240eElmeVJHa3k2aWcxLXlpMllhVlNVVzdoLU1RY29DVzVIdw?oc=5",
+          "published": "2026-12-13T23:13:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "우진엔텍, 원전 해체폐기물 대용량 측정시스템 개발·실증 완료",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Udkw0blhkWXhMRlV4OVFmdlNacjRSbFRKaWRZVDFHam1OMHVyMGxPMFpIVjR6U0c5OTF4MFJ1RHVZbVROOXVCcmJNNTNtWUkzdFE?oc=5",
+          "published": "2026-12-13T23:18:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "우진엔텍, 원전 해체폐기물 대용량 측정시스템 개발·실증 완료",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQWphb3hYdnNyU2NqS1dreU1nUHIxUmVfS3ZIQW9zaldDRG10dGJBTmI1VkMwcWxab1kwN0kxdFFla2FJaDB1R0JEMFpsWlZtTDFQcHVKS1dNc212Y0M1YdIBeEFVX3lxTE1nS05lYVBRejhRTTVRYUx6S1d3cTVnUVhJZzhkU3JvLW8yN09KdGd2ZG1BWlJobkVrR3pmWjM0dWVwcndWemtSeXk2d09lQ2NRQVl5djJJVjFocHRtNzZWQ1NDSlY0YjBJTHg1YjNlaWdHMzAwN3pWWA?oc=5",
+          "published": "2026-12-13T23:28:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "우진엔텍, 원전 해체폐기물 대용량 측정시스템 개발·실증 완료",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HWjYtRjdwVlN4VE5GSGZxN2JPMlF6QzVkMlJEMGNsSGVJajJRemp0SV9CM1c0RGU5TVBJVjF3RzA4QWVMRHJaSWVQaUpqOEdMS0Q2bkN3Y2JmR1pC?oc=5",
+          "published": "2026-12-14T00:22:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "우진엔텍, 원전 해체폐기물 대용량 측정시스템 개발 및 현장 실증 마쳐",
+          "publisher": "와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HWFFpX210ZURZVWZJU21CMV9wa0FZczdLZnF0dGZSa2dSaG1CRHFvb2taaThERTJvVmhfM1BmTG5VTk80ZjlrUV9qdHdsc2ZBMDdHU1kzUUtOY2tYdldvX1VBLThrTEJZeGp5aw?oc=5",
+          "published": "2026-12-14T04:44:09+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.927,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "법무법인 화우, '국제 원전·인프라 전문가' 남기돈 선임외국변호사 영입",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VVV8wRWE1eWhoaTR2dFZxRWl4T2NfNGs2Zm5hbkhHb3lwbllhbUF3YjhRUjNiZXIzSVFienVOTVI4bUI3UEc2blNEamo4SXVRdV9mcGRrOC0xY3ZIWXZJZG9kajM4WkNvZWU00gFwQVVfeXFMUE1DMC1ZNE9yWkJyVGg3RllHajhvN3A3aGxQM3NnSWdDODV2aU84MTFLREI1d1IzQ1h5Ym1XbnF3aGpZYW0waHZmU2p4Vjd4SWZ2Mmppd3RLbk5Zc3Vua1B6M0ZVMmhuZ0lQMVlxaXVNTw?oc=5",
+          "published": "2026-12-14T00:55:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[로펌라운지] 화우, 국제 원전·인프라 전문가 남기돈 선임외국변호사 영입",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUzZjc1RRd1h1YVVzZ3czV1NoNHBTbFMwZTlUdTVMaVByVDNmc2h2UzRVd3RaNktfVkVOQmhBV2tEeTFJU1NJdnFmWWZjaDU5VTZfZF9sa1FVUdIBWEFVX3lxTE1WZmNMc1RndF92eHFrb3BZVF9CQi1JTTAzaXhPYjI2aXJ2VlE1dXRoR2NwNmJzN1ZPOHJvUlBIR3NkUDN2czN2X2pHY3EzaFdnZXA4TXZoWWI?oc=5",
+          "published": "2026-12-14T02:56:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "화우, ‘국제 원전·인프라 전문’ 남기돈 선임외국변호사 영입",
+          "publisher": "법률신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNTlYakZpeGRjUGN0dW9rVFJvYjZJZlhqcmRYUm9hQjRhRXdVdGhoQV9wTXp2RlptYTVrdlF3RGFCYWUxLUpaVHNRYW42d09Lc0U2V1MyMmVFZDJudHBmWDhOa21aZ3dYclVPVmZB0gFyQVVfeXFMT1BXVmxVaGFsbm1DbG55cXZMbmUzX095eVN2ZFBtVWZlWHh3ak1tUVdabUt5X2RkeVFuajc4NlN0Sk5abV9YOWFjVTd5MVBNeUhmQlFaOExQMjhtaTNEVHpRRDBMckRaUV9yZFhTYy1uV3lB?oc=5",
+          "published": "2026-12-14T03:04:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "화우 '국제 원전·인프라 전문가' 남기돈 선임외국변호사 영입",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONURCaWpKalBZaG1WWWlDWU8xZkhxTjRTdW5raWJmeThjZmlDTHd5UzRzTExaYkRTbXJqQnRtZGZ0M2ZvSE5lU1hVXzhfZmE3YmRPTkZJZlZFdGVmRGF1dmF0OTN2dGNmWkNyRElHZlcwWU1hdXllWHlrWjB2NWJSag?oc=5",
+          "published": "2026-12-14T04:15:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.906,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
+          "publisher": "베타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdS1WYWtyNERDN1ZVR1djTFlVUW9OSWNaRlBTU2ZpYmotcUw2T2IwYThQTzdEYVlNcXdtODVrd2pnVVpPQjMzYTk0ZmdXMzB5NW9ZSkV3bGxhbFRCbUgtM0VycFY?oc=5",
+          "published": "2026-12-13T23:17:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 추가 설계 계약 체결",
+          "publisher": "인더뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nNFZ0SGpfQWx6RE94MEVkcEtZV21TTHFrb2dQcmdSOV83djdmVWVZWmFYX2lLaGMwTl9YMHhfNl9iQzdJQy1lc05DZURvVXQ1SUpYOUJ2aHhpLVdmNmphMG1CRkY?oc=5",
+          "published": "2026-12-13T23:56:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 'ESC+' 계약",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vRV9vNUVrZnIyX3RKbkU5bW8zdUJUS3o5REV2U2VzZVY1MkJ4dFdOempPU2R1bzlpUjRITlFBUi1wOWNONUw5TG9Nd0IwOE95VjVPSlVWa09scUwx?oc=5",
+          "published": "2026-12-14T00:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 신규 원전 추가 설계계약 체결",
+          "publisher": "기계설비신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aWlZuTW1FaHRSRlRWU20xeFVDZ3llZXVKSy1aWXN4SXNFcXh2eGQ1UkdyaTFaSmZBeFNfbmhUNVFIcUhqRmFmcHNOSEMxWW94NEk3M1R0ZGdzQ21mZmV4THRFZmItRzVUQ29UWg?oc=5",
+          "published": "2026-12-14T00:16:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
+          "publisher": "한국주택경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldXVBZHJLajl1THBBTGk5cjB2VWJlZjBlREFMMV9fOXRQX2JreVhQZlN4OXZoSlNLcjdmY0FVZkdHd1ZNUjZMbUw3MTlvdlN5TS03dlFUTnhmMjhZSTZfR2VER2NNYkxV?oc=5",
+          "published": "2026-12-14T00:19:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
+          "publisher": "한국건설신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qQ2JHTkFURm0zWlI3RzZSdVZBMldUN3daQmplSEk2cVdBUjRVNXdBSXh4UVdFRmxabVdsdENNSEs0bUtYSkNsQUoyUi1vd2l6R2NXN0JfZ21xc0FLTWNERlRockcwMkJDaDdr?oc=5",
+          "published": "2026-12-14T00:50:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 원전 ESC+ 계약 체결",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mdWI4ODhVeE1qOGhOaFBvWXRkbzU5Ymd6Z3VQNEk2U2xGM01pM0V3dlo0UkVJQlFDeXdlUmxJQWJaYVFCY3lqYjkzQzhrZElmeVJBMmQwWFVVaGoxUE11XzJDc2p4VHR3MUE?oc=5",
+          "published": "2026-12-14T01:36:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
+          "publisher": "금융경제신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wNlV0RHVLR3c2QjdxWFQwQjh3NGJabWNuNVZtRkpvUkdPaF9WcUhMX3JiVnFKRnA5d3ZJLVFUWGkzejU3cTFtY0tqbDBVZE91R3U3Rnp3Z3hVVmV1YmNub04xcElhNVQxQURzTdIBb0FVX3lxTFBEWWRLMlVodVltWXptZV9aTVlZOGNSdWMta2NQUHlwT0FrRHJVN1c0MWJEb2FiVmZSYkgwNlFFTU5RTVBPeXNjUzExOWFjX1lGd3lqMkc4NGpqUEphZW93WnBMYXFJbXJfV285UkdRWQ?oc=5",
+          "published": "2026-12-14T01:38:06+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmQW1sblVQRFlJYjd4MGhfOUhidFVXWHR1QTZqMGxObVhVQWpMY3F4bGZPRFdQX25Ba1pyM3RmUTY4dmJWRXVRZXUwMTBEQkhmN2UzNEl1bUI3cWJnRXp0b29EU0p0dmwzYWxLN3JJMVVOQQ?oc=5",
+          "published": "2026-12-14T01:59:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 원전 ESC+ 계약 체결… EPC 본계약 기반 확보",
+          "publisher": "비즈트리뷴",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NVVRiQUtpb19SM1dtOGw0UzlqTDVEbTRLNjRPQVkwams1bXpQamtNU0E5LVUwWnBENmxrY0Z6ZW9MaUtUMVpYdHN5OUJiOVhLeXI2M0RZaW9JOVhKY3BROVVYcHB1WVQ2bG91cXo2c1o?oc=5",
+          "published": "2026-12-14T02:44:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 추가 설계 계약 체결",
+          "publisher": "국토매일",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBTM0xkRFJPaWxMZ3lVZFE4SWk5dlFlNUpWdXh1ODJHZ29YVUVtSGg2UVAzaTJ1NUdwbF9mOEtZb251dnBF?oc=5",
+          "published": "2026-12-14T02:54:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.85,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear power vital for AI, says General Atomics Chief",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdWRGNlVVUkRsNTBvZUx3MjV1RklFaDNmajhNX2NXT3E2WV9yRE5LN0NHeVJGc2ZaMmVHejBmVmc5Z2xHSjEzNlBUbk5vR1BpWGdwUVh2Y2ltMmNlN0tZVE80NXluRkhIM1l4djRlandqOUd4WktPdWlkTERmVlBZT0gySy1wLVc4X1JfTjRmbzFVcV92TS0wSHNKaFRfMWxIUXBzTkloQkNRQmpESjNTMFM0RmxSN3YwVHdkRUVPVFVHY3lhWlVkdUsyMDVNUVRuVGfSAdcBQVVfeXFMT2hCM3RPOXUtSXZ2RE93TmE1M09wNl9xOURLOHAzeldVQUxJc1BtV0hiRjZDbzEwbnZEcGp4V18wTjBsRnZ0WmFIV0I4TmFRUWNjTkxUTDhXY0hHRG9fYnJoLXEzeXFuOEZwVnIzTWxwRGdTUUt2ZGp4bDhUMHVjbG5vdGtFTmQxVWRDZ19oTmkwcEVUSWRWa1RPeXI2RFJ5SV9YZWF2TTA5S1FFX3F1Ukh5N1VaUzlvTTJpWmJNX0dHRVpYck11Tll5SGd2dWFPellJR3NkeHM?oc=5",
+          "published": "2026-12-14T02:44:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vivek Lall says nuclear power vital for AI data centers",
+          "publisher": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2VCVFowYzQ1czNjYk1kRG9fU1hTeHlOUFVycEs2Uk5FWDZkZ01HUUYyWnRWSklEaWdLUC1UYnlwWTVIUDFmWjZ1MTRCT3kyU2gzdDBXSFFEVkxwYmxIWnNBd19aZ0pXTEpYc1RZN200VzUyWHJ6U1lUOHFUcFJjOG9IaXBTUUpRdDFZTXZYd3AxRXVSY2k1YlpkWndCWjVEZkp3dUFR?oc=5",
+          "published": "2026-12-14T03:24:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.871,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Woojin Entech Develops Large-Volume Measurement System for Nuclear Power Plant Decommissioning Waste",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RQXNTcEhvRjkzMFhiTktmZzBlY2ZiaWNnQzExNmNqSGE0RjFjaV93QV91MUM4SXI4U1R0NTRfR1lMVTVzT2d1S1ZQMlptQW9WR1V3dEVkZkg4SzN1c3pWdDd4eFY?oc=5",
+          "published": "2026-12-13T23:13:40+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Woojin Entech Completes Development, Field Demonstration of Large-Capacity Nuclear Decommissioning Waste System",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmUk5ZY3kydUZ1TGthTVZnRXdaUXZwckFtXzVEQUVKU2ZXMlh6VkltbHhlTGJfZVhoNjlsVTQyekNiZ1pJQ2VHOGRrRS1ndXM?oc=5",
+          "published": "2026-12-13T23:18:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.701,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "佛 EDF, 신규 원전 EPR2 6기 최종투자결정 승인",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fc2pkcmpDc1EzQXFXZWFGWGZNbzdIQmducDBRT2ZkVVZ5bWRhYUtTOWcwaEd1bTRBMnp0SUU1dTVFaGxtb3Z4d2dqc0JBZzdESGludS1NNzFFREFmczZKLWdONk90QQ?oc=5",
+          "published": "2026-12-14T06:23:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.995,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "One-third of Hanbit Nuclear Power Plant halted…Continuous driving review in the first half of next year · Driving period until 2035",
+          "publisher": "뉴스웍스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UE1BT3k3ZldzYXlUaGk3MFpYbUFhVnJYN3VqY2ExM0hJUGREckcxcWRiOVN5a1c4bFM0ejQ3emg5T01MVlRYS0N1RlZJYVdnRThDTUZVQWFUM2NjMk5nUy02Sm9RdXBFTm9XOQ?oc=5",
+          "published": "2026-12-14T05:45:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.969,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "영국, 960MW 차세대 원전 개발계획 첫 공식 인정…DL이앤씨 SMR 후속 수주 시험대",
+          "publisher": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fNVR1cURRZDB5SS1SOWxySWxDN0NGZ2cyZDBON2ttRmpORUN2TXRtMHpHb0pZYTNSLW1WSDlPZFM3WUNiMUh5elFKemMwRGpqeWQ1WEpLQXFHQUNxRXAyNkh6UmtSQl9mUUJ1QlpB?oc=5",
+          "published": "2026-12-14T05:43:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.968,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "건설업계, 불가리아 원전 ESC+계약 체결...‘공동주택 로봇 물류 혁신·입주민 특화 서비스 발굴’ MOU",
+          "publisher": "여성소비자신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpYzNRQ3llZmlMVFJmRTFDcmV3cURrcUlScGc3ZFhNUFcyaUpPcG1jQkNiOTlyY3l0dFhjdWhERmRHdk0wbndGLWdCc3ViV2tZdjRlbGtDY2pBVEE3NFNyVmp3SzlwTWs?oc=5",
+          "published": "2026-12-14T05:40:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.966,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "In Bangladesh, 3 Russian engineers working at a nuclear power plant died within 10 days",
+          "publisher": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHpyQ0sycDVOYVVJbXExQnhZRnFqQjdWb1dDalduNDNKVUl5NkxkS0hGcTZhNWJQNGwyTGExV2YxRlgzRlFHazVPY1NtWTdXMkJQOGV5ZjNBYXRXaXFZRVRLUFBvdy1qaUhvZFVMMUQ0bDczcFhZTkVsdGpqZ1l4X1J5REg3MlRzeXAxT3VqRktCd29iRUsxeDJSakJiZlBybkZFOC1KZTZYbC1MU0HSAawBQVVfeXFMTmJLcmV0RGVzMEd3VXUxWjVHZ1ZDaEhzYmVLVDlab2dCT3NGTVR6VHRqVGhhelZQMkx4R0JUWWl3VmN2eVNyRnhvODRqS19TVUJxMUY4eUxMWTFtSEtZZmstWWJOT0wwU1p0RllBUXhyYmhIb2ZpMXlPcHJBVDd0Y2g4d19xdnhKWEs0RWZiQkJGWGhMN1pycmtiemhMQkZnb0NtdDRhaDBUS3FXNA?oc=5",
+          "published": "2026-12-14T05:36:21+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.963,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 체험형 안전교육 협력사·지역 소규모 사업장으로 확대",
+          "publisher": "안전신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdWFlOU9ob0o0bWNSNDhreFpEMUxDN0F5OGdrZlhSMjZLRS1fdkJ1cDFUelFiUjUzY1BiOWJYZWJLRXdRblBobVZpTlJITHlfQVdFa083U19BbWxFTk52RE12Yzg4QWxLaElVRmdsWW4?oc=5",
+          "published": "2026-12-14T05:33:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.961,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "日 안보 3문서 원안 판명…차세대 잠수함 원자력 동력 검토",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWFlBU2Q1VUNWUkpBNy1lbXpjcmlrc2JhdDFXMk5YeWNxVDNUSWYzNnlkUEUwREliUktEaEZqZnJaZFk1eWZGX1p1ZTdBcGtjVnNzVzFKdkxRaFo5MzZLeDJ4bDVKenUxdC1HTUZycVB6enFXd2EzVVhuMzNJWDA1cDBB?oc=5",
+          "published": "2026-12-14T05:29:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.958,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "안전보건공단·한수원, 중소사업장 안전체험교육 확대 맞손",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sQ2MxVjJHRVhBX3A5aTBmUHBKRDRjUGF1N1o1WTRjSmVGVEZ1dEtoWjdXQjJqTnpYWlgzYVpLOG1wNUdaNEtDWEVULTNYSldkTXh5WVI2dlhTbGRVVDZlRNIBeEFVX3lxTE9IS3J0dnN6dm9tbzdkUTF4M19jU3MxbXFtbzg5QkoxWHR5THFadEZXY1NLRldhVGozRVFUZHY0cHota0tVdEU3ZEZ2dl9tcmlGYTllY1BtN0NCNEozQm4yM1VCS2lzc3dEWlJtalZLTGQ2R2oyRWxzLQ?oc=5",
+          "published": "2026-12-14T05:30:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.958,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "안전보건공단-한수원, 안전문화 확산 업무협약…안전격차 해소 추진",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZ3pLOVphRVVZSjFrRHRNU252Y2kwZlhGM2hqWWUxUFZBR2w2V2ROeTY0eTgwaU1QalVQS0YyRWxDQ3ZLSlBNdW14SkxZZ25oLTNXQXBnb01odDBTN1hOemJ5UEtzQXlYU1dyZXlLTkFOVmJvdFNCR2RSWUhDeGZETkFhZzBDREhqXzA5OFZhZTBTN3BiR3pvSjNQUFJRdkdhZ1JtUEVNdFBqbDlYcmk0anpUVm83MHlUMlU1ZmNWbHJ1LVhEZVRPQ3RXckRMMlZKMXdvOUstUFctYU1KUG9nZ2E1eWRtMEZydVc4S21kVGRNYWZZWmFlTEFpaUFxZzRiaUpXYW40RnRvcVR4cEtsYkFRUzhQZzloZUQ3MWd6eU1ZY1U?oc=5",
+          "published": "2026-12-14T05:30:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.958,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원전 4호기 계획예방정비 완료 후 발전 재개…정상출력 도달",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbVNOekpLdjJvRjZwQWhGa2l0MV9YNzBRaVFIWVpxWExWYjJXR3hCMEhySHotbE5nLWFCS2o1NF9JdkZWTEVYX3JZbXhKNGVLZWdiekw2LV9NV0XSAWBBVV95cUxOaWw4ckJ4QUhxWGd3LWl3UHJUb012TDdEbDEzY1l6aGU5RGRkbWRTZnpVX1lvZGs1MmVlaXpEQjJXN0xkN2JuX0dPYmlvaXBXdXVXR0piazQ0R19WUENlM2M?oc=5",
+          "published": "2026-12-14T05:22:48+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.953,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "G20서 만나는 李·트럼프…반년 멈춘 핵잠·원자력 협의 재개될까",
+          "publisher": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kd1F3amdkb0QwR3B1blhuZmV3WnhwNjZpd3JhU1ozVVZfcDItbEhhdmRzWWl0RUk4OGdYNEdqcmpERGJMakpFOUVmOWFRSEZpY05FUGtfc21YeGJnS3JMVHR1Zw?oc=5",
+          "published": "2026-12-14T05:08:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.944,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "In Bangladesh, there was a series of mysterious deaths of Russians who took part in the construction of nuclear power plants",
+          "publisher": "eia.media",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3B4Nllob3F3V2oySTYwUzZOR2FNOE5RZXRFMTdBNEktT1RIRVlwSFFlcVJmWGRmVFVDTld5QVNkVGFJajVKcGZFQmppRGVCMzNheHVVTmxYdzBqMWtMSXFkblI0OS1sZ20yMkE5OG9RZS1aTnU5U3VoazFXc2Y1ZXJTUWMtT2swNmxERlo2TzV6akFGWHcxUEZQRnYtdWlXXzIxV2U2NUllSGJtRVZGeXUzNnBfWDg?oc=5",
+          "published": "2026-12-14T05:00:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.938,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Westinghouse moves to bid for Saudi nuclear plant as KEPCO weighs role",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2g5YWdxLU1nSEpncThUSnU5ajFBc0RxV2F3TDZ0X2N3VEotZmV3YTlxVmZNMUhwWjhEak50ZmowcFpNUzQzQkdHOFBDWTR4ODNVNWc4ZS1YV0dUSGZzT2VEbFE3LVVJUS15cE5JSGtqcU9MN3lacFBIdkh3WWU3ejA2dHBwU0gzdDlMNXFfRkFlT0prQmfSAZYBQVVfeXFMTkdoOWFncS1NZ0hKZ3E4VEp1OWoxQXNEcVdhd0w2dF9jd1RKLWZld2E5cVZmTTFIcFo4RGpOdGZqMHBaTVM0M0JHRzhQQ1k0eDgzVTVnOGUtWFdHVEhmc09lRGxRNy1VSVEteXBOSUhranFPTDd5WnBQSHZId1llN3owNnRwcFNIM3Q5TDVxX0ZBZU9Ka0Jn?oc=5",
+          "published": "2026-12-14T04:45:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.927,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New master plan sets roadmap for nuclear power infrastructure development",
+          "publisher": "LuatVietnam",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRTBPMmoyZmc4TkJjNDV1VHBtU3RhRjRJYmFmOG81Y3RXZDBVRUl0ZE9OdzEzME5ZWURqeTFCdUhXWXZvZ29KaFFuak1mMjUtRTVBbUpsX3pqRmdDeXJjYm5HTlRwTzR0bmFqNlpzRHdMREF4V1ZoRnJPTjc5MmZWaTdfRFBQNFhVbjYzYlV5eGVxcTFXNWdsTWxkeElocTJ2MVpfNUtTcWtybXM4eC0yVEphSFlUS1FNSEo4bXMybEdzZXNtM3Jxd3JtNy1odG1kSC0yODZXaDhUUQ?oc=5",
+          "published": "2026-12-14T03:30:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.875,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Steam Generator Successfully Erected At Kundakulam Nuclear Power Station | Nation",
+          "publisher": "Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEpVeUdzby00MU9Xa1lBSG9NdUJadjdENXpNMVFqcTN2WlliTjlHbzVnRDAtUHp4elM0WURQUUFZcVVDRXdTLS1lbVN4aVhVaE1ablZvQ2xTYTB2SzBpM3gwRUFxSG13ZUtmemFueW9sQ0x4RXIzOWEzNzV0YXpNeWJYZlBObDM2MjUwQlM5R3F1YXNSMVZBdHFkN3duQU53ZGltWVdsd01mUTg?oc=5",
+          "published": "2026-12-14T02:48:36+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.846,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UCIL Jaduguda: India to Import 8,300 Tonnes of Uranium from Canada; What It Means for Jaduguda Mines",
+          "publisher": "Udit Vani",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGVfbGFLOF9GYmpnZGJock11YlQzWlZMQXNscWdnajBxNVc4RzZWUWdOWF8zdjA4YjA1aHBjR2tqWXo4WHNNVko5d1RTaEs4VzhFTjVLTnNVMGFwYnRXdXQ3bkRnc0lQdEtqcjlkZ2djcWZwWHN0REpwN2gtUjFLbFpWLUZ4XzRqS3YxV3k2SmZ0cU9iTk5mXy1GanEyTW11ZEVCQXNnczVlR2VYU2pFa3NTcnZ5bGQ4X1paZjY4YU4xTGZwRjZBNmp1WHJVclBqOVhRZnh30gHWAUFVX3lxTE1oZV9sYUs4X0ZiamdkYmhyTXViVDNaVkxBc2xxZ2dqMHE1VzhHNlZRZ05YXzN2MDhiMDVocGNHa2pZejhYc01WSjl3VFNoSzhXOEVONUtOc1UwYXBidFd1dDduRGdzSVB0S2pyOWRnZ2NxZnBYc3RESnA3aC1SMUtsWlYtRnhfNGpLdjFXeTZKZnRxT2JOTmZfLUZqcTJNbXVkRUJBc2dzNWVHZVhTakVrc1NydnlsZDhfWlpmNjhhTjFMZnBGNkE2anVYclVyUGo5WFFmeHc?oc=5",
+          "published": "2026-12-14T02:20:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.827,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Suffolk Closeup: Hochul Still Going Nuclear as Legislators Question Taxpayers Burden",
+          "publisher": "The South Shore Press",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXJRTjB0MzZCNTQtVmJWeG9nVnZPc08ta3MtTnNfczJ6ak93ek5MdDRHVHNKcW9zRmdRekpJU3JHNkx5TzdxRkM5OTRVR1VrRkNvc1NBb2tNTkRlQy1vLXZfXzQ5S2doczFpcUREUDdiWVpocllYaG4yOUZWakhHdlNQeFpvbG5JdWg3YU1ZMzZ6NV8xSkpJb0V3ZXdRVFBhNHdrLWV4VWxVeENXRWtWU2FtTDRQeGRsZTZ4UThBaTBuX2tLVVE?oc=5",
+          "published": "2026-12-14T02:10:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.819,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Yoon & Yang hires Nam Ki-don to bolster nuclear and energy practice",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSE5lNEJTOG5zUEpjdXI3dHZFcmdTbjljbGN2WHh5Rlg0emR1TzBuTVp0REM5TjQtYXRWcWI2RUhmOVZGcTZYRjFvZDdBVm9TdGJKMlF0YmdkdVY1MGxfdHpsRFE0d3dmeTNCMDdNMFFkVGVJS0hrSnBMSy1RX2o3VdIBlAFBVV95cUxObWt0dkN2czZoaVowNmhYcnNVY1psU1R2XzZHN3h6ejFsU04xRmk3WGpUNTJOSEdXN2FsSmh6ZU5Zbzh2eUE2Q2lGSE9FZG5pZEhzS0pEbm5PSVJEREFTYTIwOVJXTl8yM0ttMEQ2eHRhYThUSWtZc2c4Mzl1d0pVdFplVWlVb1FQZ3FEM3pxS1MxaEJR?oc=5",
+          "published": "2026-12-14T01:33:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.794,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fort Worth’s Paragon Selected for up to $6.3 Million in Texas Nuclear Funding",
+          "publisher": "Fort Worth Inc.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlRYMGRIV3ZmTGczbUpvelUyOFRja2pXbHBVWmFZQ1dwQlROWHdnVW11SWtBS0JyZDNFdEJ0VlVQcWpYS1B1THZ0S2ppYkEwWXlyR2JWWEhhekVteGZOOWVhc3BZOTFrSEE0TGFaNURXclVqQkc4S2s3R0wxTUtiZlJqRDRUSDY2dmNMb1dGZWFhQ05NOHA0Wm9SNEpIMU5V?oc=5",
+          "published": "2026-12-14T01:02:40+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.773,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Yoon & Yang Recruits Foreign Attorney Nam Gidon, Nuclear Power and Energy Expert",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCZ3lGSmRPQnJQcGk2MGc3LTdkSzZWNWVMUS1rTldRbkpsQ3h1WmlOWktLYjBBdy1Qa05IbDY2bHE2b3M0RGF3WkNwSjExT1F6M2lMaWVuV0U1ZGw1c3ROSlF3UExJblB4Z1dVejJYSU1yRjFQZ2VHMA?oc=5",
+          "published": "2026-12-14T00:49:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.764,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India & Canada to boost co-op in nuclear power, uranium and SMR",
+          "publisher": "MillenniumPost",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGxENl8wYnNiS3JJQ1dyZWN4S0NISGpEQ2k2c3F4NUlxdlJoU1ZxTVpTclh2RjJDOEdteWRXWTJpR1FrSDlCX01qR0wxQXFrS1VheDZmNzdGMVNhcEM0NWRmWjNOUk9SVGwzejk4Um9IdEZYWEJiOHRSYnJqZXh0NUJtQnUwak5JR3ZDOXNIWnB2RDdEbi14a0hOTHZrYnBfZlZuVDY5SGNGQdIBrwFBVV95cUxNS3RyS2NuWk50akRSeE5pNUlSdTEtQldnLVU2ck1IYXRlQkN3QUhTM0tSSmVqQTlYbkpLdTgwdTVtUVRfelpza3NXWm9SRmItMEpKUFozYkM4OW11MWduUlZjeVpyakpLUmZ6b2t4TWVjVHM2NXZrbjhOOHN5Z3E4TEpYLTlraTZlN1o2Yzl1d0pGOVdlSUNkazFJTTg0a3V2R2dFS3hkcVBCVG5BSUo0?oc=5",
+          "published": "2026-12-13T18:01:34+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.48,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "3 Russians die at Rooppur Nuclear Plant residential area in ten days, 51 over 9 years",
+          "publisher": "Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGJOVUtBblVuYmU5UXZHbGZsUGRyN0h2WHhSSXh0dktFYlVBUVRGMWVVa0l4QkhIZE1NWEdLR0ZlejJvRTRmU2VTYTkyem9Ib0NNSUtoMlNhVFBxRnRIZ05TYVBuMTVlWWI3X1phRTg5blZGaGhYWmZoZkN6c1FrZ3NyeGp2LXRoNjJmOGYzLWVYUDdMaEdERHUzcHZlZ2Q2bXh0NGZvTGJ5UzJXNm4tSlVycC14ajNCWDlPOFJwVlVTbVhTWWhn?oc=5",
+          "published": "2026-12-13T17:59:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.479,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 85
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 26,
+      "kept": 13
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 41,
+      "kept": 26
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 172,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}

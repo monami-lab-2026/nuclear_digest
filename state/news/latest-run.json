@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-13",
-  "started_at": "2026-12-13T06:29:10+00:00",
+  "run_date": "2026-12-14",
+  "started_at": "2026-12-14T06:29:56+00:00",
   "engine": {
     "engine": "pending",
     "reason": "waiting for the Claude Code session"
@@ -11,17 +11,17 @@
     "gnews-ko": {
       "ok": true,
       "entries": 100,
-      "kept": 86
+      "kept": 85
     },
     "gnews-ko-reg": {
       "ok": true,
-      "entries": 17,
-      "kept": 2
+      "entries": 26,
+      "kept": 13
     },
     "gnews-en": {
       "ok": true,
-      "entries": 39,
-      "kept": 38
+      "entries": 41,
+      "kept": 26
     },
     "wnn": {
       "ok": true,
@@ -44,7 +44,7 @@
       "kept": 0
     }
   },
-  "days_rendered": 77,
+  "days_rendered": 78,
   "status": "success",
-  "finished_at": "2026-12-13T06:29:14+00:00"
+  "finished_at": "2026-12-14T06:30:00+00:00"
 }

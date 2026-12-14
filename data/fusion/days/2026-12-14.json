@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:30:02+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "비트코인 폭락에 주가 76% 추락…트럼프 미디어, 이번엔 핵융합에 베팅",
+          "publisher": "블록미디어",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ZkpNTUdNNTdyUzc5NU1SSTVNUjg2c3VqV0ZjZDZKdmZpR0psNTIwTFNXOFBNVHgyNG95elFNa3QzX08xS19mUmNrUEZHZ2RqYVY0cE8yRlQ?oc=5",
+          "published": "2026-12-13T22:34:28+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "비트코인 추락에 트럼프미디어 주가 76% 폭락…이번엔 핵융합 베팅",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16Zk1TR1VhTkU2cVpLd3U2ZGY5Mm1LX2NOWjFaSExJaU9iWmVSalBpUkQ1b2pqMkdPSlIxN2h2OUJld2JYUHhZbjU5WHV6N3c3Y2lWZzg1WWw?oc=5",
+          "published": "2026-12-14T02:07:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.817,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China sets nuclear fusion record, breaks Japan’s 23-year mark",
+          "publisher": "Daily Observer",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IM3liZU41YlV6ODJyeThXOTI0QUwtUjV0R1VHOUwtZ1lIOWtkMm5rcHRjdEdycmg5SUo3ZWZKZnFKNDJoV0VJQUhn?oc=5",
+          "published": "2026-12-14T05:05:07+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.941,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "1년 걸릴 ‘1억℃ 인공태양’ 제어, AI가 며칠 만에 푼다",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVmpLT3l3OFVOU1JKaFNpYTJjbWR0UTQ1TkxQblgwYXdmNW1HelY2MWNGWmNsU2hVcGpBT29iNGZYV2F4TUZFdXpka1BEZkkxcXVhZlZ5Tm05OE1lMXMxamRabExjT2ktRDhRN0Fla9IBb0FVX3lxTFBGVmpLT3l3OFVOU1JKaFNpYTJjbWR0UTQ1TkxQblgwYXdmNW1HelY2MWNGWmNsU2hVcGpBT29iNGZYV2F4TUZFdXpka1BEZkkxcXVhZlZ5Tm05OE1lMXMxamRabExjT2ktRDhRN0Flaw?oc=5",
+          "published": "2026-12-14T02:16:26+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.824,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "삼일PwC, AI 인프라 및 우주·첨단방위, 양자·핵융합 등 8대 미래 성장산업 제시",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50a0xwbzN3NHNUMHNOdEc5VktLMF9vLXRKTkhYWm9JMGEzbktuR0ZYcWJDc0lrY0VpTWtfeGt1eWhUNHVVUnhPTjZCbjdKek1FRjBUVnFZeHJjbDYxbkV3dDhYU2dQR1l5cTdVaFJR?oc=5",
+          "published": "2026-12-14T01:51:34+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.807,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "中 핵융합 성큼…초전도체 플라스마 5시간30분 유지",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuaHlfSlV6bFZpdFIxRVVNcUR5UXBZc3F3V0gwUjVNOFVIWUtOcFZ1OEgzekJfMjJjekpwa0gwUW56NTQwVGNuUEVEWk5zc2c4YmE1X2IyMlF0UdIBWEFVX3lxTE9DWVpEQnkxMDM5bFMwQ0duMU5INk5JN2lNaVBrOENrYnEwN1ljOWlMTmZvcFFockNiUTltaEFLUDRLN3Njb0loc2RsSWpiUnJRUDBjZlpYbUE?oc=5",
+          "published": "2026-12-14T01:41:28+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.8,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합에 1년 새 45억달러 몰렸다…AI 전력난이 앞당긴 '인공태양' 시계",
+          "publisher": "마켓잉크",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xWFlWaTRPS0pZV0JyUWFEclMwellqdDlZUjdTMnF5TTVWQmVGNVBic2JtZ3RoUHhsNmFiRk1VYWZ6MFV3RWd3eTJWYnlCS3hKaTdXNmU3bk1XbHZ2QzlFY3IwVkJDU0VJZGxvcVlIMA?oc=5",
+          "published": "2026-12-14T01:28:18+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.79,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "After Crypto Setbacks, Trump Family Business Pivots to \"Nuclear Fusion\"",
+          "publisher": "深潮TechFlow",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVUzbEJ5M1h4UTVFbWdqR19PUmxwNm1BOFY5VDdSTnJGNEtxbUVvZGNtRWxzcF85a0FWRV80eUt1ZzhqU01QaUhTOFBKRGxhdjJKVndOUDZ5X2tfTjUweGg4ejNwdWlmTVdjSWFkZ0l4aEFNQXhHY09rU3M1dEoybnRCRE5EY3E2cDZBSkhZLUtoVHoxdW0tSng1aUE2Y21JWDJMSVI5SWZPdTJ5LTJGeDFpUnRoMGc?oc=5",
+          "published": "2026-12-14T01:26:59+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.79,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프미디어(DJT), 비트코인 급락에 핵융합 승부수…60억 달러 합병 주주총회",
+          "publisher": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrMUZwYmxSWExwMDVLdkozSEQ4Zk9FTVFXNWdGaHlrNzRjdEtRZVNOVm1BRWo2RXdRbWh1TE1KRlRwRXdGVk50UzRnVjFkcUV3TGE2TURqazY1dzhVOThnRDRIMk5OV3c?oc=5",
+          "published": "2026-12-13T23:58:20+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.728,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[에너지 혁명] 10,534번의 도전 끝 ‘3시간 9분’ 벽 깼다… 중국 핵융합 플라즈마 장시간 유지 신기록",
+          "publisher": "AI넷",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAtcG05Yjl1ZW1XU1FRNUVST2hrYi1tWHpDenFIUVFyZVFPV3JiY09RdHcwWFZ3TWhiSWtiazYtTm4?oc=5",
+          "published": "2026-12-13T23:41:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.716,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "영국원자력청 사이버 침해 사흘 만에 봉쇄…핵융합 시설은?",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85WXZXbmRFZ0JHMXpyZFk3ZGppYTlVODA5MkNVMEFhaHExdmtmRHBtNXZJOVoxNno0d2VmbVdidjVfX3dCOUxraDJ4VzNCcnpseHgtTzJvMGI0SHBLcDN0VVEydFA?oc=5",
+          "published": "2026-12-13T22:47:17+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.679,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
+          "published": "2026-12-13T22:33:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.669,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"트럼프미디어, 비트코인 급락에 대출 부담…핵융합 기업 합병 표결 앞둬\" WSJ",
+          "publisher": "이코노미블록",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uZWhGeV9vQW1RRGxRZTNrRzdZcUZSZnd0bTE5T3F2d3BpSTRzR0prVlVXeGtuM09RcTFFTE03eVFOcHhYcEZtdnNaNjE?oc=5",
+          "published": "2026-12-13T22:31:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.667,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시 '일자리창출 성장동력'…인공태양·반도체 등 연계 육성",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNFFtdWVEb08yMUU2TVZnb1RGWk92eWJWOG4tMWxaeXFvbzk4S2t6WVVhNEc2SEp0aE9ITmFOWVkwTmtKS29MWThfX2FsYkNHWEhxNTBlZjg2TFBkZEkzRUtJUDBlMktmQ1BFT9IBb0FVX3lxTE1GWC1iN2pjLWpOUmJMSzQyZFVPUU9XMVh5Z09odkFuVmIwNGZ1UkZlLUhEVmhkQk5rSk9uZHdlcEc1clZ1R0h0UkpPWlJqUDQyRkV1UGpnWER2MUVsQ3pncWtnRE41MGJYc3pXaGdOQQ?oc=5",
+          "published": "2026-12-13T21:51:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.64,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Kyoto Fusioneering joins FAST Alliance to supply core systems for Japan's 2030s fusion power demonstration",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SSkIwYnNheWwzQTlTX255bkdyaGhudWhhWnFiQXF4cFd2a2xYbVdPcWJuWjZPQ2RUZTlIMGVfS2hKYkRfdUhOOFdBYzh6dV9nSlliRWFSY2c3ZVRmNVpULTRpZlBfTXVETkFqT3NCcDlGQVlm?oc=5",
+          "published": "2026-12-13T19:45:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.553,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Artificial sun record falls as Chinese tokamak runs 5.5 hours",
+          "publisher": "Minute Mirror",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hclN6V0phNzV4RDNmX1ZPOE1BZjJZTk5oVEx4emFLanN6T2dOajBnTFNwcjFIZllpWi1SVGJtcmxXT3l0SGJhb3VFOVdNSmd2bDJlOGJaQlVZNmhNVVFkVmdzY0RyeWcybjlHWnk1eDJMZ18wRkJmRUJEMA?oc=5",
+          "published": "2026-12-13T18:31:41+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.501,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "U.S. Fusion Research Budget Reaches 1 Trillion Won, 10 Times Korea's",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnZyVFAtamRwdVBLRFdKWHdXWU5BOGFGV1hjNHFSUGg0amlxc2lad1doeklVOWdMTnFjbUdmNFotR0tQb21XaEg0QWhoWFNsQW81dHp5cFFqS0F6TTJ5Y3BpdFVrSGJaMFMyU3Zyci1wZnJFN2ktc1RXVk0xY1cwdWlfYThhM241?oc=5",
+          "published": "2026-12-13T15:50:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.389,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美, 핵융합 연구 한 해 예산 1조원… 한국보다 10배 많아",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUxiV2hZV1JJX1NmUnl0cVRQWHhHa3VGVmNxMWFSUFEwUkEyQnNobWpVWkdXcjZaNUNpRDZlMExhZkwzdjNZVjd0anI3X3ZsUzNXX1UxTGoyajNLY3Jub2FOMENNZDh5Rnh0d3JTMzRETWlnVWgtdHdGMUxseFJiSS1jaw?oc=5",
+          "published": "2026-12-13T15:47:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.387,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "인공태양 연구시설 ‘본격화’…예산 1631억원 확보",
+          "publisher": "나주투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZHNOT0NGUThqdmswTnM1RDNCNmNsVUlmY2VqWHFNYm03VzBCSWhrSkdXNVR4d3Y0WWlkUnRHUjZIbTBWa2lGRWZEbndHT01waFMzYnoyVnRzSDZUREpiRUtyMmtpTnktbkoxXw?oc=5",
+          "published": "2026-12-13T15:38:52+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.381,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Britain's nuclear fusion agency hit by cyberattack, suspends Microsoft services",
+          "publisher": "Al-Bawaba",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEMxSjc1akRlTmtjTDRfR3lCU05FMnZ3aTg3Z1pOaktUNDVsbU40SEh2S1ZZcE5pOGk2QlB3VG0xVG5CbkRobGNrenh4c3pSRDZCSFJXbDE5ZEhyb2RpQzdJRUVhZXZoZ09rUjZHdWR0VFhBcGE0ME5pcW5HbDFJUGh3?oc=5",
+          "published": "2026-12-13T14:58:42+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.353,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "A Chinese fusion reactor set a record: the plasma operated for more than three hours",
+          "publisher": "www.unian.info",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUdTbXhNSXh6anlFRElRVWZhamZvZjYxdFN5a1gxQnFZd2FDamNRTUNYUV9JZlFsdkx0ekhnTzJORFFjRmJ1Wk1HMVV1SmJyWlVMeG9uQTV5ZkxmbUlqN0s3clp1UzVXYkI3TEc0c2hfd1BnYllKLTNSd3YyX01jeFBGTnBfTWJBOTR6YkNEZ3ZaS2dBQVhxT1B3UEdzWVEz?oc=5",
+          "published": "2026-12-13T10:30:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.167,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UK nuclear fusion lab says it has contained cyber security incident",
+          "publisher": "Antigua News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGtxVzAyQWpEUDlCczB3dmp1SUNGcU1wVmhHS01FSHRicGJFejZsUnR4dkN6YW0tcGl0MmRfWXN2QUdxNUpaTkY2SFFHdFVCUnR0OGhyOV9QazM3UjZJUFlIb0JxNUhHLUFyRFhPRlM3aTBVU05TSWJFMHFrem5NbDZ1RHRpTVJtREUyUQ?oc=5",
+          "published": "2026-12-13T09:25:28+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.122,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI 시대 전력난에…美 신형 '인공태양' 띄운다",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NWDFxOFpNVGNMdnNrQ19mRGxETS1ZVk9MNTJjbC01cVFVdmlGM0hlY0xjaWkwdVIxa3JJa0xuUGhid2E2SXJmT0FsV0N2RzYxV0xITEZ5RVhMUQ?oc=5",
+          "published": "2026-12-13T08:41:42+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.091,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"핵융합 전기생산, 경제성이 핵심… 韓은 향후 유리한 위치 서게될것\"",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95RTVDNWFkcVEtUTktbGs2YVF5OVBqWjRuanpLb05qcFpiVHNIdTRCWkFkS1JUQXI0T0lfV0hidjJhbVRpOGUwa1UtZlRSRXZacHc?oc=5",
+          "published": "2026-12-13T08:14:55+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.073,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美핵융합 연구 심장부서 '인공태양' 꿈틀 … AI 전력난 해법 주목",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xNzdjMU1Qd2EzdjlXUl9ZUjFyOTlEN0N5V1ByaXZianNXVVoxQ2JHalJTelJvc0FvcDdYVXpKc3k3S0paLUtPZ2NsZWd2TjJkT1E?oc=5",
+          "published": "2026-12-13T08:14:55+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.073,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "\"Economics Is Key to Fusion Power Generation ... Korea Will Be in a Favorable Position in the Future\"",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XbXZmeXo0bTFCNUI5c01JY2dTTGE3MlFOZWdsVU5KSnpfaXNxdlpRZ1NDOERGOVhRVnQxOGZPTENEb2FISFJrMDl1T1llXzg?oc=5",
+          "published": "2026-12-13T08:14:55+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.073,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "“원전 역량 갖춘 韓, 핵융합 상용화도 유리”",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOWRuZDJQUllOYVgzUW5FbE5mRWVNdHVYWXBVRHNsdGhVYnBBVG5DaVhJbkdsSEM4MjJqbXZVQ2d3Q3ROVUxPNldQQ0U4RWRwU2fSAVNBVV95cUxNSzk3VGhqcHFqbVRWU1E5aURfNXhTUGdUSERLLTFPZzRGYWxyTFhBQVhuSDlqdjFFNG9UbmRsWGNuMjdQTHJ0ZG4zVFVfN1kxNmp2MA?oc=5",
+          "published": "2026-12-13T07:08:40+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.027,
+      "id": 25
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 30,
+      "kept": 17
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 22,
+      "kept": 10
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
