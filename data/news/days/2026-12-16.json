@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:30:36+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 행안부 공공데이터 품질 '최우수' 인증 획득",
+          "publisher": "미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rT1hiT1pLTllVVlRKdWVhU1FRRURLVmdjYTBuUmFRT3JkM2FHMlpLTUstSWNEYjdWcHNIamlRVDRwc0NnbUtwLUNLNXRoMDRFdzNladIBWEFVX3lxTFBxSmVMcVczNHM2aUotSS1yS3d5c0R0Z2NxcEhZMVlmZm9VOUY0emdtaTB0aWJzSjBuZFY3dmpYU0dYYjRyQ0xNYU5LbWhqLWlvdVN0NUtVeUM?oc=5",
+          "published": "2026-12-15T07:38:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 행안부 공공데이터 품질 ‘최우수’ 인증·‘우수기관’ 선정",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UWEF4TXEtS0pnUEFVZTFHOFUzNkRxaWVOR25XaXFVbGtRQmNBeFloR2pCOE5qZDA3d2h3VXY2R0FRcXkyT1BXR0NROWRlQXp6QkpRV2xUamRSeG5BYklKUFk1XzhfNG1YSnlTdnM1Skl4a1RHSmFudVAzOA?oc=5",
+          "published": "2026-12-15T08:50:06+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 공공데이터 품질 ‘최우수’ 등급 획득",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ea1BLX3R1WXkycUVIelJzRll3d3RkSmNvWG5LbW5BUG5IZTM2WDlfanhtVDZPQ2Q0dDdLbWRCYXFoMVotSDNGb1dWd0theFQ4ejBhbkUwVHRkTFA4NC12Y1ByYkdRblptM3c?oc=5",
+          "published": "2026-12-15T13:11:52+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "공공데이터 품질인증…한수원, 첫 최우수등급 획득",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVTVZ1aEZ1X052cnVxNWlFY1Z2aUpvNkVlMXR5Tzc1VklEZllrQVZhc2pIWWhwZTV2LTVHaHg5OUVrU0QzODRtVWlsaE82cGJkd2I2V08xbFQ4R0pFZ2VBOEZxYjVlQW9JRFRkUA?oc=5",
+          "published": "2026-12-15T14:14:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.78,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UIUC researchers develop AI model for real-time reactor core monitoring",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/",
+          "published": "2026-12-15T19:00:44+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.979,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear energy agencies among targets in cybersecurity incidents",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-15/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/",
+          "published": "2026-12-15T16:18:04+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.866,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear employment saw strong growth in 2025, says IEA",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/nuclear-employment-saw-strong-growth-in-2025-says-iea",
+          "published": "2026-12-15T16:03:16+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.856,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "DISA raises capital for new US uranium processing facility",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility",
+          "published": "2026-12-15T15:00:14+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.812,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
+          "published": "2026-12-15T14:34:07+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.794,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Melania Trump and IAEA unveil nuclear educational initiative",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative",
+          "published": "2026-12-15T14:29:54+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.791,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원·건보공단 맞손…적극행정 활성화·감사 역량 강화",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDNGFuSHNSb2R1YndWdXRmTXJQUFBJeGwwY3BsdmFQdElOOGtlZExfOU44MGVkbUQ0ZW1WZEl2XzZjNTZfX21XTmNMbG1tdmt6R01NdXlIZ3dTQnllMUo1a2lXd1o5UzFJSzNSedIBcEFVX3lxTE8tRlhwWnRGcnBKVHdOSGVCZFVuUVF5aFRZanZJZnpGTG45clE3OTc4cko3aWhGdXR5dGVuTFFSUGVYT3lmVnRuTk9JU3JDSllRdmZaU0ZJUmFQb2p5QWlWYU1CSTJ2MFMwa3ZsOUZCcTg?oc=5",
+          "published": "2026-12-15T01:29:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "건보공단·한수원, 적극행정 활성화·내부통제 역량 강화 맞손",
+          "publisher": "메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YeVZzdElOZk9UcUw2VE5aMjNlalJvdWhJZG9iSkRsNG9XUVR2czN0cG5aWFJlcGtpZDl3eDFKSVNUaUR3TlNDNUhxSWZGNVY5WFZzUm1LZEtlYXdCNjBWYXBZMmx5MGZqU3JFSA?oc=5",
+          "published": "2026-12-15T04:54:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·건보공단, 적극행정 활성화·내부통제 강화 ‘맞손’",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ORHNwZlRLZE50V3pZcnIxclEtcHJZa0dYdWo4TjV5bE02S293eGRfc3g3R2U2RHpENzlwRFRXdVUyT2dyR1FOWDZHODd4d0pfbHZFdl9MM1JBM25sNUJJRG5ZODBhRVU5cUE?oc=5",
+          "published": "2026-12-15T13:50:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.764,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "General Matter to build manufacturing facility in Paducah",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-15/article-8663/general-matter-to-build-manufacturing-facility-in-paducah/",
+          "published": "2026-12-15T13:36:57+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.754,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전기술·한화오션, SMR 기반 원자력 발전선 공동개발",
+          "publisher": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56Y1ZHTUwwQnBBMzdfWENOT3ZVUGRDSXpjUzVSRlJyUS1YeW1aelVUWmZ3QUx4blVPVkgzWllSNlZMMWhhd2NZVEdDZm9uQXVjUm9EYTdqaGlWMUE?oc=5",
+          "published": "2026-12-15T00:44:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전기술-한화오션, 해양 SMR ‘반디’ 기반 원자력 발전선 개발",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vZWZzWVRGcWc5bnNMSFhOT2VudDUtZDFoWC00VTFFY0NicGFXSW9JNjJPRHFlRGNRNkI1NmMxUUxsQkM0UlMtekt1djR1aGlDWEhDdlFfM04wSUo5SVRhYXA1a1laZw?oc=5",
+          "published": "2026-12-15T01:55:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전기술, 한화오션과 부유식 원자력 발전선 공동개발 협약 체결",
+          "publisher": "로이슈",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GcVFCMng5Zk9lR2hROW1aZHExNGpTVF9zb3NsbDh0Z0dheUVWbGhoMDVpNTVhekRVdmt4SjhSak5BLVFWS3JXRTcxRWVrRWh4U3lSNzhfaTR6bkU3YnNpdFRTYW82RVp4MlR4TS1Gd3AwLUVsUW9PQWFB?oc=5",
+          "published": "2026-12-15T13:31:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.751,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "More power, same plant: How Framatome is helping U.S. operators unlock additional nuclear generation",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-15/article-8597/more-power-same-plant-how-framatome-is-helping-us-operators-unlock-additional-nuclear-generation/",
+          "published": "2026-12-15T13:03:10+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.731,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bangladesh’s extreme heat blamed as 3 Russian nuclear workers die in 10 days",
+          "publisher": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVGZEQks3Ykl6NmZLc0o0aEFVR1lEakgxV2ZUYWlfYnp6SmZITm4wS2xNR25kRXYzRG1EY2QxNk1JN3BuUzZFLUdpSTJWcGkxNWp1ZmRvN25uUHBRT0ZyYTZDc1dnSUZUalNQMkNLSjdFUlM4WFdCVFBSeC1TcWxwdDh6VkozS083akpMdWFfOFBXZENVSnZCVXpFZGRBNDZzQ1dkazUtOG9HZWhGMjlFZE0yaE9uUjZ4aDBHcEp0M3g4VDNXMWfSAcYBQVVfeXFMTmVsdjBUQlcyZGtEMjVENmIwU1FGLWdfMlh1WGIxb3d3c0QtZnRzN2RkcWtyS1UzVTNDSV9pcXhwUVV3bTBaZFViRjBnZGI1UTVEZ2E5TVlBWmhKRUJKUUNjY2dsMjViVFY4RWJnRko4RU5YSkNyZnRfekM3bllyR2s3QWM1WWxHSVBSZVctcFQ3WkpxcnF6LVppaE9UX04tVHNqZFN1WDFEeEE5bEt3X2NFUldoaTgtYlNINVgtOHI2UmFCQVhB?oc=5",
+          "published": "2026-12-15T08:02:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Three Russian workers die in 10 days at Bangladesh's Rooppur Nuclear Plant; Rosatom to send medical team",
+          "publisher": "Indiablooms",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSnJJOXViS1Z1YTJuVlJkdF9LTjJGb2JWZHJuMTU1ZFVNVzVIMEozNVF1RkU5NUtVY1RrZUh4ZWJRdXUybEd5WWswemNlbU1xb2RfQlVNOUtGRnFUVUlsOE9HZENkZ1dCSjFDalhQNldTV2g3UEVxa1NWWkE4MHZlOHh3M3pacXNnbHF3Nm53eDFHNDUza1lXeEFNNklGRlV2X1kxUDllMVpNVG5PNktBZGg3MGQ0ZnlkWlhTQUtDcTdwd2dXZ29FdHQ1MXNITW85MnNZOXZISU1mZW0t?oc=5",
+          "published": "2026-12-15T10:56:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "3 Russian engineers die in 10 days at Bangladesh nuclear plant | 51 such deaths reported since 2017 | Inshorts",
+          "publisher": "Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1NDVUJmbDdMcjA4VnVEUUQyR2ZhdDVIQlBtM2xmUXdadmczRWNQQ3BzRDlYTDgzU1VqM21qc29XUDctbUU4NlJEclR0LW9aMTJzTzRtUjVldUFKUHRuMzJjcnVvQTNFam5nTXpHZjRSQm9zblNxR2swNDZxZGEzMTJkdzlHUlVub2JpakVVTW9UOC1IbmdjOWktNDV1UTZDZFowSDR6WWbSAa4BQVVfeXFMTTF1dXBvMEtkcnl5WUs1b3N3WDM1MEd4cWoxLXIyN3ctTnJ3S1p1Y0FzbTkzcFJpcFZaUjA0NG9DUVJSdjlvRGZsQkRXUkUzamxsdVNpTl9oUkNpV05xOTlXRjBxbF8tMlVKWXd3bmtTOGxrMndxUjNXa0NWVldzYUtpWktLWThydmRBT0NYMkdpZGVKVlZKdlBIeGRXcUEtcHRtV0o2anA5SEpfc3p3?oc=5",
+          "published": "2026-12-15T11:04:23+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.649,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Norway to allocate nearly US$20 million to strengthen safety at Ukrainian nuclear power plants",
+          "publisher": "Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82QjZEbmVvMlZ2UW9FRURScnBIblVrTnViOWsxNEdCdzEwOEFkX0R0eFdOS2w1SVVURUhlYU0xVi1tT1I4TEpfR0pZM3FUZEhYV2lwaDFJcUdJcEhBZ29jZ293V23SAXBBVV95cUxOSzZXVDBRZUx3cWxnSDNtWlZpLUdfR3R1SXZLN0paQ0JrckJ3czlTcnV6THlxLUJ0aHlXSEhXbzl4V1pZOU13Mk9WMmc5WmRLa0YxcE5aakRnMV9zX0pudDNVWElTLTczN0ZaNGFlMFFY?oc=5",
+          "published": "2026-12-15T10:31:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Norway will allocate $20 million for nuclear safety at Ukraine's nuclear power plants",
+          "publisher": "Radar Armenia",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zMm5VcGVWck02aDEtOEJsdmxlb3pMeVJsb0Y3SmtvU1BNY0RLTkxlSWd6NXdqU0V1UnpwTlhqX0NnaUE1b2daY08tUGxlYTNyUnlpTg?oc=5",
+          "published": "2026-12-15T10:33:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Norway will allocate 20 million dollars for the nuclear safety of Ukrainian nuclear power plants",
+          "publisher": "ІА Король Данило",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnEwWkMzX3VGMDRKTTZicHQzcUUxZnh0NEU0X2t4Q0ZzV01pZU5aRWE1dkJrTWFxVWVPNEFXMlF5Y3VqWkczck1hSkhuejhkTGVBOG80UjhraFVQTjJVMzVQTnFyRXlHdHhGV0VQMTNzMS1fUmx6dnBpaGd5RTBVeE1kR0JHYzFJUFNwektTV3p3T1VwMktpZXNKRXhjRXNIR05xdUFQOWVKbUdEUEJ5aFpn?oc=5",
+          "published": "2026-12-15T10:54:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.641,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New generation core developed for RITM-200 SMRs, says Rosatom",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/new-generation-core-developed-for-ritm-200-smrs-says-rosatom",
+          "published": "2026-12-15T10:42:14+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.633,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What is Radiation?",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
+          "published": "2026-12-15T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.187,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bangladesh, Russia review Rooppur Nuclear Power Plant progress at 11th joint committee meeting",
+          "publisher": "The Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDJRODg3Sk83QUhHVW95d3lPcXVqb2VMcUJjSkgxZ2hPV192THNYRTM2bTV1VFo3LUh6UGJWVEE4UjVMTUdGWXhPTTRuODFyVmtSLTBjUDdwaUdyQkJ2MENQZWJabUEwVjJQbGZxaUFYRFV5YzhObTUxcXpaQ0F0U0JkVG91ZVFxdmwwSFlHV0pWOHZtblZlSXFkU1Z0M00wZTY4ZUhoN2ltakZrR1hNMzNlUTM4RXZGdlJBSkJ3?oc=5",
+          "published": "2026-12-15T12:11:51+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Bangladesh, Russia hold 11th joint meeting to review Rooppur Nuclear Plant progress",
+          "publisher": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUG93SFhoVGpGaURWWUtiZjNIc0pNdGFFYVhaMTdqaWdmZU5HN1B2S2pNS20zWWYwbXRZaGVhVzVzeEh4bjhNVGpBZXh4Ti12VmplYXZhTlpqV1ZlQjJSd0RWeXRnMXhfN2EyeWFLZDFhOEt2RUJoYjZrZ19LZEQydGM3S05xeGh0MFpyVTVYQWJmUWpIaWx0eG1pMjFjUUVLVDY3OUhkZzFyVjhlVzFzMlQyUFhoVVE4XzVHbHRneG1jYUxn?oc=5",
+          "published": "2026-12-15T16:06:58+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.859,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력환경공단, 2026 방폐물관리 연차보고대회 ‘성료’",
+          "publisher": "한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyUUV5MUZSa3VwYUVUOTdNSHA0QlA5TUhBVDA4ckRFZzZtUktMTUJ5dHlfVUNfd0o0bVowVG8yNnBiM2RpWWZaczNsVks0R0pObE1INHZ6Rmx0OUZfWG5DX1dfaGxFLWvSAWtBVV95cUxQT0hDX3ZORVpiM0lDUkFJVHMwUThfZmFuLWtMS1VLVmNORU1acDVQWmJpNDBYNUpLVEJlTUw0c1ZnQUIyUkFabmpnRU9ZaHpGX1dBMnpQYk9odzJyaUdaZkZ4UGhJejBsRmJBbw?oc=5",
+          "published": "2026-12-15T07:21:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[환경이슈] “내년부터 고준위 방폐장 부지선정 본격화”...원자력환경공단, ‘2026 방폐물관리 연차보고대회’ 개최",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MExhWlpKTWxwdFNFQmsxUDVLR29pbmFUQmVpMEVUZXVMZ0Z1TDE3bXVVdEhjako3SV9IUllUWTc5bzVneHJaWVFfZEdVZWtMZUNFYXZVbGVmMC1nSzBPUlAtYnZCN1k?oc=5",
+          "published": "2026-12-15T13:46:41+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.761,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh",
+          "publisher": "https://theins.press/en",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PWjBfb09vSzhPVkIyTDFfbGxZRzdqNU5WX2VQbVM2NV9UeHlqTWFTZWVSVXZpV3U0YTlsblF1aXBFd3RYalVGVWh0aw?oc=5",
+          "published": "2026-12-14T19:54:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh",
+          "publisher": "UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEpLWlRmSURNbUZiWkFsb1pQbEpad0duR210SFF3bXZqZjJ5YnVpWVFtZWJUdnBFV1F5cDdkLVh0SllPNkpFZ2M0dmxqSnRwcFhRdl9GLWR6SHRaSVY1SGVYencxaE9yMEFWNW5CMnRFWndyajFMZG5ibXc4eWt4R21XSnNJczVyeGF1VXMyRDBMQ1QyckE0NE4ycVZ3UlN1ZTZPUVVoeElyeEwwRDRRY1doZ2tKcThNelN0aFZjY0xzUQ?oc=5",
+          "published": "2026-12-15T12:44:32+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.718,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fleet Nuclear eyes 2032 deployment of demonstration unit",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
+          "published": "2026-12-14T12:23:59+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 1.704,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제2의 체르노빌 막아라…노르웨이, 우크라 원전에 270억원 지원",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BUm5JenRzY2gzVy1RUU1FYk45RXN0VW1fTWZHTk92VEpKb3RTcGVuT3hCenpZcGFPM1lXdUxxQm8yNWFsZlVDWnRLT0IweEZUWFBfWWppMmRSR3PSAWBBVV95cUxNVGVIOWtoN01YTno4LU1MYmJnWHZVT3djRi1CWUhlQ1NBbmp0MzBIdXV1emdLRXY0b3VLakFXeTBsLUk5MWNNcHZGamNzUVBPYWFKOVJ2djQ5aEpDOTcwWW8?oc=5",
+          "published": "2026-12-15T10:00:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "제2의 체르노빌 막아라…노르웨이, 우크라이나 원전에 270억원 지원",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wQ3p0V1lvVnVtLXBhTUVvYlp2Y1hVMTJQblhDMlpmLWVvUHExYUJJaHVrM1pMWHBuRjdycEFvM1pWUzZZLTU4M0xRVUZMdnZTT0x2dWlpU3Jkd2s?oc=5",
+          "published": "2026-12-15T10:11:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.611,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한화오션, 바다에 ‘원자력 발전소’ 띄운다",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lekROdjUxMWlxM1VNSVlGRVdVQUxlSDlLUDk4X2dpVERSMFpKRjdtSHVwODhJaEpndThKb2J4YnFKYmhMZWEzak9OZkFfSWdiZWhuNmVCd0xVTWduczJEX3hwNDdZbUxzOU5hV2dyUWluZE9wX0JMTmdMOA?oc=5",
+          "published": "2026-12-15T01:57:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한화오션, 바다에 ‘원자력 발전소’ 띄운다",
+          "publisher": "경남신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lVXJQX2dkUVlCeVdlNHEwLVNHTWo5aEFlUXBYSy11NnZDck5iMXBCUmN2RzlHLVRvRW80Nm04cHlySnlxSjd3NnhfaFo2ck45SElKNGhsTWdTdw?oc=5",
+          "published": "2026-12-15T09:52:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.598,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원·건보공단, 감사 역량 공유…공공기관 경영 투명성 높인다",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NZzFvaVVBRzc1R2p4bTl4M1NmTGk2TDE1TjdvN0plRzRpU2hudUlYVkN2ejB1aE9IQ2doSFlTUGs4bFgtMUNkTmhrd3dCQU5kN2hid1U5d3c2TlRDeDN1Q2xyZTh5SEM5QkxRM0pxVQ?oc=5",
+          "published": "2026-12-15T00:55:38+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·건보공단, 감사 역량 공유…공공기관 내부통제 강화 맞손",
+          "publisher": "메가경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fdGJsVUN5NmNvUExsUGh0V2s0UURUY2pjWWNSMUswQThabXNIVWlUbW1RMWFjZ2tZbDF1OHJrYk5jaDlNbFdSc1ZfZ2RuNUU5SUVqbGtkX1VYaFVKWkV1TzkxbWxudVBOaEVJT285d3E0d9IBckFVX3lxTE5fdGJsVUN5NmNvUExsUGh0V2s0UURUY2pjWWNSMUswQThabXNIVWlUbW1RMWFjZ2tZbDF1OHJrYk5jaDlNbFdSc1ZfZ2RuNUU5SUVqbGtkX1VYaFVKWkV1TzkxbWxudVBOaEVJT285d3E0dw?oc=5",
+          "published": "2026-12-15T08:31:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.542,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 건보와 감사 업무협약 체결",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN3VjNFUyTkxUTXhYRVQ0N3RTdThHNV9vR0RVZ3JjV0JlWUF0WXgzeWwwVmZZYWhSZllwbUtuVEN3NjB2U1ozUlFxMFQ2Z0JYN2VVT2N4T2pKQ1pMSk9rbk55ZHFvYXJkYVpFcjE3Q1djeVRESGpWbDg5MjljRXRzRzdGSkxYSFNXOGE2SThtTl9ZZEN5Ul9WT2NqTXhUVVVfUWc0M0cxX0RDX2NuQnIxUkl2RlRORXFTUDcwa2tzSEZCNEo0OVV1N21PUmRsallSSk5uUllSd1FwNnNLQm9PbDFiTkZqc2JxZzN3R0pnUUJ5SEhSRVR0Tjk4cjd3VEE?oc=5",
+          "published": "2026-12-15T00:58:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·건보공단, 감사 업무협약 맺어",
+          "publisher": "로이슈",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVd1pha3l1YUJPRUhfb19BeHJmYVZMVm5lMVRRT2xUQzFmbUZmczgwdVI2eU5QSlBKdnRSU2ZkNWpsMFdYY0VNN0lNT3BOSmllV19CdHNpcDFuZHB5dzJybFljbENwcDljVlc0cDBoU21tUGh1UmtSMw?oc=5",
+          "published": "2026-12-15T07:48:05+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.512,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "배 위에 SMR 얹는다…한화오션, 해상 원전 개발 착수",
+          "publisher": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNVZYUFNJXzh1TWxSSUNTR0kzOVdQMkRLQU9USktIa3JVRGxOTVVMTmNkdVZITTZTanBoMTJnRldOUlp0ektIZHZTX1VFY2xVQ3JMaGxR?oc=5",
+          "published": "2026-12-14T23:58:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "배 위에 SMR 얹는다 … 한화오션·한전기술 '바다 위 원전' 공동개발",
+          "publisher": "뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByYlJaV3RmVF9zZU1OSVVnazdrelhGNVNIV2lsX3Njc01LanpJWFJTX0NXLUtTRkNUbFQyN19HaWdVelBuSjRZMnFlRkFUR3M0bG1XWG9tN2ZxSGJzcjNjajlPeTlQY0hCZTcyUXdaeUU5dEtrQmlJUEU3QdIBgAFBVV95cUxQNTR0ZkJTR3g0WHEwRXFNaUtxUEZ5bk0xdnRncHZMM0EzejZJUThncTI3MEtTSTJrWkhEVlRjT19iUTd5dmI2c2Z4bWNkcEtfMDBHWTRPNEoyYTNFdkVLSVI3SFMzay0wSXlMbnJLajJTTlYtcDZNWEZjRC0yV2s0OA?oc=5",
+          "published": "2026-12-15T00:51:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.223,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[이슈] 원전 ‘마지막 퍼즐’ 고준위 방폐장, 내년 부지 선정 닻 올린다",
+          "publisher": "산업인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mS0ZaTjliNlMyd05wSjQtd1puWU5BMFlxWXZUSjZ2NTAyNnJnZElSVG1RM0t1MVVYUDRib0ZsdjRNVjBDcWVQRlI4b3lWSWZVNWpnTzBUTmFMWTJiRGgwci1sWl91UnJNeC1jRktn?oc=5",
+          "published": "2026-12-15T16:56:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.893,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한울원전, 22~23일 한울다누림무비데이 운영",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDU0YyaUx0anpxcE1iWWlrclNjUEtOdnZTRlh1ZzE0X2c3clFVejV4bUpOWm1KQ1NRbHJoMUdHYzVOR0JKYUM2M3Q3Y2FfTVhnd1Z2bmZ6ZmtrZXFZcGh4ZHBzNVk0SmliaThLZg?oc=5",
+          "published": "2026-12-15T15:24:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.829,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "건보공단·한수원, 적극행정 지원과 내부통제 역량 강화 협약",
+          "publisher": "메디포뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUGI0OU9zYlNEOXBLb2lCT29tY1FGQmZvc2lVUkg1UnBibm44YVNLbE9IajBNQXk5cWZUb2tyX2p5d2ViTjdVckN0Y1B1RFZlTTFubHRCTUFPR0NRdU5KQXBKbmY?oc=5",
+          "published": "2026-12-15T15:18:46+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.825,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[사설] 이 대통령 “농축·재처리 곧 결론”, 원자력 주권 확실한 확보를",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jSE1GZ2dIcUQ5WXFGNlhZMlp0dHFlSzgyekk1NlFZblBSYkdWdzl5SGVva0YwS1AtSG5XT3BZendlZ040YkpUdXdWQXE0MHFZWDgtZ28wV1FEU3hXNElrdWRqLTMzY0NMSWZVNlZ30gFzQVVfeXFMTUg3QzUwS3VWUkV4UU5sZ244Zm9ac2c4NWhvTDNYTlotaTJZaWdpR0oxbHo3MHAwbWFFZzB0QVVKS0Exbm9fay1KX3pjYXI1b0N2QkxnWkdVeHRqaDdxVU1GNDRYMWxiYjV0aGNiRHNaZXJNQQ?oc=5",
+          "published": "2026-12-15T15:10:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.819,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[사설] “하이닉스, 日에 공장 신설”…노동 특례·원전 증설 미룰 땐가",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14SWZZanZMNG95b0RQYjJVZ0dxZGx5THZwMlBNVGRSZmRKV1V2WTFzVVdqVTVfQkVjc1ZXTF85T1hNRXJGTE0xejhxX3otUHp6VVHSAVNBVV95cUxOT3RtTVVJYjR3am0wRVZoWnNEdGNxUGYzaVRtd0VyeU5PN2tkYWEzYmVuTlFITURMV3lsb1ZKa3c0dGNmcTZzNUxZNlB5S3hJNUJCQQ?oc=5",
+          "published": "2026-12-15T15:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.813,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "\"SMR, 어디 둘지보다 어떻게 쓸지 먼저 설계해야\"",
+          "publisher": "경상일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZ1R4QVA4R0k3YlhaN3FDQllQa3Y0YXg1c2hublM0elZGc29YY0VaQXZYQ1lWaUxYUkdJVV9XS2Zya1F6bUR4RWYtb3ZVcVdPa2FxZ3RMUWRsYkVmLVVTQlFkUWR2MGpoS0F3UA?oc=5",
+          "published": "2026-12-15T15:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.812,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 61
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 60,
+      "kept": 34
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 100,
+      "kept": 72
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 52,
+      "kept": 6
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 172,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 4
+    }
+  }
+}
