@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:46:48+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
+          "published": "2026-12-14T17:35:33+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Group’s Merger With Nuclear Fusion Company Approved - FT",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUzJnWThOMHJFMHJNWk9reXk5SjJTRnlrX3hsMHFPemJIVFZKWnFLWDZ0V0JDRk5TWGVDZGp2cG5RcHU1U2VkLWVsQkplZTNEZng2cXVWaHJoenp2bENhM0VzemxtQjZaakU5c0Q3OEVwbXMydkNQLTctQXF3anE4dXZSZDJPRnc3LXVvMzIzenVyWVh4UkU3ZEhmNXhiYV9ITlBPdUpFUmgzXzVYbU0ySDBaWHBkUnpvaVI1OU9lTTYwOUFjcDB5VFBESHdGM3AxQkE?oc=5",
+          "published": "2026-12-14T17:54:16+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Holders OK Nuclear Fusion Merger Worth Far Less Than Promised",
+          "publisher": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb1NjMmFfMi1RN1dBSEt2WkNuUUlxYzl4LXpRZ2pBMWF0SWpIRFRCM2owa3R1a2tLbHNkMk1vdEc5OEFQOXFPeDNNWjhna2F1RWRpQTVHS1hYXzRfOUZmSmxzdFJHX1VNMHdFZ3VkTG1ZODM4bjJaWjh3eWNvajNzbkJSVnF0dw?oc=5",
+          "published": "2026-12-14T18:29:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODRtNXNrSVFFTDkzbDc3WF9oVm52NXRnaTE1QTZRTk5lN2h6SV9IdjFURTBTYk5RRE82MmdUMzRlU2lVQVNmdWdEcS0xMHA4LWVRNUJtWkpFQlVUMTRjOXBYcU1CZlRRN2dfMDE1ZmZGMURQczN3dG5iUTJqcHd4czBhdlVyM3dEQzc5OGFLSWdsOEJzVTRtVk42ZzNCU01iTnAzQXE2RUZNRE1iSUJ1WW5CZGtMcTNqSEJYanNHTlNUVlFUVmtuVTRubkxpNGk0?oc=5",
+          "published": "2026-12-14T18:32:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "publisher": "CNA",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnY0OHdfN3BlRm9iY05pNWxIclh6OGtkeElEejhjOWkta0FHQWRQTWp0Z2RzeVUyU1pkLXctRjF6ZUloYU9QakhLYTFjV05XWUJTVzNmcjcyZVZtRGZiQjZSb3AtY3FsZWpxZ3lFZkJJWDJldGxiLW9GdU40STgycE5qZVQzcDM3OFoxODYwTDR2aHh6RU84aWViQWFTcVJENTM0d19FbThtT3hJWHo5di01MDE?oc=5",
+          "published": "2026-12-14T18:36:45+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "publisher": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb1FvRFpHck9tc2V6eEkyS1ozY29GQk9EQV8ybzJBQlpVcUVnRlQ1bjVNMC0zMGFjRjRGNHJvRnQweXRRZEZHSEQ2bE9oM1h3V2w1Y0VkUFBWRW4zNEJOWTF6RmRydlE2WHNQbXRTN1IyQ1lUcFFPWHdwZk12ZUxZd0lIc0tIUk1rbG1scTlHTjNRcDl1X1JMMHVLQWNFSHBoZXJRREVCRUtBX2ZrVEltYU1EXzk1QmxuR0hhcHhlcFA0aWF5SnlsZDJ0Vjd1aGRJTVpoTHlOcm02MmZ6V3k0Zmw2dk1SREhVaE95UjZhOEpOMmQwOC1RWg?oc=5",
+          "published": "2026-12-14T18:41:42+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdzemJPdVRaNDVlQUQ5T3JJTTkyWV8yLWtLMlRJUEx6ZE40RmlkalUyaV90WVdNRERNaEozbkVuNlVYcHBLa0lyODhqX1B6YW1EZjFHNlYtSDlwLS1RX3M0OWhKZU94ODZuZGxfekNOUUlTWEpXVnpmMG5jMGlzdkhfdmlSS2VSa0hIUlVVbzhhQUxRbF9hVW1Qb1MwTGR5bV9pOGs0cUVHcjd5eXRhUzFsUFBBWHRzTXc?oc=5",
+          "published": "2026-12-14T18:48:48+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckl3SU5WbWE0T29nR2RTeUs2aUFyeXFobUpzVi1RWERHeDZYR3kyUjJJejIzZTVhb1Jxend0QWxsV2JMd041di1SX1E1YnlZTmlDVWprODhZaFNTQzZwTGpwaGZNUlBlTkVzUTd5Zy1LbllhTUI1RjdHZnFWaV85Y2ljYWREeldoUEFGMDRFOG9lYTJaX2lqUk02VzdmMDk4b3NnLUpR?oc=5",
+          "published": "2026-12-14T19:00:55+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company TAE Technologies",
+          "publisher": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNUJkcEJwSkprY05qZmJsMS1CR2h0WF80UlZMcERJVmFpbHVQYUY3Z0YzM0c3VnR0dWVQTWhjTjM1Y0hPSXVEeEVnUmRwbTZTRFVaclAtcjF4MWhrM0lxcndKNU4ta1BBLTFWNDVGejRBZWhxaFpUem0tNzRhUVVDR2E0bjBOTWNPdmkwOGpMUEh6dTdfZXZOVFRMM3lud0xRN2JkTEtpLVdtRGpHTW5ycDA2UGpFQXNVcmV1Q3VaX29MTjVCTGlzcENOcE1WaWM?oc=5",
+          "published": "2026-12-14T19:09:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company TAE Technologies",
+          "publisher": "Yahoo News Canada",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVo3Y2FPSmpPcE45aC14LWRxVER2d3RFUWZkVGVsVGFydzJ4T3N2VFNiVlBkTTFtaE90czhtOUVZc21sS2pNNlM5ZDZkbWxOZ2QyTWZuQTFQVWdhQnA2bVU0S0lYbWluVWZNMGFKVWdzUlRZc1dfb0pwM2MtSW9scFdEZjVwZ2ttU2plbG83Q0dlZ2h2bDFYcg?oc=5",
+          "published": "2026-12-14T19:09:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve nuclear fusion merger as Bitcoin strategy falters",
+          "publisher": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3V1oxMUpWdk1iSlA2TFFNcDhFRHZaa0ppWDBkNjgtNzlGa3ZZODAwdG0tUGVSVDRBNy1aU3V0RDlhaktHY2VDcTlIT0QyV2d0MlZIRE9ZX2hyUzFLNU42M1dERzk?oc=5",
+          "published": "2026-12-14T19:31:27+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14TUN2NzBsU1RYTzE4YkFhRVpCZjRleE1TRVhWMzA1QzJaVnNJTzhKa2pGLWFWMGR4LXRBWXM0eHg3NkVFeXVNeWZ6VlFuR2FqUXMw?oc=5",
+          "published": "2026-12-14T20:22:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Firm TAE",
+          "publisher": "gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTRrN0dBTGRoTWhwRmRIY25uNWEzR1hsWUIzNENhbVFTeHp2eDN4WUJWc0xzVUtFMjFkMTdEblhhWV92aHhpRGhkZXgzbWYwM04wS2s0Uk5RQ1R2ZnRSRlBUYjA3RFNSWlFnWXJ1dFFOa1hIMVpsQVo0dWV6MDZSRUJrSzVHUFB4ZUI5WlpLMzFYLWxhb0pUU1hlQ29CVEE?oc=5",
+          "published": "2026-12-14T20:31:51+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media's Merger With Nuclear Fusion Firm OK'd",
+          "publisher": "Newsmax",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXo3MEY3cUdJbHo4SFB0b2g0SjU1ZXg3SEFJVk9kSmFNWmZwNEF6ZVVEV2xfREhscTRHbEttR2t3SkNKSHdxYnZyMC1fc1JaTlBWUEhWMUJjVnVuOXRHMlZXMzFlTlBlRUhvS0stX05IVm1qc1ZnaEFJOFVJU2JPR3ZoT3dyQklEM1l3RHlZVm5QNUFUUlMxNjh5VTdrLWtCVzNjNjFsTm9GTmg3cFE?oc=5",
+          "published": "2026-12-14T21:01:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Back Merger With Nuclear Fusion Company",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd05jTTlHb0lIYlBnc3NlazBRSDBhQXlHb0VFZHFLREd5UHFRYU5pYmJYeU1IYUxRLWtTSjFUMDJ0ZGNFQ0lqTUhONlZtM2dxRVd2TWlEVktxcWs0MGhVS3M5WDFWN1Zib3NvU3l4bUJ0MnRJYlFaRHAzUEJsNUFIR0l2YWJOaFFRWDN5bFJWMDZpd3pkeThsUllNbEw2ZzFYelpvMF8zTVBDbVM3bzNqalk4NlQweU1wVkhZc0xrWEw0b0hIWFE?oc=5",
+          "published": "2026-12-14T21:53:59+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Firm",
+          "publisher": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHMtTGszOEpzNjFOQ2tpWm9LSFBHRnlVY2JpNnVXT0RaRkFrdUdUQUZ0MlVSQ1AtWG40RHFuYnlQZXd1dG5pdDFKdUIwVXFrQlVhVUNKVk9SU0xnalFJYXpZVF8ydGRoUl9qd2tORkFxbTZYbndITkNoTzV0XzRCNEpUUTRrelBCNlFhRXpLeDNURnBfcjRPaTBuNkJfeFlpRVZYR3QwN0JQUmdPTElfRS1GNXRkQQ?oc=5",
+          "published": "2026-12-14T23:02:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+          "publisher": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2JfN04xZjlJQ1hDZHVhVVNoZnhBc01ZcDF4Ukg0OUdadXhvMTVzMU5ZWGZsOVRsUk1pT3YzQzJvTERINDhrZzVGdy1ISWwyMDh3TnBIMVNJX0F5bTRHUVE0bm1iZ3h6Q1pVWkdTZzRQbFRfZnBRVXIxZWo3Y0tHWU1FbHd6OTJraGFHYk15WVfSAZYBQVVfeXFMUGdTVkxEYXFITGpYb3JnWGRLUWN0TWEwTnFVRGRkamg1Sl9QTVFjajFhekVvY2JoSWtOTGNlOXpaMy1PV1NFYkRHdFJuTmpldGRqMDJaUm5abi1nVGhxcy1INy0ycmZZSDdMSU1uOEVneThHVS1EenN6QmdKNXBZaWl2WEVlSGFqR0pRWG1vUUlFSGJMZHFB?oc=5",
+          "published": "2026-12-14T23:06:22+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Approves Merger with Nuclear Fusion Firm",
+          "publisher": "Political Wire",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0x4TF9MaFRUMTc4cWp6cG9kSWExdnlZV1Buc3FMdHhzSHJOcXJvdVdrZmVRZEM0RllfVERzTUZ4V3Vob1lEWnVOVmNGTmJrOVhwT1UzdzNhT3Q1QjV1RlU1amxuZjlyc3RkQXB0VU1nZEpfMHJVSUlRNnZ6MWpLQlhsdUtJX3JrUzNHVjgtSmpzYzAw?oc=5",
+          "published": "2026-12-15T00:04:51+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "(DJT) Trump Media Shareholders Approve Fusion Energy Merger With TAE",
+          "publisher": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnZSMzNTYm51X282ZE0zUEE1WTdiYTBfMTZVLWljeV9EU2RQVEZiU29fZzFhaUh1ZHpWUmVCVDJNckxCRm94bkNnZTFwRFpHWHVwWXZ0VExnZmZnbWM5R1JEQUN2aDgzQjJOQlRCQ2cxbnpqR3NMX1p3Qmo3UXRNa25ZS2NUNTdzV05NcVZxV2NvRkRCRVdUVkdUTENwU0J1dmRicHBOTUw?oc=5",
+          "published": "2026-12-15T01:03:11+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Shareholders vote to merge Trump Media, parent company of Truth Social with nuclear fusion firm TAE Technologies",
+          "publisher": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOE01U0FYc3J0azFtQnQ4QkV5QVEzTGkwc1FjMzdtZWg5OEFQU2xKcXhFSndRTTY5ZXUwdUlpdjUteDJweFNzaGdHOW5YbU1NSnVxdXc5R29HZmRUM2RqcFFHVXF0WHFuY3hXejZmSFFDZy13YzQ3ZWhBVDFEODRRQnktbEFrUDRQZFhzZS1kZ1lJOWpSUmFjdUJoeWNHR3RVRlZDQTE0N2dTZ09feldwbVdIRWpucHUyS0FxVzV6bnRnVHF1RVpSelFYbDZfckhmOWVycG1VWWtFMmlvNnJYVlpKdFJKd1VvR241OFJteVBMWVhpeF95UHB5aDBWVkZN0gGGAkFVX3lxTE5fSklYNi1VY1F0dFc3QWtDd0pKdjlsMW9adFdLRU5sNTQ5UUFBTTFuN2NjaVF2czY5N3dyTVBuZHBzMUVvZlRDMFl4VFIyUkxHbjdzcHUwNnJpcGktS2NDM2ZEU2FhUFNxQmxGaXJ2ZWNmbGxERjVDeHZoeDFFek1GUDNBSHV5cmYwbUdNVHljMW1hNGM1TWV4UVhQS0lWVWU1SVZDSS1ITVlxLWFWeXJFcTFlQ2lzMGczSkpicGdrckFHQ243X1pVSVA3cTQ5V2NULTZyRDJRNkhFdkF3NlNKLVVPVXR1bmNUdmY3djJSYUxWOVhxa1hJbWNWSW5GdmFtaDllY3c?oc=5",
+          "published": "2026-12-15T01:28:47+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve merger with nuclear fusion firm",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGltMDAxX0RoVWFENXE0TnUwdzZXcWg4UXhpVFBNMzhoWVMwMUhlRU84UmtmS2pyOExWcW9oV1RwVUhLVFM5RkJ2alBZSmxFMWFraVo1VlpHZHNzV0tHWEVqSjV1LVlxUTBlRVhDZ2xGdDZJY2RqNTFWQmZaTUpUaW5GazR0YnphNVRYV0Z0SHpwVFg0TTMwczRqYThESnRscnpPeTZDeHVRMDA?oc=5",
+          "published": "2026-12-15T03:18:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Nuclear Fusion Merger Wins 98.8% Shareholder Approval Deal",
+          "publisher": "CoinGabbar",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalhfSHJMVVpiV1V5NVBxekJkdm12Q3lHTXZmTFNRRzhCb2lCSmFla0kxUFl6TkFjRUUxekFCeGtIRWU4TGF4b3ZiY0VqZFFSSlBoMnhHcDBjMXZ0cHc2ZkFWaVFya1dMM0t1WGNNMW1ZQ0lOalQxMEhyaE5iQnF3d2lBN1otU3c?oc=5",
+          "published": "2026-12-15T03:44:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Shareholders approve merger of Trump Media and nuclear fusion firm TAE Technologies",
+          "publisher": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3FQMXBBa2ZjdzhiUldGZmVsWFR2aUZ5dWxtLU52XzlpRi1GVEJaVnVBaDlNaFRDOTNaMC1RSmNwbkhxeWg5NmdSZUJfWnBhTERQQ01WSXJKS25CZEJNMElINUVsamtOSlhWbWtucXRJdlhjQnRiU1lQN3EyUGktaVI2a1AxQklHd3ZyWEtRRlo5X1dtWXZheU16QTBXYzhzVTRRQXJlTVdYeHFaNS1B?oc=5",
+          "published": "2026-12-15T07:12:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve merger with nuclear fusion firm",
+          "publisher": "TAG24 NEWS USA INC",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYW9ER1hTdU04ZHRTNUxWMzljM1dQZFJYeW1BR2RaV29uazdDTURFbXpZeEdsSjdOT1phYkhndGlnRldGZk9ZNVpfc3NMYzE4QTR2dHRxeENoNlZCZ2Vxc0EteGtxWTktU0ZSbVA3eHUxUVpkYV9TdDJBb3FTVzBEY0VWUzJmMDJDUUFnelRTUi1fMVFfcEh3Zm1IYlRFcW5PbE9NNDBZTzBKUWFMZ2tyeWR1UkN3a3EwTDFIN2ZvYlhKLXpzVTl5TExGcjhoZk1vbFHSAdcBQVVfeXFMTTAzZS1NZXRDVkl5ZEs0MURFbVkxRjdWSXJIMWtnVmdjR3k3SVAtUVpuMUF2cElMUW80VlNGQjFzNGRKa25HaGM1MTZFRnFiZzFzZlJINDlGdjFhbG83dHh0QjlsZ3dROUk5eFhEMWdxQ21seXVCYzM0bWd6d2liai1ScFBuRVNZdWVRYmx6Z3NTX2pTeUNoM2xlaW04UnR1MHFGTHNIRURTamp5UGpuSDh6ZGMxOU1KbVhlRlRxRWVtVVJpcGNFN21RY0g5TkJ2NjZJWjdHYTQ?oc=5",
+          "published": "2026-12-15T08:30:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5",
+          "published": "2026-12-15T09:40:45+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "DJT Stock Falls 70% as Trump Media Shareholders Approve Nuclear Fusion Merger",
+          "publisher": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdENWZ1dBMXB4cUVLdHo0ek9ob0xlMXhVYkhaLUhEaUpVQ1d1SGVOWjhKN09ld3FiR3plYlE3VEZZQWFlYkNrV0RlbkNLdDBJWUpLRnFXSVRiZ1pUNjlIaGNWelN0V3ZkU3hoTm41ZUlwTG9zWjJVcEJ0VWxrQTVFcDBFSDdIMy1Scy1IaElPUWFvdlpJWkVfdmV1dlNBcE1ybUZvYzlXY0d0dk0xdDFLeEk1cHE?oc=5",
+          "published": "2026-12-15T09:54:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve $6 billion TAE nuclear fusion merger as DJT stock plunges over 70% | Hindustan Times",
+          "publisher": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObXNBQjF3OENLUHQ4QjgxTEx5SElSa0t5NWc0TlVzTEdKT0FrU0NJb3JmWFNmUTZ6Z01mWk9ULXNETGJpYkJmN3V3dzAzUFRRVG9Bbno1dWZHSkswUXc1dER1cjh2d2dpVXJhSHFXNWZFaWVyQUVvTE5GdWticVB0QjMzdDR5dWtEcnR2b3J0UXFPcUNQdEZhSkVTc3JBN3ZiSFo3b3ZZVm5mZVRZaDVLWjN0aDBwZkdPUk1FQm9kVDZXYmR2Z1BleVFRWmtEN1l0YmlSWEdCSEVhUmdqN2F3emsyd1k3WDE3TjBPaWRCaTdOQVg0M08xRWJBNkHSAYICQVVfeXFMT0M5Zy1lWVJPNWZZa0x1OW5qRnJpQ29kck02THlZLXRDSUpOWHI1TzFVZDdNbGRSZndRUWhqWW50eWxJM2RuNTFFcGpOckNMdjhfejhzVnpNemRXV0wwMXF1a0x1MlQtb1c4eXVBVUNWcFg5ZlozMnFiTG5QbTlwaS1Obm0yTE5pdzg1OU9IQVc4X0EtcnhlTTVJeWtqenpkX2tVOUJFMzA0Ukx2UHhnYVY1RW1GQzNmeFNoOEtjZmYzeHVndkRNeVFZeWdmWDg5bXJ0SDVYYXo0bVN3cDZpczBMaVdPRjRlRVlaSDNOR1FyZzE2cW85YWpOSlpVSlJLNDZR?oc=5",
+          "published": "2026-12-15T11:13:48+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media shareholders approve merger with a nuclear fusion company",
+          "publisher": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUV4bFhSRlNuNmw1cGx0VzJTdXJtSGcxREZCNVlpOC1mVGxWWGh3VWVFNlZnNnFFRkdHdGNvRkh0RmNqcW9fdE5hYU5BQV9Kbmh5cnhPOGpZeUtEaFJ1eFJCaWxzVXVHY0JranY2QV9xelhxZzJSaDRCRThVc1NWeG16REE?oc=5",
+          "published": "2026-12-15T12:13:51+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 3.977,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media is merging with a nuclear fusion company. Yes, you read that correctly.",
+          "publisher": "Mashable SEA",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXA1MzM3cnlmWHdCTndhLTJ4bnZCNG5mWl9DU3JULWprZUYwMDIxVzNLMkJZVElsRUlWM3BxaEFBcnpZVkotMi1rdWZVekc3V19qLWotRWFXTE4zVXRjRDVjZklEdDVhbjdFZ3oyeW1fN2N4Mk9xN21LanQyQ0xKb0RDRlJPem1sT3d0YUZDRll6d2U2cjlLTHFEY1BudWZRRmNzN3MxTkdVUkxJWVNveFBCS05LREE?oc=5",
+          "published": "2026-12-14T20:00:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump’s Truth Social venture is merging with a nuclear fusion company",
+          "publisher": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTU9MVEgxZzh6WTJxNFcwTzlJRzUzd0NMc01abFI2RFYtcXdaSHhhZVVsQTVvd1ljbUNEbkxuMTJVendNdG9paHNMd2t5cFRHWldyNmw2Mm1xVEt4YlI5VEZBR3h4dWtHdzdpamloV2VHUXhYVk80SkpIbV9nbWw0ZFR3anBPLUgwWlRVQm1TX21jWTZLRmFRWnJ4WmgyMElhMzR0NWczMUpGQ1VENy0zMlFaZw?oc=5",
+          "published": "2026-12-14T23:18:44+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+          "publisher": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYW1sdEVQdm9LUndlQzFCRHZOZ29vNjM5SmN5YzJHcEdTdDgta0tjUHJIdGFlODdrU0NXanFDRmY2YzdKNy1PMklPOXJkLXFVeHU0RmpBc0g2U25acTFnak1ISm05cWozZDhnUnBwWlJjZEZpcDE0dkdaQlJpMEN4N3pYNUU1N3hTZ0RyeFFoNUdMOFl1RkF4NUNvVEZQcDdKQjF4UkE2cjJqbENXU052dWdnYw?oc=5",
+          "published": "2026-12-15T10:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 2.884,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+          "publisher": "The Spec",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWHJUWXQ5eUl5ZjlTaG1zbmxTLWpmTjYySDJaRGNrUVg4WEwxVmx2bVRVNEJUSkZBeURwdV9lU0IwSkQzTFl6QjJPNDhLbElyelFZMVRqaEExZkx0Zy0zS3Ric2tDZHFqak81dlEzbHNrd3duaTFuQkV6S0l6d1VVTFpKdjVoQ0pUdllTWUVBNzg4VGpRUmFtakVfVkUxcWo0ZnV6N2RRM2Q1VGtURlAwUGV5M2hfVFdMdDd3Q2dDQzNpYXFobldxM0p6WXdDRW9nMVNmeUM5RHVzMEJ4M2N0Y3NaVXNBZXM1R1RIdV9kSkNJS0NUZktadDFVaWdKbjhCQVNn?oc=5",
+          "published": "2026-12-14T23:28:54+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+          "publisher": "Mainline Media News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ETERQTk1JY0JfVHlvakVidGNCRnBrYVhMYWhTNDkwbDEyelR6WGRLRkVUY3A1ZXFxU2czeXMzcjd1MU16TjF1WXU5VVlaWS1xSGRyTl9IcnRDeEI2U1NBcFpWUDRRZWlST3Z5TURHUUZSUQ?oc=5",
+          "published": "2026-12-14T23:46:12+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+          "publisher": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS3h6bURteFEyYWhReC1wWTJZNXZaNS1PZTB2aFJTSVRGY21GeHVkZE9IOXBpVEZMVE5VZk4wSHY3M29LNmhJbnVuMHBidDRkSHAyWlVQYzdkQUVCTTE3NTNzUlNVNmV5TnI2VHJnR2RjNktrMERGZTE0R2lTNDhQYUpRdVJQQ3hPSlVrZjRYb2psTjdneHVFZmxIUHRIZ1E5VWJTeW9JTXZSLU1DcTZTLVRsNGlCaHFlbC1nOWFuVE54bTd3VXRv?oc=5",
+          "published": "2026-12-15T09:53:11+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 2.879,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한미, AI 전력난 해법 '인공태양' 개발 협력 가속",
+          "publisher": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01WHIyUG52N3pBUmRRYm1YTE9sWnA3cnpySVdaMTBEYVJhcmVpSVRPSU9tOWg0SkpraHBraTk5NWt4WHVoYUsxeHRNNE9LOTJuTFM5Y2Q0aGJRcktPd1o0YnlaY0psUHU0MERPY3U3ek1Qb1JKR2c?oc=5",
+          "published": "2026-12-14T18:41:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "한미, AI 전력난 해법 '인공태양' 개발 협력 가속",
+          "publisher": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ja2FPSThDMmhrUmxIeTJabGE4TU9XckJuQWhHTU9ScWRUbklBejIxcGpieHFSNDIydVlDUS1mQ01JX3pGUW1NZ3c3Q3d1d044Z3hMSXNDMFp0YVFoQ0NRNlVfdThtTFI3cTV6amp2d0U0YVdHcUpDQ28wdDRjSU0?oc=5",
+          "published": "2026-12-15T02:01:53+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.552,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company",
+          "publisher": "Futurism",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3VTUk41V05oRnlHT293RHM5LV8tVnh1U2RDU09LNGc4Y2JXOXBzMjNKWjEwczFCWUlxWTA1b2hXTEI0OWtMNmdPVThaMUtSTEhpX0RJM2hYZGlQTVU5MHR5VDByNkZQbmFaVlZhQnNEOWJSckNpVWlaa0dqaGI0ZnhLUXJYZldKZWc?oc=5",
+          "published": "2026-12-14T21:37:31+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Truth Social stock sinks to lowest point in history as it undergoes bizarre merger with fusion energy company",
+          "publisher": "MSN",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWdDNGo3UWxfVDRZdjlEMmlDTVBuamhnc2FGMFlQOWRkc2RaN0NPdHJpVGNXRmFYTVBZNVF1aDN2cWRJOC1sSHU4dk9xUjdQZ05meHlWLTdCb2xGVE9oNQ?oc=5",
+          "published": "2026-12-14T22:07:12+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.389,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+          "publisher": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakFZaHY0Ny1YNHVKMG9rdEFZd2VQRDVqQzFWdlZyUVBqU2ZiOGJFTERBTjBVNmtVS2FnQnNldi1qdHV1QWdKcHZTZWtVVG1HQkhVZ3ZhRW1RQzlHZVF6QkhCN0ZOVUo4UUxZU2xULUpva2pFbjN4QmFyVjlNZGN2LXY3eUxZekd6dG82Z2VaTTJxVkJQZjNlcDZ0YVdpTmJSNnVtMUZQTQ?oc=5",
+          "published": "2026-12-15T11:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.926,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear Fusion: Europe's Power Plant Plans for 2034",
+          "publisher": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ3Mtd1Rvd08wSjAxZjdjWHU3RlNvREJZTnRhR2FNM3h4X3RhOGpnbXFUcVd5NTljNEF5bFlZdUZFN2YtbE1XZVNoVW5kYVp4NUVHeGwyQVdBbG1PNXd6cWlrWUZ1UmFJam85bE9KM0FXZjludGVfbmNIYUdFaXczZTdtcE9FYnE1b1NQbUowNWItaW9UWWJCS0staEtJaTB6UDF5c2oybHp0WUdVOUhUVnktY0o2X182Sy1LLXFR?oc=5",
+          "published": "2026-12-15T08:51:44+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.837,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "British nuclear fusion reactor workers take anticipatory industrial action",
+          "publisher": "NewsBiscuit",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUnFYWXBsMXh4R2lMYWNlZ3U2WnRNSlU2YUpjS0FMeG0xLTRSZEdTVEgyaHgzTkt5UmVxRFV1d1lfZTBfQmhid0ZLRU5hcGdMZVVCUjNlUGpGWXh5NXd0UGszM2lXZ3J1REZhT01iZkZsNERtbTczSjlldUlueEV1Wk9YdGdvM0ZtZTRVNmx5NVNxNi1jb3JIZG5yRWVwQ3AzTTIwcldWMDNLSXJkX0E?oc=5",
+          "published": "2026-12-15T08:33:49+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.824,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Baba Vanga 2027 Predictions: Superhumans, gold price surge, Russia and fusion energy, who she really was and what is fact vs myth",
+          "publisher": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNkk0YlVZaEpuTjRZZ09jeG5jejdlcHZQOWY0S2M3WjhuR1ZHUEVkUVhjaFVzRjQtVy01aS1hd3hwbVpCVnJ2VDBLdk0zb05hXzNmazctX2Q0dVdBUTBadkktQWh6YXVvOTlMeTU2XzlBUUpPcW12WXExSGwzTUxHaG5iTXFudVFXeW9LZlQ1MjJYVjVKWE80cDh5dEUzZVpXc1lRN2FJdmJkdlF0b1J6SHpkWm9aLWthUjN4TkxZd0p2NGxSai1CMmM2Z1hPR2FIWTgzSW5HMkNLeU1nV2pBQmFiUllabUE2eWF2LWM2VS1hY29zNWhNU040M2Q1SjFsWGVYSXd6M0JWQjI3ZnBoZi1kQThGVEtkUzFZ?oc=5",
+          "published": "2026-12-15T08:16:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.812,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "韓 연구자 유럽 진출길 넓어진다…AI·핵융합 협력 확대",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rdW5Dek5WQkd4TWctODhvNy1WeFV5dlZZZ0RpenJlV3N2N0xKRUxyeTA0M3N2QW5HTktmQ1dBbHFBZUp0d3puVl9EQklWdWVXVmdDYjJyeW4td2V0MndtXy00Y2hqSS03UURHQdIBb0FVX3lxTFBIdDU5VEx5U1NZbEJhM3NRLVVVVldMSE1ERFk0WWdJTHlaUVQzYjd1UXBuQXU0cUZpd01IR0Z2RllnNTYzNjM5Z3E3YWtWeFZUMEc5djF1bjh1bGktU2NXeUdiY1A5SVJOUzZ1ZWxyUQ?oc=5",
+          "published": "2026-12-15T08:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.801,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "미국 핵융합 심장부 르포...\"인공태양 상용화, 한국이 핵심\"",
+          "publisher": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnB1QnBubUJaeHBTUzdGYUpSSW1ySENwYnpFbk51TV9pRUh2cnlxMm5IREhqLUlCeWFIeWtLTDIzcnRndVMxN1VLWkNWQ0FwWEZvckQwWlREcmpKWFNtbnFBaVU2NEZJeHptZHdkTkhWNy1Rd25wdVFScTJBeWxQTzFfbWwtajctRVNqMQ?oc=5",
+          "published": "2026-12-15T07:00:37+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.76,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "SNS 돈 안되네…트럼프미디어, AI 전력수요 노리고 핵융합기업 합병",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcVktQm9VVlJsUzliaHQyTFhqSmZUU3FhVDJSR2V2eFZJM3RjZ3I1NmlsZ3R0QWpJbTNNaW9Lc28xU2lIekczVXJ3YmhEOVZSN0tIR05RZnlBNFpzeEMtZkFXTGVUcU5D0gFuQVVfeXFMTzloQlB6RHhKX0lMa2VVVzhiREZYaHFoeGJiSXN4N2tjRVJHczZ1RmtXSU95WlJvVTU3WjAxa1dRbUdLMzIza3ZUdWNsc3BaMV92VkJSNG55emNKZTRoTUhhVGozTkVueUJIZkt2YWc?oc=5",
+          "published": "2026-12-15T06:29:55+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.738,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "CEA sustains a plasma for 2,322 seconds in the WEST tokamak",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMHJ4dE5JalgwQU90c1dWbW5pNkI0NTFVU1B2QWVneThhZXd6QXhmWDI3aXd2azVrUmx5NDVzTnlJNm5kQ1RVNzJwS3dPd3FJS1JFNGt4NWdndGt2Y1JZRVNVS1pvWHhfZnNPYXM0S1FWRDMwdVQ4MmlkamJDQl9zdEZoM1poa3ZOSU5qbA?oc=5",
+          "published": "2026-12-15T05:16:49+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.688,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump’s media company turns to nuclear fusion after shares hit record low",
+          "publisher": "United News of Bangladesh",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzNNNjZXUWJ5ajh4dy11OXAyRTY2eDlQcEltZFBVSFZzN011QWtBcmk1YU1QOTZTaGlmMU5lX1htR0MwcEd1OWFhQldMUkxoSU93d1RVVVhCOXlPNHh6d0dpX1ZLQUlBb0lzMzdtZGxfWUF4eFNxLXBYMVdVYUFjblluOXNFTnlJLVpLdEMzcVl3ZU1GRnlnTWRIMFRGR0liQWtkRVhkWXZNWWF3X2pGTzNB?oc=5",
+          "published": "2026-12-15T05:09:52+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.683,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Engineers at Shanghai's Energy Singularity kept plasma running for 19,835 seconds, about 5.5 hours, inside their HH70 superconducting tokamak, passing a Japanese record of 18,974 seconds that had stood for 23 years",
+          "publisher": "CPG Click Oil and Gas",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDJzSE1oaUcwLW9HbHFIdThBbTdHcmVxUllfUzJYU2MwRkxYQVNFcklmRkdDU2h5aFEzTVNlUm5lNU45Z3d6VzY1Y1Ftb2NmdVcySzYzQ2ZuZ1dZZ3RxVVRSQ01tNExseGFyc3o0Ylg0Rk1rN3JSNDliOXBHT0hmVnhmbDZlMExHMGs4?oc=5",
+          "published": "2026-12-15T04:20:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.648,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "LaserNetUS renewal expands capabilities for discovery science and fusion energy",
+          "publisher": "Lawrence Livermore National Laboratory (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkFPM3RVbUhGODNrczFDT1BkekJOWElRcjl0Y1BsXzV5dERoTUtESW54WG9tQXhFSDRSWnhZVjBzQmJ5VXZXUG5kMU93Z3RTOUdQLXdNZUVlbjA5WGhxdHJYT0dUUG10N3RFQTRVY3ByeEN2dEk1aVVUWThtM3JLWU1YcVl1czhyOG5TWTRqSElxV3lQcGwzYjRpall6dFFRQUNaQjBLQlZ2UQ?oc=5",
+          "published": "2026-12-15T03:56:15+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.632,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프미디어, 핵융합 합병안 주주 승인…찬성률 98.8%",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hamQ3SHFKcDAwX2ZfQnFkal9MYnJZcmdCRHNEUi1NQjhBR2tMakNHNE4tWUJrWVN3QmN0NXV4ZVBzZXRzNXg1VjB4QVZCb3Q5WnNsTWNR0gFbQVVfeXFMTzFocWhPSEJ0WktkLVRsMHZyN1cyWjVMdzR6OFJoT1FDT1cxdUJWb0dwMm1TeDk2c1NqTXFROWF5MVRPN2N5SEhqM0o1NzJsU1ZrSE9SdHVGQnVjQQ?oc=5",
+          "published": "2026-12-14T23:02:32+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.428,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프미디어 주주들, 핵융합 기업 TAE테크놀로지스와 합병 승인",
+          "publisher": "이코노미블록",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PY3dBM2FDWVZBaGlkYWxTbkN5MlBvblhOYWJIMWV6YWdqendaYXdSZlh2aVBUUjdKNDRrN0lxcUVBa3oyOUI5MXhfQ1ZVZWNs?oc=5",
+          "published": "2026-12-14T22:57:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.424,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "WEST Tokamak Holds Plasma for Nearly 39 Minutes",
+          "publisher": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMEs4OFcxLWlFOC1qbUVxU1lBSXJKWDFNdzlhS0VucGlONWVFVDJ5WXhlVWFUQ2ExQ2FsYXRadlE1WmltT1Mtd0NQSUl4MGxVLWhxRXc1WGZSUVd4ZHVpM2Uxbw?oc=5",
+          "published": "2026-12-14T22:42:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.414,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프미디어, 핵융합 기업 ‘TAE’와 합병안 주총 통과… 찬성률 99% 육박",
+          "publisher": "블록미디어",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yWlNPaHRmMHluV0VidFF0cjBTSmlieklYR0JSWGhzX3ZYLTFtTHpMQzVoaUlnVWxFUXpSeWlHVVV0ZFRsXzhNamNNalFQQ1NBaGc3SXpCTlg?oc=5",
+          "published": "2026-12-14T22:25:49+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.402,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "World's Largest Nuclear Fusion Exhibition Opens in Shenzhen",
+          "publisher": "ACROFAN USA",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YRnRFODdCcXM1RWxzc2MyMjFkVmhlXzlNZmdZNzRFOWJ6aFVwOElYcVZqQllaYkFGOE1KV3NPc0hVYlBuX2wyR0t5REVjUGlEcFV2RkpjODJZSU00?oc=5",
+          "published": "2026-12-14T20:54:32+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.339,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Meet The Kiwis Harnessing Levitation To Build Fusion Power",
+          "publisher": "YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CS2lwRDhXNkVjRHI5SDBxb3h3SDZpaTc0NHR5VGVrNjBYZGtkMzduZVdpQTNDZWVqcUE3ekM3Y0J0UEwtSHkxVHo0MFBUazNmVXlYM0V5U3BqeVc1?oc=5",
+          "published": "2026-12-14T16:32:12+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.157,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China’s HH70 Just Held Fusion Plasma for 5.5 Hours, a New Tokamak Record",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamFoU2ZIeFlSWTRyZEtlRU5CY29oYlZXYl9uT0F3R2FaTEp4ZjY0aHZSQmV4b3ktaFp6Z0x4RWpHLUlpdFE1UXhHNnFNQW9yMzYwV1JtV01JLXZ5blZ2UXBpNXk3emFjSUh1dlhFT3lPXzZkRTRmNF9FY00zTjA1aktkQ3RCTWFBSC1zeEdFSnY1eW0wUjl4azhqS0ROaGdNdmZVLXJWNVlWYWJfcWw5QllR?oc=5",
+          "published": "2026-12-14T16:26:47+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.153,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First global impurity mapping of the HL-3 tokamak with in situ fibered laser-induced breakdown spectroscopy",
+          "publisher": "EurekAlert!",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvbFd0eE4wMi1iajhFNHZacGtQS3czX1BLMEYxWHZtYjc0SnhTbU5RRS1jLTRVMzFTZm03WlBEYnMyMGJhdExxN1JUdi02VXdpbHdITkVZek1fQV9f?oc=5",
+          "published": "2026-12-14T15:22:07+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.108,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Suspected cyberattack disrupts UK’s nuclear fusion research authority",
+          "publisher": "Energy Live News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWRSeXFwSDhJVVBEMDlCeXVYUXpPT3FvR0ZpT1ZlZEQ0X0hqRHd3MHd0dlFVUHdSMEU1Yk1hRjkwbDlQc2pyM092RWlLNDB6OGN0TGs5QVdaTnVKamo1a1Q3VFAyclZmampVV05HTDY3SXRaZkRkMVJ1SUJabmROR3FXZ0lvZVhKcE5vaWZPZnJZb09Md1BHQ0E3YlJTNFV3WUpuTzJTTGFUVkc3OTRCRQ?oc=5",
+          "published": "2026-12-14T15:19:45+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.106,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear fusion: the energy source of the... present?",
+          "publisher": "OnlySky",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94Y2wxek5BZ1dwaEpvTGJreXVaR3dtUnZFYXNPQ3lQdmVzY0UxaEpRSGNnQUZXMFJ2Zmg3TmNmcy16VkpvbWpj?oc=5",
+          "published": "2026-12-14T13:46:11+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.041,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UK nuclear fusion agency suspends Microsoft services after cyberattack",
+          "publisher": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc1dPQmI4SGdmYmlmVzVVX1J3aF80MkFxZjBGZmhxMVdzbjhYa2Rvcy0xLXlCWl93a2RKaUlqM29oQ0hqYVZtbjlMM2EyNTJxdlh3aWo0Snp4TUE0WEJMdHZHZ3E3WmtBMEJtS01ZNXp0cnZhc05Bdm1lWlhXZWx3UEZhbjJFWFZCYkNXYUlZUC11NWhCUk9ibXYwS1RaNzBk?oc=5",
+          "published": "2026-12-14T13:31:01+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.031,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
+          "published": "2026-12-14T13:03:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.011,
+      "id": 27
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 50,
+      "kept": 8
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 57,
+      "kept": 53
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
