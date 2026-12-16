@@ -1,0 +1,915 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T23:06:21+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 전북 서남권 800㎿ 해상풍력 사업 본격 추진",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbVBocjlMZFZWLUQ2RUJzUWhfcDFxSEtEVVVvMmFfLVBhZDFxbENJaU1kTG1sNGdiVlBNcXpscVBLRDBEUTdvMWhOMk5vVW44U2NVWVBMeVVab1I3cnJ0ck9ORHVsbFU5NEUzcFU5YV9LZWlCR0NFNFZueGpKeVk5VVdCdmh1T1JoZ2VfZTF1ZWhWQVZWTEN1Z0t6LWZWS3Y1cm1WZWZXU1BGeGJ5OFVUQi1PVUVnTE92cXp2QkRrYWhuQWlUX3U3LUZBSmEyejMxVjNVakYxdHVWUlhDNGNSd1VQR3k0ZEV5RHNIaGNJY1Q4NUg2T0Q5S0tUQmtNVHUyZGlN?oc=5",
+          "published": "2026-12-16T00:41:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 개발 본격화",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BSF9QdmR4ajJYQVVfU2FNeW5LQTdqNHdWbHh3TGZFWndGOTVLdW1qSVFMWFFnTXRGZTZpUWxSc21lZFhiTC1mZEdkWllERkxGNl9vNGFSVXlBblhyZ2d3Rkdjc2FQNkJFc0s0cdIBb0FVX3lxTE16T0pVdDh2ejB2c1dFbnptRzRkMWFuVHVGQUo3dTRCY3daZ1ROcEN5ajZyUl9WNExCSEdqdkpfNEsyOVB6azJ3U2QyTEhfbXRud0c3UU5UaGMwa1o1aE1HLTF5SWV3cnM2VFQ4TUlWQQ?oc=5",
+          "published": "2026-12-16T00:51:25+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 본격 시동",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DeFdmdlozeFN2N0hlWHloYTVGSXh6VENwdjlJN2FnTmM5Sm9kYk1EVVBPX3J5aW9BSDZkTmhONXh3Y3RUY29kbE5YYw?oc=5",
+          "published": "2026-12-16T01:03:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 추진 및 ʻe-안심하우스ʼ 준공",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BMjEzMHgxdVRQYkVhVlJxRHhyUFVxUEJiSmVKemU1LUdKSUkzZkV2bU9QSVd0U183MkktYU5fQmZRMk5WMjNFY0ZTTDF1S0wzM0FLMUJfS0YzbkpGUGlaM0hleWJDZ2k4NUE?oc=5",
+          "published": "2026-12-16T22:30:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.975,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 전북 부안에 800MW 해상풍력 띄운다",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jOHpDVjZHc3czSjJJTjFBY0NNemdPSHl3ekdmamRyZmp4b0UzSWdSbmx1SXQxdHBwZWYtVnNhck4tS0RzdThzOGJLOXRSYmxBb1N2YTdTUXVjc3g1UjFwUWd2UXRDbmZaVjRucNIBcEFVX3lxTE9DdUtkS1pmYmVGUmxwMkhCY3Jjdms3a2ROUm0xdmpqLTRaVUZtcDVEMzZHazNsZk9Qa241M0dsbUJ0S1ljSy1Gdm1EMmlrQ0VQTjNJNVFlbnE1bG54dzIxaUd2TXdNYmpTMllSQXRwRTQ?oc=5",
+          "published": "2026-12-16T00:35:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안에 800MW 해상풍력단지 조성 본격 추진",
+          "publisher": "BBS 불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOb0pTajFZakRwbXVvUWFlUFJOR09tU3pMQlRPYzhITVc2R0VHVEViaWlNM2Y5U08wVWZ6QjJmbTQycXk0eEUxYlR6eHoyYzNCQmtJaTkwR2NEYjZqMGZVNXZHWXVKa2Iwc2tr?oc=5",
+          "published": "2026-12-16T00:39:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안군 해상에 800MW급 해상풍력 추진",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YRmQwSjNENnNpblNkVF9HXzF4WFlTWUJ0MXdDdUxfNXVyTkwzQzNfb0NINVlWYTRyTDJ4T29zZ2U3RDh5QXhYYTFzMTFvc3lSaFl5cmNKbGNMZ3ZH?oc=5",
+          "published": "2026-12-16T00:42:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안 800MW 해상풍력 민관 협력 본격화",
+          "publisher": "중앙뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42ZDdfdkdTQWFkeGdJdk1Va1cxaVlOSnZWVWQxS3FzZVJoeHFfTGxOQXBNMFZEY0lFUjhfVVVfZ1F4V0pVbGl4ZDI2SVVmZVVKcGs2aVNhMVR2V0UySGNPbGgtV3RaVm1pNXhQQtIBcEFVX3lxTE9XS1BEWVZ6ODJHemFidTNRWEg3LW9KZVF3RGRhSEY4aTRzWkRGR1hHRzNWX0xvUVp0S0o0dXd6NmdrbFJSQ0hnM2xaZ3dhY2daZTcwWGl2eU56eDVJUGxnY3BUaTJKaW13WGVSWXNPUUo?oc=5",
+          "published": "2026-12-16T01:24:53+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 800MW 해상풍력 사업 본격화",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FSVctanlsaVhndEJhRzhWUENVYnR4QVJGMjRDeUFmQzJuMVc4Z24xa3EyWW1NbE5aakdkVVR3MzdrSU1NZFRheEE0Qy00ejBGcDYtTUFybndHVWh5MXNFS2dZM0UyeGZrNkhtbUF0UUlRaHfSAXdBVV95cUxPN1NXMTB5Ti13bEwxX2s2RTV0YWhudEtEUEp3UHZ1Z1lFd3hEaEdvSXpEbjl1Rk9pTEpQeDNJRC1NSlRORExwWnNmbXc2TF9ISzZBcktpcDVWV2QtMkpkRHVlZ2Nza3NKeEZhVS11djNiaGNXWHhyWQ?oc=5",
+          "published": "2026-12-16T01:27:23+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안 앞바다에 800MW 해상풍력단지 조성 본격화",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KRUtvZXMwQWxDeldlMWdzLUdpd0UyVXpIRS01TnJNYkFYak1MeFRZdGs5eE5LVjROSEd3WEFSTExnQU9Ib25LdkFrMGVMR1JWTmllRGp5QmtjeW9SZFpLSWpmSzJCQS1oVXFjVA?oc=5",
+          "published": "2026-12-16T01:30:43+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안에 800MW 해상풍력 조성 추진",
+          "publisher": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50RnI2SG9rYVpHaUZjWkxCd1I4TVRDWjlydEdvNHhyQ1VBeTBiSE1Ddm9ENHlXeGRIbnVVM1c0ZUhXemF3SFlTMTVlN0NfMDJtZTVPb1E5WVpNeHRPUjVHSVRBbnE1dzRMb2c4Smtn?oc=5",
+          "published": "2026-12-16T01:35:30+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ′전북 800MW 해상풍력 사업′ 협약 체결",
+          "publisher": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42cW5nMVIyeEFmMnpBdHhZRzk0NkdKV2htNUNIMVBrNlNxSE9sdnhUU1hxRUZVRDFwYjNjR2ZsNmt3Z0NHa1FNdXhpTnVRVDRyRVZj0gFTQVVfeXFMTjZxbmcxUjJ4QWYyekF0eFlHOTQ2R0pXaG01Q0gxUGs2U3FIT2x2eFRTWHFFRlVEMXBiM2NHZmw2a3dnQ0drUU11eGlOdVFUNHJFVmM?oc=5",
+          "published": "2026-12-16T06:39:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 부안 800MW 해상풍력 사업 추진",
+          "publisher": "로이슈",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkZUhsT0Qzak5KcUU2Zk5RWEVsT2ZmLVg3SFVIaDNYLU91UmdRMGFmZGtjMGVxZXU5QmhHUWpoNVowTHN2TlVIamluT3JoYUNUb0lQTGlHTmp2SmVvTlkwTHBtZTdrVjFMRHJnRXZWenpsZTRDN21hTTFn?oc=5",
+          "published": "2026-12-16T13:32:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.602,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 부안 800MW 해상풍력 사업 추진 본격화 한다",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43UGtuWjdZd3liZlctVThQMTF1MUJpaHNMME1panB0cFdRb0lUY25TWFZhT3BtTFJ6QVVNeEVUbEN3d1NHN2tqOVBFNUROSV9fQU01aVlad25KcXM5bUFmY2VEaEpzY0k4aU56b2JrbEdndw?oc=5",
+          "published": "2026-12-16T00:39:55+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 부안 800MW 해상풍력 본격 추진…전북도·참여사와 협약",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSeXdoYWFkemprSDQzR1RvR2pyemdoX1BkVlNJOUpvTFJubFhFY2JWX1hiSDNJbXlzeU5YTElDTFNvbXBVVExNVUxSaXdmUnFkNWdpbQ?oc=5",
+          "published": "2026-12-16T00:41:04+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 본격 추진",
+          "publisher": "시사코리아",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGWVg2TWVFOG1URVA0U2dvVkM3Y3VVcFo4THVEb3R5VkZCY3pIWldKZ2pwTmotV1MtZmxqc0xTSlkxd1V5?oc=5",
+          "published": "2026-12-16T01:19:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 부안 800MW 해상풍력 사업 협약 체결",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0NmMlpsWk1SbDQ0bEp5MnRDQ0huY2s2X1c1bmlKanJQRXNhcGhySHFHU2dTRG5DS3J3Ny1iNWZzZFUzcVRpUk8tenFJZGxycXdJWXBGeS1nNmxOdUJPUmU1a25uMTVyRHVsM3F4SlI1by1tWjNJbWMzaTZONy1jVDhld2o4ZmdKY3dWTFFnYVJhLUxQaVE?oc=5",
+          "published": "2026-12-16T01:25:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 부안 800MW 해상풍력 사업…전북·국내 기업과 협력",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSllqVXU2N0o1U29WamlCQXFWZTVfNlh3UlFMeHhxYWQxLUdBVTNFTWJBR3BjckJoUktuQjBHR09NM3YteTNsU3NwdXNkWWVaWnJPTlBtZ29SOHo1SHVsTzRxN213RjY5WFdkVUlYLWFCRTY1ZnhCZmQyVmYtUzBfSzBDbXI?oc=5",
+          "published": "2026-12-16T01:54:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 본격화",
+          "publisher": "뉴스토마토",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kOGx2aU5OT2ZKanJBcHVEUTdzeDdzSWhEMFZ5VlNfUjRBZDduY0J2cUk4T3hZRmpvMm1iZWwxNWNRWVFoeTR0QXp4emwtb2IyT2xzZUxGWE93d1YtX3Z4ZA?oc=5",
+          "published": "2026-12-16T02:17:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 본격 추진",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzR2szeDg0WldXV3ZSTExIaHJ5UWZjc2N4S3ZLZDJmSkFBSmVZU0R0N1pZNnAyTFFPS1VGRmhvMjExRGtGaUwxVDgycm9ZUDNwdjRmSl9nRlpqSGd3QmR1RnJheTdPSFRnSmUw?oc=5",
+          "published": "2026-12-16T02:26:01+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 추진",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UdXpLdDNHLWpPRWtTdDNrOUlaZDR6SzBDWU5RS0c5MEhMbmRqZW1hUFJqUjNDbjQ0eURvU1VZblpmX2htd0NISWJWOWJoWUl6VDJDVGdqcnBMcVNGM0hqanNqTUNmbExyLVFVeGV3?oc=5",
+          "published": "2026-12-16T02:36:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북서 `서남권 800MW 해상풍력 사업` 본격 추진",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN25aM2RULURLZDU1eDRaVk9iNnNOZmtVOVZub1MzQm1EcE1pb2oyTlktMHo4YlhFT29PY0hxUm9selVxaXM4UmNvdmJtTXZGYVUxUXBUTUhHQjJLMDdRWm94VUZBNnkyNEp0ZkhwTDhtX3VIc1Y2SWQzY3JJSEtWVkNGQ2hJRGE3UWlJVE5R?oc=5",
+          "published": "2026-12-16T04:56:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 전북 서남권 800MW 해상풍력 사업 본격 추진",
+          "publisher": "미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KeUg1dGpCTWJTbDZESkZiYWFWOW1MMGFyNmNMYWZQaDRxcF8tRXc4TU1ZQW9FMHNmNl9OWGhzcm1STWQ2NTJHeEpRX1k1Z0Y3S1F6VtIBWEFVX3lxTFB6RVdXNTVMY0hzbnpqVXhsSTI1bTJ0dEFTc0ViUE1iaWdRd2tLLXlKV0wzaV9BTjNNNVBPYmxhRkxLQTBFbEJHNHNIT1gxcmVRM0p5NmdZaGo?oc=5",
+          "published": "2026-12-16T07:34:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ‘전북 서남권 800MW 해상풍력사업’ 본격 추진",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TekpUcE12WXZnQXJwUnZFSWFWNzNtbkl3aXhPaDBhOVBNc3FxRkVGX240ZGtzTFRUMGo0YTBwMGMwRS1ocVN2ekZGeFlzbHRfaGdCZnRxNlpPRTJqUjRJMnlQNFdNVkRa?oc=5",
+          "published": "2026-12-16T11:27:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.515,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전KPS, 체코 두코바니 원전 5·6호기 시운전 정비 맡는다",
+          "publisher": "국토경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQlg1dTFUVzM5eUxfdERobV80STgtX3p6bmp4Um5pUzJCMlVCeGpmaWRzOVJ2Q3RqdU9ocDM5Y0RRcTVVOGNmZWVZOEo0TEl6VkZxWXozcUkxRnFtWV9TSWQ0VU9ucjVlalHSAW5BVV95cUxQR1FDY1RjR1dQcHMyTWo4bXZJNndFM1dleVg5WlZNaVVITVduUVVHN0FtbGRfMkNielFVTGtZUzRGZjU3eFhjYkV2dGZqNkF5U0F3YmJZYmFPNHYxVHc3RUNUT285aVlDLWJDXzh6QQ?oc=5",
+          "published": "2026-12-16T04:20:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 두코바니 원전 시운전정비 수주",
+          "publisher": "이뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zRmV5akNHOHpTUno5cFc1aVN5NFotRVc5eDFBQ0RqbzBxRUJ1M0RrVHlxVVlWdEtxTU1DbTdNX3lqQmlSaHZvenlxeC01cnpzdG9xVTljQWxnaU5KZ2NXQ1pOZmRkZzZ1Ml82bmRxUmjSAXRBVV95cUxObThVUThVNWlMWFZ6UU5wRm1JTXVtVHBaU2RPYW0tUlhBOHRZcE5pN2x1WThBaDdPUmhzU2pXZzByUl9sLW9TSGF4b1YzRFFfVFNOTjVSYm1SdkZTZEZDQmVFR05xdUlEZV9zSDlZQWQycUxxZg?oc=5",
+          "published": "2026-12-16T06:59:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 두코바니 원전 5·6호기 시운전정비공사 참여…‘세계 NO.1’ 넘본다",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4WXlpMmZrYWN1a1FIVDJSZnF2TVBUaE82eFA1dUh4WXdnTmxISGt5WEtCTWx1Z05jVGNtMjV6OHd3VWZWb2hPQUFxX0dNVlgyTWxYSV9CbU1KSnNsR3dPdktZd1VDTGg4cTEzRUx30gFwQVVfeXFMUG9mYk9NQW84Z3FlVU8wQmJzZnA2VGRkN21Ob3d2ZEhhWmJTNGNuVG9hS3BtZWI3dG1vc2R0X3c0aHBCbXoxa0V2eHdqbjExcy0yd01XUkVOUzQwZG5kVGl4UUoza0hQOFdqLWZtOGJWLQ?oc=5",
+          "published": "2026-12-16T07:56:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 두코바니 원전 5·6호기 시운전정비 계약",
+          "publisher": "글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIbGhQdWswOUFlVWY2dGRBMjhwNFlVcE9SQTNla3B0amFGb3U0UTF3UTZmaDRWSEhKX0g5SG5LU2UwRkRUNUw2WEx0VFd5Wmx0bXpCNHFFT1hMVXNqb2VYQ2lBVmdlNkhtYkVXYWZxbFlmN2pL?oc=5",
+          "published": "2026-12-16T10:47:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 두코바니 원전 5·6호기 시운전정비공사 계약",
+          "publisher": "퍼블릭뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ma3FCaXZURVBNS2ZQS1QwN3J1djZEa1AxWjR1WVBhcW9HeUhJSkktdElod1BCcE1DY25ramc5QTYyejNsQ3lzUGpUTURTb1R1M0tPck9OUHJheVl6Z3ZKOXM1Z3NQSGNDYnow?oc=5",
+          "published": "2026-12-16T10:57:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.494,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Bangladesh Nuclear Plant Records 51 Russian Worker Deaths",
+          "publisher": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pZXdBYndnSjlDbkdOeVQ3WThTTFlSU1hNeVVKQWI2c1dYYVN6Ry1DTk1SdGVWVURzMjlEMjMtNTF0MlNzTzBBNnNCMjh2ZUJabHdFbTV2S0hJVkMya1hkMlBKWTl4dVdoMlhhT24zWQ?oc=5",
+          "published": "2026-12-15T23:23:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Three Russian engineers die at Bangladesh nuclear plant in ten days",
+          "publisher": "Daily Times",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFZaNUE4T25EckxoYTBBWFctOEZjTWhpNXdodkRHVEs5dmxCZGlTcDd5UEt1SGk1ZUg4djM2UFMybFZFdWprbHhWeWhJSWZJZGo4MGx1RlBOb2w1TkZwa0VuLTR3MGk3QmxBdHBpUk9lejlaUF9WNUNpa2J6aXZYR0N4ZzVmSUhQU0xSd0piM1R1OWxzWTNXWnJQQm9EWlpuWU5lQg?oc=5",
+          "published": "2026-12-16T07:10:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Three Russian workers die at Bangladesh nuclear plant",
+          "publisher": "Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0phRVk2UmtsZWIxYS1ad0tZWnEydkpqbmVnRnNQd0VuZjYwbC1Cb0ZCSHhkei1KaW9RSE44X2ZoODRaaXVuWGhzb1FqbFRTUS16Vnd4VzdPS1hfWTktd1FtbzJTS2UxeEJMcng1N2x5eU9LVWxDY3RWZ2poZ1ZRWEctZEJtWWV4RDEzc0RzWnB1ckhMZmlKbjBfek9BOHBQN2dHXy1qU0czSWtaQW9USDNNLVE?oc=5",
+          "published": "2026-12-16T07:57:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Three Russian Workers Die At Bangladesh Nuclear Plant; Rising Death Toll Raises Concerns",
+          "publisher": "Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZUZ6ejFXYzZualpqRkpicVpoM1k1Y3RxdHpJaUFFMHI1WXVYTV9hbGo5bmtDT0xLX2hpQW5iaGJpRHIxYjl2M05sZU05Mmp0Z1ZTeEpyQWFqX1A2al9iOVRwR1VBTC1zM1FVZVhiTFg5NHU1ZDE2X2MwNzFrVVU5Rk1nQXNFdXdnZjVCSFh0bmZBNWliOS13VkZYZVZaTWhzQldYMXlJQ0kteFc2TFRXcmhtTFgtUmIyT0F1Y2V2TQ?oc=5",
+          "published": "2026-12-16T08:13:48+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.38,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "'韓 원자력 아버지' 장인순 한국원자력연구원 전 원장, 과학기술유공자 지정",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TdzViY0xCY1Z2UjdnZ29vSFFyNWsyenV1akg1YmxrbnFuSHhmN1hUZXY0QzJVQkZQOFlnX2pBT3RWLWl0TE1BYTlqbGtJTTNHT2hzT1RCUE9KWmFwQU4wMk84Njg3RUHSAWxBVV95cUxOSTZJMUwxbkZrTzhhOTdqZ2xhWldqTC1iUnFoS1hBeDFmWHpXMUc1MkF4UjRYRzZ2eEVrVlVrRHpVV2ppejJ6a2lDaFNYM3hVb0VUMTgtUF8wZEhlM2M0UjNjckZiXzR3YV9YY3I?oc=5",
+          "published": "2026-12-16T00:41:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "장인순 前 원자력연구원장, 대한민국 과학기술유공자 지정",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XYzh0b0xrdVdpNkg2ai1rQmQ0emh4MXExSlI1R0VfYUU2U295eVBIeHNSSldpTzFaUlhhUkx4eEhuNnAxRmFxX0U2aENRX0cyYmRRTk9qaFhRXy1QelJGZTM2Sm1uZw?oc=5",
+          "published": "2026-12-16T03:08:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "장인순 전 원자력연구원장 ‘대한민국 과학기술유공자’ 지정",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mMnpuV2JYemZDYklzcjRBaEJaUFl2YkhHdURvdmZ6bHlxdlFsQmVtZldobjBSR1FabGZaU3EtTkg2cWJadkZHTFN3dEE1ZlIzVDdYcFpvelI4VkVaNExUSXRJMExjR19hMnFXdHFn?oc=5",
+          "published": "2026-12-16T05:02:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국 원자력의 아버지 장인순 전 원장…과학기술유공자 지정",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTWp0RDBEMVZVZmJ4akVFSG1CQXNWTUl2X0FvOUEyWWZoNndORlRDMEMwN3VBTlRZTEFuNURoaW12UjlqVlZ2TlAwcnpPVXk1MnJudWQ4c2xsTG1ZNU1veFlGWDR2dTh1UXFTZDRZb25mVGJmc0lnS2NXYWpPT1RyTzc0cHpqTXNKZmJib3d2cGNjQWdrbjktOUM1ekVuVFNRWTNoYUQ2SjdFZ3NvRXpBNm03TWE3RU9JN0czQkVMZUNHNVhxOWJuSVM3azhNRUhzY05RYk9ZOEg1SnlwVm5Db00zZDgtUU9mUjhzTVlXeEFGZlI2aVBoRTFyRDBOei1YT0dia0pBRWc3Q1J3SHlfVDBTRTY4YzJI?oc=5",
+          "published": "2026-12-16T06:08:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.293,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "DOE-EM officially changes its name",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-16/article-8670/doeem-officially-changes-its-name/",
+          "published": "2026-12-16T21:53:33+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.949,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC publishes report on tritium release at Shine facility",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/",
+          "published": "2026-12-16T19:15:13+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.84,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Mystery mounts over death of 3 Russians at Bangladesh nuclear plant in 10 days | Gravitas",
+          "publisher": "WION",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTG1EeVpHajJCLVZ2UHYwX0ZkeTgySG9pMHdqaWRWOE5pd25ETTJ2QmVKN0JJTnRPOS1WSjEzZWF0TjJXSXNteTI0NTU2TGMwNUE3NGVzMmlMWEpVRks3YzkySzFvbGtrWDkwSFRza0lyZ21GWTRTaUJUZ3lQTWwxZUFEYmF6cFNPb2xBbkJVRWowQzlfUTRERjYzNmNnVktKLWJjd3hRdVpIY3NFZDlybUFoR2h4T1l2WXVINW5rUEVESExvSjJnaEJJLVVMRWfSAdQBQVVfeXFMT0NNZHNYU1pGcVV1dlZvYTdieDJ5YzNieElMS3FXWkFSX0hzbUgwRk5sSWY4bHB2ajJMRGRrOFhwVnk2cjRsbHNVeWttdEl1Tndmd0VWU1ljRWVKc09SaXJoTVBhNm93TUJzdnBYNUZyT2xuMjUtSlNFLWoxUkJYdmhrRzFKWGR2aGRldlhTU2dLdFpPb00zOTNldU9ZWjlxd2lqRDZMZm4yZ1paNERIWExJWnNhRnBuSm9GcnNidl9NZXUwM3dmSTI1bGcwUW43TnFiTUU?oc=5",
+          "published": "2026-12-16T16:46:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Mystery mounts over death of 3 Russians at Bangladesh nuclear plant in 10 days",
+          "publisher": "WION",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcl9DQVlDUm1wVVRGYkcteHRvOFhNUTViNmt3N0FJZTZJVjlMdTBMQTJFYzNKclpOcVJLdk9uVm41MWt0TXc3UHFmU1hnQ0FMLXFsZVZMSU1fYUxkQXg0XzlUWEZxSERyeHJkMWxWUkpKYXdkMkNHb0NNMm0xdzFqTUlPc2RfN0RleXBDLVlIVU9aZzN4VGZ1WmpFWWZGNnE1Qi1sa1FRRVM3TGt1Wm9TVUE5X0NwMUU4U3F0XzlvQnDSAcYBQVVfeXFMUGVoUVZoZ3ZkV1hQMXhqaEtmeXJfeVAtSmxzSXg4U2ZvWjFqZDd6eFVRMTJPdUlSbm1Lc1k3UzJoMmVPaGQ4Tk9nTDVWTkZ6NWhYTGxzNjRDQ3lpV3RwdUlVd2NBVUpEWFA0QXZ3RU5iZDdhaUZ4Z2xOeU1HbTVmTDVoYk1lRmFDb2h6ZzdwYmY3NmJ3b3hLRnQzSWZsemZYMXF0TFJFMkRTLVV5dVVmdm5FNEw4Z3BtalRxekJMdU5uX1FLWmd3?oc=5",
+          "published": "2026-12-16T17:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Mystery mounts over death of 3 Russians at Bangladesh nuclear plant in 10 days | Gravitas",
+          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40bDRYaWduNDlvZkptT2cyNnl4TlRDRmtydmRYWWhBX0Q1ZkJkcjIxUG5uZy15SWxhQnpoV1k0Y3RjenJrVm9lQkJ3cHBLQkI3dndj?oc=5",
+          "published": "2026-12-16T17:00:53+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.746,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Approval sought for Polish SMR project",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+          "published": "2026-12-16T16:31:21+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.726,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+          "published": "2026-12-16T15:45:53+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.694,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ANS teams up with UW-Madison to develop CNP prep course",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-16/article-8668/ans-teams-up-with-uwmadison-to-develop-cnp-prep-course/",
+          "published": "2026-12-16T15:36:53+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.688,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New IAEA–White House initiative to teach peaceful uses of nuclear technology",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-16/article-8667/new-iaeawhite-house-initiative-to-teach-peaceful-uses-of-nuclear-technology/",
+          "published": "2026-12-16T13:18:27+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.592,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Kazakhstan, USA sign SMR agreements",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+          "published": "2026-12-16T12:38:45+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.564,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Framatome to invest in new forging capacity",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/framatome-to-invest-in-new-forging-capacity",
+          "published": "2026-12-16T12:09:10+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.544,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Saudi nuclear plant awaits consultancy bids",
+          "publisher": "Utilities Middle East",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CQXRXN0hQSFJFNDVldGpGZjgzZHlfQncyZWFuSFdkbkdXQmo5U1VsWDg3cjQ0WEM5d3ZwbjctQlh3X1dVN3l1WVBUQ3loclR5ZzBKSVpueGhxMzdFY0VxZkNwN2xiVGZuZUdSbXBHUUlkX3c?oc=5",
+          "published": "2026-12-16T09:15:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Saudi nuclear plant awaits consultancy bids",
+          "publisher": "MEED",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjelcyaHZIemM2a2NYeWU4QzFEeHR6UGRkclE5dC16ekREQ243VHA3bGVoSlh4dzhoMHZxYi1QckZNbmJhVFduTUFKUDVnN1dsY2w0ZkJzQlNvM2dNdV9QeU1UZjlLV09hcWhyMzBjOU8yQQ?oc=5",
+          "published": "2026-12-16T10:54:06+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duwaiheen Nuclear Plant: Saudi Arabia Prepares 2.8GW Consultancy Bids Amid Regional Tensions",
+          "publisher": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY05aajJtUWtsenNMcTR0Tk5ZUElhMVpkRlFnLVYtQV9rZmhpZ05raFZEMUp4NTJPazExUmFXVi1feVpfVGk0bGt5NFlERi1GZWg1V1ByQjZKQTlqdjhxU29wOG5id20xZXNVQTV2RmEycFduMngweFRVR3NpdU9JdG05Qk5hSzV4U1JLWjhlSXZUU3VlUEFTNlNoMEVvcXo3eTZRLW5mdS1PVnVwWTN1djRVcDIzaXBpTmJ0VUc1Y1c3MUswUXJrRg?oc=5",
+          "published": "2026-12-16T11:10:09+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.503,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 영덕군까지 ‘e-안심하우스’ 확대…올해 취약계층 230가구 주거환경 개선",
+          "publisher": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrY3B6ZjdfaV9NSEFYWVZvR2lzS3dEandYb0R2c3VKb0E4aHZQWGJHdXo3RDJyWHIwVFZGUmJwOG91Zw?oc=5",
+          "published": "2026-12-16T06:40:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 영덕군 포함 230가구 주거환경 개선…e-안심하우스 준공",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdVhPRDlMbmdyQS15RnhYaVRrYTJUTmJjTC1mMXBjeEdmeEJ0VGdGcXRBbTNaekhDaGtYRUllM29MSFp6Vi1mYnZNcGM0NjhqUGJBanpiQjNfMU9sV0k0amlldXNDZ05OSU0xMWxGcw?oc=5",
+          "published": "2026-12-16T06:41:53+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 'e-안심하우스' 사업, 영덕군 등 전국 230가구 주거환경 개선 완료",
+          "publisher": "한국NGO신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOeHdmUnVMYVV4NjN3aDFPY2p1V2FnbHBvelBvcTVjajV4clppMDZHczgwNzZsTEZUbzVJUkdRWXFOV0JnOXR2M2xnM3lLNUxFSzdvV3RVR01SM1VNQzJOUDVYdDF1ZF9X?oc=5",
+          "published": "2026-12-16T08:13:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.38,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India targets 100 GW nuclear power capacity by 2047, says Modi",
+          "publisher": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWWJaZTZMeEpJZ2JESTduUUxtbzNsallDZ2Y5akIwSy1xLXJERWcyOVlKdGN5T1B4RFFCMFVFSXBGV25tcUxLa1FiWUI4UXFyNE54dzFoV0wyb2dtbzNNNkF6WDB6Sm9ady0xTWg3ZFZuakc1Z2pXWWZzNTJfcm8wUW11MnhhT1ZsSGJBc3ZHX08yV2JtZXNqS1R3cTYzRUtiUkxpR1o1V3diaTJFc3hjOVRZZTBlejFobHRjMVN5YlJvRTNJU3doT2ZTVzZYOTJObUlJaFBCYzN4X0hUczE5SmV0ZVZXTU5UdUJsTmtQSdIB9gFBVV95cUxPekJHeDUzNzVRZUptTDZiM1RQTDBqOGM4YXFhalM5c012N1ZJc2lBalFPVk1pc2VKNHJmYW1YdS1HYTRpaWtoLV90Zm83ZVNBWG10YkRPSTV6Q0Z5WGtkTUZDSXoxWng1TkNiWHdoekwyenpfX2trb1hXaDhXcXpscXNtZF83QXEzNmtoSUU5bUZEZnQ1RExHbnRSeDhHNlZ4Xy1sQTljNzBXNFAxNGV5Mi1OOGl1aml6aWRWMkFXdS1fWDBXWVcwRVE4cFBzVjF0eUowZ2R2cWNiQnV4cEhGelVfZmRJRlYwVEFpNl9teGdpWFU4TUE?oc=5",
+          "published": "2026-12-15T23:42:08+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India Nuclear Capacity Target Set at 100 GW by 2047",
+          "publisher": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sTE41YlM4Zld6aWF2ZTcydDB5R1QxVmxrcGRUc2I5TlJNcW1LS1hfY19ZbThwUVI0NjZEQzVnMUxyY3JJaFVEMmlrR1pSaHhvZUdXY3hQTEhqdkZWWXRJLWFaRklpVk9UN1VVUWVYRkJQeHBnVXZGbUd3?oc=5",
+          "published": "2026-12-16T00:38:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India Targets 100 GW Nuclear Power Capacity by 2047: PM Modi",
+          "publisher": "Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHZ6bFZXU3RHbUdFMmN1blFOUElBcUVxQjNMZTlzYjFqM0JoVEs3TU5mUnZIYUVNUi0waXpYODVNeTNQamdwbUF3RUwxV0lOWmxZYzR1Zk02VmxoUV9McDdvVG9YRlhsTWkzY29GUjQ5WW1nU3o5Sm1kNWtxWDdMcXY4bXhaQjlSX1Q1Mnp1N3JONEE3VDFUSGtINUoyZ1hCdEtiaG9iNWhuWmdVeVZPdllTTnc?oc=5",
+          "published": "2026-12-16T07:28:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.349,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전KPS, 체코 원전 발판 “유럽 정비시장 공략 가속”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RaDQ4ZGRvY1lISDQwelFpM2pvU3dleWRldkJUTC1VcGFNUEtXQXg4aGhlUDItckJyUXpHY2V2Qm1KWDQ4MkhUZ1ZWUEFneENZZ3drQjM2VjY0WnNEMkl2aTZVNnZjdw?oc=5",
+          "published": "2026-12-16T02:48:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 원전 시운전정비 수주…유럽 원전정비 시장 공략 가속",
+          "publisher": "메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrb1V3b011QXB6QVhUelllVXA5RGJ2SkxEYldWTWh5OUFsRjZneFBlT0w5dkcya0pnZk5MVFcwOE5iaWdZX1FzdlhLMjVlSmpvQmtGdWdkR0JmeHFiZEFfeQ?oc=5",
+          "published": "2026-12-16T04:03:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "체코 원전 발판, 글로벌 정비시장 공략 가속하는 한전KPS",
+          "publisher": "에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oczdpZlBUN0hzRkVncnV0U1B6TFNYTVRSb2x6UUNqc3NzSnlXQlpkcHFka0lzYi1RU2dZakE4emZ0ZDRQYzBRY3BPQXhPXzN6eVhTVkxYenFFWVl4b1ViNDBYTXpaVzQ1dHI2UzVWVU9Mdw?oc=5",
+          "published": "2026-12-16T07:00:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.329,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전KPS, 글로벌 원전정비 시장 강자 자리매김 한다",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXcjlJUU9WNzQ3OXRJR2ptcFBhRkVNV2lCV2hZbHAxS2YwdEh2MWtiT0JoRTV2cXBmaVZiOXhJU0FwdG12WndnLWwxMmdrdUQwaVM0Nk1WV01sODg0aVozaFlNRTJkYUVoQXZ5V2IybUdZdw?oc=5",
+          "published": "2026-12-15T23:50:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[포커스] 한전KPS, 글로벌 원전정비 시장 강자 자리매김",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JcmlFeVlBdnZCTkJCTzMwVURQc1dfaWdQYjRvdnBhTFg3d2Vrc092Z0lsSzQ5bUZzWVBfUmlnMFJodE80dHVVOHFvakE0ZzcybW5RYmZIeU9lSUZKZjRkWHBfYTB3YzFINEMxVUd3?oc=5",
+          "published": "2026-12-16T02:13:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 해외 원전정비 시장 절대강자 '자리매김'",
+          "publisher": "아시아타임즈",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpNnFoOEcwM01KdTVNTlpxZGpHMnNRRVAzbjRQMmFMeHE5Z1JUbWV2bHBCM05nNWRnV2NMSWZNa1JtcFBydVpXcXhOdDhzdEFORzNObTVzVDYtMU4tZ1E?oc=5",
+          "published": "2026-12-16T06:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.287,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NRC revisits North Anna ESP; issues final EA/FONSI for Duane Arnold",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-15/article-8666/nrc-revisits-north-anna-esp-issues-final-eafonsi-for-duane-arnold/",
+          "published": "2026-12-15T21:58:17+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 1.953,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 'e-안심하우스' 준공… 취약계층 주거환경 개선 지원",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FVllXSFdlUG9Vdjlhc0ttNGJSXzVOQkpxNlNrRnJVSnFpTVc2UXMxRDBzcjB5SzBMSE1EMWNSeDB5UkZ2WDJKRVMyWUoybkF2anFxampYV25NUDhvcnl5ODcydm5OQXk2UkJFV1hibG9MUQ?oc=5",
+          "published": "2026-12-16T06:56:27+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 취약계층 주거환경 개선 지원 `e-안심하우스` 준공",
+          "publisher": "CBN뉴스",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFh5Vm5XQ2dhUkd4WGwxNmVObzF2U3VWS2huU1BpaG9WTkxtYzNoZWhubHYyV01taEM5RUtlMUJLWE50T3o5Yk9OWFpzUkJZVmtsRHRtNG9peWE0bU1Jaks0ME9oSUE2TXBkclhIc05UV0RpT2h4QU5jV1Z1bkhLMQ?oc=5",
+          "published": "2026-12-16T21:45:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.944,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ukrainian army strikes training center of Zaporizhzhia Nuclear Power Plant",
+          "publisher": "Apa.az",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3lTbTRmNGpZcHBjWXFQVnFISVNwZzl3d3dkYTFxV3NvVmVLZXNueHhKVTBCVTRjSENwTm11N1VYMklYelQwanNqVlJUMVlUMjJmbC1OMUQ2czJGS1N6ZlBnNlNSVjl2cEk0OHdKNXFOdERNN2NQbFVlMi1aU2NSSXBCRzhLckR5dlNRVUpYT3RGUjBSVWp1WFVFMzUybFdVRldhSUhLUUxmZw?oc=5",
+          "published": "2026-12-16T18:29:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Ukrainian armed forces strike training center of the Zaporizhzhia nuclear power plant",
+          "publisher": "1News.az",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZkVMYlVzb0paTHFDZlNnUDNtN3JCTVR2bm1xVTlYWFN6dlMzYUZaNFo5QUhoTVRZSTZ4Zm5VZlpqbmtsNFFJQlEwY1N1Wm1KV2NDNDJJUHdvRmhmblZhQXV2R0I0eEg2SW1mZlYxRlpXWHhEZmptZmlVckd1Yk1LYmRyd0c3eU44blhUMm1ZYTRkWWhaRHJSaF9hV1VXVnU1U3BzbXhaUlNwRjVndHRHX0x1cjM5YjVSNXpvZDBvQ2pudURqRVVV?oc=5",
+          "published": "2026-12-16T19:54:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.866,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "K-2 Sets Pakistan Nuclear Power Record with 505 Days of Uninterrupted Operation",
+          "publisher": "Energy Update",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGF6OFo5a0pMMHlfV2RicTJnU0JSd2lYN3BGY2VoTld0VFJNOVRsN1JEWG9WQ3B4UTl5NUN0WDFRWEJNZkFFeXNYRU9xWV90VkJiSnpLXy1mcmdsckk0NUNNMWtDckYwVTVWU3JFdEdxdXFRb002NjdKY3Zwc3ctWkpNbjFfRDNubUFXY2d0MWxUVWZZa0hiZU54b01IRUpBX3FnZE9lRThOMDJFZ0xnb3VR?oc=5",
+          "published": "2026-12-16T12:24:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Pakistan Nuclear Power Sets Record: K-2 Operates 505 Days",
+          "publisher": "Times of Islamabad",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0xmQzJoTkh1YXZfMnpzcDZFQkl6UGljTFJtb18wRW5veVgxSmRHWXRYQURnYks1VUlIRjZtcXpNOFZlQTBzcGltT3ZHS1ZQdE5qb29YMS1QaTVMTTM0aHpfTkFhaHAxRFNuMC1vdFN6Y3UzNHlpbFJjM1dGR2k4M0wyd1p4OXFKOVk4d2w3bzRsRllmOXZxWjgxd0NwQQ?oc=5",
+          "published": "2026-12-16T14:04:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.624,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 에너지 취약계층 230가구 주거환경 개선",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpbG40MENoYmZuM3k4b2FUR2FsVlF1Wjhfa2trVzBaVkw1a2Z3SFJUN1BoSzd5WF94MnZ2ZFJINncyaThUMUM3anJlaTRDTjE3eDUtenV3UEpYWmgtVlZPUzBJUmVBanlybTZWM3hQei0wTDDSAXdBVV95cUxPY09WRzI4M3pfR1RlTGFGWWp6cmN5aVFGY0gyUi1MZi1tVWdBTHU1elNiUmlMclJZZlBBcElCR3lSQTBiZE11OGJvR0NmbDljcFg4QThiOVBRdEVKaUUwTGEwREhHSnZYaDRfX1BIYnRxbWJ1MkNiNA?oc=5",
+          "published": "2026-12-16T07:48:49+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 영덕 에너지 취약계층 주거환경 개선 … 전국 230가구 지원",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzZWs2T3Zhd0Ezd2g1bDV0ZHlnVGp2YlRXQUZCLXc2dFdPZTBLSm45V2hack5aSUNCVEdiclo1dkttSUNvcDVZdHJJdm5nV0ozZTdpM21EVXBWNHBETDNzMGhYWmtBaXNFZl9sOQ?oc=5",
+          "published": "2026-12-16T12:07:07+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.542,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 2년 연속 종합청렴도 평가 1등급 달성",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pVDNnNEdpMy1ZWTkwYWtBRWZhWGFCYzEyOGpWcVV1WWktdTRjUkdoQ2Z3OXZuQ182UG9EUDJ6bHpRb09IYXdQQ2VGREF4bGprcWfSAVNBVV95cUxPRjNkYi0yZTh3LWxRYkd4WGxGUUJvVXlJUkE2OVhNVnVNODBwQUxjR1pCMkl3WVdFYzBPQkE2U1JNYjdKQTJDbmN4NG8xWkR3cW1qRQ?oc=5",
+          "published": "2026-12-16T06:13:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 종합청렴도 2년 연속 1등급",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IYjdISUxpMFNxb1hkblkzcWZrdTF5SU9kOFA0N3JJOVBwU28xY2s3YXI1MFA5cDBVeDVPRHVyM3RKS1NrSlFWU0FfZFpuVFF6NUhrZzZreUZMODhLX05zUUNYaXFIb0k?oc=5",
+          "published": "2026-12-16T12:02:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.539,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전시, 원자력 강소기업 상생협력 교류회 개최…미래 원자력산업 육성",
+          "publisher": "뉴스21 통신",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fenRTRFpSQXdTZFU5d0lwLTFPMl9OcWRDSzExMXNwYTNpNklNaFo3M00wSUJSWlN5RTU3clhObHBidlE2Y0RJMmhRb21oa08tNHVpT3VB?oc=5",
+          "published": "2026-12-16T07:16:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시, 2026 원자력산업 상생협력 교류회 개최",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tTzl2b2MycWpHZkZWcTZMaURpcWNqcjMtdWJYejYtUlYxOFdIT2dtOVQ3XzMxLWRGUlgxeHJUcVFBM3RCN01IX3JzbFZ0NV9XV2RTSTBZV1Jnd0NhTmNpQ01nM3JoQXdrbU9CMGFtNmJXQQ?oc=5",
+          "published": "2026-12-16T09:53:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.45,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[사설] 원전 뺀 탄소감축, 목표만 높이고 수단은 안 보인다",
+          "publisher": "부산파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lYXZHLTU5akh0T19IMVFyNXVQU3c1RHZSYUx0SDhvRkN6bFQ3Q0VxZ2NGd01OTFM0Njc2MVl3MEdQSFliMUZMVGdyNFhUN01fR1VmYnhxazhPLTds?oc=5",
+          "published": "2026-12-16T09:40:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[사설] 원전 뺀 탄소감축, 목표만 높이고 수단은 안 보인다",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TVkhjN1F6alZ4Mmk1a0VJYmNPNjA3dFVFMDVpZ1FCZGlrdWdLbW5sQ0FxUHhyV25qVnI5Qzc5bVFhZWdkdTI3RVFITm4zNHlYMFZvNWNteEpEZw?oc=5",
+          "published": "2026-12-16T09:40:04+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.44,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 전북도와 부안 800MW 해상풍력 협력협약… 민·관 추진체계 가동",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWTE9fU1ZtQmNFRmVHakJvWngyS1hsd1Z0a0hGNHpDbFVrR0xqUWhIQnZKVDg2Z0ZhS3NWZkRQMTl6Tm81aGlfUHdzbHNnVGRlMGNyQU00MDVoUFdlbFl6SGRXZm1VVnlDUHJva01HNF8?oc=5",
+          "published": "2026-12-16T01:18:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 부안 800MW 해상풍력 협약···전북도와 인허가 협력",
+          "publisher": "현대경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QMUlRN1hucWdfenpjcGpxdS1QV1dZcnJUSk96RjlVdlJKanF6dEV1NWlfWVBFQnlLWGZFMzNnVnQzVmJORlpyeFBnZXFCRkpOcVlCeVNEUUVuYnk4VXBzZXRDbnhmLWpS0gFrQVVfeXFMTVhWZjJ2UE5lTjM0eVdGTjRqNi1HYTNZVldjX0ZCQkN3emZoSHdkODBRdkdmZnhWNTJqdlhsNktUVkRFLTNiQjZMWTR4X1hCYUplcXR6N1NMazhRZktjbC0xd0VMcDBRSVZBSDQ?oc=5",
+          "published": "2026-12-16T08:09:12+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.377,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전KPS, 체코 신규 원전 시운전정비 계약…해외 사업영역 확장",
+          "publisher": "1코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91bzl6LXVvdjFUZzQtZ3RhOU5CZ2p3NXJZSTN0N29zN1BWY3VnVlhtajIxZmw3S3BkakpCNHhjai1pcWNScTN0VnR6S1loTENqUTlKSXZHWXY1OEY5TDl3c2kwRE15SHBZZm8yLTllLV8?oc=5",
+          "published": "2026-12-16T02:18:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전KPS, 체코 신규원전 시운전정비 계약…유럽 원전시장 공략 확대",
+          "publisher": "파이낸셜신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vYnVOZzgydlZhU3ExcjFYUlk2V21vcEFsTWdkdDR5NENNWWstQi1MM29uSU1Jc2UzQmw5VDllZzk2bFJKU3pNcVlSVkUxdG8zQTRpbElwUUtsMGE5SW9tSEhCcmNnQ3Y3UlNr?oc=5",
+          "published": "2026-12-16T05:42:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.275,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 91
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 72,
+      "kept": 61
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 83,
+      "kept": 77
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 4
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 172,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 5
+    }
+  }
+}

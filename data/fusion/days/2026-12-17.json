@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T23:06:23+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주통합특별시·나주시, 21일 ‘인공태양 예타 통과 기념 포럼’ 개최",
+          "publisher": "뉴스21 통신",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BX0lCaTh2YU1QVW1kNzdybE5EN3pLa0t1OElQVy1qWDlrR25ic3hzWTVVdkdtb2luSVFyc1FHWi1uOF9yUy1OUUdsU2ViUHgwaFZ4Mndn?oc=5",
+          "published": "2026-12-16T04:03:37+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주-나주시, 인공태양 예타 통과 기념 포럼 21일 개최",
+          "publisher": "데일리스포츠한국",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVNVgzUTRQQmNfTElVUVBhVkx4THJabU50TWZsMWlSeENfcjJzRDR2STBsQzRTTXNHQzc5S0R5bW85Z3U5SDR0TFc3TlRnaFhTV2tNb3JjQ3ZBTXZsTDdqLWQtMEJQMENxRER3R1dKY1lxUjYxblpYb1dHb9IBf0FVX3lxTE55QlEwcVBYdXltcTFiR19CRnh4MGdScHZ2UGdEWVBmd3ZfVld0TGIxZmsxbXRQY01PVTFhanFoQmloNzFnVUJmd3VBOGdfYl9XSWw0a2NqNWt1Q0pETGtuc0FmU19Wc0hKaFdlQVdCbVJZdkFQOGtJY3JwYlNJbUk?oc=5",
+          "published": "2026-12-16T04:29:16+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주-나주시, 인공태양 예타 통과 기념 포럼 21일 개최",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QYlo1UjJJVjRJVmhvalFTN3lveDUwM2lNc1ZnanJ0bFhldzBhLTQxQVhzUnc1d1FJd0xpRmYwbzl0QXl3MFowMUxRMVBrRGUtQXpIdEVPYnNRU0FQWmVhSy1sT3phV1JENnZlRTM2eFFJZw?oc=5",
+          "published": "2026-12-16T07:10:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시·나주시, 인공태양 포럼 개최",
+          "publisher": "https://www.theleader.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92ZGxndzRvc3pKSTY5c0tFNWZEUVBIZFR6bFB0cEF4clQtRnlmYlBhVXBBMTNVOU8ySUMwMHpNSThyV3Zvdkx0ejNDQmFTOTgxTk5tT1MwMUhmenQxbnktV0JIR1loZ1o2SHJYbHl3?oc=5",
+          "published": "2026-12-16T13:54:08+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 3.617,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주-나주시, '인공태양 연구시설 예타 통과 기념'... 미래 에너지 포럼 열어",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRThTTzQxRGg4UnhIbmh6aS1UaG5QOTA3anhHMkVGZkc5b09NNkxJV1gtNGtyYmxHdWtKZUxtT2ZWVURFS011ZTVMc1ltWjZJY1l1ZDFWN09YbUhjSTBpRXU0Z1ZWYm5iV2ExT3U4UHPSAXRBVV95cUxPdGF4YUNlUWlSSFRKUi1CdDl0T1lBZlJ2SFp2WTliSUwtd0k2bG1GdWp1NFVaUXBVRklEeENzWTFVY294eGNuMktvX1kyd0RmXzVEejd5bE5GY2NJNll2YTZUaW5yWjdPdmlXTDByZHZoU1Q0TQ?oc=5",
+          "published": "2026-12-16T02:21:24+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주·나주시, 인공태양 예타 통과 기념 포럼",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KU0pFdllLSEZwVXNOQnVQU1RIZE1aNG5fTTYyMXg2OW13OEJvb2VVbE1VWnBtWS1WTTNFb0dKRzRnX3hWNGhyaVJMZHhHRHBzcUQ2VQ?oc=5",
+          "published": "2026-12-16T02:22:44+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주·나주시, 인공태양 연구시설 예타 통과 기념 포럼",
+          "publisher": "전남인터넷신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VWldlWHNNVk9tc0l6OG5uVTFKWlFISnZWdmxFYjJqbUlESnpQQ0xmbUFfUXF3dmQ0MklsellOTkhGQnZuZ3V0OEpPU29kbmJjY1AyQjVEOXg?oc=5",
+          "published": "2026-12-16T10:06:01+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 2.458,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media merges with nuclear fusion firm TAE Technologies",
+          "publisher": "The Mary Sue",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVkxYZWl6VnlxcVh2cWVTQjAyOHVuNFdPMERSdWRyWnFLS0R3R2RzTWV1bkFnNm9kRFl4MkNRWlZHWl9wQlNya2lzamJDTzVyVmlWRlYyUmxuRDRPaXJxZVlkVVVMNjVmUmx1UERLaGlsMVBaSGZnYzlOU3BrNnJlTVNTbXBjbG9iRXFOVU1YTUtfdzhPeGNEMmhFOTZxemR0RzdCTlM3dnRRVnRZdkVvaEswN3VReTBKU1hYd1VQdjYwazhVakdhR2MwOW02QTFtTmpndFhGdzV6YktvQjl5Ty1ldlppdTgtX0lCeDdVUVQtZlY2?oc=5",
+          "published": "2026-12-16T05:30:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Trump Media Closes All-Stock Merger With TAE Technologies",
+          "publisher": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1abS02WTBpeERRVTd6TWxoR2RVQnB4UWhVbjZzSjVTYVJ1NUlIaFVlaUNrVGJxSXNwOXhaenRwcjBlRkQ2Y1hWVWx0WkpNTjUxbE9hYy1LYko?oc=5",
+          "published": "2026-12-16T21:46:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.944,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media & Technology Group and TAE Technologies Close Merger",
+          "publisher": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2wxQVhLNEpYQ080aTRlV0p2SzF1cjNzVjZmTVVjWHFpVGkzM1lvdGdQV0hhdEo1TVAycVJnSEUtSXlUR0RaSk1FVVM3T0NwU0ljLWg2ZVd3OExtS05OWjN5c2U0TVkwT1d6dTF4bzZ0RnNaSk9OSVg2ODJBWEIzWC1HZ0Vuam5mekRUUmg4bVJLZ3VfN3BveUhYanlYanZDTTE2YWxna2VySlRSMDZkb2Y2YjFPRzJpMU9GanVCVTBsNEZLSGdhakcyYw?oc=5",
+          "published": "2026-12-16T21:06:11+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.917,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Shares Hit All-Time Low as Truth Social Owner Moves Toward Fusion Energy Merger",
+          "publisher": "eGamers.io",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG5uOS13NTdiNkVZbER1a3R5U1lfaG5mbmNXODVuS2piWVJ0V3BPUllGQnY2ZGhMYV9RVDFVbGExYk95U0NZc18yNE5xUEFFTHphNFpiVWpiVWk2ZmI4YTM0Y09adlJNRVY3aUxBbFBCT1BMcFhWTGdQeEEzb2p3RUo3Yy1kWkoxRGR3UWRhUW5IOGlkOXBDd2xzZUxpVnRFblowN1ZwSnUwb2EwZFpCYg?oc=5",
+          "published": "2026-12-16T21:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.912,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media shareholders approve merger with TAE Technologies",
+          "publisher": "The San Joaquin Valley Sun",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUw0NGpPa2wwNTN2MlpESzJXTi0tblRwLURrRkFtMzZ6SW94LWdPSnk1MnBsMzJwSHl4bWxxd0JIelh2cm9xaUlhcWVOaUZvcVJXd3lHWjBDOHRnbjc5dVFiaDhWa2hLdUNnRHRTa1N1b3RWb0xJREVGTXQ2amllUkp6d25WOUZlcFpWbDFB?oc=5",
+          "published": "2026-12-16T20:06:10+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.875,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media is down 77% this year. The new business plan is nuclear fusion",
+          "publisher": "Boing Boing",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KQk9YVVV5REgyamxvMXQwR0Q2TGhJZWFYZmV6ZGluNFpLaUg0bk9DTGlUeG02QWdVSGlnRng3TWFQaXBfbXo5SzZGeVhsTjR5NnNiQXlxLUphZzROWFBQRl8tLVpWNFRINlBPdFJVUnAwOXlFeXhV0gF8QVVfeXFMT3V4Y0lfQ19pYmlEZ0UteDI5WHRSUE9zZVdiVHVNYkpPZ3plQ1pRTFpuaUJUSmlNTGY0cmlKNV9hY3VDR0JHSG16TDFLSEdRT084R3ZKSlgycHdTcVVVaUFOSHhldzIyNFdSVUpGOGlXN1lTV3VKMEFhQkdpNA?oc=5",
+          "published": "2026-12-16T18:33:21+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.81,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "$300 Million Raised for Commercial Fusion Energy",
+          "publisher": "Tomorrow's World Today",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0JubFdzd3c0Vk8zSGo0NWFrZnM2V211dTB3a2tTZU4wWFB3eC1BVXRmYVRHSDVvaWlEUC13bDZpQWtYNVhyVVNrZ1hEQ2V3RWpLUHBqbGk0VGNaZHhmc3h0Uk93Z2d4Ni0wTzR4VGtZZDRCMHc1SVZJbTdxUmJpWkpkVnRCaUMzSVQtM1Y0UElUYU9aRFE?oc=5",
+          "published": "2026-12-16T17:07:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.751,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시-전남광주, ‘인공태양 포럼’ 개최 ... 핵융합 산업 육성 등 모색",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOOV9jUDF1QldCbWdiRnBKbFEwMUtkT3dCX2pfSTJ0d2h0aXRsTWFnb2JRaGJ0N3NLaDNZTVREeFRnLVBycmdBU2F4OA?oc=5",
+          "published": "2026-12-16T16:37:19+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.73,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "PRPA, Xcimer Energy working to bring laser fusion power plant to life",
+          "publisher": "The Coloradoan",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ25mYnJmcmNZTmw4dzMxbkkzWWhqVERuYjRTTjJHaVFlNmgxZ0JUTDJWdHBQMmVIOUZicHd6SUZPWjgwbkZSRm5xcHNmeTJfRnZqME02OU5INy1MWUc2U3NabFRNVTdvaVh1ODhBWnREWElXUXdMQlVQWnVQN2p2TFdmbmZENkFCSVNnSXN6eFlhRFdiaXVWc3YtN05wLWpVUGNZSExSRGdvUlFVeldYVEZ2VnF3VHVYWUhjRkV2eWs3SzdlUXRjbzljNGF3dw?oc=5",
+          "published": "2026-12-16T16:37:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.73,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "US nuclear fusion systems firing 46 trillion reactions per second drive defense, aerospace",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHJtODhVaVpYZFJyazBMTXRmaXZUNXZBWFppVlZFZFZ4a2hJcERUQ2pmRmhicGdIQWFqRmdaZUlXakEyZDBLWG5JZXVtUUpyYzFqUlYwMzJyUEF6OElQdW1yUWdkU0VBYndjLTRqWThHUnFKWkZRbHFzMXFRV1JNRVpuQ0lXZW9DR0FMdzRzWXhSdUU?oc=5",
+          "published": "2026-12-16T15:52:19+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.699,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Founder of Janesville fusion company says attitudes toward nuclear projects are shifting",
+          "publisher": "Channel 3000",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5",
+          "published": "2026-12-16T15:09:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.669,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "U of T to host new research chair in nuclear fusion energy",
+          "publisher": "University of Toronto",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm5Cc3ZrWC1MMksyOEFCbWVkdGtnWTg0bGZNdXQwakJiMVphSFdtM25oOHVIandmZHgya3lia1JTNjBWc0pnSEpncmN1OE45TUFaVVBQS0Zvakt3UkUwNlFsZ1dUMnJjYkJTQjRhSFhZUVlVNW1LN2Z0STJ2LVNleFUzZUo?oc=5",
+          "published": "2026-12-16T14:47:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.653,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합으로 의료용 동위원소 만드는 샤인, 3억 달러 이상 투자유치",
+          "publisher": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pZkVvbUQ1c3BwTXZBaVFkX2V1cTBfU2pzdmUteU9qdE9talZoNTNSNkk4a09TeDlHZEdoaW1zVzZ2dXJjeVpzNGJ3YUtQVFk?oc=5",
+          "published": "2026-12-16T12:13:48+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.547,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "The United Kingdom will study nuclear fusion at a new research facility",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1lZZTJCYzh3b2szbF9Ic2xhSFVkb2pPV3dvbkdVZVdHeDZVUUFvckpiRjlMWnkxTlllSmdsMkNsbUxsMEhCQnlPZEZqejZrUjU5eS01bmZPbmVaYzdyQjI1WEd1M2FVRXV6dUZhd0RNajhOUC1SS1RpUWVYek55WnUwVFZ2YzJ0U2FPaWJ3OXdHSGUwUnpReExqakN5UG50Z2xJd0VWbDVqRWlU?oc=5",
+          "published": "2026-12-16T12:14:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.547,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nation’s first-ever laser fusion power plant proposed in northern Colorado",
+          "publisher": "The Denver Post",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCSkF2Q2cyTmVmX0JPbDViaDlpZVllVVVYcDZBek5USHQyZmV3TzZFcjh5eTVWMWRzM0xTZnlLXzhCdVM2cWk4bDJ5QU1CM2lMRG9ycHlKVEV6clIzZ0FrVGkyZC1GSEZ2a1R1WURpTkROWW8zMEFtem5ha3d3M00?oc=5",
+          "published": "2026-12-16T12:00:52+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.538,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant",
+          "publisher": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWS16VXNscVNHTko5ZUxXYldnRTRoQVNmdFJOTktqUFNTeHN2U0JBbFk0MmR0YmNMUFNhdUxlYmI5OEdfZnc2REsxYTNXSjNCbGVHSjlYN2djYmpIczdRVUh3WDQ0QjdEckNSQzFzZG1tNEdWQ1RxV3dDUS1BeGFHOWJzd1YzMVBMeXU3MEtKeWRSR1FkX0t5OUtmczA2Mnp0UGJiOXBid1NkTy1hS0E?oc=5",
+          "published": "2026-12-16T12:01:42+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.538,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer Energy and Platte River Power Authority Launch Collaboration to Explore First-of-a-Kind Commercial Laser Fusion Power Plant",
+          "publisher": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcE4wRDZQYXoyd29PRFh0UmI4S00xT2d3bU5QWFdlSE91YndnbFMtZlVBTFlvdHhwaEZKdFJTZ29wRGZweDFKeURZMVk4M1hiOHpUMUNKdFQ1YWQzWVg1M2NTSFk3RmtNM3JDLVRUenpNY2JzM0FJZTRLNFJORGxGRFp2Q21CR2FyMGZtUzMyUWoteU5wa2xUcVNEa19yM1ZTTzFPNEJ2UTFna0xJa3pMSC1wSWJ2WVBaSDVKNjN6OTZIcC1HTzQ1ZEI1dVpTenVqbzBtRFIwb2Z1YWtIX2ZiYUlGQ1M3ZUdMNjczbW82eWo2Nlc3M1FwSTlPVTdkX3hVdmFfSTYxMlA4WkQ4Mk9vdDJNNEJTdw?oc=5",
+          "published": "2026-12-16T12:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.537,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Startup Partners With Colorado Utility on First Plant",
+          "publisher": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGdwRldYVWhGWmtCQUEySk4yTVowT0lMNVRTbDNDZnBtOW5YNDNoamZkNndxNFVNTlVVZnkyN21rcUZ1aWR0M2ZnOHB4SVJKSkdiU1ZxdjNDYmhHRjBPeGVRczVYNEN6Qjlxa1JWY0hlcWJUTzZaSkhkd0s5bzNyc2lkbmZsZzVJYVItQ29nZzQwa3VpTDFqTVJyMGNDQ3F0R0FVRE82QnVXN2V6UVlNaA?oc=5",
+          "published": "2026-12-16T11:00:12+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.496,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시·나주시, 과학쿠키 특별강연 곁들인 인공태양 포럼 오는 21일 개최",
+          "publisher": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyYXNBV01vMXg0d2NYcUVGejVJU3JHMndoS19YUDU3UXFkaEdvZWJSSTQ5d1NPN280NHBkTDlDV0t4Z0NCWGRKWERGV0hSSDgyWVVhSU5TdlRRZmdVRlM2WTZtV0plN3B5Y0ZDUmt3?oc=5",
+          "published": "2026-12-16T10:16:45+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.466,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 예타 통과…전남광주, 핵융합 산업 육성 방안 논의",
+          "publisher": "베타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfVksxZ0x2RkYxVGZKY1I5ZUxiUUFubFR5RDhaUHdfRW45bmhXLV91S0xMdkVVRjE0Vk5EMDV4X050eWdmS09BLXU0VnJSQng2eGhlakQwVTF1OGh1VWNYT0h3OHY?oc=5",
+          "published": "2026-12-16T08:47:10+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.403,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양 연구시설 예타 통과 기념 포럼…핵융합 산업 육성 논의",
+          "publisher": "더파워",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xUFlVUGY0bWpmMHN4S1lZeE9xcWVQd0NRSWF3dVI5dE9VckI5V3ZVeFVRTzJqYmVHMnE0eEstY0FqOUZpQlRFdzhtT2FIOUhQanpkYXdPZWZSY3FUOXJJeVNPM3lyTlZqa0h1TWlfb3dhSXZYTnNoT2ZJQQ?oc=5",
+          "published": "2026-12-16T08:44:21+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.401,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 예타 통과 기념…전남광주 미래산업 조명",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XRHpaZ2c0YUJ4MW94Y0xTSnlCcTJtWUNqVXMwc1VUck5ZUmF2VjlrdTdtdjlTRTVyeEg5amQxQWYwaF96cllvc01xaVdLc1ZqbV9pakVmVmdUc0FhM0FfMjRMTXgwWGd2Q0RWRGd6TTZiQ0J6VXVhUNIBeEFVX3lxTE5XRHpaZ2c0YUJ4MW94Y0xTSnlCcTJtWUNqVXMwc1VUck5ZUmF2VjlrdTdtdjlTRTVyeEg5amQxQWYwaF96cllvc01xaVdLc1ZqbV9pakVmVmdUc0FhM0FfMjRMTXgwWGd2Q0RWRGd6TTZiQ0J6VXVhUA?oc=5",
+          "published": "2026-12-16T06:23:49+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.304,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시·전남광주, 인공태양 예타 통과 기념 포럼 21일 개최…핵융합 산업·인재 양성 논의",
+          "publisher": "한국사회복지저널",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZmhZbzY5VUs1NlEtay1rdVRZVjBjZzYzdmcwRV9Qb1RETVhEZXdWcnNJN0lBTW1rQ0FJc2JJc25xSVprUDZoREJzd1pkaDRWc0prUXdjaUdxby1YRW5XNXBvRXV1aFhIdVZaaQ?oc=5",
+          "published": "2026-12-16T06:18:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.3,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "AI·양자·핵융합까지 다변화…국가전략기술에 13.7조 투입",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03SDIyTkdhYUZ2YmtEbmkzeWVXQWFsZHBrNTQ5bDllVkFJclF3NlhHWGQ5bXNlRDlwcVhWWXJWRkZPRmNuQlkzeV9VanFWVkVNVjFQQQ?oc=5",
+          "published": "2026-12-16T05:46:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.278,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘인공태양 예타 통과’ 포럼 21일 개최",
+          "publisher": "전남타임스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WXNRLXN4amp1Wkd5WEp5cHJBUjdlYmdXMU1HNzl1R3hWT0RKMmkzaHhfVy1YU0p2dGN1TFZnX1JOQW1KcGJMV3pIcTBBOXhJa21EVEhIeUk2ampTQ0NoOUY1SlR5RTQ?oc=5",
+          "published": "2026-12-16T05:44:14+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.276,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "21일, 빛가람혁신도시서 '전남광주 인공태양 포럼' 개최",
+          "publisher": "뉴스N연합",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXdU5zQ0UxWW90M0huZlFUU21oMkI1czFUbG1HV0lJX3FrZ2cwZFJMX3JUbVlNTDk1XzVPa1V2TXdHdkdYTFRiLTh3?oc=5",
+          "published": "2026-12-16T05:32:34+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.268,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 예타 통과 후속 논의…21일 핵융합 산업 포럼",
+          "publisher": "브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XSW5Kb2FzVzdPUXNXQnB2cllJaGxacjcwaGREbFlWaGF1emJ0VHFIUThjWXdZWXQ4aFNPbGRhY1RQVXRHNF9KS1k5ZUdhZmlHSmxLU0lNcWFRQQ?oc=5",
+          "published": "2026-12-16T03:30:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.183,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시 21일 인공태양 포럼",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80bVIwUkJZWVVTYWgwZTdHLVVuR0JzOHIzSkpVTU1BSVBSaWpkTHJ6NlZSWDI4VGtWMVlaTXJzRWlaR3JweVRmMU0tc0dBeHV4NjktbmFzdndFd9IBWEFVX3lxTE9tc25VSnZqUkJXd2FGVHp2NnU2RnhvSEtpdXlPYWd4blpYTE9LQzFfZHhOa245YUZJUVNMYVZobFJXQWdPdzNPQWhxejcyUXZJMTk3LUk5emg?oc=5",
+          "published": "2026-12-16T03:27:31+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.181,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주서 인공태양 포럼 열린다…핵융합 산업 미래 모색",
+          "publisher": "한국뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TM1phUmlVT3M1dko2NVEyYlVRZTRYQ3JQY1ZfT3NLNl9KRmlfdUNyazhERmFOSWRZb3h2MG9WQTVXQ0d3OGtCaXp0NDlyTHhfSjRDbEFudi13X3NSSlJLbXkyby0tdw?oc=5",
+          "published": "2026-12-16T03:05:35+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.166,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 30,
+      "kept": 24
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 47,
+      "kept": 22
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
