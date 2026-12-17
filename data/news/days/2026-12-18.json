@@ -1,0 +1,835 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T20:37:17+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전공론화위 \"2040년 원전 비중 30~50% 유지\" 권고",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYaGlFOXVqUFhNNXEwb3k5cHYzWTFqYzZwMmI1Q2pRZGhXZ0wyOE5tRDZ5ek4xT2pDZ2QxNkg1RjlzelRwNmVYQXZJWjJNNWczdDg5a1VnTmo1S2REU3BVRVFuZXF6djA?oc=5",
+          "published": "2026-12-17T02:09:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 원전 공론화위, 2040년 원전 비중 30~50% 권고…사실상 원전 확대에 무게",
+          "publisher": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10VV9BUEU4Z0EySUg4MzFjbHVMdm1oNldPWDR6UGl6VUFzMXM2SkM1eGd1Ymx0NHZzMXJYa28wLXZNdnhSVU5pQWhRb2hZLW1fREZBTEVKQ2hqQdIBX0FVX3lxTFBscU5JMlFEbWN5YnluRGRjLXI3WThvQ2M3cVBIWk9SV3ozcmZpb3A5blpfX1d3eDZLdjRoNFBoNnVNVHZPbVdfZUVWa3dFU0dMdEppaWRuc21hUHgyVlFV?oc=5",
+          "published": "2026-12-17T02:11:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위 “2040년 원전 발전 비중 30~50%” 권고",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBralRHN3NUUUJNRXQ5RWdOSlZvX3JncGFMSHl2QVlxRm5RNWExVHBKRDl2U293Q2xMcEhvUkNOX2NBbnB6eUJwZFU1ZUNNcnZrTHA1ZllGci1DYm51NzRrMHRNV2k4Zw?oc=5",
+          "published": "2026-12-17T02:38:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화 마무리…2040년 원전 비중 30~50% 권고, 결정은 정부로",
+          "publisher": "환경포커스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WbDBCTEx3SG5DYVpBZVltUkZQZi10QUZMSTg3UXBkYlByOXlOX2xhSEMweWp3MGZMdlFvNUhaWlB0bk9pUlJzcnkxYlV3M0E5eG1qY3RDRU5fX21YUk9OQUZaWQ?oc=5",
+          "published": "2026-12-17T05:43:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위 \"2040년 원전 발전 비중 30~50% 이상 권고\"",
+          "publisher": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OWnBkMVA1RVpBY3lmM0dMVThLR3pmZ1VJVUc1bXBLdmpwNVhHNWVzU0gwRWYwMEZZa2V2ZDJhWWF0R2ZBR0NRZzNFaDJUN29CdVlJb2xZR3gwVllnd0k1cTlzakFRRWx0MTgxU2JCUFRFNnNrMVHSAXZBVV95cUxOUkwxRjgtcElPeFExVmZpUElCUzd4Z2V3UVV6bjJOV2kyaU8tRl84NkpsWlh4SWZNNzhfdG1PTE01SHVxN19RYVV1QmFYMWJqeDVnZnJhUlhwdl9ZZE9wRWRkbXlMYjJPZFJER21Xd3NFMXdIV0tn?oc=5",
+          "published": "2026-12-17T06:51:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "공론화위 \"2040년 원전 비중 30~50%로\" 권고…‘원전 확대’에 무게",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jVC1BcmgzRDMzbHhiek1YRjdYeDhneHdFMTJzVUdLVkVrWlJMb3Z6UDhmS1hDOVA5ZDBWcG5mUzdWbkRyWU1QX0k1cUY1ZThHbnVSejhkT3dMdGg4Unp1MHN3WHlMNmhqeW1CdzlRTXo2bGhMZmsxbkJ5VQ?oc=5",
+          "published": "2026-12-17T06:58:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[종합] 공론화위 “2040년 원전 비중 30~50%”…대형 원전 3~18기 규모 필요",
+          "publisher": "메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mWjNmWi1tckZwYWxwS0dOQzZqelk4V2ZEbTlGVUFwMkdmbFd0V0d1bGZsWHpaQ1FLZ2d6bVliUFU2clNORFFzd3Z2eWlmc1BCYVdjRjNHaWVpcjZNNHFuMg?oc=5",
+          "published": "2026-12-17T07:20:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화委, 2040년 원전 발전 비중 '30~50%' 권고",
+          "publisher": "에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NdGc1aXotWm8tdElMNVBabUZleUdEdFdUSjUtc21JTWJmVFhjQlJscmtfUmNKMEpFb04tZWpfSHg1ODc3dnNrQWxaZVFJdmhOT2xYekpiZ2pwbWxabTltTzVfck1zMEdpY1dOR2hXTDdqQQ?oc=5",
+          "published": "2026-12-17T09:46:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[공감경제] 원전 공론화위, 2040년 전력 수요 증가하면 원전 비중 30내지 50% 권고",
+          "publisher": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjdkE3cEFwLTBibUFKQlIzQklNRnBoVy1VYU5FZDhPR3A3V19JOW1RcGplb2E3dW5hVmx6ZWZqWHRsREg0RXlxendEc1Q3c1JHY09ZdDFWYUc0ZFNBZEh5UXNJTngxZGtfNUVr?oc=5",
+          "published": "2026-12-17T10:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위 “2040년 원전 발전 비중 30~50%로” 조건부 확대 결론",
+          "publisher": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bkN4dXdaMTVJX1lGQTg2LWM3Q2N3QS1raW1zUnFxejdnb0c4eUtHQ3JZWkhOSDFuSENsYm5OeGlUSFdMR1AtZ1h1T3FGd0pERlV3cEVNYTFwamhpNDVHRHJxUGl6YXNOdVpsRlhySDF5dw?oc=5",
+          "published": "2026-12-17T15:47:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위 “2040년 원전 비중 30~50% 미만 권고”",
+          "publisher": "이뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BVEhVY2ZHWHJFdU85aFhpNUhYc2FZV0dKd2ludEY0cTY1MmJiVUZYRVQ3MlR3ektMRXNfRU1SdXNjZFlFbXNkUHFXWTdaY3F5Z0NUQ0JOZE9YR0o5NmF0eV9OYTBCR0cxN3gyMTdYTm_SAXRBVV95cUxPNmhjVVg0aE03Z0Njb3p3aWZzMFl4VEtqMS14cmhwT2JfVjR0aWg1cUhDSnEzaGZYeWhtTU95VU5FYmdPWVY1Zm9wdXdqZ3puSmJMMzFGbnZES0ltUmM5Y0RIekQ4VXJCdzluSEs2RVhHR0RpRw?oc=5",
+          "published": "2026-12-17T20:10:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.982,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "European nuclear power news from Poland, Belgium, the Netherlands",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-17/article-8674/european-nuclear-power-news-from-poland-belgium-the-netherlands/",
+          "published": "2026-12-17T19:20:42+00:00",
+          "feed": "ans",
+          "region": "해외"
+        },
+        {
+          "title": "European nuclear power news from Poland, Belgium, the Netherlands -- ANS / Nuclear Newswire",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWU0WThqM1ltcnUzV2RDa1ZIS25CTGNqZnZVeUhXOVp0U3ZPMFpkU1hobkxubXNmV2tSX3BIOWgxRlJhNExGWlVpcFFCTl9CSnVrU1pFREVUNThFTVJkZm0tVFphVjVaQ245ZjVMTXVwQkM0NFloRlJ4MHAtcHZBOEVMa1hPeTJJZkRTYm5abUI2TGVWcFhoOG13dFdOM3JCSWltQzFiTUF6aHVPamxaa1NvYw?oc=5",
+          "published": "2026-12-17T19:21:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.947,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 에너지 취약계층 300가구에 온기 전하다",
+          "publisher": "에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yWWZ2VTVKRVhYWTUyUzgycEVzQTNuOTBXd2QzRFJPU3lMYzg3TzZxZUFFUVRGeWNBckt1T1BoX045M053ODRycDNqTWIxclh3OU1kQVBObVIwYV9CMkFMZEt5bi1uYi16YzM5NmVET2tiZw?oc=5",
+          "published": "2026-12-17T02:45:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 에너지 취약계층 300가구에 연탄·난방유 지원",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oQUN5MHZxS3VLb2xMVTVVUHNKaG1GX1ZHdndLMmhwQTVrSnBlVF92QlMxMWZhcHZFalJEMVJYb0NLS29mdE9xZHVrcWpMNC1Na0R0YUFZRGkzY0xmVl9WSUJ2X2ZBNVpHZnR0cGRPOA?oc=5",
+          "published": "2026-12-17T05:16:05+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 에너지 취약계층 300가구에 연탄 5만 장·난방유 1만L 지원",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMW1fa2pUcnFwSk5yRTlCajVfcS1qcHh2Nk1QUElXOERBNkFJaVBBYUpwUW0xZWZaOS1aS0dtUmV5RVQzSXdmdXlmN29FcGl1SXlnSFRBZkM2MlNMd3RPbzhrSl8wUDE5N0pKNw?oc=5",
+          "published": "2026-12-17T06:21:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 에너지 취약계층 300가구에 연탄·난방유 지원",
+          "publisher": "로이슈",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zN19CdExDRlpWMTQ4MmEydnNmd2xNV0FnSURjdUUzWHFLal9hNTFVeW4weXh1VWVCUENzdFlQREhGUHNDVFdTdjR6Q0MxczQzUVc2QW9CMUpydTBacUZBNXIzVm0tdWtqcFBmQUNsLTFNNjlDbHdDdW1B?oc=5",
+          "published": "2026-12-17T12:16:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.653,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대우건설, 수출용신형연구로 원자로 건물 축조 완료",
+          "publisher": "인포스탁데일리",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CUHEtTlllZEozak5lZjdmMnIwTTEyeC1XLVZWV2xZcDc2Wld2NERmUzBXSlFNaS1PQ01ZRU50VGtDOHlBMjRCNHVocXVVWWxtT1BhV2x6di1YOXJDQ1VyTExVTXIzUzZuZWg4U1V2akJhZ21rcWc?oc=5",
+          "published": "2026-12-17T04:47:48+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 수출용신형연구로 원자로 건물 축조 완료",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuR0tOWUdxWm9EYWRtMGRid29SZGhWWkVjalNGeGNQUDRxcTJYR2Z1aU1jbjBzcFNIOXdkRzV5X3R4WlZpNHVndHRTeHJBaUs4QWphMHJjZ2cyTzVVNmVDedIBYEFVX3lxTFBuR0tOWUdxWm9EYWRtMGRid29SZGhWWkVjalNGeGNQUDRxcTJYR2Z1aU1jbjBzcFNIOXdkRzV5X3R4WlZpNHVndHRTeHJBaUs4QWphMHJjZ2cyTzVVNmVDeQ?oc=5",
+          "published": "2026-12-17T05:36:19+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력연구원, ‘수출용신형연구로’ 원자로 건물 축조 완료 기념식 개최",
+          "publisher": "뉴스미터",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fOHdQOEZUekRNdFpVWnNKTjNxNlBWbkRRMTdsM1NIaUVWZmsxRHZOeEFWUG0yMVRNRHM5YUN3YUVFM2NJR00yWEVJRmpkcUQy?oc=5",
+          "published": "2026-12-17T05:37:25+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 수출용 신형 연구로 원자로 건물 축조 완료",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51Qml4bkhCMTVFMDdiOFNUakpaVmVPQXBBNXJJS0pfTGg3bEk0Y25VNTRqWEFrYjRoM1YtZkRZUVpjNUdRVHRWX0d2S2hOY0dmS055eFZKT2FfbTZ2WUpCTy1OOFVQRDNVZGFmRFNn?oc=5",
+          "published": "2026-12-17T08:02:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대우건설 컨소시엄, 기장 연구로 원자로 건물 축조 완료",
+          "publisher": "파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OXN0QzNlUUY2UXdGNVNTblRyNTBMZVFzYXVpUEdiWVVIRVVrM19LYWs0djQ0UEZVaHhRTFpVOHA5dWNjeXhwdXh5YmhZeWZzclhhS09LSmFDVjEtQkEzalUyMk50WHFkXzBHeXRMSUlQdnhx?oc=5",
+          "published": "2026-12-17T08:27:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.493,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Korean panel recommends 30% to under 50% nuclear power share by 2040",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9udzlNQXMzQ0VScGRKV2pZeUdNdmtfVG9LTDZPSDA0NXktMkdPR2k4TUFjX3VGTkJPRGo5ZkppaTY2YmxjSENVZ21Bd2k3SU9ZS25fNi1RYjNEczFiTzNBbVhiaV9XbEQyd3J3cDRSUnFDc2tpTmlDOTE2NmYyWWvSAZMBQVVfeXFMT2NxS3ZwNW5EMlJWS0hYTGRtU3hLdlV3WjBsdDI3N0h2bjNFS3hzSU9BeGxCc1B6VGNWSGwtMXdibTF6aXh3aXZPN0Z2Y1VFUXMyTU5xRXN5aVBCTDIwcWM2Q1haNEpOd1dSS3Y4R0o1XzE0RFRtZjROb3BCWWZ4cm9ZbmpwbzMxc1lXeXBwRTQzM1Bj?oc=5",
+          "published": "2026-12-17T02:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "South Korea Panel Recommends Nuclear Share of 30% to Below 50% by 2040",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lLW1xYUpYVzh0RnFiZjNEWjNpRXRYQWkwdlV3TXF5a3o0V05wVW1qazNxVDBScGJuY1FScTY5WWhTd2g5dS1UZnUySjZIOV95czdtMzVTal8?oc=5",
+          "published": "2026-12-17T02:15:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "South Korean Panel Recommends Nuclear Power Share of at Least 30% by 2040",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd29feUxYeFUxa1ZKWUNzTmhiRmZ0RUl0RXliZHc1MG94T3Z4amtTQkdGMjYxOGlvR0w5VzJQQ0hYOFVuSFVGRFM0RG1WaTRLUTgwMkdfc29lYU9XWFo1VlV3X09sMkktNXNQTGNaR2xlcGw1aU9jOE1yNnlzUjJYSXpuRS1MdGNrVWJmXy12VHJ2TFB5UGNoMXFpN0thdDNwMVQyREZhNnVCZUFWbjU5eHA1UDBIZjlROTh5cVVMSnZVYmhPS0F6SF95R0FsNHlB?oc=5",
+          "published": "2026-12-17T02:17:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Public Panel Recommends Up to 50% Nuclear Share if 2040 Power Demand Exceeds 750 TWh",
+          "publisher": "news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWjhLRHBGN0IyaTFNNTRuWVJTazZpeE9aNFozUkNoQ3UzNUNSdFVUR29iZ0dvTkZfeFliNVdJTm04WG1sSVVrdmRPUzZ3ZUJob3RLRl91MU55MzZ6bDdSTEhGVVRZVktYZzFPdWF3?oc=5",
+          "published": "2026-12-17T02:28:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Nuclear Public Deliberation Panel Recommends Up to 50% Nuclear Power Share by 2040",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yWEtYRWREeWIxb29Mc1hVR2puQXk1ZE9NUVEtVzA1TWliMm9Yb3ZUbkp6d2w5d0xpMlFiMF9kOE9YMk9BLXhKMlF0ZHVGSjdrQVI0MEhEUExEMk5TSU1nY3Ixczlma0FMQi16bGtB0gFmQVVfeXFMTU5YbXNBU3EybUQxN3NSUTNaWEYxT3YwbjZDelRYT1hiM1h3NVFPN1U2ZlNIOFAtbE9lYm5UT3k3XzdRWmgyWjNKMlQ4S0RCVjBCVmljS1JFcU1KVzJDd2NvV2w4UGJR?oc=5",
+          "published": "2026-12-17T03:23:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.282,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "DOE grants Curio $5M for fuel recycling pilot-scale demo",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-17/article-8673/doe-grants-curio-5m-for-fuel-recycling-pilotscale-demo/",
+          "published": "2026-12-17T16:56:34+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.847,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear workforce the focus of new DOE funding opportunities, IEA report",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-17/article-8672/nuclear-workforce-the-focus-of-new-doe-funding-opportunities-iea-report/",
+          "published": "2026-12-17T15:28:01+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.785,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 에너지 취약계층 따뜻한 겨울나기 지원",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42dkl3aGFpa19BcVU4am9DRzZIczc2aTJUVmQtdkRuRnh5VElYWGdYcEFLd3FLd2JvTm9QWHZXbWFvaVVBVFk5UzFjZWYybHI5V1VUWV9NcWJua3FPOGN6b2dFSkFTUndmOThfcUdBTUhyUQ?oc=5",
+          "published": "2026-12-17T04:11:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ‘에너지취약계층 따뜻한 겨울나기’ 지원",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZbnBZekgzd1FrYWp5VjlVWVNET253akxGV3lELUFuSXJkd3l2LW5kS2ZXRXRHUVdQVzhFUVNKbGRiT291WC00dUZNc1V4U1pLTmtJbjNia2lMTkVsb0VBeTBjNThzdGdM?oc=5",
+          "published": "2026-12-17T11:33:24+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 에너지 취약계층 '따뜻한 겨울나기' 지원",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MQl9UQTVVeXJBM0JzeUFJREZmVmdoU0VjY3lzQllsUTdYd2ZMWE5yMVQ0QkJXeFp4Qkd3WW9GWXM3NWtWaUNlaEE1T255ei1wQ0pWcDdHVlMySFNJRV9jMHVMMmNXZw?oc=5",
+          "published": "2026-12-17T14:49:17+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.758,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First criticality for Kaleidos microreactor",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+          "published": "2026-12-17T14:13:42+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.734,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Blykalla applies for pre-licensing assessment of SMR",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
+          "published": "2026-12-17T13:56:40+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.722,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Uzbekistan holds SMR talks with Holtec and NuScale",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+          "published": "2026-12-17T13:20:28+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.697,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Oklo, Lightbridge broaden collaboration",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/oklo-lightbridge-broaden-collaboration",
+          "published": "2026-12-17T13:14:25+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.692,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Radiant achieves initial criticality at DOME",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-17/article-8671/radiant-achieves-initial-criticality-at-dome/",
+          "published": "2026-12-17T12:45:49+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.673,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+          "published": "2026-12-17T12:21:09+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.655,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 위험한 원전 건설현장에 AI 로봇 투입",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oNXV5Z2s5WjhwbWtzSjZuXzVBMGtva3A5YzUyVzlXLXhnZF9GWkxwUnlYb25lcHVGYXMtYVlSV3MxM1d1aUFOOW1aMzRfQ0ZucGlkSk8xcFNYTDVTXzBSM0JlOXlGSmR0YU5N0gFvQVVfeXFMTzhQZi1neE0wNUV0UkRSeHd6UVNTdDNXaTZod2dLc1hxb0hFWE5uWVRUN0M3NlVMVDBuMzJybGpGZWVpZnFYS2FKNnNJblJ3c0lUZVRFT2RSTFBVUjBQTW1Bb2RyYnc0TWE5YVZXT18w?oc=5",
+          "published": "2026-12-17T07:55:12+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 건설현장에 4족 보행로봇 투입",
+          "publisher": "이넷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjOGJ2b2g3bWJZQTRuNWh6bGdYRG9EZHRxSHFHNVExZ1d3U3BYREhDQUo0b0lyTG9QeFR4N3U2OUltaWF6ZzJMbG9CZS1HakxVMWdZTDdZMFV0eEdnYkVDcjFjc1psbW13Yi1XbdIBcEFVX3lxTE1QZ0xTZFZqNTZ5eV9Hb0RHVXRmQjJHV1hWSDZnQjhHZzR4bjRUbUdBczkxdFp2MU40MTNiWEV0VThDQkdnSVFtMEtiZ3dzYW5QMnFmUHBubXktX3hlb2N2OXVTdEw1SGtOaFRYTWQwRnk?oc=5",
+          "published": "2026-12-17T07:56:55+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 건설현장에 AI 로봇 투입…고위험 작업 안전관리 강화",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpZmVDYWxRVjBJRXVVSktVYWlLVnNKMlRTZ2F4Y3NJZ191bGMtODJOWHpUZVFEQmRmZzRURGFmS3RxaGE0RU55cDBkS3hlTHNnd1VMaDFqRjM2Y1lKRnc?oc=5",
+          "published": "2026-12-17T08:34:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.498,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "2040년 전력수요 750TWh 넘으면 원전 비중 30~50% 권고",
+          "publisher": "OhmyNews",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4ZnN3ZXdlWnFCZjZWVjZkenlQZU9mcXZmODdGSndObVRWQ1dXOXVqc1I2X1M1NFZyQ01nZmE3UWUycUtRZGpJLXd4UVNvMm1iam5qdTVnSmtHRUdIdExoTDZYTzJMOWtueFJ1ci1fbUh6QTg10gF0QVVfeXFMUHhmc3dld2VacUJmNlZWNmR6eVBlT2ZxdmY4N0ZKd05tVFZDV1c5dWpzUjZfUzU0VnJDTWdmYTdRZTJxS1Fkakktd3hRU28ybWJqbmp1NWdKa0dFR0h0TGhMNlhPMkw5a254UnVyLV9tSHpBODU?oc=5",
+          "published": "2026-12-17T02:02:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위, 2040년 전력수요 750TWh 이상 땐 원전 비중 '30~50%' 권고",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTSHp2d0ZVb191a2hKbW9qNGpYT1BzMnJHZExpZjBlRkFUS3JUOXZ3VkdLdDlrMmtzOUVqTnFJU0tZYUNvQnA3LS1EcFRWel9Ka0U4N1UyRkxOZ1BPRkdmRlZSS3Z1RTlzaGxpbHZGZTJpdw?oc=5",
+          "published": "2026-12-17T03:17:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위원회, 2040년 전력수요 750TWh 이상 시 원전 비중 30~50% 권고",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WU0FpU2QxNnF6MlgwV011QU1yR0JuSXB1RkgtaDVGSENiMjV5aXRHbDZFZGVsQlNHVk1vaDJiQk1PekZqLS1nMDVvQlRzWkFBOER0TDhublM2ZXRfTnJGT3VwSXdQVlZMUV96RXB30gFwQVVfeXFMTzZkVkpZWWcyVHdiU2dnem9LUDFjYW9rSlBucDdkSHFLS3ZjcHBRczhHVlZWeko1QjQ1T2U0WXNzRG9aNktBY2JTTmhKaWt2Y3BEQ2s0Q0ZHN1NseGlaN0FoeXVvU0VoN3VsaXJZNG1Jag?oc=5",
+          "published": "2026-12-17T08:04:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.477,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 취약계층 300가구에 연탄·난방유 지원",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfeV94TFhGSS1vb19LQTRvcnRTMDhJcFFNOHpRS1RRYjVQYlpNZl9OOHYzR2RyNXBFelV6TlpTZ2dHOXhVY0l6NG5kaC1ULXBSaFJpOUdSMUtLNTFvTzRKV1RmWmFZRTZXbkNJclFDY9IBb0FVX3lxTFBfeV94TFhGSS1vb19LQTRvcnRTMDhJcFFNOHpRS1RRYjVQYlpNZl9OOHYzR2RyNXBFelV6TlpTZ2dHOXhVY0l6NG5kaC1ULXBSaFJpOUdSMUtLNTFvTzRKV1RmWmFZRTZXbkNJclFDYw?oc=5",
+          "published": "2026-12-17T02:59:29+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 에너지 취약계층 300가구에 연탄·난방유 지원",
+          "publisher": "드림저널",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gb1R6SFQtbUF2ME4tVDJSWmNaX2ctSWVobG1DeXo5ZUlQc3ZFOVdCb2F0MWF2MHI2VVdoXzFKMG1lQnFYbVE?oc=5",
+          "published": "2026-12-17T03:18:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 취약계층 300가구에 연탄·난방유 지원",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtV3d3cWgzeTZXSmYxVlVaSkoyYWkwNGZVNEE5X1NjLWxvaFUtNDJ0V1Awdl9CeV8xS243UnRlM3M1dkVhc0M5RXpKTnFPbXBQOGdOWDVTYzY2b3NfZUhmU3VVVEtzSDRBS1hkZzNWR3BmWDDSAXdBVV95cUxPVG5uTUpiQkhHZC10RVNEZlVVMzB5WEtYeXpZR1NRVHN2UWJmbG5ES0VuN1V6dUgwdDY3MGg0XzdNQlhFR3MxWUU3aUhXSzF5RHMtNUphSEJaSXEtcTF6eWNCUVJaWEpKOERiN1E0Vnk1VVdyZ2w1NA?oc=5",
+          "published": "2026-12-17T05:52:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.386,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
+          "published": "2026-12-17T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.141,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "To Meet Citizens' Recommendation ... 10 More Large Nuclear Reactors Need to Be Built",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44cGhlNllrT05TcEdxNjhwd2NMVFlJUU52ZWVSenRVQmRISW43US1xX1dFV3djVDRhZGYtbUg5YW1mVWZrcXNRYVQybFR5Y29HRFE?oc=5",
+          "published": "2026-12-17T08:32:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "To Match the Citizens’ Recommended Power Generation Mix … 12 More Large Nuclear Reactors Need to Be Built",
+          "publisher": "SightLine | U308",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1BOU3dPS3pNcFBjdVNaQ0xlWEFYU3JmX3o5bmxER3hZdTBNSmdMa09tWk1oTlBuRjJibUs4N1dxdF9BbFdYY3dIdTJGSkxfcldBb0E3M0VwRjRhZGUtQ1pvX2p3TkhhaDBVcThfR19lZ1YyQWNsS1hqZWNxZzQ3T1JKVURoenp1SzJud2NwcmJITlJ3Qk5fSVJia1d0SFNyTzlWVjFuTTVycE05MzNhZnpHSS1ESmN0ZnlsZ1dIajBTejJZUXk3SlFkbkJuYUZ1UTdJ?oc=5",
+          "published": "2026-12-17T19:26:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.951,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "80% of Public Deliberation Panel Backs More Nuclear Power",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPek9NRW5DUFN0ckJhZVliUnBwQ19IQzV2Njg4RUN3TDNoU1doSUFWajYxV0lFNWE5NEJmdEhpeWplUFNzamxvZXBrSkhZWDVxZzdVdFBkQ3lBVEZYVXI4YUFLTG5MdXphYktqTk1LclNKZTZjaEU3UGtmWmxJMm1laEpWdC1pQXFGWmoxQmYxdEtzWEFfZExoMnJlLXdLYXlsbkE?oc=5",
+          "published": "2026-12-17T09:08:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Three-Month Public Debate Backs More Nuclear Plants",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZEhXTDZ0dEJHc2VaVnEyTm44QWtTVU5RSUJzRFEwNHJBWUVzX00tYkNRQXM3UnpZdV9qSGFDTnI4a21xbU03ZEtadm1PV3JnZVdpbFZpLVVBNV9NdXQ1a2lUVk51Y21JZDFIQktQMEJNN3N5ajJhSXVabTlvWW5FRFJjRDZELUR3STFReF9HX2dUSDYtbFgxSw?oc=5",
+          "published": "2026-12-17T15:01:14+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.767,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Constellation launches AI initiative to streamline nuclear plant operations",
+          "publisher": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRkhDcnUzOVBvYUI3NXU3UkJHMVV0emgwUEk0bzh5VzRwVDBSRHcyZkJpY0g0RmxrU09VbDljR3RUNEpVcGVraXZWemhObUdWcWMxOFpaNWJyeHNXRXl2OTNwT1AxRjZwQllEY2RkNDMzYWs0dFRXdXBwbEJfc0RkSlRUM2hJM3IwbjFrUklIdXdibXA2ajMxZjJIX0kxaEsycmVWX2ZKNFByYnZwTnA0ZlBKbFhKd2cyaVYxU25kWnpzVHFKRE1IWU4yM2NZLU0?oc=5",
+          "published": "2026-12-17T13:15:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Constellation Energy Corporation Launches Project Atlas to Reinvent Nuclear Power Operations with Artificial Intelligence",
+          "publisher": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUjJBWVNYbmJhMTVhOEFyTk10RFRKclRtcG91Qm1BYXRGS0NqWTBWcU5DXzRHYUtwLUgtdzRTS2FyeE5PS0daQ1VLdXh3MEVNdkZXOEJlZWpjOHg0OHloZjBFT2JQa09NbnBjcUpxSWdPMFJLdTlXeWh0eUQ5dHZpSkQ5MnRjQzFRS0RmM0M4LVQ2SWxNXzAtcnYtYWxjM0hXc3hEVzhrZlZkdkpva3JwNVFHczJTdGpTQU1xSkRwZXZhUFFfSXFTZTBWNkxRLVNoLXlqRmF3QXJaNnRzV0dFcFRwRzk5cHNO?oc=5",
+          "published": "2026-12-17T14:22:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.74,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[사설] 공론화위 ‘원전 확대’ 권고… 추가 건설 속도 내야",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mRDRCLTFvdVItbUVlWTVYZ25FT255SWxJZlhFMmpHTi1yUTV4V00tMDJwb2hvSmM4S0E5YnBmaG5NaHNFT1k3SExwM0ktWlBTNnpETQ?oc=5",
+          "published": "2026-12-17T13:56:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[사설] 공론화위 ‘원전 확대’ 권고… 추가 건설 속도 내야",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSVVZTmpHQU01bTA1a2JYRkx5MWpCS3o5bFFNcEFianQ4cDdjbmU3ZW5lMldYR3hGWkl1d3JyYjlLSW1pazhZNEJ0anRET3VLeDNoa3BOMXhfX2JLQTl0Zm9OcmVLOTFMb1Vr?oc=5",
+          "published": "2026-12-17T13:56:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.722,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Constellation is Rewriting the Playbook for Nuclear Power Operations with AI",
+          "publisher": "www.constellationenergy.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0NzckoyYXJ6Q2x6em9yREx4emcydGFfNkFLckVzdkx3ajd6SnRxTTY5RVJJM3FyRnNoVy13YzBxNk5ad3JRZC1KejRwTDMtSVotaWFCVDdvUkN4QlZ5WkU4UWhlOTZGRDlkZ3M2Z0gtTWc2QnpMbGQ4TTBBRFpxQ2hIWU1oUzlEWGdQNm80bWFfV1o1OUY5NjhRMDk1WWZWWHFETXpyYmJqTFpadDdfWW9mdVp3bnBzSGxYQ0FwWllHSDVkN2hLVWxB?oc=5",
+          "published": "2026-12-17T13:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Constellation is Rewriting the Playbook for Nuclear Power Operations with AI",
+          "publisher": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxORHE1TWJzMkV0aHEzMlhXaWdVaHZyZWJLdkR2RnVsa19PNkwya2ozeGtkdzlFcXNnTU95YnZneGc4eGxCbzBGN25TSXVSRm9ZR3F5Y2RMdGltR0NETzQ5VWRfdEs5MTFkcDZjdmF3VWdSVXY2N0pFRmZhX05aaFVmSER6empySktFcGNmUnlQYkNscC1rY1ZwcXRZX1BaT0VGMjJvZ00tdWRLRDdJU0U1blBaMnpjVlZaYVRSdGhjNERMd2RZSllyXzFqaVcwQkt4MUFGVDRnZzlnM2JOcUZaWFNwMzM3a3RFOTJtWjFPazRoN2ZRSzd5UmREOFZJcUdzemxpenRFbXpocGVFWFFaWWZvSm5SLTFFSENNX0xXellaZmFpeS1oQy1KUnhsRDJPcU1wa1Q3bC1QZS1wQ2RUX0pQcmhpRE5ZY21tYQ?oc=5",
+          "published": "2026-12-17T13:04:04+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.685,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대우건설, 기장 연구용원자로 건물 축조 완료…원전 시공 기술력 입증",
+          "publisher": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DNEJzdnlxdWgzbGl2TjNITGNrZGduTUFGNnBySXd2a0VQSGEtN1pEbkVTaElVcFB5VV9pRWd0dkczSE5jRTBkTXd0YjJjdDN4NGxiYUJ3Y0lVN2Y1MlJ0WG40b1M?oc=5",
+          "published": "2026-12-17T05:23:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대우건설, 기장 연구용원자로 건물 축조 완료…원자력 사업 역량 강화",
+          "publisher": "녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YTGdZbVltbmZXenE0R1RRMUdUbVU1bkUyOXJ1YWdTMy12aWlUSmd2elZfc3dBZWJEcmdqSktDZlI5SWFrTW9qS3A1T1NxTTJpMm84VXlIR1BKRy1kOG1CY3UyZkMtQ3Fi?oc=5",
+          "published": "2026-12-17T12:52:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.677,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 신한울 3·4호기 안전훈련에 4족 보행로봇 활용",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQUdOZU41MjYwbkJlSEdRLVdUM21NTlRJRlhVR09MZjd4MVZEZHpVcklTanZneXJOd0JQcU5aMmp1a1pTUENsanZRNUdlbUxZNEpiV0hqc21acERXR25vbGItY1F6NEk1bmVIbzFfcEl6THpYdlBvdTJQUUZpa09qUU1IcWo4a0VZc29JRERZRjNaYlBYTGJIdGpaTnQ0cWNqOVB5ZUZwU3N3MGVUVU5SRmpBUy16UW1UeGppRzZIdlFteWl1aHJVbVExVlZ0ZmZCQ1V1bmJUUkhpMFl6SDNnRFdMSjNYb3FqdERkSW41dms5VE11VTk3OC14ZFZpc1p5VHhV?oc=5",
+          "published": "2026-12-17T08:14:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 신한울 3·4호기 현장에 AI 4족 보행로봇 투입 훈련",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XMXE0enhReGdrNHU3UW1RbHY4bzJ0elJsdHpJWDhBMkN1cVFpaWJKbDRVUGRzTzhtZm0tRFMzanVaXzhXbGl0cUpnRi15cnJmMEMwdkNBLTJneDg3N2hzZWZQS0w2Q1pxSHVF?oc=5",
+          "published": "2026-12-17T11:00:54+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.6,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "국내 유일 '중수로해체연구소' 경주서 개소… 원전 해체 로봇실증센터도 착공",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Hb0N6TnZMdTRnUTA4NzBGSzBrYjhpWnJWQ1ZtVlZoUjJMSFhWWVVmcmI1UzhETlViQlg5eTQ4S2lOUWRuRXRvZFBNdTVSS3FDSGRBS0EzX2M2cWgxNUxuSVcwRmRIbjZUWGlVelln0gFzQVVfeXFMT1Z3Q25LUXc4blV3eDhnQmdlNHlGeWtDTFZwQk5rRnl3ZzdNd0FjMFhJelA4RFJ1b1VxN0VBOGN3QXdYOUxHam9IX0F0TWgzNmdIWDhvVmN2VW84clB3TXRDME5iQ19nSWtrTk5fUWVTOEhDQQ?oc=5",
+          "published": "2026-12-17T09:10:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "경주 중수로해체연구소 개소…원전 해체 로봇실증센터도 착공",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1bzlja3VXRUtBYlhCMlZTUml3SjBOUXp1TmFEWUZzVUdNRGtZcERoMEVPN2FIQ0VkbXU4LTZuLXI3dVo1b2FrM0tENlJBUnVoSW5TRUM2clZYdw?oc=5",
+          "published": "2026-12-17T10:47:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.59,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 신한울 3·4호기 건설현장서 로봇 활용 사고대응훈련",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FS3YxOXdrRmVqZjVsVEJ6bGlKMkU4bGFKWFdTTERJWkRwM3FLNVhxQVNZMTNBWnZkQVNHTmF5WV9feFBzZTFnRHc3cXd5WVY5YU5xVG5HUmIzU2Z2dlJKNGk0VGI2MjRmaXdjQUF0bw?oc=5",
+          "published": "2026-12-17T08:46:59+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 신한울 3·4호기 건설현장에 AI 로봇 투입 … 산업안전 대응훈련 실시",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vMENSUnBpeVZGZEpQWkgtTGx5OThfbHU2UmhIdHFVX2xkZDE3X2hQcXgybVdRajRFbHVxT2ppd2pZZnN3ZDJhQ1laTUJJSTlrM0p1UlB0UEVBOGNKcDVpQ2tWSFRHYlI0bmFlYQ?oc=5",
+          "published": "2026-12-17T09:07:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.521,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 비중 늘려도 줄여도 된다?…두 달 반 공론화 끝에 ‘30~50%’ 권고",
+          "publisher": "미주중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmU2Y09UNlVCTGkxY3dvVVQ2MW4tNnJ6bExwZUpHMG42MDE1b0xfcElBWkgxeWkyNERXWmgzRzNuMW9ZX2FnRThNLUxIVDFoaGtOT0taUnpocHY3QVNjQ1Zn?oc=5",
+          "published": "2026-12-17T08:48:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 비중 늘려도 줄여도 된다?…두 달 반 공론화 끝에 ‘30~50%’ 권고",
+          "publisher": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQm9iWlBWb1RHbV80TElXQnlIZWdrSzZfc1VjTlhwOEN2YkZrS3J0cnAtOVR3eVhZbkFjMGd5WklTLS1PdjRVV2RYTlNINGdnWFhsem5R?oc=5",
+          "published": "2026-12-17T08:48:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.508,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "석탄발전 60기 2040년까지 폐지…SMR 전환 추진",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2eTczR2dMcVEtX2dsMlZvLVpCNWFmV18xclBLNzNxVlJ4ekRUU1RHS1EyN0V1QUl0UVBDUzBsaGY5M2RKbW05SC0yQnBwNUlIVzRITUduNEhqLVcwZ01icEM0aU4?oc=5",
+          "published": "2026-12-17T01:17:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "2040년 석탄발전 60기 모두 폐지…재생에너지·SMR로 전환",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zQ1VBS3FOcjd3U0wxNDVsMEhGWjZ1bWRVbmZxYmRIenVUdVJfbld0SlNnZXR0cXhtdjRjc3dQNFN6OXdoWlMzRldNclc2dm5wVmlTODdGdnRHX0xUbFZtYXdUVDhVSi1JZW1n0gFwQVVfeXFMTWo2ZXc0S1RZN19tbVlaRHpZZXRwbVd6ZEVBMTJ6aWVRWjc1Z3FuVjdXdzJpNjJjVGxZZUNUTEdGTHdSdDVSN0pxMzh3QnRadXN0UFZZWGtnOEtMOGFaN3AySWZtWTQ0M3dYdGVpdW5VTA?oc=5",
+          "published": "2026-12-17T06:29:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.411,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제6회 한수원-원전산업 중소·중견기업 상생협력 간담회",
+          "publisher": "에너지타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQW4tNW1tUEd3TXQ0a1Y1Wl9zUWZ3QkdsMFR3bUl6NC1FRElkVGZLOXNzUjZ1ZlE1MU9faDJ6dUk3RXUtdFpWZEZBT2VKaEhvVHhvR1JzLURuMXhwYUl2SzZFT2pWWS1qTGU4OC1VX29HQdIBdkFVX3lxTE5yVUVlaGZaYTlQMGJwa1M4cGllWktZV2lORHhjV3RvOHZtNk1lRTRDT0szb20xMU8wMWxjX3FwN0ZzX0g1QTdPbDh2LWdUV1BXUjhGNnVBRmR5Z2V4MGdILXJ2Um5FcndheU1NX0lvSnd2NzB1SEE?oc=5",
+          "published": "2026-12-17T05:32:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원·원자력산업환경복원협회, 제6회 한수원·원전산업 중소·중견기업 상생협력 간담회 열어",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15Rmx2WUEycklzYUl6U2g1di1Ldmg4UTFadU4zMnVXYk84b01wTTl0TEwzdklYRmx1TWJXR3VqS1htRGFraXYzdVB1dkx5ekpCR2RJWmd3RmpNRDZ2T0FmVUgxdEc5QQ?oc=5",
+          "published": "2026-12-17T05:59:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.39,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 98
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 55,
+      "kept": 48
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 83,
+      "kept": 77
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 171,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 4
+    }
+  }
+}
