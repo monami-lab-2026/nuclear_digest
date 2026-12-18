@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T20:35:49+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Colorado utility considers deploying Xcimer fusion plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
+          "published": "2026-12-18T12:03:46+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.644,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "비츠로넥스텍, 국제핵융합실험로와 63억원 규모 공급계약",
+          "publisher": "데이터투자",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BalFkTXdueWNHU1YyeDBvRmZyVDNGZHBIS0EwWEdEaXNoMHFOQm13NTdvZUpyLTdwSzZQTW1vZkFnMVFUelF2ZllNOEY2UzVJMnZoVUpaaFlnOE14Y3VCR0FOUVRXTmU1SEpJNFlrVkFUMVk?oc=5",
+          "published": "2026-12-18T02:31:51+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 비츠로넥스텍, 국제핵융합실험로와 63억원 규모 공급계약 체결",
+          "publisher": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tbHJjaXQtNEVCeWsyLU92bFVQanRhOVlxMTVjS21jT0J5b2puQ0dzUTVUazFsd1F6b0paNFFPN1B5TFo4RDZDZnY5MnhLZnp0T0RacUdoUkl1T3BMaHFBVW55Nk5JQTla?oc=5",
+          "published": "2026-12-18T03:03:59+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.27,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Names New Legal Chief After Nuclear Fusion Merger",
+          "publisher": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPelBXRWVKemRzY285c0VDanl3b1ktQldpdTU0bTE5dXdGMGdhN09Ba09nSVlsV0pKalJmM0IwamNOSVVSMlBGeFZZUjNjQnFRRVhWaW83VEszMDFOZE9nemJFbHlfc2xRNjByQnk1aFdxRGU5NU9HUEx4Z3MtR1hfUExIVUNsaG4tR1ZrMXhRaWkxUjloRUdxU2FWQ1paSFh6ZS1tMk1DY0FNVlkzdm5qOHRB?oc=5",
+          "published": "2026-12-18T19:44:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.964,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds",
+          "publisher": "IFLScience",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+          "published": "2026-12-18T15:13:46+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.776,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Article spotlight: Alessio Giacometti on nuclear fusion’s haunting history",
+          "publisher": "AIP.ORG",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41eWU3WjZQZlFyR3V1SWl4X05jZ1hmeUJQSi1ROFg1c3QzNnEzWk0xOWJrTEZ1WHNaVDdGdHR6dUdvTFYtaWFqRW0wZHJZeFJQOEJYU3FLemplWjhUMU9mcjdiS3dpbHVuSThETkRIdVE?oc=5",
+          "published": "2026-12-18T15:06:53+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.772,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Stock Hits All-Time Low of $2.68 After Shareholders Back 'Bizarre' Merger With Fusion Startup TAE",
+          "publisher": "International Business Times UK",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOOGlWV0kzSDJ2eEpiLW5sc1gzU2dKYk5PWGZZenlLV0UwOHM2UEk5NDNuSHcwTFpuODJNVDVkYWxxY0ZRLXRKcnVQRTJQcy1WaTBQbWk0WWNnR2Z1VXg2dU9LbUc3SGR6N0ZwbTR0Mk5PZGQ3TmJrbW1aZ05ZQQ?oc=5",
+          "published": "2026-12-18T13:57:17+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.723,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer Publishes 12 Peer-Reviewed Papers Detailing Athena Fusion Plant Design After Announcing Utility Agreement",
+          "publisher": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUE8tanA5VWk1RWNzNzNOUWNOc3UzTWs3RTBsLUlKR2JtdjYwX2VVdjdYNGpDZnkzWVExTTdEa0NhWTlKVF9ERHA2R0tzUDJBSHV5cnZ6N2c5ZWNoYm51d1ppZm9sN3BwQTEwYjVYbHhTOGRYcjNIdzktcklKY1U3TWNHSmlqcVpOaTBfVUZFUnJTc1k4LUwwd2J0ZkhSeUo3ZG1ocGJRWFp2NnFMLTMxSlJJWjZ3UXI3SEdvMVlsV3lReUNyZXpIdkZYUE1KaDYzdUhyS0FCWmhuUnRMZlp3d2R4cHBJT05NeFVvaVREeVF1cURvYU5tZUVlbVNMQQ?oc=5",
+          "published": "2026-12-18T11:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.6,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Yicai Capital Annual Conference Lands in Shanghai: Industrial AI, Controlled Nuclear Fusion and Next-Generation Communications Network Await Breakthroughs",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90eDg4MmpnSDVBNThsbjVMcTZ5cE9hb0RjcWk4X0VycHZURWFDTXppbDU5ZjRrend5T2RlSmVqeGxTMHNFRkk1RVRaakhhdGdOT3A3Vjh6NWphVnliQWtqS1FqSlM3MVBaTmNQaXVfTnFrbkVDSmc?oc=5",
+          "published": "2026-12-18T10:56:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.597,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이론물리학 AI부터 민간 핵융합 실증까지…2027년 주목할 과학계 이슈",
+          "publisher": "DongA Science",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rLWRYVjBDdW1OcTVUWkM1VkViNXhiYldFY3lUb1NsZDBpdDJTZUZYbVp6QkhnY2FZaEVmRndSQ3Zzb0F5am92LWVNSW9IcF85M2NnTQ?oc=5",
+          "published": "2026-12-18T08:45:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.506,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nature highlights AI, fusion power, and gene editing as 2027 science priorities",
+          "publisher": "DongA Science",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sQjdJTU5kVHM5ZjhfNVNlYU1lcHVSUFN0Q1hlYThZSmhQSDA3YUpJdDhGWS0ya0dYbWNlYVprZEMyUEpPSXF3M3BiaFRCbzZONkczbA?oc=5",
+          "published": "2026-12-18T08:45:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.506,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UNIVERSITY OF TORONTO U of T to host new research chair in nuclear fusion energy",
+          "publisher": "Education News Canada",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWlXaTVlNW1Wa3kzaTEzUG1KRl9OdU9pM1RjTXpoWUt4QmEybWhGRllqSDc2cFhrOWIwNF96c08xSGw2LW1NS3l2UFAydGpDZmp1MmU2SEQ3aC1iYVRiUEVJMXB2TFI1SnJJZWxIYnJPS0F1ZHhhV3A0bmNfbUNZcTRMTm9LanlGSjlLT2lxSl9vRHl3ekVDZW1vV2JKRDZpR09qN0FqN1N2NGpKRG1ydUtvaFR0cmtvZjROTXdNUVN0WTV4LU40TVZydFp3NDd1el9aUW5JZw?oc=5",
+          "published": "2026-12-18T08:22:07+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.491,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 실현을 위한 ｢전력생산 실증로 기본개념｣ 발표",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZX2tqN255bXpjNXdrNGFOelB6V2pJOUszdHBvcWw0a3VWRW41WU9lRlBIWnJxcnN1ZksxR09xYl9taXEtc3owVV9lajdjSUgtRzVYWnpuaGlUYl9wQW5SSkNpWjlsOG80N2RqVEdiejRfMHlhVlFpY2cxRQ?oc=5",
+          "published": "2026-12-18T07:30:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.454,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "엘리베이터가 런웨이였네…지수, 슬립 드레스부터 핑크 트위드까지 4色 매력",
+          "publisher": "스타패션",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PT0NEYzZIOUZjWkl6SU1uUzhtSFVaUDhKc0lERktNUWUxZVZYZGF3YzZocDNvNng2T29zNlZ2NjFOZWE4VTFkNkQ2U2dMN0RCdE1vMFJkckZ2R3pIVzFR?oc=5",
+          "published": "2026-12-18T06:54:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.429,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 가상 모형(디지털 트윈) 기술 확보로 핵융합에너지 조기 실현 기반 마련",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZ09VRzFOa3BidE5WSTBZX2dFLW15cTFVc3RkN0I2S1BjYTVUM2lwVTdvekNoTHkyYmZURjlFc2dtWS1iblQ5d0lVSi1HYzNBQ0FvZzV4Sjl2a2NXRjZ4VU9CYlRMRndsZTh2em1tVjlma29EV0tneU1JSQ?oc=5",
+          "published": "2026-12-18T05:21:26+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.365,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한·미 핵융합 공동연구를 통해 핵융합로 핵심 기술 확보",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hMGxWcUpfalpiZFFTY1hDak42V1pVWnBiVDhqYW5ZckdHZXI3RUdTN1pfS1dydEFmLUNhOVA2dExObVdaV3RwQ0tzWUhLdVpzR1BMSG5TTFVaZGVIR0RkRVU5MGt6UDdmMDFQdHpVU3lNSWYwbUk5MU11NA?oc=5",
+          "published": "2026-12-18T04:34:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.332,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "비츠로테크 자회사, ITER와 63억 원 공급계약…계약기간 2030년 8월까지",
+          "publisher": "파이낸스투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KZkxBMnRNQndRczlPZnhvODd3cHJya0JfejBadVU1QmJmV3B2LWdyOS11OHFyRUZ3d3c4VWZMMlpoNmZIZGhnSWVqWEpucXNhV3BBQ3VQN1IzY3VXWDdFSHlNRERHeWloNUpnLQ?oc=5",
+          "published": "2026-12-18T02:38:35+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.252,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "비츠로넥스텍, ITER Organization과 프랑스 ELM-PS DC 배전 버스덕트 공급 계약",
+          "publisher": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HTllONC1Xa2MtVXVTVkg2MlQ3UmE0RUtqM3ZNX1MyQmhKdk9tZHozZ1J4THI3bFNac2JJZGM1ZjV3VFk3MWthcS1CTjA5OFNfbDZ6cVI0QzFFUnZyMjlacjhMLWFsZUQzcjVUU1Jzanl6dw?oc=5",
+          "published": "2026-12-18T02:33:06+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.248,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "과기정통부, 2035년까지 핵융합 초전도체 기술 자립화에 나선다!",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TOWppelEybm9yZk9Cc1JxNWxFZXZ6Mk1YN0llMFFaY09iaEdrSVZCeDh2N1BSbGd6aWRZS3JsWGtYcDQ3UDdWNUFmMUJBd2luN09qdVlBenUwcVNzRGRSby1ETGlIVUEwM0RWZzN3MGNhOENrdDdHQ3d3?oc=5",
+          "published": "2026-12-18T01:45:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.215,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "스페인 “재생에너지 60%”, 독일 “핵융합 발전”…G20 정상들의 에너지 담론",
+          "publisher": "데일리한국",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZC1JNEIwc0RBT2thc2JZYzg2dHFwRkxNVktnWXJSRUVnQ0VsRks4eWtsSm9PNHJXVVFEQnhwVnE0ak1nak02VFRLQk5NRzJXdnVsaWpRZW1VMjQ4R2hIYVk0THhjakdneXVCUDNzWdIBc0FVX3lxTE84dURqM0JvdzBTVW9ITTByQ3llQkY5X3M0OHl1Z2FZSk5qQi1JOXRqU0FZMW9aaFNha2k2QmxvMUF1SGg0emRWUVRiZjdSMFA4NHJkeWQ3Y045T0FaLXRWcXRxRmtfb0M2NGdvRXhxSWZROFU?oc=5",
+          "published": "2026-12-18T01:21:41+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.199,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "AI Slashes Nuclear Fusion Plasma Analysis Time From Hours to Seconds",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR19CZlpXbEpubzhGR0h6dHpLVWNQREtmTlJ3UlpCWmFSbGpBazFGMS1CQlJXMnlQMTlMMXNKS3l3X1Zxa1lxeGFKc0o5QnlMbDVvXy1yT29xbnpJazByQjdmWmFGZ0JWbk9GcVJsVjhZR3ZPZHdDa0FLd0tTbUk1Sk9aOHRybWdtSlJaWnp6ZmpzSExqdFVRV3NJMno5Nk1Sb19EaTJTVEFnTi1raEg0cg?oc=5",
+          "published": "2026-12-17T23:23:05+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.116,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "프린스턴 연구진, 핵융합 진단 분석 수초로 단축",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82TFkzTkQyTkpoTUVSdGgxX1VTU0Fqcm1PZ3k4U01zVnpZYXNveU0zZVcxYjlhZmJfejA5dmtTRXRiRDFDSllndFdNYlRPcmRH0gFWQVVfeXFMTk5tRzR1UFJUZGRkWFNIalkxWTJyZUF5ckE1TGhkMEFwZ2NVU3ZUczFIS09KZFl4Mk95aUZiU0o2bFFZTnlyUE1nbkNrSkx5RjZKOXJsN1E?oc=5",
+          "published": "2026-12-17T22:22:21+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.074,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Denver company eyes northern Colorado site for first U.S. laser fusion power plant",
+          "publisher": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmdZenF4NVl1c2Z6Wkx3VE9CMXhta3lXbEFaWXBvc2pBTEctZ2kwaU81eHdHTmV5VW1ldVJJUnZ0QjNEckRNNjg0anJEZ1ptLUxXUkdidFBSM1JucVFhYnZHZG5qdU8yc01RaFNjNER1V2ZBU1FLLWpfZ1FweXhGdVo0RW1rS0JyQXEyZTZ2aTBnVkdKMlVmZ1JicFdWaUhWaURYYUtnMmJQUQ?oc=5",
+          "published": "2026-12-17T22:09:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.065,
+      "id": 21
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 44,
+      "kept": 12
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 36,
+      "kept": 10
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 1
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

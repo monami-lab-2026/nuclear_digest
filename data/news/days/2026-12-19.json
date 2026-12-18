@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T20:35:46+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Taipower applies to restart second nuclear power plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+          "published": "2026-12-18T15:23:36+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        },
+        {
+          "title": "Taipower submits plan to restart Second Nuclear Power Plant",
+          "publisher": "Focus Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zdmVmaTBCRXhXb01DLWRieVFoekV1V01LeWJPVDJYX2xQdmRjdUpSVEpzcVhxNlVmS1NrdnExdzJUR25sRURVT1lSR1NqUzVnYW9qcVZxRQ?oc=5",
+          "published": "2026-12-18T12:16:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taipower submits plan to restart nuclear power plant",
+          "publisher": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tZEsyTmZ1MWpVX0RTRGVMVGRTUjBFbmRLRGo1dl8zd2hKMXpjRUxwZnI0SlBBWDJaeEpNajF0bjRCdzhjemJ3N3M4QzlJNklxRnJ3SnpjQXJFeW5zVGRXOEs2YVBoTEtaNUd2RjlDclFjWlVsTlhjaVJn?oc=5",
+          "published": "2026-12-18T16:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Taipower applies to restart second nuclear power plant",
+          "publisher": "World Nuclear News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0RUT0JLUG00M3FkYkJqeFdRREtMVW1WUGFMSGlZeGJZWW9yekpMcXlNdEhqVU13dUZmaGt1eVlLdndQdWpXUFA4TjBONnlURWxiVXBVaWRZcnZIMDZUTmNwb3JESWtMOGVBWnhtdlJhSU5kbkFyVnAzbUdaMG9CVGRzYjVwTW9yejA4N1JNUDc3ckg1MkRMTkxVWjhmUWs?oc=5",
+          "published": "2026-12-18T16:18:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 5.822,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인사] 원자력안전위원회",
+          "publisher": "이투뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53WC1tbXd3UkhPQUtRdlRGbVdCVV96Z3AzYi1rM2N5STVKZFYxTF9zZFB3ZmNGSVdTNmVyT3FVanBQRVlmam9GQjQybEstWGIyVVFnR3BoOXBTdlhsMmtXbmhlVEE3RGPSAWtBVV95cUxPTTRZaGd4M3JfWU1ubTFveWtUM2RrRHFlTDFyNkpQSHJERzZWblAzQW9GWUFLTzlINWdfcExZTGZzejZpSXFwczIzMi1RUmpSMGlwMHFZem9hRGxRRU55aWxoblBpVW5PbDRPdw?oc=5",
+          "published": "2026-12-18T05:13:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 원자력안전위원회",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51U3hCMGU4UmZOM0I5RThJLXNrQy04c1JoU0xJNmRId1pnbk9IOW9WR1BLbmJwYkphM2xaRDFqY0hSNm0wQUJtV3l2ajZna1BFbjcxOXEwd2w4UzR6OXBzMmdtZ1N5YjMzZWlvY9IBcEFVX3lxTFBkRDFQbmFfcWlaWVVMaVpEZmlJRDhVRUlxQkJaLUNXRU01Q0VIdGhoeXB0RVk2bXQ1SUd0WjhWMGF0ZjZPNVJQYzVnTVB6eUVDd2Z3SUtpdUVZZWhMMy1LNmxQbVRLdFg5Q1BoaDg4SnQ?oc=5",
+          "published": "2026-12-18T05:15:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "제 227 회 원자력안전위원회 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwMzhpZTA1Y3M3SWJ0MklwWWRSRnBpa3JOaUdxZ3JHcFdkeVJSMW1fYXZRdVg2aWNzOUo3VFMzR1IzQnRaVTVNTk9iWXBHU0t0dXhVRERGVmZnUEJTZFktRklQMlVZcnVfVmtOSGc1TmVOdDFNdUN0X1BLcw?oc=5",
+          "published": "2026-12-18T06:57:47+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 원자력안전위원회",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zRkVsMnVmOHhUcWw0OEhkbnM4dG1QSlgzYUVhR0w5TFhWT1dud3dYeWVnN01vbVZWc2JHQ29XZEJORkNwdkQxTV9CUDJSZ1ZPUHFhNkdpMUtncXPSAWBBVV95cUxQcmlqWlVxZms2X3c1c2ZjU2JZZDZZTmI3NHhmNG5OYWRtUWdtQTNobGRucW1odDRrOHhHRWxyUEtiX2V0NXlfaXZiTjRveE1BRDhWOHhES1d4cVFkakRTNWo?oc=5",
+          "published": "2026-12-18T07:32:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회",
+          "publisher": "전파신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43VmpMbG1Nek01RjBrZ0txN1Zaam8yMnpEY2V6ZzBpdGVxaDFOZXVmNmJhM1FCTW1JYXJVeHRFQi00c0R5NG11UnhYb3ZnN21nQnRRWDJNdDViLUtHWncwOGtOT2M1emRzb2c?oc=5",
+          "published": "2026-12-18T07:34:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "제 217 회 원자력안전위원회 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NYzhwOFV4cGpBcDlVb042ZEZ5MXo3ejAxNFN2TGFZU1lrc0RnSHpodTZ6RFlXZ2J5RHIwTzc5TGp3dWRiaHlXamJKVUZ0aTUzQjdIUktycmNQcENFaHFKTlp5dXlIMWVEblNMMGJaUy1wWWZBVW5HemRHNA?oc=5",
+          "published": "2026-12-18T07:41:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 원자력안전위원회",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WVnltUjVpeG9QbkV3dm5nS2lweEY3cjYyUVk1UXVzQWFzZ0hTWUE5bzBJTklrbHdIdFNQajZRdjctcDZzcHYxUmlEeEExZlVuRW85OS1NbVcwMTZDQkVYaE9VbXp6V19mRGtkVkVBRUhYNEnSAXdBVV95cUxONy1PT0k2dkVscE1LN1NNRENONTdXZE03MkFkTXFVNGRZRUFzR0V2eEtHcGJKTElHSjZRd0RvXzJJOGhHWUY5STFWZlBFVVBRVUpGX2xhb0NiWUNqVFJuTDNmdngwaXNxT2lfRkR2R0FtUllMU1RRZw?oc=5",
+          "published": "2026-12-18T07:43:11+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 원자력안전위원회 외",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hU3E3bUFOS2RjeFpWWjI2a2lyQWtWNnctSkFBZ0h4ZEw3VUd6NEFHUEVpbWhtUzdxWjhVNzBDMGs1ZzlNNnJyd0xFMm5FQzNUbGw5Q1QxZHdOZC1mZlZ3bFpGdS1YeE9UZU9NZ21n0gFzQVVfeXFMTjI3MDBMZWoxM3NSUjdFZFRieTJJNGRMLTZKeWVsVFZBa0xDd3J3U3dOQ2hmTnVEWmRGQXVYc2dadXFMRk1DT2VUY0xBUzVJbGU0aHNpenZ0WUt1aDVIdXJrQnRoejZXZFJSVEw1YzdqaUxyRQ?oc=5",
+          "published": "2026-12-18T08:44:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.506,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국수력원자력, 자체 생성형 AI 플랫폼 ‘하이누리’ 국제표준 인증 획득",
+          "publisher": "더트래커",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tM3RnQ2o4RllGZEVKUl9WeDdqeG43aUdoeDRsTzEwVzd3Ny03RDdHTktxTnBTTzZ6dTJqN2tURF9iZEdJX0dzd3lCbGxMUm02THlpNV9WeFc?oc=5",
+          "published": "2026-12-18T04:22:09+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 자체 생성형 AI '하이누리' 국제표준 인증 획득",
+          "publisher": "중앙이코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9adHJJYlRnMVc4WGpxb3ZYNl9zTkhMamxxeW9jTjhfamlxdkVXOHJZWTN0Y2FLYThQNnNnRkZpVTJIQWp1cEpJT0tNOXhEY2ROYWVERkNEVlBzNm12ZWtFLVZRampGT2RWSEpETzdHQk5yQQ?oc=5",
+          "published": "2026-12-18T06:35:23+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 자체 생성형 AI '하이누리' 국제표준 인증 획득",
+          "publisher": "이넷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zZXpyZXFGekYxSWRYRXZSRTZ3YWFVMjRvb2h4TDNIRW5PVmI2R00wY3ducFozeHdKMlE4cUxxTjJoY0g2dWJWcGMtUXM3S1hwRTU0UmZEeFZVUlNCSHRxQkpqZURTMXBGT0Q4QtIBcEFVX3lxTE9HVnBkREZIeEo3Uk9iRmNZY1dpdl84SGM3TjBodUpkZklhZEtFRklhT0FCeldZc09uVFZuUWRwc25KcHdFZEJSMjFObkVkd1FWa3VsdkRjaFQyMmZNYXRwcTJmcDRtV1dEUWFRNU15Mkk?oc=5",
+          "published": "2026-12-18T06:43:04+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 특화 AI 플랫폼 ‘하이누리’ 국제표준 인증 획득",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zbmVkREpNWHhWcEFzWDJkaUpZa3Z2bUc3UENnUnQzeWlucDYwVTlMcG04RXhWZC1ocmlMYW95UEQtVUFnUXR3dnV1dDMtTDZmaXNRVEJkc09OVFhIdnU2UEp5SlViYUhwTkE?oc=5",
+          "published": "2026-12-18T07:02:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.435,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 자체 구축한 ‘하이누리’…AI 경영시스템 국제표준 인증",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QSUhTb3ppNFZic0VYUHBXQmFEWW9saHFvQ01MazhGSWpTVlQwclRPbDJ0SzZnVTBON1dfeXF5X2RSVXZkYkJEWm1IeEpNSml0MVNDWllDY2ltUGdnTnFHNHRxRmFGVXlueVgwaFFn?oc=5",
+          "published": "2026-12-18T04:25:04+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, AI 경영시스템 국제표준 인증 획득",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY0haOG5rRHdoQ2phVUJDTHdWTUZfTVBHYnhPdEM5cjQwZDZQZ2F1U3RMSmd6cFd0aWFJZ0dxcFphX3BLOHVZTDZITGdjNldPR2NBakpCNjlCSHA3UHFGWGZYZHJCcW9pZUV6Tk93U2tJNGFtZV9NNDBxaGduRnk0NHhQV2xVZHRuNkszUmZRY241dlFFMVdQb0FmUzE2OEFLTkE1WUgzaUJVcnQwRzZFTjNZeDR0Mk9Ea1pfdHFHSkpwSS1rVFY2UDZzS2xIb29aWS1yOEk4S1Fic2NWRWNLbjBpdmlnaGp1M1h6Tmdjdk1GaWxyQ1lQb1Boc1BzY0JEVkVYeXJKMWRzYXU2ZVE?oc=5",
+          "published": "2026-12-18T04:37:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 특화 AI 경영시스템 국제표준 인증 획득",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yemsxQ0R3VE41d3N3TmtQUDdHZmRnN0ZuSUNZaUhqblVwZ3VYTHRoNnVGTEpROFd2aEVQbUwxaGpzMVpLWkhYUW40VUpaQUFxcGVzR2w1NWNfOVpfeUdaY0duMG5yOEdMWWxj0gFvQVVfeXFMTmkyZ3RXYVJjeHl5UUZGeV9RdWFOTHhfNFRXX3RNT3FOS09xSC1qbm4wRDVVd2s4SkVfN2UzSmhjeFBhaWp6cW9zNkV3ODg3dE5JZTRlemhiQXhJRXF1TlZWWjEwQ2VxZmctcjNUcE1N?oc=5",
+          "published": "2026-12-18T05:30:10+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 특화 AI 경영시스템 국제표준 인증",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lRUZLb2tVaFdqZDBnS1pkbkhWZkF6MlZHXzNNby04NkR2M1ROOUZRb1BRVm83U1dlRXdDeFFSbnZCR0pPSGE5MFUzQXlZcnpGNmxpRzRvbFZwX25sVFhQRDJCXzRsRHUyTkMxX2dqUGktc2_SAXdBVV95cUxPZGtXT2J5UXhXR19ZSUUteWR1bU1tNXlXekFlbHRNYXhQRDlUeTEwbDcxcW1XVEdtZHI5WUx3a1lmTXFScmdKTGlyRFh0Zm1FRGdaNlE2T1R1bGMwalpFLXNvSF9xSHZ3NF8wLWlDUFRJSUNBcVRMcw?oc=5",
+          "published": "2026-12-18T06:11:19+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.4,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "G20 provides setting for new nuclear agreements",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/",
+          "published": "2026-12-18T20:12:39+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.984,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "MARVEL microreactor goes critical",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/",
+          "published": "2026-12-18T18:12:07+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.9,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "DOE-NRR seeks expressions of interest for Hanford Site strontium",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/",
+          "published": "2026-12-18T15:28:33+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.787,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+          "published": "2026-12-18T13:07:05+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.688,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "US data centre developer to evaluate Xe-100 deployment",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+          "published": "2026-12-18T12:21:23+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.657,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
+          "published": "2026-12-18T12:16:10+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.653,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Colorado utility considers deploying Xcimer fusion plant",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
+          "published": "2026-12-18T12:03:46+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.644,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Installation of Bailong 2 containment starts",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+          "published": "2026-12-18T10:57:46+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.599,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Upgraded fuel developed for Akademik Lomonosov",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
+          "published": "2026-12-18T10:11:07+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.566,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[과학스냅] 원안위, 원자력 수출통제 간담회 개최",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcWVHS2VvTU5JekxmdE5kRDBZOVd1cGNnMUpqR2RpVHdVQVdidmUxU1dxVGFOS2ZCX3pFMVR1cmUzc0VYclFjc3piN1lGVnVrczE4TEVNVTJnQTjSAWBBVV95cUxQOTZ3b2lfcEFjN3ZIc3dOSlNQQVNhTGwtaGdiT2dXOFZYTEVjZTVCX0pvdEw5cFNFZTVWbWtWc0JZNzZIYlpEa2trRkF5NHA2dVk2aHdhb0JKQWJuY0FsWkI?oc=5",
+          "published": "2026-12-18T05:00:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위원장, 주요 원자력 사업자 대상 수출통제 간담회 개최",
+          "publisher": "시사일보",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55dWc0V3NFb01vTjVxUHA5S2FwN1ZQZGlMRzNtUXVzSXF1MHV0Q2FQSW1WNkFvVm41WkxseUQ5RllNbThFUXhjcmpBaWY?oc=5",
+          "published": "2026-12-18T05:25:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, 원자력 수출통제 간담회 개최",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVzZseXgzVnM1UExUekVwWldzbElleWhTc1RHQ00wM0RLbE9JbVNQVnIxOWV2U2RTQ1lrWlRpOEowYmI3UmM4eXVKTVFQYjE3V3Y4VTl6cmktV01NSGl0N2dsNUV6b3ZTMkFwTHln?oc=5",
+          "published": "2026-12-18T07:41:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.462,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 원전 특화 AI ‘하이누리’ 경영시스템 국제인증",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rcnBMS1NXQkRRWE9neVh6ekp1TEhDYzBaMmdQM1IzMHB1MW1rT25pN3BMSVh2ZGlnM2x4cHU2SlZoeGZKYTVuZTNnQXZlLWFFYWJBaVNyY1JEUVpUSWxMQUtrRlFxU2hyUUlQMtIBcEFVX3lxTE96NmhXYmJscUN0Qk4zOGlRZE1rSkNUdlpTUmdaZDlNN1ZtQVRIcERBaTZ3aUtzSkp1eUlPVzVKMzdnR0hEblBqb2E5ZURqUTdhY0wxdTNfNGMxMnIzLUs1NXV6RUF3WUJuVktGaXAtX2w?oc=5",
+          "published": "2026-12-18T04:30:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 특화 AI ‘하이누리’ 관리체계 국제인증 획득",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNXhKTG56TlhXSFBMVVFHUTRJZ1RvQWJkSEpFSWpUeGhDQWhQMkY0YmZ2eWdtdTF0cHRpM2ZBNFRqTWZKbWEwMlV0U18tUnVHTXhUOF9sR1RPVGEzTDVZSHlLZjVKbDY5QWU0OHhNNA?oc=5",
+          "published": "2026-12-18T04:43:56+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 원전 특화 AI '하이누리' 관리체계 국제인증 획득",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83dDlxWktaR0FSVEcySDZ0d2g5SXM5NEdGaGtrQ2k4aE9rNGRxcld0TzMxbW1odGN2X2N1TmNUMHdialhDUjg4QkZmckgwbVlhQ19oQjZMZklxcmho?oc=5",
+          "published": "2026-12-18T07:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.434,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+          "published": "2026-12-18T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.142,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EBR-I at 75: Racing for criticality and power in the Idaho desert",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-17/article-8608/ebr1-at-75-racing-for-criticality-and-power-in-the-idaho-desert/",
+          "published": "2026-12-17T21:20:57+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.031,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Duke Energy wants Brunswick Nuclear Plant to power into the 2050s",
+          "publisher": "Wilmington Star-News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHdlR0xQdGxEX21ackVhQmxxQWtoWng2Y1E3UkFuc2FoMDV1blZndGtYN1ZlY2tNNDZYRGhNaG0wNU9aLXZLeDVrVy1NT2JNZ3NBWFJWLVhJZkVUSTFfaTdPRHFNSExnZkZBbURtYjRuTTBHXzZNZnd3ZUZhVmtzTU9ib05fQ1huX2djMFVEVzE4bVhxdVBpN3FQeGlqNC0tSXJyWEZPOXMxbXFFSmZwM3B4NjBWYkRxam9SMWVvMl9Sblo3VEVYOTZKeWwxejhl?oc=5",
+          "published": "2026-12-18T10:01:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy Seeks Brunswick Nuclear Plant License Renewal",
+          "publisher": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkZ0ZjRPeThEWVl4cDJub1JXLXFTZjZjakM5dVpxcXZrc2xJd3RscWZ1aHNMeDlVaklyUFY2NVR6ZmZINHdoZVd0V2RJRkk3cUtKaDRRc3ZSZzJzcWM5dVNtT1J4WGlpejdLRnBHbDh2SV9ha0RRY09ZczBBcEk2YzllYWRXeVBQNEg1T1NmNkEzYUlQdWdzYWF0ZUFlYU40LUpmcURvWUs?oc=5",
+          "published": "2026-12-18T20:26:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.994,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EnBW plans 2.7 GWh battery at former German nuclear plant",
+          "publisher": "ESS News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUVpc1JFNmxQTDJtWEtoM0Flbmc4LUlUamw0dTRsS3ZncXVIOFlmenVLbFhWN1k0RllsdDBpaFZJM0FyeENtaGtJOWduRUQwWmVYb1pvei1oZDlwamlhVnhLOTI0OVVGYUQxTGZQck8teTlQSUdPc3FNY3dXck9IUTlkNExiVEdjYzRSbDBBb1ZYZkQwcUpINGpB?oc=5",
+          "published": "2026-12-18T13:15:31+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "EnBW approves 2.7 GWh battery project at former German nuclear plant",
+          "publisher": "ESS News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUpwZDAwOXFJYXl3c0ZPa24zS1hYVU9CVnZyT1lMRGxHcG1vTHNMb0xVUGtURVhPOE12SURGTGxvT1V1dVlXaUtzZUFXYVBYUW04UE9vV1dONEVYQzlJcXZvNGVwcXJtZ3llTWlmX2IwQUpmdHlLX0RpWHY1QmZ0eFVkZUlEUVhGbHVkbU1TTGc3U3lkU1I3WS16T3NsakFLTU9wZ3B5YTY?oc=5",
+          "published": "2026-12-18T18:33:14+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.915,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "새울원자력, 연말 전통시장서 이웃사랑 실천",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50R0E1TWtrYjdvbVFjVlVpSGs4bVB3WDY3a1F6aV9BRFdqQXl2Q0hLUzgtX042enRaQkZ6RjBwQ0hidVBET3piNlNvWnFXc3JzRGJaVVJEeDYzNnPSAWBBVV95cUxNUEJIWFN1NmNaaU44UkYySWE3VThKd3llUWYyNFJDX3g1YzNoLU5NSE9OcHUtdlpYMWF1STVhdnZHRGJpLVdxYUtLTF80aHlLOFFmdUxLdmtLN2lYSU5BMDA?oc=5",
+          "published": "2026-12-18T06:39:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "새울원자력, 연말 전통시장서 나눔 행사",
+          "publisher": "국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IWDE1TTdSMU50X0xqRWsxSGJjR05pVkxDUnRhLThBLVV5bUdyQ1dMYnBIZVJwZ2hjUGZLVWhhbTI3Z2RmRVpJMExNczVFbkdIaHhqcE1yVG0?oc=5",
+          "published": "2026-12-18T14:12:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.734,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "IAEA \"韓, 평화적 원자력 활동·안전조치 이행\"…내년에도 핵잠 기술협의",
+          "publisher": "부산파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oamZoYTI2d2drZ2JyTVBDUDAydHo2UTNVRGV5WGlZUWFaRGN4RVFVSi0yT1A5NkYtQ3FacFp0V2VFbnYzbDYzeFp5U2ZzMUxMNmViaEFjRzBMRW1w?oc=5",
+          "published": "2026-12-18T12:45:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "IAEA \"韓, 평화적 원자력 활동·안전조치 이행\"…내년에도 핵잠 기술협의",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DdTkyc0l1U29wZXNIMXRVYk13am9iYm9pbEtBTnFhYVBfM0dVMmtmekZuMUJIN1B6VXVVQ2pSWU9WZTVvaldlOWZJYUc1VldMQUxYc1lvZ0lCQ0dyWmIzbtIBeEFVX3lxTE4zUDlwUTFTVklhMU05TzNXSS1kRjVpQUg5MEdpLW1UNGRabGxhZzVwNWQ5QnBGekdtZmNMSFBtUzlrVXB5Vm5FLUhvU0Q0VzlYWEIwdDh6U3FtalZNTDZXS1EwTGtDQ0Z6REdnWDQ1R2l4YW9rY3Z1Uw?oc=5",
+          "published": "2026-12-18T12:48:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.675,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vietnam approves master plan to develop nuclear power infrastructure by 2035",
+          "publisher": "Powerline Magazine",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa1RGckFoNUpEc0JvWWU2clZnbkI5dF9YN1k5aEdCNkZici1ha1JJTGFnTmIxVGt3QldiZW56MUdVN29DV1dhb2ZTMTVCVzJqblJBcVo1Z2g1QTQ3dndPODFzT2l0WUZOMjFVei16UlROdGJudV9pNDlQOVZyM1doRk5mT3duVHl3V1JfcmxiZEZ0TEpBOUt5SE1uWmQ3cTI0R0FsdE1YQm1mU0FQUHcxN2NRV2pjdw?oc=5",
+          "published": "2026-12-18T05:46:08+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vietnam approves nuclear power infrastructure plan through 2035",
+          "publisher": "Power Peak Digest",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEJCOHpNY055VmREeGl0YTVaRXJnZ2lmUFVKNjJnUkxzYWlxbGc5SXQxR2pwUV9BRWowR0NnbnYxNjFlS1UtbFQtd1VsQ1B6VG9YR1g3ekV2ODRGcW9rQVpvWXV2R3pyRWRQcW91S1ZMc0pIMi1pTWsyWEVUS01lX0VYb2w?oc=5",
+          "published": "2026-12-18T09:02:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.519,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 새울원자력본부, 연말 전통시장서 전하는 따뜻한 나눔",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pYnNOeC1oWVhZbVZHcWFIZWF2SW10Z29vR3BjNkJUbFBZdFgtaU1PYzFIM1ZqakVPY2hod1B4TzhjaDlSeC1lRVNsLVA0aG1DWTBrME42aW1PMllQMkp3NkFaOTQ?oc=5",
+          "published": "2026-12-18T07:17:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "새울원자력, 연말 전통시장서 전하는 따뜻한 나눔",
+          "publisher": "포인트경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRFdPclh6cmI2eUt2MHZ1aExOVVV4ckxvY0g1N1pNS19rR25DX1RLQ2FtS0ZfTHkwcU0tdkl2X1ZoOXlIeTJicm4ycmF3WUVwZzJJMmFzbDhqWlBsSUUxOXhfMVV3RGg2SUE?oc=5",
+          "published": "2026-12-18T08:07:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.48,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, AI 플랫폼 '하이누리' 국제표준 ISO/IEC 42001 인증 획득",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZ0JPbVZpeWppY1VCTWx0ZWZzMHJScEI2ZHNpb0pTVlVrMUFmcUdwX2xLbWxXODE2eXk2YkYwd0ZKSk0ybm8td2hlQXpXSnJoUnJocS1MWVNqTjZaM0hodk8zNUI0bFo2LU9Nbl9xUQ?oc=5",
+          "published": "2026-12-18T05:23:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 인공지능(AI) 경영시스템 국제표준 ISO/IEC 42001 인증 획득",
+          "publisher": "다경뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nTWtiYndQYXRKVTZWYmJGc1dvY25CM2ZpaldnMlNTQXUzbnRBa2FLbFk5M3hKcm5BUW1iZUxMdktvdnFj?oc=5",
+          "published": "2026-12-18T08:04:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.478,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다",
+          "publisher": "에너지타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JVko2TGVkd1dzNnNMYWo1ZHE5MTUyR2hxVlFlOVpFd2ZHWEhmeEZoLVMtd21uT0ZqTUw2VUg3cEpXWmQxazdxNE16NzF4UUhsV0ktMWNnbjZhenhZU0RlaC16MTdFRHAxbk83WWdFUmpKUdIBdkFVX3lxTE01VnBxeHlDc3NKbW53a2ZzVUJQeWNvRUF1OHhUNlV1bUNNWGpxcElqbjlMTFVOWWJ3YURaaGpiVGI4dzc3bkdwQ3ViRUNMb1paamZ2aFBOWjV4WjJWT1pUcXFvMXNKM01UOHliUjh5OUFMMzhVZHc?oc=5",
+          "published": "2026-12-18T06:02:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다",
+          "publisher": "서프라이즈뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IVjNpX0FBekE4bm9wZVI4OFd1ZmtaOG5veDVsLXJTa1BDRWhTR1dtSV90VzFVa1dLWThqMVdlZ2pjbURHNURPNmdUSlVjMnRJZTBfaXN4YXFuelg5OW91UVotWHRuMVEzUU5CSmdR?oc=5",
+          "published": "2026-12-18T07:11:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.442,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 공론화위, 2040년 원전 비중 권고",
+          "publisher": "환경일보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xc0pucUhXZFRqWTV1QnNtaEVmeWdfOWlMV2gydkR2RVlWRXI2QVBTQTU1TXp3Y1hhaktZX3VVRU9mOUpzVHhLTmc2aldDaGsyNFlqOE5xUEhNdjE3RHR0bDBkX0NvaFQ3?oc=5",
+          "published": "2026-12-18T00:14:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 공론화위 \"2040년 원전 비중 최대 50% 권고\"",
+          "publisher": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjA0RUVWVlJONkFRaW1wSWkzZkJDbFZXQm1uMk54dHB6Q29tSHdmclBjNVV1YjhxQUZrdHhEUmVkN3g3RS1OMEhheVpJaXh4eHFGYVdmeXY1SWVzMUU0czhuTlVxVGpVa0JoOUQ0NElLdWtFN0pYQzg2N1hPS3BWYjFSd20?oc=5",
+          "published": "2026-12-18T02:13:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.235,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 신한울 3·4호기 건설현장서 4족 보행로봇 투입 사고대응훈련",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpd1k0XzFyd05mVGtpOEZpZ0Z1UjNwMGdqejV1VnNrZE1JQ2RkdGVuYkl6d09xU0VHa0tQaFUtSzBZVlZWZEI4bmFtVU4wcW83UHVCaWJZNnhOWjJCeE5LWm5reVFLb1FTSXZnWGdCSQ?oc=5",
+          "published": "2026-12-17T22:35:25+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, AI 4족 보행로봇 투입해 신한울 3·4호기 사고대응훈련 실시",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ia0QzdXdoS1hTYnBEdExOTXhrSVZaeEFFd2Y2Zm1uS043UE82YjF3aUk3RUtEZTFLTkJGMEk3TUlqMW10WGF0NFlsVlZyMVc1a3h1LVpieWNGY0FzWkVSam1CQk9NRUx6X1lB?oc=5",
+          "published": "2026-12-18T01:36:19+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.209,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한미 민간 원자력 동맹 강화 제언…핵연료·산업 협력 확대",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPa0ZSWnZPblBlTGRsT2NNZnpUQXdvbjRqdUdZM1lNUGlESWgwR0N1eGZWQS1BMUxkcTg4bG1JWmtrUkxqZVJhTGZNTU9yZW9sRzlHNTBTSdIBXEFVX3lxTE9uUndENnJDNkYyQVJ4SjBUNERYWnpRVGQ4VmNoOGxjZTlFc2dldEhuTEhfS0VZVmcxZzQzcjlXMW5yZmdPS09weEF2RnlRWGFTZzJXY0pQY1YxZ1J5?oc=5",
+          "published": "2026-12-18T17:08:10+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.856,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력안전, 더 가까이! 더 투명하게!",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkItNjY1Wkp0VkpWNGtOazBvekZLdzJvUXBHOHQ0bU5JOXFFdDdUVzBlSzdKNjdsZEZzQUdJd05wQzZUOEJNOWVPT1ZIenJiZEFOdldkVi1qdmdHWUFEMFQzRkRTN244SE5hZk40NVY2STk5QTExV21XOEJEc0RySG0wMA?oc=5",
+          "published": "2026-12-18T16:51:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.844,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[기획] 美는 원전 옆에 AI 데이터센터…한국은 언제쯤?",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBldzVwNUZoQUR4dWYzT19mV0JHWmJGZWxreFhaQXJYM3dwdzRub0Uzb3ZuNTl0NlR2R0tQSGVmMWRMLVFXb2t1eDk3VTVtQVJudHE4OS1UZUxFYk40TGRSTWhMZDA?oc=5",
+          "published": "2026-12-18T15:43:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.797,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 98
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 54,
+      "kept": 31
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 66,
+      "kept": 58
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 6
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 171,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 5
+    }
+  }
+}
