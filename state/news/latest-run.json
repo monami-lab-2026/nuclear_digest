@@ -1,50 +1,47 @@
 {
-  "run_date": "2026-12-19",
-  "started_at": "2026-12-18T20:35:42+00:00",
+  "run_date": "2026-12-20",
+  "started_at": "2026-12-19T19:52:22+00:00",
   "engine": {
     "engine": "pending",
     "reason": "waiting for the Claude Code session"
   },
   "stories": 0,
-  "sources": 30,
+  "sources": 1,
   "feeds": {
     "gnews-ko": {
-      "ok": true,
-      "entries": 100,
-      "kept": 98
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9B%90%EC%A0%84+OR+%EC%9B%90%EC%9E%90%EB%A0%A5+OR+SMR+OR+%EC%86%8C%ED%98%95%EB%AA%A8%EB%93%88%EC%9B%90%EC%9E%90%EB%A1%9C+OR+%EC%82%AC%EC%9A%A9%ED%9B%84%ED%95%B5%EC%97%B0%EB%A3%8C+when:1d&hl=ko&gl=KR&ceid=KR:ko"
     },
     "gnews-ko-reg": {
-      "ok": true,
-      "entries": 54,
-      "kept": 31
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%EC%95%88%EC%A0%84%EC%9C%84%EC%9B%90%ED%9A%8C+OR+%ED%95%9C%EA%B5%AD%EC%9B%90%EC%9E%90%EB%A0%A5%EC%97%B0%EA%B5%AC%EC%9B%90+OR+%ED%95%9C%EC%88%98%EC%9B%90+OR+KINS+when:1d&hl=ko&gl=KR&ceid=KR:"
     },
     "gnews-en": {
-      "ok": true,
-      "entries": 66,
-      "kept": 58
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22nuclear+reactor%22+OR+%22nuclear+power%22+OR+%22small+modular+reactor%22+OR+%22nuclear+plant%22+when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "wnn": {
       "ok": true,
       "entries": 51,
-      "kept": 6
+      "kept": 0
     },
     "iaea": {
       "ok": true,
       "entries": 15,
-      "kept": 1
+      "kept": 0
     },
     "nrc": {
       "ok": true,
-      "entries": 171,
+      "entries": 168,
       "kept": 0
     },
     "ans": {
       "ok": true,
       "entries": 50,
-      "kept": 5
+      "kept": 1
     }
   },
-  "days_rendered": 83,
+  "days_rendered": 84,
   "status": "success",
-  "finished_at": "2026-12-18T20:35:46+00:00"
+  "finished_at": "2026-12-19T19:54:03+00:00"
 }

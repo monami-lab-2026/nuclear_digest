@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T19:55:12+00:00",
+  "engine": {
+    "engine": "none",
+    "reason": "no candidates"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%95%B5%EC%9C%B5%ED%95%A9+OR+KSTAR+OR+%EC%9D%B8%EA%B3%B5%ED%83%9C%EC%96%91+OR+%ED%95%B5%EC%9C%B5%ED%95%A9%EC%97%90%EB%84%88%EC%A7%80%EC%97%B0%EA%B5%AC%EC%9B%90+OR+ITER+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    "gnews-en-fusion": {
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22fusion+energy%22+OR+%22nuclear+fusion%22+OR+%22fusion+power%22+OR+%22fusion+reactor%22+OR+tokamak+OR+stellarator+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
