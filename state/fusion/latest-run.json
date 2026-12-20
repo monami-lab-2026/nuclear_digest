@@ -1,20 +1,22 @@
 {
-  "run_date": "2026-12-20",
-  "started_at": "2026-12-19T19:54:03+00:00",
+  "run_date": "2026-12-21",
+  "started_at": "2026-12-20T20:08:36+00:00",
   "engine": {
-    "engine": "none",
-    "reason": "no candidates"
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
   },
   "stories": 0,
-  "sources": 0,
+  "sources": 7,
   "feeds": {
     "gnews-ko-fusion": {
-      "ok": false,
-      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%95%B5%EC%9C%B5%ED%95%A9+OR+KSTAR+OR+%EC%9D%B8%EA%B3%B5%ED%83%9C%EC%96%91+OR+%ED%95%B5%EC%9C%B5%ED%95%A9%EC%97%90%EB%84%88%EC%A7%80%EC%97%B0%EA%B5%AC%EC%9B%90+OR+ITER+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+      "ok": true,
+      "entries": 5,
+      "kept": 2
     },
     "gnews-en-fusion": {
-      "ok": false,
-      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22fusion+energy%22+OR+%22nuclear+fusion%22+OR+%22fusion+power%22+OR+%22fusion+reactor%22+OR+tokamak+OR+stellarator+when:1d&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "entries": 7,
+      "kept": 5
     },
     "wnn": {
       "ok": true,
@@ -32,7 +34,7 @@
       "kept": 0
     }
   },
-  "days_rendered": 47,
+  "days_rendered": 48,
   "status": "success",
-  "finished_at": "2026-12-19T19:55:12+00:00"
+  "finished_at": "2026-12-20T20:08:38+00:00"
 }

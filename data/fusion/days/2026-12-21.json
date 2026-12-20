@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T20:08:38+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump’s media firm shifts its focus again, now to nuclear fusion | Los Angeles Times - newspaper",
+          "publisher": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUlYUTMzdUpyalNNVzQwQUZXUUpjaVBzLXRRS0ZwTGR5WURibFphVkFwWHBDOUxrdWdmWm8tVU1PU1doSVdqejB6WENnd2hpUFJtWFNCczN3Q1h4NklJV3FSRWp1RzZGZE9WNzRxUVYzV29JTjdpU3NVeWZYbUdLZERHVjNVTXZHTVhaei1BbkY4VVd0bFFVbzlUcld6QUNuRlhXdXBWRm9VYWFkb2M4U0xVOGt6aVYzVllwN3pIRQ?oc=5",
+          "published": "2026-12-20T12:08:37+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.667,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer and Platte River study laser fusion power plant in Colorado",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWRPMzAtMHpRSDlZaTFPSGIzNjFadThvOUVUQmZaTDhrOVlKVGhFMGU0RWNqS3I2NmJacU5mZ0xQdnZVWUN1bXczWDNKNXpHV0FrRFFLMmdPbEhPN212dGZoVTkyMGZ1NG51WEdCeG14TWZ2cTBVX0VaYTc5QnBaYkdaRXN0WnhKOXNjZDY5UVIzTG81NEVZ?oc=5",
+          "published": "2026-12-20T07:26:49+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.471,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美 위스콘신, 핵융합 산업 거점 도전…8억 달러 투자",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vemU2VUR1RHl1QzRIU1ViSzVMS1JhREJyQ0RjQlJoaG9sUmNaNzY2NkpadURTZmdncjFLR3c5WEJrc2FmZUljWXZCcnhxNk1JWGtMWDZYemNERFFULXFLbTZVQXo?oc=5",
+          "published": "2026-12-20T05:39:36+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.397,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal",
+          "publisher": "Engineering News-Record",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEYxekxoRW1JRnZPblRSc3lIbjJ1cWNLYURvRXFpQ3k0Y202ZEljel9xM3JuamtobHhGX2ZaNi1vcmxkWFVqZEVncERlbDZSS0t6MmpjblNCS3FMbEd0aWlodnpsbFBZSlRUeUFBX0lxM0tvcGZmczNoR2wyQ1RlMGVlV0VValkxQ3BSdTZxb1VDOVRYM3kzU01R?oc=5",
+          "published": "2026-12-20T01:32:39+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.225,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Energy Inches Closer to Reality",
+          "publisher": "Coast to Coast AM",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXdMaGstYzE5ZlJWVEZyOXpWQmxaQ0ItRmM2Z3czN0FJdWVzNVJIYm5hQno0dE9fd3JBdWlmbTJkR01EU2RhZmNqakw5RGlrOElvS3Q5Y2VYY19qRlF0SjdveXhNMHZHYmVUZU9xdVphSVR6elcxOVJTcU1oRXJIMEVZNmI?oc=5",
+          "published": "2026-12-19T23:50:52+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.154,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시가 과기부가 추진하는 '핵융합에너지 핵심기술 개발 및 실증기반 구축사업'이 예비타당성조사를 통과했다. 사진은 인공태양 연구시설 조감도.",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiwApBVV95cUxPemJ3Ung5ZUtaRXFrbktKN3ZZQjNuVVRGbWZjbC1aTTZhbUI1emtTUTh4RG1DSmZ1eVhzSHZyWXFEN3Brdmc4MzJvTUMyWDB4X1h6WDQ1UFhSZmhqZ1RMTkZfc0VXM05pLTBhSHg3WXp2VWxNNGdQYTFjZzF0SzdqTEctUzQ1TmZYSGw3V25GZUtqRnkxUERsZHhyYi1PVjM2Q3lJQUdBN3R4bk5jTUYtRkV4aVp4NEtCb0NSOUo5Vld4QWZpY0JVeDZ5U0xtMC1XYmllUDVKbUJDMkdkRmtOYTFRUUEydWY0MWRQbWk4TWpOZFRNYTE3aHQzV3R6MXd2OHlkSktpaFViU29BQVJBRHVReVRYb0FaR3o0MnpNQ01MWl9US2tjcGNDWk1yV2dRakJQb3JRQUhfdFFJMzRCODM4NGx4bHFZczdmZldKUHZPSXY0SU00VEowWHl6MnVOc2EwVkdoYVJsUGpDSmVjTFpYSHgwS00zWnRCYUtyS2JqdVk1Q01STm5uSDZjS0JROHFUMlhTWXduQm4zXzl5SFBzY0p1TVpPVW4teVctVDJSdGJRWmVvSmxOZFRTcXk2U2txZmc5aXJCZlFKa3J3LTlrcFdmeHZLS3ZLYXFtRkJacUI5YzF3dDVHSkY0b2tMbFlBQ0l6OFBndVZFRDZZbEpodmVxU2xnUjJwUVY5Um1PR2tTT2wwcUlNS05hNUJGbHJyQ2FRZ2lMcVN4aWNiUGtreGs5bzRYZEpPcVBVYzlydlN2ckVrMUxEQnYxbGp6X0FoMmpVZTNuZUU0QkprV2tJUEhfbjdRWko1SGxoTHJ5aHRwQmNmYWlXdk1qWHU2Mm8tNlYzcXhKZnZiZXo4TFZXQURscEhmZlBtQS1vZ1pvZjJWUDJFbkd1a0kzZGNmWFhGa2JqTjk0TzNSZmxFeDQtREZ5cUJoWHFjSng5R1JkWFNQTFBBbmhkakNNMDk5NVVOTmY4UkZfUFM2TWhwa29jSGh5dXZBUW03b2NTRWwzYVZFcUZWOWVvVHdOQW1fQUw4QTl1UTFHSG5GYXBERWNhdExDbXBlbGJIUDdMeUFZN3Q1NUdwa3lka0NCVEtmTkRDUWRRQ1FTMmhTakVQQl8zRXRLSFhJejhVLWlRMUZBdnRpb2NzdEdROERWa1YySkNWcVJ6NHBSdnFuYUNEaHl2cHBhbGQ2cUJ4ZWp0TDR3X1J6OVk5Y2s5ckNwQ0tkUlhjenRaem5RaVFMcVBhR2RyMllCaXZEUDJUQUt4OW8wMF9BdmY4ZHZ6WG9YTUktVmRkMHhxaVZLZ1h6OXhWanBEVFJmUW16dTR1bjBNY0VfZjJ2ZHN4RjZCdHZFX2FVMG9HQUtNazFaVG91d0NFVnNjV0lyR21CWmVDeWIzOTRqX3ljSlY0WkowUERjMmMwN0pWTVhNTzRJT1Atekc3NXFieW9nZHV5ZllFTUM3Vk9DUVJqZWx2YkVNeEVWTVdTV3BLXzRLX3dJd1hMV1ZsOVo4VS03eUZQZl9hcmVmbnd1eVdpajhlYUx6VTc5Nkl1a3JHX05YUW84OGdrajlHUnFHczVyMGo0MlQ0TjBobGtZVTFYRko4Y2JRTUwwR1lyaFllcXJ4WU1ILXNMMmN4X0JESXY3VjZoX1VDcjR4WjkyS1FIM190eXNxN25TWmZHZ0F6WjVDVXUzUUcwTmhiZF91WkJIN1RqZVhaeHJiTFM5YnZTdDlkR010Z0RFMF9fVEJsVTlnSXZ2ellTZXhyNnFaS0NLM0l0N1Q0eEFMLTg?oc=5",
+          "published": "2026-12-19T23:44:19+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.15,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media and Truth Social are getting into nuclear fusion. Why?",
+          "publisher": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrLV9jZW9lT1RnQ2F1RzdJVTZEc2dZZ0dFVlJfcGd1T3hqbUJyeXZfX2JxSkNVcm1UU01QSXI5LXVRdWFnX3lza2wzN3ZFdmpMSTE1R2NfQW41aFNLNkhQczRWc0xYZWtVMTNhWWFEek4?oc=5",
+          "published": "2026-12-19T22:51:38+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.113,
+      "id": 6
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 5,
+      "kept": 2
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 5
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

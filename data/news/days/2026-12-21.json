@@ -1,0 +1,835 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T20:08:36+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 해킹으로 직원 1만7천명 정보 유출",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LeWs3MVVWU3lrVExjdHhFY2hCTWhCVXZyYnJ3RXc5NzZ1bElPVGN4MXpWM21PVFZDVjZrOHlWTU9mZG1ncGFTTmlmRQ?oc=5",
+          "published": "2026-12-20T09:00:29+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 해킹으로 전·현직 임직원 1만7000여명 정보 유출",
+          "publisher": "세계비즈",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhV0IzbGZ3eGV0S2tqeWttV1hpSjdIVzN6bVdaOFE3UkUzald3X3BxQ2RqdlBsaDIwbWZOWXVCUEdVbXUxb2YyVjZDMWdvNy11Nnh3ekg3Qm45WkVo?oc=5",
+          "published": "2026-12-20T10:42:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "\"한수원 해킹에 또 뚫렸다\"…임직원 1만 7천 명 정보 유출",
+          "publisher": "노컷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51VGtxUUJlM2JHY1JfenI0UEwxMTJPcW1iTjdYUFpfQU12cEJoQXVsZVlBVDhwY01rQ3RoVlNSTWY4M3d4a28zLWpKaS1jT0VDM0E?oc=5",
+          "published": "2026-12-20T10:46:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 해킹… 직원 1만7000명 정보 유출",
+          "publisher": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NbUlxeG14Ym5FLUpGbmI5ZlZ6VlRVZWNySkNPUFQ1TnN2S2NCYkl6UEt5WGF4RFM0VVBFNmFsUnhGckZHT3YtNzNibWgzQTdVVVBXOFJpZGVMLTB5X3RyNWFYNUFFeDFrVXlha3FqQ0w4U2RWZ0HSAWZBVV95cUxQejRBdjB0X2o3dTRNMGQwelFyZl8zLVBRVGZSWEZJck5PYVhIdUg3ZGp6dzZxTDhDRTk3Rm92WC0yLUdqdXQ2QTRTb0JvdWFabUtRZDcxU09VNVh0WjVIUE0tTE9GYWc?oc=5",
+          "published": "2026-12-20T19:30:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.973,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 직원 1만7천명 개인정보 유출…원전 제어망은 안전",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ncG5MRU1xNW9NWkdtRUt5eWRMU25NRm82NU9KMHhFWlVYUUVSY2RsVmRJVEN1dFJab0ZpLTRyTVRVbUp1OUY2TGI1Zw?oc=5",
+          "published": "2026-12-20T08:36:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원도 해킹당했다…임직원 1만7천명 개인정보 유출",
+          "publisher": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRSkI5R0JsNE5hYm04VHVuNG82MUdOSFFXVkpWUkp6cEE4Vy13bG1jdzZsTmZkNVBDdnNfUVJJOEU1cGdJdVBDbXk1Y2M2M19LZ0JESVl3ZmnSAVhBVV95cUxQUUpCOUdCbDROYWJtOFR1bjRvNjFHTkhRV1ZKVlJKenBBOFctd2xtY3c2bE5mZDVQQ3ZzX1FSSThFNXBnSXVQQ215NWNjNjNfS2dCRElZd2Zp?oc=5",
+          "published": "2026-12-20T08:49:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원도 뚫렸다…임직원 1만7천명 개인정보 유출, 원전 제어망은?",
+          "publisher": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfY0dTRG9pQ2owQmxYVEhoaGlkdEJIS3I4U0FrVTAwaTJOR0d2RU8tTXlsb1lQRVp5SUV4NTNiYlZPSXlKVkdBdTU4aXBCd0d0M2h0VUlfVklTZUhxNzlCbTV3?oc=5",
+          "published": "2026-12-20T09:12:48+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 해킹에 임직원 1만7000명 개인정보 유출…“원전 제어망 이상 없어”",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aQUZjNDJmcExwLUJkQ0JraVhoeG9WRHNGZW9fYUJsR1IxQnhDcDF4ZmNfLUlNWlBKbnE4a1N0M2psTnNjMlJXN0s4aFBoakFZUHhMeWhiZDA?oc=5",
+          "published": "2026-12-20T09:19:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 임직원 1만 7천 명 개인정보 유출",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82T3d0N01lZ3BaZWt1OG94aW1pVzA1MkRoVnlMOTJzR0lkd003UWVfUjZTb1NlM2hJMk5nN2hMQ2ppZDE4c2JuWGRNWGFER3N3ME40a3RSWXl6Zkk?oc=5",
+          "published": "2026-12-20T09:45:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 직원 1만7천명 개인정보 유출…“원전 제어망은 해킹 불가”",
+          "publisher": "공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51azNrWWZ1SURfYU9uejBwV2RMYlI0c01PUVN5T2JVNXFuOVhJSG5hTGFJSklja0pDb0FyZzJmM1dRazVxdDRRelRMTmQtX2V6cnFFUThEWHd1alNhUURHU0h4eVNvc3Ex?oc=5",
+          "published": "2026-12-20T10:34:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 임직원 1만7000명 개인정보 유출…원전 제어망은 피해 없어",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sc1psY2pMWkxHSXdReXdRaUx5Rl9tRVI1bkhaaVM0ME5ubmdKTnVUZzJPN1R1UV96Z0V5cURtenpNem5GY2dsRF81Q0V2SlBLNnN6ZWRFajA2d9IBWEFVX3lxTE8xYWhtOWNjS0JTVFo4bjdtdWkycno0bDQxZ19EcjBiVXJPQUZZZE51dzdHSWY2RFp5OWh0ajNVYV9waGFKZnlVdTltaWhnUVdrOXYxZG56eWs?oc=5",
+          "published": "2026-12-20T10:57:06+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 해킹으로 임직원 1만7천 명 개인정보 유출…\"원전 제어망은 안전\"",
+          "publisher": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00WW5TbWxhWmZVNHczcmFXZlEzTHMxdE1GRTBjVDQzWnByM0xacmFQd2RpdDdES3hLd1BKYnlzZlB6bVhiTlE4WHM5NXVQSkFTYUxkc2VOdzJwOTE2ME03cQ?oc=5",
+          "published": "2026-12-20T11:35:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 사이버공격에 임직원 1만7천명 정보 유출…원전망은 안전",
+          "publisher": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYjBuU2VBTHctb0s3ekUtd0NGc1dTUk1acDA2WWlRZWVxVW4xZjUtQk5zQ0NOc0VVODVUcmhpN0hKakg5a2YyRDB3ZFZOdXFPQ3dBZzZXbkh5MEx1M0x3NFZBQTk?oc=5",
+          "published": "2026-12-20T11:42:45+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 해킹으로 임직원 1만7천 명 개인정보 유출…원전 제어망은 분리",
+          "publisher": "한국사회복지저널",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tc3FQVmtCTFg0aFBuejhBUGdaOUN4OGhGTVlvV3VOVW5ENmZpbmtjSUUtWGRvUWEwOUtQVUtBRk5ZSXdBZm5qWTNIVDNLRTNtbHExTTAyLVViWENNbUgxOExvQ1hqZ0o4RFhydA?oc=5",
+          "published": "2026-12-20T11:59:02+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력 해킹에 임직원 1만7천 명 개인정보 유출…원전 제어망은 무사했다",
+          "publisher": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wLXFWWk9hTGJwVkJSXzVGdnRVeERSWk03T0VYTXpydFFxaTlxZFlBZ0lqRTREdjB4SldzLWx6UVZuOGp0MF9JNEdUOTl4T0RkUGhlWTBn?oc=5",
+          "published": "2026-12-20T13:04:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.705,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원도 해킹…임직원 1만7000명 개인정보 유출",
+          "publisher": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SG1oVEZNVjREbEtrMXU3amVSdWNjeTlpUjJ2dlJjR2h1OVhQZjFHZ2tqUDJHS083Y2xMckVXeWRJS2w2YllGNHhJVkQxNFJtUENySjdnOXhQT0ZMQmZTRTdrOEJGR3laN0FqQ2lKRWLSAXRBVV95cUxNZDQtdFltM3VmM2k3aTV3MXJLenFSVGF5d0lKaUVNNWFNTmgxbzhXeWVNZWk5bFRtVERldHBCaFZaYjJhU3p0WjRNdzYtazB1WmQwdHdvRFhCQTBHeXpWTlFwb1dLdGlOZjVxUHpZU2pLT0NlVg?oc=5",
+          "published": "2026-12-20T09:03:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원도 뚫렸다…임직원 1만 7000명 개인정보 유출",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tUmdRSUxWcHZYeVZhMzY0LW1wS3pXNVlURlVTWU1pQ05KYWt2YURMbFgycG0zS1FnY3ZBTUU4OFlHcGl1Y3VDaVk2QUIzaklSWXfSAVNBVV95cUxQVmRpbG1OM25GYXg1M3ZTN2Zoc25yOUFDRGtKTG1wOW9YM1VzRGFyam03Rk12c21ZbnZteGdRMzZidTNWVEpsTGxKMFZST0d5NzhEMA?oc=5",
+          "published": "2026-12-20T09:07:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 전·현직 1만7000명 개인정보 유출…해킹 닷새 뒤 알았다",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmFoZUMxWjdpTlFmUVJaTW1KdmJwUFhVQUVZaHRmamptQkE0MEhCWXEweGZVX05HRWpBX1pZS1I2TmdWdndYOTF5MXBkSFphS0FpZkMySjVjcUM0Wmt4b2tIT2M0d1MtcWJCMkI5RTlhdlpXQzkzYTlPblZDU3c5TA?oc=5",
+          "published": "2026-12-20T09:19:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원도 해킹당했다…임직원 1만7000명 정보 유출",
+          "publisher": "뉴시안",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQ0VOMUR0S2g0VncxaXNndmROUDJYTnQtczUtaU1odTlOR1NQa2ZPOUtJbU9SVl90NDgwTFFscUlYRGpmOFgyWU1maF9HaURFQm5sUUdEM2czU3NsUEowMFhoUzdnel8yc3djVA?oc=5",
+          "published": "2026-12-20T10:16:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 한수원도 뚫렸다⋯1만7000명 개인정보 유출",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWWJVQk56Zk1GRHBPc3VQLUYwcElSemhob1VCNER5QTM1LW9IRGYxWHFnMmI3dnZnZlZPaFRnUlU3M2JObElkdWxJUQ?oc=5",
+          "published": "2026-12-20T11:00:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 임직원 1만7000명 개인정보 유출…7명은 개인 전화번호도",
+          "publisher": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWFJETE1QajZEcDFFcXplYjVfTlFjbVFWNEU0SWFmWEM2MkM1Sk02UXZpeU5uTzlOSUR6UXZZeWN5ZEFNY25OZXlSYUNxb0FHNzJ4QUdFb0VEa3Jzc2pEWG56aU0tdVNGWEQ3UnpLYWtuY29IZnfSAWZBVV95cUxOampJanhkWW1mVE05Z1VwNlgzUVVLSnR1aGNFSnJyZjFyVG5FTWJIYnBTclZEYUhKNm9XSFhycmpYRmg0U2g5RVRIa3FwVTlNazRXQmxIYzJVUDZycGNCU2EtdDhZNHc?oc=5",
+          "published": "2026-12-20T11:31:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원도 결국…전·현직 임직원 1만7000명 개인정보 유출",
+          "publisher": "월요신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBZmp1bjBzUm00Ri0xX25qcnp2aHJIaDJrSVV6N2s4ZGhBS0VXMmtyV3E4by1YR0dVNG15ZENCRjRlVU5oX3ZncXAxSUd4bXI5Mm5BNUF5Q2lEUVNyajhOZFRjTzJYLThraWc?oc=5",
+          "published": "2026-12-20T11:40:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 '해킹' 임직원 1만7000명 개인정보 유출",
+          "publisher": "세이프타임즈",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEN3VlbEtRWDRkZlIyQUtSbWM3ZF9XX2l4Y1dpcVJSNEpteHJLcWF3cGp4d3NwZ1FDQXkwSU1DTC02czhCeWc5VzAxWWxlSFF3VGp4R05WVTIzNkJhRnZyeDRBcjhMeE9kQ3UtSTdvb9IBc0FVX3lxTFBPYmhFSWZ3SE5iYXFFb2owa2JKRXBEQnowbEtrNHJQWk5KV21MTGRReV9MWVU4UVZoZVlPQ1RNWjNKTVJ2V2YyN3FyZTFweGFWTEhNdGI4eHEtekxmeWo2UTB6QzVXd0hqZy1uNnAwMjl6QmM?oc=5",
+          "published": "2026-12-20T12:30:51+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.682,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 해킹으로 직원 자료 유출…\"원전 제어망은 안뚫려\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qSHc1emlvOUZOWW1weTFiRTdFTVY4RHA5UEs3enFyT0t3Z29POWJxb1BTQ0dqWGxrQ1NQQXNUVVNpY0pndjQ0cnVaNFVxVXhub3c?oc=5",
+          "published": "2026-12-20T08:20:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 해킹으로 임직원 정보 유출…“원전 제어망은 안뚫려”",
+          "publisher": "강원도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMHhzNi1lQUhxdmdBYUl3dHJjeFZFVGJhWTQ1RzQwcnlfTzM0ai1vclBsdmg3QjZKWEczdlgxUjlvWHg4WDUyRERwZEFFMzQtOGNETDIzR3I0OWpFQ3FjTzhOZ2dsbHM?oc=5",
+          "published": "2026-12-20T08:42:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 해킹공격에 직원 자료 유출…\"원전 제어망은 안뚫려\"",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdE5pNXQ5cHVTZm45SUpYWVNBM1BYdE5JNU1xUE5WRXhVeTRWV2dNMk13MndDQXA1bWNYdzBzcDNHdUhxSFM3cVQzMV80ek05WVdzZTI4MDhKVXlkME54ckZLV01xNXZEZElmR2lKSjBBSW52dDMxT0xLVUd3SFVJTjAwMUxPaVhzaWoyZ2paNHhod3M?oc=5",
+          "published": "2026-12-20T09:15:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 해킹으로 직원 자료 유출‥\"원전 제어망은 안뚫려\"",
+          "publisher": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVEtSU2o5VlYxUHFKMFliTngyM0FLOFdtU0xlZm9VV3Y4QzVtSWVuV3ZhdDNYcllPY0s0Q1p4SWFlWmdZN042aHl4Q25vRXp5WlpKS2NpSGRCSEdzN0xpakFoX0ZUdExuMlNfcEhqR2ozS0V3aVHSAXZBVV95cUxQYlRCQTBfTEdYelI3YTZSeC1jT1kyWjJpWVFjdHZybFJUTGJyU0pDLXU5UlFvVGZzM0dycmxfVWY0bWhiQTFzS2hhdXFKQ0kydGlVMkdrRDNQMWVpWi1rTzNtRTlWd0tlSjYxWWphN3BOSnpBbXRR?oc=5",
+          "published": "2026-12-20T10:48:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 해킹에 직원 정보 '탈탈'…\"원전 제어망은 안 뚫려\"",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXZLVzhIUmxBZ1lMN0hWTHVubjd4X2E0Vkh0cXJlNnNobnFKUHNLMnpNSV9XTzl2ZklSbmRQekZPaXlnc2NWN0VqWjJONmU0MWFUaUZRakdYdUR2MmhYOU4wVlJDSkhtdnFQbUJ4R253WUthVUxJRE5CSFNkcGNFOU44dTVxUHhDV3FZZ3l1RdIBZkFVX3lxTE1CTmctSVJBWW9RX0VOeGU1c19LZDZtandaZnpTeVJQbWtUbjFwMDM4MFl6ZXNRMVB5dU9KaXdiNlZmaG5NVTd2c3pGUUdlcUZsRVBKU0UyMEZjR3llRzVrM01hcjgtUQ?oc=5",
+          "published": "2026-12-20T11:33:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.643,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"(종합)",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VHhFbXQzbWNFY29VajBwVnJ5OE9yVHNPRm1JYVU2TVpRcEdQSHl4UzNzOFZrQml1X1Fncng0LUZQVlc4bzBjZjhpYjIzd1c2R05lZnE3Zi1Fd0nSAWBBVV95cUxPTGRmZzdMWlItRlJWUG1HZ2hYTjhHbnV6LTFkcmlaRGxHMGZEVXNIWXFERmVENjFzM1V4Z28zeUNVOElBLUduV2UzTmJ6RTlyUVNQOXFNNEwwc3NOdy1KN0w?oc=5",
+          "published": "2026-12-20T10:41:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 직원 정보 일부 유출…원전 제어망은 분리 운영",
+          "publisher": "스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LeEdOV1A1ejhzU1NrWXV3VVI0X2I3YTFFZWJGTDBLUjNadkdVYk45QUR5LUc5M2Z6MlVpQnM2OG1HdXV2SUhFYkJHenRDVnhrVzh2NThXMkZBTkJ6a1hkOTZXOWtmWWduVHpmb1BwVVUzQQ?oc=5",
+          "published": "2026-12-20T10:50:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 직원 정보 일부 유출…원전 제어망은 외부 분리돼 피해 無",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tV2QwSmpuWlBSX0lzNnUwQnpZWU5YdllxUENZQ2RpVWRvWEtEMEl0TzZwWWhsY3VtZlJfR01PaDJ0UFRtTno3WF96SDcwaDV6N2NhT1Z1dnFnNzYzRkQwLQ?oc=5",
+          "published": "2026-12-20T10:50:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 직원 정보 일부 유출... 원전 제어망은 문제 없어",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cUFNMGJyaWFheUJBTlBudFA3RWRBS2I2cUxLNUZINjk1aWNkYjR0eXN1SVhDLUt5TjJYcG55OVlBMlBoNkxlYkVvQ19oZEpoTE81UDlUbks5c0k2U0s2X2Fmb2hHdEFvYW1TZmhlazAySlXSAXNBVV95cUxPeHFBTTBicmlhYXlCQU5QbnRQN0VkQUtiNnFMSzVGSDY5NWljZGI0dHlzdUlYQy1LeU4yWHBueTlZQTJQaDZMZWJFb0NfaGRKaExPNVA5VG5LOXNJNlNLNl9hZm9oR3RBb2FtU2ZoZWswMkpV?oc=5",
+          "published": "2026-12-20T11:21:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.634,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Korea Hydro & Nuclear Power Hacked, 17,000 Employees' Data Leaked",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbllET0JLZDFnZ2RPZEhsck5tY2RDX1lMQXhldG1xZi1QdkZjdkdsdUpvbWE3dHJiRE9uREJMOWZaOVAtUDJqcXhuUmtNUGUxVzAzdmdtS0dWWWpLWG9DUUQ1MzJzSzZGX0hYU1hjbG5vVzVSWFFfbmJzMXEtUG1sR1hhdHRqa0VVZGxKTmtsRGpkU0tLWlBLcFYtRlFUZncxNUdEYw?oc=5",
+          "published": "2026-12-20T09:07:41+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Cyberattack leaks personal data of 17,000 employees at Korea's nuclear operator",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW91TGNVMy1pYlgwaklibUo5MWgwM053X0VyQmtkUldfWUl1U3VVOXBvOV8ybm9sYU9yMy1yMnNFM2ZzUkV6NnFDbThIdWtSTWJkN2hGcmlFU2haSHJOb0ZOd2ZtOTlWaUczb3JZVDFaTkMzRVp5OXJJa1JMNjk3UUhhQVFPVDF5Z3pOdU5ETFdZN3c1cll5RGlaR3htSzVkS3p1R05JcC0xMGhLYTg5TFFmRVdMSTRiSGdCQXZCMTBqblFHMFJXaFR3?oc=5",
+          "published": "2026-12-20T09:44:34+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Cyberattack leaks personal data of 17,000 employees at Korea’s nuclear operator",
+          "publisher": "cedarnews.net",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVZtTUdXYUNzaWM1WFdtTXh3bFlsMnR3X0JjLWx3NlUzNDgyTXZodDFjYzZWck5SYXQxQkNjcTZOZXpKaGpLRmhWRjE1TXozNG5UWXFteFpRSk53OHotLXNMdUxLNmJyUDZTZ2RCZFlMWnRMWHpWV0s3LThGbF9FRXJ2aHVMMXl0VS0yXzhQcUVtNkE?oc=5",
+          "published": "2026-12-20T09:54:48+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Korea's nuclear operator KHNP says hack exposed data of 17,000 employees",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYVZ4cFdwR0pGSDNZSzI0WklwVnlPNVVpbTVQT3VHSUo0SEJkTVFxSDByUXR5cVlPb2hSMmZSekdwaTV4LWJtaWI3cUpZc0x4UDN5Tk94U2FQSVRNZ0Z6SDZOQWhsdWI0TFMxUnFXX0RfQkpaWFNZYm4tZFRfTmpSOXBzcFpHbUg4dE9tRDktc1gtd2stQWc?oc=5",
+          "published": "2026-12-20T10:18:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.59,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "신한울원전 2호기, 계획예방정비 착수…약 69일간 설비점검",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tNUR2Wkx0dG1vMDF4bEhMd3ZQUklXMDdrampienN0SzRsSGFlZjlDbElZdnRLOWtZT1AxM2xIUVpHb1dOM3lUNjJRU0xHNDgtYVZRVVNoaVQwVjDSAWBBVV95cUxQVUxGQmpMeDgzVF9RWXZ5THdEZ2xWNlBiYmM2SWpyMVIzOUowbkszUFBUMjBueEJUY1NTLW5jSUpTcEJZS3NqRUx1LUFkMnFRaklhMjJfSTMyRFpDbUEySUw?oc=5",
+          "published": "2026-12-20T01:27:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "신한울원전 2호기, 계획예방정비 착수…약 69일간 설비점검",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYkJ6TkhITGZpUEZ1djVJWm5aWklUSHVrTHdhWVhsd0JFbWtpdWxkZFBsVnNtNklxZmtjMDl5cnhLdm1GbVliQnUyeDNzbnRPMWc?oc=5",
+          "published": "2026-12-20T01:27:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "신한울원전 2호기, 계획예방정비 착수…약 69일간 설비점검",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kTUdFSGdQUXl0aGtBUVN2WFZoR3dYTENnUXVLTlRMcmZtMUxacEdab0FfUzk3Y1VSd01MWGwtdmhyRkRPTm5wRm1MQzVmd3hkTjFhYmpfOVNzV2PSAWBBVV95cUxOSVRVOTJVT0lEUW9rS3pjZ09BbmVRVUVXM2FOZ2phVjNJQ25IWEZ0cXVGX2o2bUFYekVfYkhOR05IbUdvWF9GZFpmRmw5RXdGTHhrWG45cjJfMjZLRW1wNzc?oc=5",
+          "published": "2026-12-20T01:55:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "신한울원전 2호기, 계획예방정비 착수",
+          "publisher": "전파신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04dnktWXI0NTdlY2xab2pGNUdMeGRFT3huUW1zY2ZNdC0zUVMtd09yWlNkZDVXQkdzSEJHMG5LQmRzaG45VkZqMGFjVjNreEx3d2J2clZ2SHFIYmdXMXNXenNabjRJakZLUWc?oc=5",
+          "published": "2026-12-20T02:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "신한울원전 2호기, 제2차 계획예방정비 착수",
+          "publisher": "인사이트에너지뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IUmdzckpFVU41a25NZElkSmJfblNqWUF2VGlrQm9tanMyUXdaY0ZUNWdtX0lGRk1hUFBIdFpxN3BYcGo4anRFUzNSZE13dTQwZklMNENta1E1cWo0d24yS0paclZNQzTSAWtBVV95cUxQS2dERTdMWXlfX3c3NUswQjE1SXhMMEVjSjlrV0VHZkMtUEl5enhhMTBFdV9VMzd0VFR2a1JnTnlpMTRzWmdHUzVCcWxGRU1HdUpfZWVTTzFFWThETEdtU1d5ZWwwUV9RTWg2dw?oc=5",
+          "published": "2026-12-20T02:04:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.247,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Sudan Restores Cancer Treatment with IAEA Support",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+          "published": "2026-12-20T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.161,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[이슈+]한국수력원자력 외부 조달망 뚫렸다…임직원 1만6993명 정보 유출",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZ0U2WjBfNUFfdmJSOVVVbzFON1ZwZGJvb3ZoZ3pOZ0xYQlRLQUR4d1M3TktMcjhpOThNRHNYTnhhblZyRlRjbWNreEl6Mmt4akxteUw1NGRhb0ZVQ3ZPazV0cllGVHRjcU0wQnF0WQ?oc=5",
+          "published": "2026-12-20T14:23:07+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[이슈+]한국수력원자력 외부 조달망 뚫렸다…임직원 1만6993명 정보 유출",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZ1JMendRTksxMTc4M09pLXVfYkljQ0hSRFFBMWRDaEFnMTd4TEUxeWJUdTNTSWp0LTVEX0NMZnFlMjNWZlZNR3lWMjMtRDR0TFV6MWlNc2J6VTJQd1JfTzNxZlJ4UnI2eGs2aS13?oc=5",
+          "published": "2026-12-20T14:23:07+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.76,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 전·현직 1만7천명 정보 유출…전자조달 시스템 해킹",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SSk8xZThVSlRrTmgxSDY3Qld3Qm9UaXdLMW9WWV9MVkdnTW9DNS16N3o5Wmh5LXhWb0otd0dNOExpUXBkbTk1b1VRTQ?oc=5",
+          "published": "2026-12-20T10:56:20+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 전현직 1만 7000명 정보 샜다… 전자조달 시스템 ‘인증 허점’",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TaGNTUHBZSkFjOGNYdWlDdFByR2VoMEt4MDZVcEFGeUZ3VGpWN2FFYmU4cWJEdzZ5SkFaNnhSVTAxYzZqVjV3YkVBVEhHV1RGNm40bmpIamJNR3lpaGcxb3M2c1NicDZxVHc?oc=5",
+          "published": "2026-12-20T12:02:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.663,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Korea Hydro & Nuclear Power: Some Employee Data Leaked... Nuclear Plant Control Networks Unaffected, Isolated from External Networks",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MU25pbnQwWTM2QV9RMllaQldheDk3d1pwQ20tT1VaZ0F4eWJoMm5DSTRNSk5PdGMwOUFKdlpNYUFBSU9EVWpwRGt2R0Zoa3NfTjN0WUhvNW1pRFNiZTBjdm4zMUs?oc=5",
+          "published": "2026-12-20T10:50:22+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUTVxTkdJaGNpdjd6eFFKM3BKb25MaTVnV01RRFdtb21DWlpSdlFmYUtha3NtbGhRa3pkdGhBV3BmTXp6T21VM1FZckpjZEZRQmMtbENaV01VTWdPMU1HS1QzRHlQRi1yd3lGS0dNSmZQdGFsWUE?oc=5",
+          "published": "2026-12-20T11:25:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.636,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Personal info of KHNP employees leaked, but data on nuclear power plants secure",
+          "publisher": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VXzU5emlWWlRmZW1QaXc3VWRiYXRNdGNqUzNvUy1TOHdrdW4tX2h6R1llbFNMZ1FCZFdSUnRuQWNaRGl0Mi1jNy1od0xFLUl5LUlFZHRSRl9iQQ?oc=5",
+          "published": "2026-12-20T09:03:07+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "(LEAD) Personal info of KHNP employees leaked, but data on nuclear power plants secure",
+          "publisher": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tSENvSGJVRTFSd29yZTlQOFVUUEluR3cxT01zVDlhWFVvb3oyZGpRLV9NdVNDUGd0R3JkdWNpdnZ6U01Xc2pwcWRNemNZbVAxa1NtdVRkWnZqUQ?oc=5",
+          "published": "2026-12-20T11:04:36+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.622,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "3 Nuclear Power Stocks With Real SMR Projects Investors C...",
+          "publisher": "London School of Business and Research (LSBR)",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObksyLWR1ampicVhmLUNZYVNPSkt0ZUZOdGJDMFFKQUJVWjhDdmNrRjBSRUhpbmIyRXdxVGFMRjRhV1pNd0YyWG81N1FEOVZtVnk1WnpVVTdDNnVUOU8yelhZd2o0UXBWd3htaHFHTFBOT2h1aEZPYVI1MlJQMURHVkdLS2ZXQ2hSUDZ6aDJWak5oOVpm?oc=5",
+          "published": "2026-12-20T08:10:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "3 Nuclear Power Stocks With Real SMR Projects Investors Can Watch",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0J0c0NwbThzZ29VS092TGpoVWxkRFpsMEZtTC15azFOZkdPX2pOZVVGOHVUbFB2VkFNM3dPaVJROW9vd0kza2tjdHd5RE1nUDd6UlVfSmY2Ym5mUlhISHJ6eEhESlhWYTRuM1FHOHM3dlFWbS1pZkd4cE5COURIRTktektLckpzQlZ3OHFuWTlna0tVMnlF?oc=5",
+          "published": "2026-12-20T08:10:05+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.501,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Safe management of radioactive waste goes hand in hand with nuclear power plant safety.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXItYU1VSFBRS2l6elBSUzE3NkhiNXpTcWtqcVBEMkVqb1RHNGNVSk5KRVdPQTdxZlB6dm9pbnhjNzdCVnpTTWxLelJEUERxOVpOUjNZa2toVUpVcDVmZFJ4NHJXdVdrZnBuajN1V3Q0LThIUGNybGZjc2VPa1hjaUVTNFFkTllwSHl3WmxobGJUUjQ4Zm1saWEtMUNsdzB4c1gwaGFUMA?oc=5",
+          "published": "2026-12-20T02:11:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Safe management and handling of radioactive waste.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12TzItQk9HWTdHeUZBTDRhMHZibVBYQjUzR1hOc2Q5dWtmS29FVElURHVYV0pSaG9seWJFY0lIWU9mUHVVNEVoQ0lBYy1TSXhmaGdMMjlyTWg0SWE2RUczaGRJakZEZUJUT0tnRTVRTjdndVJDeFV6bA?oc=5",
+          "published": "2026-12-20T04:50:17+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.362,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한울원자력본부, 신한울2호기, 제2차 계획예방정비 돌입",
+          "publisher": "한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWlRVblNtWjk4emtxZWFEcDhRYTJQdVpPQVBMcUptOHdsYUdYc05XYk1DbzBvbnFoWGNkR2t4UEtTZ2YzSzlrSmtDRzRxaTFlcVNnTDNDLUlDT2ZjX1VycDdyOHR5ZDDSAWtBVV95cUxOQ2ZBWHdGS0pVeldwWDgtMGZ4UkhDZnA5b0tNaXRUWGxjN2s1LXRCci1BbThXRlVGMjRQSjZiTTZ6VzBTWVdobjlJa2Npb3MzaDJKWDBLNm9iRHMxcEhNdDhUek5XV3FzUm5kdw?oc=5",
+          "published": "2026-12-20T02:01:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 한울본부, 신한울2호기 제2차 계획예방정비 착수",
+          "publisher": "다경뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKZW83WmdjeTZkNUl2TlJyR0k3SkFnVmZGTFBrWWZaVGsydS1JVmhLRzlDNTJIMFBMaGhZN3RpaVlsUk5KYkE?oc=5",
+          "published": "2026-12-20T04:01:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.328,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "(News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
+          "publisher": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qY2VBMzdGZmZQbnRETXdLZy0wWU5OUmxOcWVwMjI3THhkaDZha20xTGxzcVBBaUlyTHh1bjVMUEZpam1WRTVkc19mVURFYU11ZXQtSkF6c0JzZw?oc=5",
+          "published": "2026-12-20T00:11:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "S. Korea on track to revive talks with US on nuclear-powered submarines, nuclear power program",
+          "publisher": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rek9CTzZhU19abXZtNlc2aGNhMDVsWDRteE91T1hrMEpTbm5NV2xtMFZ2UmNxenhBQWhsZTNjMWpwMFVxenk1TUhYYzNSdllQWXI2bzd0UQ?oc=5",
+          "published": "2026-12-20T02:02:32+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.246,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급망 진출 확대",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUnMyS1ZQZGZ4Qy02a1FkQ1drUVdtZXE1WGZvMWZMektKamFRZEI2UEdNaWFzdDNLZUZaN3Z2LVp1S09qckl4d3R5LV9ibmtfbjdqeWJQdlF0a0VkM2luQ1VLbXpzRzFzNmp5Y2pib20tUQ?oc=5",
+          "published": "2026-12-20T20:06:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.999,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[국제 경제 흐름 읽기] 英 국고 26억파운드 vs 삼성물산 참여 SGE 민간 14기⋯소형원전 '자금 조달' 3국 3색",
+          "publisher": "포커스온경제",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUVZBQnhPOExfQ1pSMkdiZWUzYV9wNGRXTlJYTzdaTktzUko5OUdrTkJkS1dFNzN1SU5kQnNjM0pWVXNVdTBpS0tXc3lKT25tMDVuaEFWRkdhTzdjeEJ3?oc=5",
+          "published": "2026-12-20T20:04:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.998,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "SMR 투자 전략 갈린 中·美·英…영국은 공공·민간 병행 전략",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzRlUDltb0ZoMEU2WTEwR1hKZExUN3NhcFpIa3oxcy1xX21EMmlqY0k0czdtZTZWR0JqY2h1dFdzRU1UYkZqMWp6eGZEWVVhTGNVaWYxWGZ4MTBTVVRBcTVyQUQ1UVZjQ3dyT3R1VXVHUWJNMUJTZk9tR05XY3VEQ2RB?oc=5",
+          "published": "2026-12-20T20:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.994,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqMHJRSjdSRjJkV0wzWE5jN0JjMzlNeUJEcHBiMy1lZWo1YjAwM3hKOHVKZzkweUN5dXZtOVd4b0tGU245RV9yOHcxdUdneUo0YllQb2hTR04wSmV5cmFqM3RCdW04d2EzSkxlWtIBckFVX3lxTE5DWVlLNV9jZC1fTkpJV1JpQ0lmUTNzejlHSU1tWUNEdDRiU0N2RlVjOWktNG82cGxPd2dEUmVuNS0ycE92enJScVd1RThRNkJFTU1yMUdMMzJOYlIzWGtDSl8xLXUzZVgyRTdhQnlsc0o4QQ?oc=5",
+          "published": "2026-12-20T18:41:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.939,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘26조 체코 원전’ 우여곡절 끝 최종계약…유럽시장 첫 수출",
+          "publisher": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uUG1fXzRLZlEwYjdBYklRWWJyQXFfeG9TVVctdkU5aENMdUFRNHNMSGJXQWtRVUFQSFdYQXlIc2tCakk0cHRZdnQzM1ZVM2kyLTFUdms2MTFhXzZmdWdDLUMwWkVMV2paMHZMN0xUTE5jNk1jMG43YmxTZw?oc=5",
+          "published": "2026-12-20T17:31:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.891,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How has the United Arab Emirates used solar and nuclear power to diversify its energy sources?",
+          "publisher": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmdoMkg2anRXdkx0VUxCaGRKS3VEZWl5Sng4RnktX1NfcmRUbWpSV2ZyUkVUTndSOWhPaHpFbUtQVmZwcDZWOHlETzdlUldBRGUxTzZYZHd0ak1Wd0tmMWNwWWNCOU9yZlhwNGRYU2dSdzEzOTdtMEFrWEUxYll0WEhkbnI2RFB0aVlHXzV4dVIzVzVzTm56YVFfMFJBM2lVbXVmc2duTjJ0b0EwMllhZjBGNTZnTHFxUTZiNDdOWjZNVVk2?oc=5",
+          "published": "2026-12-20T17:25:09+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.887,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "아마존, 美 비버밸리 원전에 SMR 12기 투자 추진",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfYTZuRTdSWkF1QVhjbU9fWFRyaG5sMjlWcXZBZDByUzRhbHRTbTBnU3lfbEpONE94S2x4RVBHemptcWdMY2xwcmxoS3k0dTQzRU9DaW1kcGQ1ZnVCY3ctTGtvc2o?oc=5",
+          "published": "2026-12-20T16:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.828,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Singapore enhances its nuclear power development capabilities.",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWm9LSktXczJDQ2ZkUjRnNDZURHNuSlRacUtlNERvV2ZFMVpLaGFWMXpvMjlOa2VzeVpCaGd1WTV6UFlfeklTQnJ1c29fYnlIandkTGwzbmhGYnJJeEJtRUgyNmJxZ2NaXzl5YWo3WDhXRkh0WFNXRC1WV25mbk9EOTFXcmY?oc=5",
+          "published": "2026-12-20T15:32:15+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.808,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China starts loading fuel into Sanmen 3, the first 1,250 MW CAP1000 reactor",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2RCTTF2ZmFZdTdpVmdNUnRncDhINTg1SU03RWVmN0Ewc19VejZTcV9uQ18wcUM0ZTZRQnFIRTRDenplekNWYVM3NENtUTc4Nm5oVVEycjcyZlktd2xrRlgtRndjMk45ZE9WTUFDVy1BUlhMM1Q1UzNVZ21rS1dpN3FBa2tidzZreW95ZkxQbkJVN3ktTEJyMjdn?oc=5",
+          "published": "2026-12-20T14:48:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.778,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "During the Texas deep freeze of 2021, a single frozen water line managed to silence one of South Texas Project’s two nuclear reactors, although federal auditors later confirmed the machine had shut down safely",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOei1MeHpFTEhFMkxfcXBOTXBaY2FjS01ncHpOQmhSTGlHTkw4dDZ3R3dVbVQwajE3eEk2bTlxX1ZVMFhPOGtMTHNNUEZBSkNSNkZDdThNWmlJa0hja2o5ZEVnYkNXNnZtaHg1dGFHb2QtUXZNNm8xZi1pVWVfbnUtZA?oc=5",
+          "published": "2026-12-20T14:40:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.772,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "At -452°F, China’s 1,148-foot accelerator could burn nuclear waste",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON19FQlFWUVdVdTdYcVRMNmd2dWVYUG9JRkNuYXlORVhhR3VwYzBvZHFPUEFCYW9MamtCWHZRanVQUjBReVJNWWlBT3g2dFN5bmZVQ2dfSnRsQXZ2RWtxUGJ2NW1aYVV5c2dHUERhU0NDT1prUXpaUWdwYTAwbmV5OTJkb0Rfd3RRYXRN?oc=5",
+          "published": "2026-12-20T14:33:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.767,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IEA: 76 New Nuclear Power Reactors Under Construction Worldwide",
+          "publisher": "صحيفة مال",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWmc2Vm4wdW5QcGl2b2xKRmk5UHNjMnBSWnJvcWh3Vm1fNWZSWWlLaS0wRWNoOVI0REZCQ1ZEazhvVmJnQUY2bGo0SG9Dcm1JRFdsZWRiN2JEcWo2ektpWDZ3emgtVGVTMGkwOFNqaVlZQlE5Sko4Z3o2cU5GYkUtUnNnSThPZDc1Qi03TGZjbEk?oc=5",
+          "published": "2026-12-20T14:30:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.765,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Uzbekistan taps German and Japanese expertise for nuclear power development",
+          "publisher": "Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01JVmtjdmFNdWZPVzczYXFHWU85d0xKSHJyVFJpRlNfZk53aVI3aHl6aVE4MFlZUGppUVpaN3VrR2hKSjJMTW9yVzc5UmtnZHRBNEI1NHpQc01xVlhqUDJBSkNSaVJWeHAxWEtBU1NLOWZDTkVnaXdIMDF3WXI5S3BCci1HeXFEeE1CRXhqekdXZUUtR3V5RHc5XzJ2bl9YcVhVam4tenZqQUF4NXfSAa4BQVVfeXFMUE0wRXpGaTFkMUh3VjdOYi15anZBVlROZXRzdlNNbzdTb3lPblAyMEdkVkprTHp6ZmxQSnFWQjd6dUFoVFluQlEyWGdoMVhrd2JMZ3lTYzFucUJ0MDJaRUxnOEpMWGwtWmUzUmhDSllzOHlya1E4QW0wTFFnaXp0M1RpZEpjNG5nMWZCN1RvV3Q1VUtZaDczVGY4a0ZuMDhoLXdaZTh3R18xMXFQQS13?oc=5",
+          "published": "2026-12-20T14:28:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.764,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China begins commissioning first 1.25 GW CAP1000 nuclear reactor",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRkJXWUlFaDBRWE9TVTJ3dXZBWks0ZjVqTG5wcDdFc2FVVkNpd21JdmhEZUstNkpZR0tFTENQanY4cUVBMHA1VDlxNVhFaEpfbkdQc2xHTHAwdFhkU3dmdVRyUVFIcnppdnlDb1gyMUVUNHJfN0Q3cUtuS28tYzQ?oc=5",
+          "published": "2026-12-20T13:20:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.716,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 92
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 59,
+      "kept": 28
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 41,
+      "kept": 30
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 167,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}
