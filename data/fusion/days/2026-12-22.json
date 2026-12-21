@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T23:05:01+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer explores pilot plant siting with Colorado utility",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/",
+          "published": "2026-12-21T13:05:46+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.584,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 산업 생태계 조성 방안은…전남광주시, 인공태양 포럼",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BNnJ5SWV2Wlh6dC0zWmtwRFNFWUx3RjdFWVMtUXZMUmM1aGxrLXFHMHBxXzFnN1ZFNmVINi1NaHRZZkY1VjRHZnhQbEFoUFFkVWVMbm5UVloybjNtZ0Nz?oc=5",
+          "published": "2026-12-21T07:35:25+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주통합특별시, 인공태양 포럼서 핵융합 산업 생태계 모색",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RSUc0UmNhcUpNNThmc1ltSDhnTTAyNE1RcGRFWDZLeW1zVDlKUXBqVFpwSy0wNmphYW1GRXF1eWVkLTdhS2h6Y0lsT1Z3S1pxTWp2YkswbzV4Si0xTDRYNWt0QU4zbDRRREF4aEtR?oc=5",
+          "published": "2026-12-21T07:41:35+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "전남광주시, ‘인공태양 포럼’ 개최…핵융합 산업 생태계 조성 시동",
+          "publisher": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE05cU1JaDM2T19pVFpHeHhXM21UMFBPMkZXRjBPMmhQdzRHZFRWVkF6NHU3WjNhQm03WHhpRDI1S3RRZw?oc=5",
+          "published": "2026-12-21T12:20:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 2.552,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer Athena: plans for a laser fusion power plant",
+          "publisher": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNandvNThrVk1zekFTRFU1RUpySU5XYnZpUE9tZWRHMndfVmlCV1h4N2FWcUFyZVl3TFROc1p4U2xncm5SU3J3eEtYQmZFaVdlNEJCNkNZck5JNkFWcEhhYTJqT0ZKQWwybnRkVE5fY0Q3QXdibnpLa1hRUUdXNkxxS2FLUXFrRVVSbEt0cmF6STVzQ29OLUpkUjI4X1duT21zQ2loRmlwQnFFc1FHOFk4S21lN21TdFdkTU54VlpR?oc=5",
+          "published": "2026-12-21T22:14:25+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.965,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "레이저 핵융합 초당 10회…원자로 내벽은 견딜까",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10d0UxTW9NREsycEpqazkzM1g1dE5fVHJfTFBDblBFdlYyMXdDMDZGeGY5eXBpRzVzckFkZ0ZyRGhMRW1QTHV5cUh6VDlHR3VvWG16MlFNa1EyZUkzX2wxcFcyLXU?oc=5",
+          "published": "2026-12-21T22:11:27+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.963,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Deal Gives TAE Technologies New Capital to Pursue Development",
+          "publisher": "Orange County Business Journal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFBHYzA4Q0trQ2hYdjRVTDNpVkF3ZTZDMXN1aFZ4TG9FcEM5STNUQ1p5Q0FGMzNiV2pZOHBSOG9VS1VLOENobjc5QnMyelk5cDkzb0tnNEFyZVU5cU1tcnluMXZBWVc3RG40ek5COFRPdFBOa01RNi1aZXlpekJpcjhrd1Jnb0t4anJoWF9VWHhiZDhCbVREVHZXYUpJRGNjUU9VLUdTa1cwTjg?oc=5",
+          "published": "2026-12-21T17:30:55+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.768,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
+          "publisher": "SingularityHub",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEZKam1xUFN2ZUk3cXlhMEdCdFhUVUJnYzJxZjJvUFlqUUlucUtKMnpXTl9QVk1uLV9pNW0xZENUUGVBeno5NS1QNEdfckV3SVN4TFE0Ti0tUXJWYXQ3a2RHdkVtdVJRUWc0Ql9IQ3A3a2NnOEd3NjhaWnp5ODVHbU13a2NvTFZQSjRyYy0yOGhhNWpHUVd6QW5DT0lDWW9ndm5YSzlDNnlMWEd1V2Y4?oc=5",
+          "published": "2026-12-21T15:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.663,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주통합특별, 나주 인공태양 연구시설 발판 삼아 핵융합 산업 육성 본격화",
+          "publisher": "시사의창",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Gc3Q5cHlWd3NrM2ZrN3NLcmFHY0Z1TmRVOFhtTGFTZHNiNEc3ejNLS1FTajhzTmU4eHJSVmlNNTU4YWUzdjRtWGp4REtXV0dRZmIxVQ?oc=5",
+          "published": "2026-12-21T14:06:16+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.626,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시, '1조 4천813억 원 투입'... 핵융합 거점 도약",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLekZXQ3N2Sk5wUmZuaXJrNnBNTUxvUVZ4NEFoOWNkaE80SkNLbHR6UzlRdlN4U2FZRTQxUkpfTTFyY1hCZ19Tdmp3WldZVWVRYUZxZjlDQjBFMUZsVFRsMG01VU02UGp5eVJyUUFORUXSAXRBVV95cUxQWWFLTUY0eEdaZ0w3U2xKTUtKeXF5dFlXdHAwU3loakc1dWtkSXNHaGlXLTV0T2dDTkJJRElVZ2pTdUhUcnlscU1YOFRKQjg1Rk5ieWJaMHVHTHVOOEt1ZlVubkg1d25Fb0hiQVk3MEZYZzlhZw?oc=5",
+          "published": "2026-12-21T13:20:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.594,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "10조 경제효과 인공태양...\"핵심소재·일자리 선점하라\"",
+          "publisher": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96b1VzelR5bFVubk9vS1VtZjdGNmtYLXRxNV9vMWxKWFc5azhmYmd2MF9BcHduNzhVaVo3ZmJkb2F6WWZwcnlucnhZbmFaWXo5Zm95ajczLVIzeUZkT0k0Yw?oc=5",
+          "published": "2026-12-21T12:14:32+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.548,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "‘2026 전남광주 인공태양 포럼’ 개최…미래 에너지 산업 육성 방향 모색",
+          "publisher": "온라인더뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5IMksxNkZqY1UyZ2FCVTJWa2NyOUw3eDA4Y0swVU4wMDlNMU92UGdZaElZVkw0MWxObUhLRHo1bVBLX0dtQmRj?oc=5",
+          "published": "2026-12-21T10:23:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.471,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Niti Aayog Proposes 150 MW Fusion Plant by 2035",
+          "publisher": "Construction World",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejVpcVR6QkhjeHdxTk80aHBfU3dtNGNLOXdRRHdfeFVWLW82cEVWYURwd3pBMkM1SFFFemZKN3NvYjVld3V4ZGlRQkNjUzdLZGk4TERKcGJBUHVrUGdRVkxpSG5ZQzQ3M291bDlONm9HWUNiTmRydVpRLWU3Z3hUUFRzNzI3TGFiRi1qQ3o5cDR2dHZGd2xtOURjamFZSGprTi1xcW5yUFdNSU00TlpaYWtjV0pqa1o3RHBWWA?oc=5",
+          "published": "2026-12-21T08:44:58+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.403,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 지역 첨단산업과 연계 모색",
+          "publisher": "전남인터넷신문",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUUkxNYUtCWkN4RDJfXy1rMkpPcU1YQkFBYkhfWkxBNjBEdDR2NFZkeDFLZ2xMRy1ocDhROWVoLWk4cnlqYjlWTFRVREd3eVZWYktReFNPeWxiOF9P?oc=5",
+          "published": "2026-12-21T08:32:32+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.394,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설 1조4813억원 투입…전남광주, 핵융합 산업 육성 동력 확보",
+          "publisher": "글로벌경제신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYUx2QVRSYjV6TDNWOVU4VlVVbkQ5ZmZUYUkyQTloRV84cTQ3dVdJSWdHN3paZGJMR1Z4c085Qng5ODZILWtpYnZrYU90OFg0eGNiLVJBRkdab1U3YTJvbklfRkljNkVNajhQR9IBcEFVX3lxTE9UZGJzMFJfNUt4OENEZlNBd3dqdm82V0lnR3BFYjdmcTR1aVBrRzRMdWRiM0dFS2tZNUJzd0M0eGVyeTRPUE1kY0l4cWtGdTE3aTYwUU5lSURIN2Y0Ukk4emVyQ1hzNnk3ZnBvZFRiR20?oc=5",
+          "published": "2026-12-21T08:06:04+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.376,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시, 핵융합 산업 생태계 조성 사업 본격화",
+          "publisher": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5abnFYQm9JZy1nTjE0SHpHVHp4SnJHaDA2SnpuNHBJbE5tOWNOX09SNGZJOUh5ZzhqYTg0ZkRFdUpqejdOeUpJaDhHRFdhSjdsM0VtWnNkSl8yU2PSAVZBVV95cUxOMmlicTFIM0s5RUFxMHZLMmdpVTZqM3VhcEhjZ2dvLTlpWTlmeHN2aTZkZmk4QmFIY01sVnhVYXBnR18wZDk4N3pfeDBCc2VBLS1xWDFGUQ?oc=5",
+          "published": "2026-12-21T08:01:56+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.373,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 반도체·AI 연계 방안 모색",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDeGc1NWNJTXVwU0FVZkVvQmgxWEJQR0EyajdLN0JMUXhpQlhFalk4MV9JLTZHbkZUUGhGQndjZ2ZRMFJTaGRKUWszMXREMFVtWlpuS0IySF9RcUMtcUtzUNIBeEFVX3lxTE43TTlzMC1DSXBqeG9tR0VZY0NQd2hLMkRUMmY2Q3hGbWUyOGNVNExXUUNGcHVxbmlGV2h6bWdNX3RyTVl6U3pScWNGeWNZbTBIUGFsWi00b3VVRzg0T01ZVHJlaVl4bnRLNjhJamNoMnFTMTJQM0JIZg?oc=5",
+          "published": "2026-12-21T07:52:26+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.366,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "1조 4,813억 원 '인공태양' 나주에…전남광주, 반도체·AI와 핵융합 생태계 묶는다",
+          "publisher": "유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fdUdGLUxMQXFwemJILUNjelowTUFJc3I1aGNYLUxBTXRaUjZJSmRtNUxzV3B4S2d3SkNDMUFIbXo0R2tGWGhDUkl6aWFWSVR4REVr?oc=5",
+          "published": "2026-12-21T07:46:20+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.362,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시 '인공태양 포럼' 개최…1조4813억 핵융합 산업 육성 본격화",
+          "publisher": "프레시안",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQWG8tbldtajdWS0Fkb2ZNaWFxZTl4ZUhEUFlBQnU1T3JOVnRQNGlhdmhWVmszS0loMUFrUTBnM2ZsZmtYUjFIQ0NvSkhTYTFoM0RGZUNNZHBaMElLOEhTNi1KMUI3UVlFVUlB?oc=5",
+          "published": "2026-12-21T07:16:55+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.342,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주통합특별시, 핵융합 산업 생태계 조성 방안 모색:경찰연합신문",
+          "publisher": "경찰연합신문",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nR0d0VXY3UHFEN19NV1NzX1haODRwOW81bVU5V0VfaW1fQzNQMDVGMzQxMHZyQzcxb3F0T1dnQzEyR2NWN1U5RXNRc3hUcnlM0gFsQVVfeXFMT3NkVy1kNmVpaFN5TUZjN3hQb29jRDVrY0dnYUc1WTRmNlhEWEpveDlCdDJENWhMU01NY3F0S2dVUnlzUGlyWXh6aGhONkNlMHhTa28wN3k3ZlhKU3pCdzZSVGhDbDhmcUEyaWtt?oc=5",
+          "published": "2026-12-21T06:51:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.324,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "오영국 핵융합연 원장(사진 왼쪽)과 이창욱 삼성물산 ES 사업부장(부사장).",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxPaWg3dFN1dFFhOHkyVFdFSjV0WWpVT2I1WkxDaHRkNUt1dkdXcURXOGRGY1hoQjdHdk9OMXV5MXNOQlFmVE1YUkZEYlFQU1ZZSnlTcW1oNzlGaUhQX3lVM05VZjJNdkNUZ3RkcnZqZ0ppbUwtY1ZOaXN6OUU2cG1ZSC1OaXo5WURnZE5OUzRNZzl3Wnh5S0ExWU0yajNRcEFJSGxhWXB2S2FWMHFxOTVRV3oxWnJSTUNINzBSTWNwSENXZVY1VjR2TGNVZ2dWNzlnRXMxNVRsSzc3UTNpRVlQcGMzcm9pSTYwWktxUFplY0Z5NW0xUkJJWkEzR2VVRUkzWDQySC1kS3FXa0d1cDhaNjZOSENlSHVsVHpEMjhOTUlTRUdoUHlDenphcmQ5dzdGRjdHOVVWak0tUzhjVmtQcWZkWjhNR3pydFpnUTd3Tl9wVlk2QW4yNmlHaV9qOERibkJSelRvcm1sUWJYbjExNnRqV1k5SXJocWJ5aTlFWGlzWTdXRDFFVW5SSXRQT1NlbGs1RHBYTF8xSHhVdUJaY3lraVBMb2tyUDdzakFDcmdJVGNBU2ZWUjRuR1V1cWtZVnZfTi1Vc1otdkt1cDZVN1puOGVSeFNQS0xFc1dBa040djRVZ0tWNUlVWFNlN2c4Rnp3UC15Nks0Skw3Q0NpeWxxMVhURjVOcmYwYWgwNjduRzlXal9ZandkSlVnR25fYlZGbGktTDU2czQzVXV2RUphSXBNTUpnaDV0R2ZaQTBsY0JBeHdXTF9KRUN3VlRseW4yS1ZDT1JIb21DbXRaUGw4THFHb2NIbmtLQS1HdGFjajBTTnpaSjRmd0ZYRFBHaEktaUFBMEVsdUhPbzFPT3hERkl0UVlabk5HS1dZM3RvSlBGX2pRMnBXVTJybEhyenJIOUNJY0czbXVUdzVFLUdIdkhFLTJrSXlTbE9JNmJkVVM2Z1JGT0hYNGdzSzFYREhBb0k4Tmt2Ty1lLVlFMU1lZlQzV0tFZWdMSDlNbTBNUVc4dkE1R3NhdG5qMzIyUWNUVkg5MFBValFzaW1MSEx3a1VSWVVIcDlLaU42ZzZuQTNkU1FBN0JuYS1XcE4xM3FnbzFjUTFKUjlTVi1TUEhyMWMzUHhMQ2huVmdtWkd0M3ZUN1VNTENNb24zLW5sREZEYnM0SVNHdw?oc=5",
+          "published": "2026-12-21T05:10:24+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.254,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Innovation Blueprint at UWindsor Fusion Reactor & MakerSpace",
+          "publisher": "windsor news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMlZhUGtvSmFmUDhpYkhZOXhjbUdZeHZqUXRMazR3UWY0LXFrQjdBRFJRaEgzZzhscDc0UURvbzRNSjVxclJRcF8xTEJfQlg1NG5ubmhWZ3pOTmtwNlpaZWtpMkxGN0lrWE1XM3QtZEtQOGVTMmtTdGtWVEl0Zk1XX0VFOFFaMU1sV2lOY3pHRFRkQQ?oc=5",
+          "published": "2026-12-21T02:50:41+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.157,
+      "id": 19
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 23,
+      "kept": 16
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 27,
+      "kept": 5
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

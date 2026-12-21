@@ -1,0 +1,947 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T23:04:59+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이돈국 월성원자력본부장 취임…\"안전 최우선으로\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tV0JZQlpaaldyYUtaaV9TeXA0dkNTWkJXUTl1SExkRDVESENOUUFYRENJdmxIakhXSDI4UjJFaEZ2SjY2dDI3WTcyOXlWM0NFMzJ1YVdSQkRPeFHSAWBBVV95cUxQaHJYdkN5QU1Jd0pXWmRFRlZWMEJ4WXhIQkw1VlZ0UGNDMXJOUVB4Y0t6X0dJLVhlSGYyLWxadThBa29ma2s4ZERsYTg1bGh2RHpLSGx2U2NWQTNMMmhUYlE?oc=5",
+          "published": "2026-12-21T08:22:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 이돈국 신임본부장 취임",
+          "publisher": "경주신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKWUlrc2JXV3V4alVULW03YzF4cmpTZHZvX3BKVWlqVHNDVlBZdzZvdklMSGl3eUtTYi1KdGN4MmpLcDB5b0JuYmdRMlFtTExPc2JLSmhmb29tQQ?oc=5",
+          "published": "2026-12-21T08:24:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이돈국 월성원자력본부장 \"안전 최우선, 지역사회 소통\"",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TazVsYTJVNVcwMUVpdmFHUGpxYlM3dzVVRDNNZUJEeUlCTFdveVg5aTJSbjV4b3VXRmpJNVJ0RHNzVjlTY3NtTC0tZ0R3clBvOFZwbk5Jb0FJTEp4S3A5RnFhaXNaeThaUndrUlFWbkxoTThsRldUNdIBeEFVX3lxTE5TazVsYTJVNVcwMUVpdmFHUGpxYlM3dzVVRDNNZUJEeUlCTFdveVg5aTJSbjV4b3VXRmpJNVJ0RHNzVjlTY3NtTC0tZ0R3clBvOFZwbk5Jb0FJTEp4S3A5RnFhaXNaeThaUndrUlFWbkxoTThsRldUNQ?oc=5",
+          "published": "2026-12-21T08:50:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부, 34대 이돈국 본부장 취임…‘안전 최우선 경영 최선’",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcXlQaUNoTjRNeFFPOGdXcTVlYzc0SFNHQ1I1SkR0V1hoWTdHdzVfeDIwRWxyeHNuc0QxQzFKVU90OUtQNDFOUW9iUlRWNlJHOWJ3b1BtU3gyTUttMVVwLU5UcndJeGRhZUZDMtIBcEFVX3lxTFBBSUFMWUV6QlJVc0pMd1U1MFBHTHdmdG1tVjJIRUFLblJ0bzBiWE5DOUF4dV9uZUk5QXJRaGJhZ0lWZ0VxVUR1Vkh6QzVTNnBRZnNQdTM0blNBOTlYV3AwU0VhM2c2eEQtRHFXY0NPYjA?oc=5",
+          "published": "2026-12-21T12:21:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이돈국 월성원자력본부장 취임 “안전 최우선 현장 중심 경영”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLalQxTWRKVl9MejIwdTdZYmZsbGFnR1dDN0RScVpLZUZWblluV1g4aVJ2NTVMVTBUeE5GTVNsaEY5Ti1wZldZMDhPMmQteDZaNHMwd0pxZzRFTTYyRzV5d2tGaXcydw?oc=5",
+          "published": "2026-12-21T22:09:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.961,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 8년 연속 공정채용 우수기관 인증",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQaVd4T0lnSWwyT01hNkRCblZ3NWU3TjNONHc1UDN3WnowZnNJR29QM3laYTl6ODRiNmV3VjNUOTh0TzQ1TzZsYVlDdzNMWVJINm1fTDBJdzlqdUtUbjB5UnljSnNhaWIyZlU5UNIBcEFVX3lxTE5TVURqRXlKYmxVaDJ1SkVqY2RnOGkwVEdENE5oeXlHYXlDVy1pcWNHaE50R04xSzhjT2kxS1BwSE1sU2Q3ZDNJSGNfalRYTmsycHdnYWczU2VYT3l6UXJyeUJxS0JyVDdGRTZhZGcyUWk?oc=5",
+          "published": "2026-12-21T05:07:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 8년 연속 ‘공정채용 우수기관 인증’ 획득",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXTTRGLXNVaWtXenJveHBRQUdhTno3Y1hMM3hMR3lSMXFDOHBnWnVaRkNYM3IyQ2JTTm5xRnN2SEFJcHhIZEVBSTB5R1RueEs5S3fSAVNBVV95cUxQaU5ucGlHSnFOS2hfQ1kxdDZENGluVmxtVWR5NE9KNFFDN0NnaURnR1RSR3ZJZFhWenJmd056RFdRcDVoRVBDZGZkR2FDbFBGcUVaSQ?oc=5",
+          "published": "2026-12-21T05:26:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 공정채용 우수기관 인증 8년 연속 획득",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVjQxWVBGU0RVTFB2RGpNeXFRWFNSQ0kwcjJwNG5iQkRicmJPX05FaEtPRjRXTHd6Z3NzWm53SjFpUGh3OEhCVjBObGdjeDB1V1pHSmZQZXNmQ0owY3V5VXFZUVlKcGRGbjFKdnYzd2c?oc=5",
+          "published": "2026-12-21T05:36:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 8년 연속 공정채용 우수기관 인증…청렴도 1등급",
+          "publisher": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nWDdxbHJkTng3bE9FMTl5Sng1UmJLdUdaSV9XdlVKZjNkY1ZyajJEVmZmVERqelJOM3hoaEtCUHNZY3JYSUhUNmllX1dIRS1hdXpXay1RLWpka0xVWVRHS2tXaw?oc=5",
+          "published": "2026-12-21T06:27:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 8년 연속 ‘공정채용’ 인증… AI 부정행위까지 정조준",
+          "publisher": "산업인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnOTNRTG9sYjVvY28yTTBlT2FLU1htVTJHSXJiWFVIR0hzM2NERE0xc1hwbFZjUkRVTERIRXNTRUhoTjRPRlNZSllZcjZjRF9DdmVwX19FNHhxQ2Y5bGZSRnR1TXRfVHp6V3YtR1J3?oc=5",
+          "published": "2026-12-21T16:41:51+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 8년 연속 '공정채용 우수기관 인증' 획득",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JSDc3MGRMRVo1RzZkRkdWR1FfZHBIR3JvNFlzTWJoYWt3SG9tOEpGQ0xPcFNDamZ5ZmZfMmM4YjBra2NiZzFaZDVvdjhGQm1WR1d4S3BzNERlTFEzbmlrblo5LTVndTc3UVE?oc=5",
+          "published": "2026-12-21T19:08:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.836,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vistra signs 20-year Amazon nuclear power agreement",
+          "publisher": "grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDM3Z1JGb1RnaFM0NEtuc0Zyb3c0aURPT2lqQTc3RGZ5WGZVSXJZTnFGTXBaYmtjZDlHQV9JWjA3dVNvX2FjNHh6Zm9HbjZoM0tpSG92dG52NTBZNTQtd0ViZnl5bUptZlAtblVQTnNBVjkzUzFYTVZEZEF1VG9JZ1o0VGtoOThxY1pmN1VR?oc=5",
+          "published": "2026-12-21T10:15:05+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vistra rises on Amazon nuclear power agreement and SMR development plans",
+          "publisher": "Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUtySzJHVWhreU1Rc0F0dS1Eay15SHg1NjF3dlUwcVgxYnZZZlFMV0wxb2dCVjBIV1VCNEZKS1lfUnQ4c1h0emdnbE04V1NPc1ktVzdxX3VSYlJBeXNFTzZRZVFTVV9fTDUtMlhHY0VfQnl1cE1CbFV2aDRqZGNqeVNSa3pYYU1UWkROaHhXNDhRZ1RtellZbDhSUWxQN2FTaEpFc2xzTGU?oc=5",
+          "published": "2026-12-21T16:19:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+          "publisher": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkVScGxGZGtnR0RBcFRIUk9TRTRPNWFBSkxtdThIbWNKNkNYSk9fNUJHb2szekNXUW1TWWlTTGRxcm85cUVWblc0N1U2ckM5SVN1WlRjVFpmcHNYWDVqRVcwQkp1Nm5NR2JmR1ExYzY3NXpVRG1hRWpiZUtON0x1ZjJ3SzktV09ndGxoYmIwQkliYjljaC13X00yckJFbzVONElqR1k0ZXRleHpiNExkTW1RdE9EQl9qMmNr?oc=5",
+          "published": "2026-12-21T17:30:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Amazon Signs a 20-Year Deal for Power From Vistra's Pennsylvania Nuclear Plant",
+          "publisher": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnB2Tm0xVkI1SkZJOEZCcV9ycjZtZGJ6RkRtLWMwZzRsdV8yQTRQaEtKU0JNY3NqdTdMYXEzbkFoUWxMa25UT2dDTnFHQUZmaHV6VGRZWmtYcUJkZEVfN1VmMU5CZDhIRDFQZVYzcF9FZkY3RTdDS3A0cUhEOGppTUxR?oc=5",
+          "published": "2026-12-21T18:13:23+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.798,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이돈국 제34대 한수원 월성원자력본부장 취임",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwaWNCVmtZd3dzQ1NXSHZSb0tFNWlLdkdYcnk0UXlfNFdHYW1kZTdxTktVZG5FRVg0Sk9pX0ltUGtBR0JvN1RrUzdiWjIzV3N1eDNxV094NVR6eXlETkNZ?oc=5",
+          "published": "2026-12-21T08:27:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 수장에 이돈국 본부장 취임",
+          "publisher": "글로벌경제신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZEVwVGNlR2xaUmtQcGJsclR5SVYzYThlUWhsMW01eDFTVy1kZmtTOFJzOFB1cVpDTVhrMjA0MWFweXRmZnFhSDM3SzBWOEhOZzVJSjJWVU52RDd1dzlRZlhlZjFfR2p5cmFfONIBcEFVX3lxTE16TlNqNHp4d29PY2hYc3JwVUF0Y1FTODVmQ2tqX0R3VFo3elpIekYtQlZBb2Fqc000emN1WU9laF9LUTlRN19jOTlkU1poWkhmWTZ5UDljYXJMTXg1VFFsYjd6bGdlUnZtLUV3b0t4UTk?oc=5",
+          "published": "2026-12-21T08:32:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이돈국 제34대 월성원자력본부장 취임…안전·기술혁신·지역 상생 강조",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pTnAtWkZjZHd6OFpCdnZBQTZGaDNHeVh1ajJlRTJ1Ynh6T2l6SGZudnZSb2RKTWZLeUw0VHF4WHBYdFdLaDNuNmdXVjlIT2xUaDFOZjNUUzBJOEFJdUtLM1VTNU9nbDYzcFNxd1RnOFZodw?oc=5",
+          "published": "2026-12-21T08:44:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 이돈국 본부장 취임",
+          "publisher": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Yk5GdlhnV1ZJRXY0RFNfdXhwWEItNDVvRG8wX1BWMG9CRHp4OUZWaDFQd2M4WkVGNUVyN2FKMmd2VkZKZjZhaU9pSlNBNk1BNk5FWDg2bWxiVC1tR3ZEMDl5U1RnRzlLLVlj?oc=5",
+          "published": "2026-12-21T08:45:42+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 이돈국 본부장 취임",
+          "publisher": "코리아투데이뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uejNkVjQzT0pNTExXWUtwemJhYzNsNHJ6R2Yxby1IRlZPU3F5X3JtTzJodWM1WUMtOEt1aGJlTTRmQWdoSVNj?oc=5",
+          "published": "2026-12-21T10:39:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 이돈국 본부장 취임",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9peVlSRkliS0ZJZy1IN3I0bXNsejVCMU1QX1l0QnRmY2pEZklRUE8yS3NhTlgwc0VmWXdkRC1YWVphYVFOUEE3WWV2bm9SUVNkOXg0ZjA2ZlU?oc=5",
+          "published": "2026-12-21T14:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 월성원자력본부, 신임 이돈국 본부장 취임",
+          "publisher": "프레시안",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UTUpVRldyQ2Z4SmV0Qzc5aWhNeVRtcHA1Q21CM2RsbTBiQnh2SVR5X19Wc2hpMzBsUk85VW80Z3JNNlB2MVpSNFNKSXRMdV9DVm1NZVc1eUJ1UG90Z2FlZFY3Uko2U01kQV9Z?oc=5",
+          "published": "2026-12-21T14:59:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원전, ‘제34대 이돈국 본부장’ 취임",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FV2p5cEV5bDVZdnp4b2FNVFU3bTBnWmd3d25Rb2VEQlBMdzdPU1hTd2NMY19sSHhtSnYxQVQ5MU9yWDd6Y1R3RGJwenJrbGx0SXZoZGdpT2RPbGoyUTBPYW1meGlreG9C?oc=5",
+          "published": "2026-12-21T17:43:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[포커스인] 월성원자력본부, 제34대 이돈국 본부장 취임",
+          "publisher": "포커스데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1RG5GYUNvV2hyalN2SS1IMDE5S09TLWpVWXo5NFdwaUk2RnZhSklWTEVFU1RITUdJMTZVTl9LR2JfRllLaVBsODZmRWt2TzNLSFAyZGF3cG0tbVVMOUtmeUFlZ0FJUQ?oc=5",
+          "published": "2026-12-21T18:00:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.788,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZS1aeXNQb085elhJUWdtaTFiY0JDYkVPQ0NoeWlFUEZfUFB2QkhmRk15cHpGSDV1SXRXQUVGUlpNVGNGd2puMW1xZkRWWjJBbkV6c1JoZ1R3NUpMQ2txSVItV0hwVUZVYjJyckQxaDQ2S0xaODB3SWFlZnRrR0h1dTkxS0lDb3Q2b05ndkVKUEhSRmFtaS1tVDkyZ0ZOT2hLWi1pOWZPbTBlWE9YMHRvdm55cGpNRU9hUlVmeFhMRnZPSFNXZjdUeERiVC1HYm15OS1nTHJVQlRQQmZGbnpYbENla29Vdkx1bEE3TTFlRFpuWVJFbVZKSjlCbk5zN3Vobm9BdzVZNHNPaFBWOVR6Ym5YQnFhbzVSVV9QbDRsTTZYZ3M?oc=5",
+          "published": "2026-12-21T01:13:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…디지털 재난 대응 역량 인정",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiOVFORVo4Mll1Q3EyMGIwRHdGaWI5VExjR29NOXNGQmRFejZfVEhBQjBlcGw5eGtRT2V6VExaSEUwbnUwUlVfdS1QaXZEYmNUSE9PMk1xcGRoZ9IBWEFVX3lxTFBnM1FjZU1nRWRoZXNweU9SM1NCVG02aHpzUmlQeXZQaDdnT3I4eGhDdFMtaU44VkpjSkc3QU44YXppR0dHT09ZV1k1MldnQlVmMHRXV2ZCcmI?oc=5",
+          "published": "2026-12-21T01:14:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 ‘위기관리 매뉴얼 경진대회’ 대통령상 수상",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mbkpMaWJ4eXN1Yjd6a250TF9vWnlYT19WMHFpeTRWN0N4aEZ1UFlWOU0yZXhDZWRnaE9ZTXRTcnl6VmdPVnJqTlU5c2stTGRJRHB6dmljQmZHSXdVTEJPRXN4RHFBZmlIMG5aZw?oc=5",
+          "published": "2026-12-21T01:20:49+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상… ‘디지털 블랙아웃’ 대비 주목",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zdlU2TzBRUm0zOWFWZ1pkUUhFdTVha0FMR3Jqa2dlcTdSUHlYcE11Q2JTbDYtcTlLUlZIaEFHcExXSS15MXpzLXVZSllDUW1VMG9MQkNvbHljalRIRWp1Uk9DRDdidWJUX3FaYUpNdnI?oc=5",
+          "published": "2026-12-21T01:36:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…정보시스템 재난 대응 역량 인정",
+          "publisher": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QNGx5d2lmNklCRWp1Y3NyYlN5eWFJRGxyRHZUbDlvMElxZ0hOSDU2RmJldjlvTVltZ3MtRm0yQUV3OVhHLXNiR1RBUTlRQy1rbWVQWWJCVUV6WVI5WmJWbGh3dWNxT0d1MHE0SWozTdIBckFVX3lxTE5jS3c4YWloTFZPT0h1YUhOby1LazBGNnJheG45NlMteXhyNlVibHUyMHNQTGhUZVVpX0RyNmZvVFBhbXNoRllVdVhDOEc3dGIyb0RuaWRfZFlwS01uZTh4TzVRcWtqWHhRSnYxbFlxWXlodw?oc=5",
+          "published": "2026-12-21T03:50:09+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 행안부 위기관리 매뉴얼 경진대회서 대통령상",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11Ym9vd0h6Tjl0VGlmazJMVTJTTzV2YzBZSWxtNDFrR1l1clo5bHlGa0hWbDdoaEVobXBSNDVPWXB0RjFhM1pDRC1Pb1FEeWdsV3ZPVkxTS01yNm5ab3NSaXE0eVFKYmJENFo3dmhPZw?oc=5",
+          "published": "2026-12-21T04:30:31+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SQUhRb01CZFk1RUdZNVNNQUNEQVhMYXJhc2RISWZfT2dSUm5fOVBObEh2VHdLdURJSjdidmlRdUFhbXRuT3FfV1RqRDRQMS1Ga1BhVG40WGNLQQ?oc=5",
+          "published": "2026-12-21T05:02:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfLUdhcVlaZnFIa1gwbGNlY09tbzJxbHJmcC15ZVNBZkFsSWl0MmtTMXppdzRlRW8xSDR5UjBKcE4zQXB0QVZEV1pUZlVyVXBhN1BQZWFTOXFxREZoaUtPVFNiTGpuVG1IMVE?oc=5",
+          "published": "2026-12-21T05:36:06+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, '위기관리 매뉴얼 우수사례 경진대회' 대통령상 수상",
+          "publisher": "뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3YzJscEt2TjRMZ09CcExkN25YVl9IVm1sQWJxdW1sUlVENWpBcUI2NnBTOU9Tdkc2NnRERWE3SXdwblZORjhrdndfN05maEhZOGtPM01NeGNoYmZDQVZQS285Zk92YklPYmc?oc=5",
+          "published": "2026-12-21T05:53:43+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…정보시스템 재난 대응 인정",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sX1p5bGRjRm9OOUtpeXdrTkd5S0NQR1dvZzhMVEZOQngzU0NGTjJ1T1Q1N01rb1lROXVUcTFPV25vT2RyeGY3VHFOWC1pQVZ1MDdnandYREVTQQ?oc=5",
+          "published": "2026-12-21T06:14:08+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상···디지털 재난 대응역량 입증",
+          "publisher": "이넷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJeVEtblFGQ3ZSanZ5Z1VycTBTMnNjN3ZBeGl0ekFfOHczY3NncXZPdzlPejlXZzRBLXgzOGNhblNtY2h4NWNRbGIwRHVJQU9PR1lzcW82S2tDbG5sQ3pWWjd1SnRqWXo3bURMbdIBcEFVX3lxTE1FcU1KTkk0Mkg3VDVSbDRjczVVQ01GRHVkUXhCaTBPUUNMc0lpWS1FR1J0eHpDd212WUFxNWVwSUpxdWE2RkFyS0VrSnc5LU5Vc1dyTG5KTTNVTGNoUDdXSFd2VzZIckdhMnctdllmaHM?oc=5",
+          "published": "2026-12-21T06:56:38+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, '위기관리 매뉴얼 경진대회' 대통령상...디지털 재난 대응 역량 인정",
+          "publisher": "뉴스웨이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzcVFmV3NsWDVYYXJhakpSWW0weGRURExGLWt2TndxOTBMc1I2cElUc2h6MTNLVjJHOHJ3dWZJTXQ1V2ZpMkJNem1IVkZRS2pkR2JLYk9zTV9HM2FPZHloVWZHT3R3RFg2ZlE?oc=5",
+          "published": "2026-12-21T07:11:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상...디지털 재난 대응 역량 인정",
+          "publisher": "중앙이코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hSFJNTGJqM01CS20zLWQwRlMtTkMxX2JGMV9nVkNmUzhEZ1FKaXl3ek5wTE9FSU1MYUlUakp5WHppWXhGdDUxOTFHcTYtQXZsN09PSmpDNW9SbWVpempIUXUzVzVWVVFPMC1ady03QXMzdw?oc=5",
+          "published": "2026-12-21T08:35:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 ‘대통령상’ 수상",
+          "publisher": "기계설비신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83bGpxYm9VbGhxbGZna1IxblR4cjhHTU5FazZQM2JSWmt3ekNaUGFOUFFmSmdlR0RlM1BRdHh5RkZ3c1JIa3QwVktHQTRtVjhTd0FvR2xJTXFRUVliWk54aHNvR0VodFJ3MGNmaQ?oc=5",
+          "published": "2026-12-21T08:48:50+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 위기관리 매뉴얼 경진대회 '대통령상' 수상",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMYlptdlYtZGYyY2pwTzZGU1ZfLThHNElPSi1LQnhCSy1HaEF0RkFlcGlDblBqVWJqMHFLOVJrdktMQWtrQ2I3WmYzLXBEcEFaelNGSE5xVmM2RXE0YWNzekZPbE5aWjd0V3c?oc=5",
+          "published": "2026-12-21T14:51:27+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.657,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력연구원, 베트남에 원전 도입 노하우 전수…협력 기반 다져",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yVHVmd3Y3N0lRM3Zkc3lyZWxpNDA1MkJaLXgzMXdHOFJzdXM5bE5xdUFBaXJzWTVXTU1MOWw1NkZHb3pTX0MtTnVrcnZUWVpZdzdySzJzSTE1Q0xlYk90aTFsNVp4azFfZEExX3Z30gFwQVVfeXFMTldQWTQ0blI5TWFvdnV1dFJzZTJuWHB0ZmxCNkM5ejMyNDN0YTM0a3BONk9EUlFzTjNweEMzd3ptemNuTk1IOGZSSGpaWndmOEdxMi1vYlNsZ2w2UzNWXy1NYUZQVmxRNjZZcm11WU1wRw?oc=5",
+          "published": "2026-12-20T23:59:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력硏, 베트남에 ‘원전 도입 노하우’ 전수",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uV3Y4clpqVTNmd2dHMkZ3ZkFraDhQRDNPYUVBWHUxUmdzWUFvcGlRaHVxczdncEkzbXBjdC1YQ3VQREVRS2M2eTYzTjAwazRUbDdqN3pNQmxSbnNqVnJzMVBqSTFpMHNU?oc=5",
+          "published": "2026-12-21T03:18:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 베트남에 원전 도입 노하우 전수",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNT3ZkUkFqdmEzLVNaMmY2LTNPZnU4c1hYZHlKUEstZlNSTkY4bHQzNXpISTJjYmNRYy10aWpGWk9KZzE3ak5qWEhRVkl5ZG82dG56VGxibTU3OHJJM0hxMnNKODJUWHdkNlZ5Xy1n?oc=5",
+          "published": "2026-12-21T03:57:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[게시판] 원자력연, 베트남에 원전 도입 노하우 전수",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSQnZhRE04WkRBMl9aaXVDWlU0RDBaN2pabFBsMjc1Q1EtWmRuSEJXYlZsb1M2MnA2RzFIMkZObGhoaC04SHl6UU1iU1pPU0dBOWc?oc=5",
+          "published": "2026-12-21T04:29:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 베트남에 원전 도입 노하우 전수",
+          "publisher": "동양일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUFV6NnhrOExKWkFoS3AyNU9RWXFuQk1mcEtJc2t0QzdfZjJyYlJxRnlWWGhIckxiV0Vlc3VKZWdmRjFNdXE0aWJyaEpaLWsyazBjcnN5TTBSc3ltbFB2V1YzQlo0RlVsZWpZ?oc=5",
+          "published": "2026-12-21T05:32:42+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.269,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "X-energy to explore siting Xe-100 plants in Pennsylvania, western U.S.",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/",
+          "published": "2026-12-21T21:24:37+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.93,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Strengthening weapons-grade HEU detection: An LEU nuclear fuel cycle case study",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-21/article-8606/strengthening-weaponsgrade-heu-detection-an-leu-nuclear-fuel-cycle-case-study/",
+          "published": "2026-12-21T18:01:56+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.79,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First criticality for MARVEL research reactor",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+          "published": "2026-12-21T15:46:13+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.695,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/",
+          "published": "2026-12-21T15:41:13+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.692,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fuel loading under way for Sanmen 3",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+          "published": "2026-12-21T13:44:00+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.61,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+          "published": "2026-12-21T13:42:04+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.609,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Xcimer explores pilot plant siting with Colorado utility",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/",
+          "published": "2026-12-21T13:05:46+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.584,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EDF awards civil engineering contract for EPR2 construction",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+          "published": "2026-12-21T12:51:44+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.574,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Proposals invited for SMR project in Argentina",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+          "published": "2026-12-21T11:57:16+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.536,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대전시의회 원자력안전특위, 경주 방폐물 처분시설 점검",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85dE0za0U4NXZIUlR0cE9meTNraHB6Tllsd0Q2MGRwa2tJbUdsQ0E5anZyT011bURZZlRPdkgtT2xRWXZzemtMaVYtRi1JOFVsNnMwYkxvXzJqSFlB?oc=5",
+          "published": "2026-12-21T08:26:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시의회 원자력안전특위, 경주 방사성폐기물 관리 현장 점검",
+          "publisher": "충청매일",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFN0E4QzR5ZW1qYlczTGUwSld1bVEzQmdoTEZSbkI4M2FGcVF5TFNJUFJnY0l1VjdQNDM1ZFVWazJwOWtFQnp2QnFuenA2T2xiWS1Na05WVjd5ckdoUDBfb09YbDNSOXR2Wmc?oc=5",
+          "published": "2026-12-21T08:55:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대전시의회 원자력안전특위, 경주 원자력 시설 방문해 안전 관리 실태 점검",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNEZod1VBbXNZX3d0VWlvLVktU0RZUDVhdjBoclZCd3VQTzBXMTVybmhVRVhLbWhYUzVMY295dXY5d19QMlhfeFIwdXhkandYQUQ2U1VYa2hlWFd2LUk4VkJMOEJBZ1dEd19XZGtRWDPSAXRBVV95cUxQQTFRRWRiZk5yOTZjSkZUTmk4YXVndVZHWkRZN2l2cVlWUnlkai1tRFJNalpVTUcybmdLSTR5SFJpWF9kSHRHR0lJNkZ6RE9ibUJkN0Z1VFIyRUQ1RWJyR0dTU1N5bEJ3MGVxUkZGT3RCWXJvTg?oc=5",
+          "published": "2026-12-21T10:29:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.475,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력연구원, 베트남 원전 도입 인력 양성",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWxBcTdDdGUtd1ZZSlBmSFljdzR2UFVkS093amd6TjNWUERvbW03bEw3MS01cHNQRWwyYW5pX05nYjdmZDhGRzFhNlBVNk82dGM5UGNjM2lxemRWNFlVVlZrTkpBUExTd3daNGxoczZaeG5fNGNtbHVTY2lYYXJGY1FZWkotdFBXYWRVc1hncGFtSC1jb3c?oc=5",
+          "published": "2026-12-21T06:27:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 베트남에 원전 도입 인력 양성 지원",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQXhTMTBMaF9NSnAtbmRMeVh4Ym5oSkFhNEIyXzd1WjJXZ0FmSElXZXJXOEc0SUtqdTNnWWp6MHlCNTBOakozeG1DbDVqOS1Ibm02SEY5cmFEUTlQVkVhXw?oc=5",
+          "published": "2026-12-21T06:51:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 베트남 원전 도입 인력 양성 지원",
+          "publisher": "충남일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hMW9MdlE1Q0dRaTFPU245TFRUZ1o2UUF0T2pQWW9JT1V1ekpmNTRjT2JOTGt4S3FtWldiTFMxTHZYSlpaTEk3VlE3Q0Zxbl9sc1h0TzhtbTZaa2lQY3dJUWloSzh2cTZyZE5iY0NyNDQwZHc?oc=5",
+          "published": "2026-12-21T07:10:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.337,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 정보시스템 재난 대응 역량으로 대통령상 받아",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zREV4dGVEQjFkS1FndEJaalUwaTBtNmlEWGxXM0dMd3prelEtaEhNQXZOd3Rnb09wX0dVWi1rdUMtSGJjcWVWVkRUQUs3OG5iQktGN3ZqMnI?oc=5",
+          "published": "2026-12-21T01:29:57+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 정보시스템 재난대응 ‘대통령상’",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mZXUtVjJEWkphT1BVbVpKY2EwNGxHVklUR0U2aHhzdUhDa0NMMHViMU5yeDNIWUR5cUNFMWUycHBRT1U4Z0hodUVBbUNaY2c0Q0RxTVVTaFQxakw5RTVrUWljQmhjLV9yYmc?oc=5",
+          "published": "2026-12-21T03:30:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 정보시스템 재난 대응체계 우수성 입증…대통령상 수상",
+          "publisher": "노컷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zSkkxT0Z6N3I0ZGJ5elA0NVJLR25BcWxVWXJmcnhEcWEwM3VuZ1ltN2pZZGlZNmJUTU5TZ1Q1ZUFUWUM0ZmZQbmJJTTVHaWdZQlE?oc=5",
+          "published": "2026-12-21T06:48:06+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.322,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 위기관리 경진대회 대통령상…디지털 재난 대응 역량 인정",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPUl95d3M5MUFDb0JPWXU2R3NjclJrdXQyOU40WVRVNkVYVzkybmZWZEloTkwyNjBkd3E2WFY1SDdEY2hJZmRwNlRpWFNqTUNqczJ3U2ZuYXNLX3pB?oc=5",
+          "published": "2026-12-21T01:40:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 디지털 재난 대응체계 인정…위기관리 경진대회 대통령상",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Yb09kalZrZkgtOTlkal8tRXVkX0xRenRLUTVxLW9xMFZmX3BEc2VHbXcxLUhsOEd4Mkkwb3VHa2NlZUU3X3NrQlFZQl91Q3RzSkVjbFQtS204Sk9zaWZkNjdNZWFiYW9mYVBsMDc1Zw?oc=5",
+          "published": "2026-12-21T02:27:57+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ′디지털 재난 대응′ 역량 인정…위기관리 경진대회서 대통령상",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RX2hNSlhFTFRBSGxrdVozdlM0MWdUVGpycTlqalNLdmdXeUpWLTAwUlU5RmdIZGhldEM3UG15amxoRW9vc2VkMTZCc0txYXlSX2VyeFFPY25WV3kwb0VBbHZ0d9IBbEFVX3lxTE53ZkVQSWVfTExHQ012TkFBQUlRTnphOFJJRE9jTWdFcC1LQWtBNFhXZk1RaExaY0wyS0drVk5zWktyOEhNcGY1NU9ZeW1FcGlKWVp3NERCeG9GWklQbnRFc1Vrd0xnX3dIeUd1TQ?oc=5",
+          "published": "2026-12-21T06:03:09+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.29,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "The IAEA in 2026",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+          "published": "2026-12-21T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.038,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vistra (NYSE:VST) Stock Surges 6% as Amazon Signs 20-Year Nuclear Power Deal to Support AI Growth",
+          "publisher": "Stocks Down Under",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93VVE3OTdJajZTeEtXMXlOX2VnLWZYMHdmMDhkSEkwVEVpQ3MxbE1vY3FxNnNDdzZZcTdlbzJwZGFMcTlEYVpkTms3b2o5T21LZ3FwZlpqVm95TE93TWhNNmFvMDFiZWhoaWpSUFotem9mc2ZKaTExZUR3QzNRUjg?oc=5",
+          "published": "2026-12-21T19:13:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vistra (NYSE:VST) Stock Trading Up 7% Today as Amazon Signs 20-Year Nuclear Power Deal at Beaver Valley",
+          "publisher": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWEQ4TzFqekhqSlVTdDRLdnBpSmMzakNldTR6ZGJOUE5IUU1ycmp0TE5kcHl0WWk2Q1Eybng5VmhCNE9RZHMxdlFhNERPM0N3bFRabEM5MmpBaFJCQ1FQRlFIRHpXM1BWb0NDN19TUjBwTUYwM0tZeFlNS0VOQUZUOVRLSS1sODZOQnZRNGV6WXhuZl9qZzE4VlJZXzhDRlR0RUR3STduOGpSTnpoenhjaDJvdDRxZkg2NV84WmlJRExpVHUxTjEyemRQSQ?oc=5",
+          "published": "2026-12-21T20:45:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.903,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Can Project Atlas Help CEG Improve Nuclear Plant Performance?",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG5SalJjcE9XZFZlXzAyZDd6cHM0N3ZHbXNlWXFMQnB4RllxdTd6WDhucTUwS0ZRTGw3eFdHZWg5d3ZHakJnRnhfeUtvbWVIQllHZkxONTNrNnFDdGNVZDM3LXpkSGUzcTJRRGU0NTlmWHAzYWR2dkwzd3pLV2J4dGxCZFRNNmYwRk8wNjREcm5FYVB5QXFsZF9n?oc=5",
+          "published": "2026-12-21T15:46:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Can Project Atlas Help CEG Improve Nuclear Plant Performance?",
+          "publisher": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEw5UldPYWg5ZVltOVNEZnRlQWl6eWdNZ3VscWRsQl9lc0hidWdwT21RNTcxMk1NR2wyUnhIRHFoOHFxSXBTY3FsREQ2Z21HYzM5Q29XT3JoVGdTZmpTZVp2VmJvRDdiSXg2Y2c1b3hDZElsdEFwUk1xbTk1SmY5MnZyOVZSQ2dXTzVjNzc2Sk12UjBMbHpvR2RBcWo1TDA5Sk5J?oc=5",
+          "published": "2026-12-21T16:28:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.724,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon, X-Energy, Vistra Team Up to Develop Nuclear Power Plant in Pennsylvania",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjNsVGFNRHlVVjRmRkVpa1FpeVlLck9QRkRsUXRoelJjbVFzZ0JqREx4akVCUDFka3FNdXJmZFg4dzREaEpud201NmJxZEZIYm9BOVVnenBrNFhBQnZTdnpqczB2ZzMxeFNCRTE4RzE0MHRQMVMzSmJFSWNTNXlsYmhIeTI5T252VE5BVy1oVTNRQ2lrdzZkME1XVjRzVDNkWU9BZEtxSnpXQTJQcWxreTVYM0Z3Q19ZdEN1ZVNCMjJ2dmdWY3BmdGJR?oc=5",
+          "published": "2026-12-21T12:02:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "X-Energy Stock Surges 11% as Amazon and Vistra Back Plan for 12-Reactor Nuclear Plant in Pennsylvania",
+          "publisher": "International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWNwMm5HWmNLY2pSZkJIZHBLSHJEZ0ZGaWZWNlhuUHZGU2NwMlhyM3RvcnZZa2FaV3hmLVdFR3RRc1lUeDVzOTR3YlNnRkU5bkd6VUpHNkEtZjQyZUdxVmhEMWlyX3JaaGVkTGEwX2FheG1PWXhOaFNKRnUxdE9pZG9LTkVOM2E2N2xSUDRqbmd3eHA4UTJxd29rNTJ1UFk?oc=5",
+          "published": "2026-12-21T15:07:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.669,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkhBSjFNWlYxTXBtUS1sOG5Kc2lCcDl2NXhMeVhJSExYdlBvR0k0V0JrckQ4aFFVakRRSUZYWmg2VUwxXzNxVDdncmNjU3VvMkNIRkhGMFNPNmtHSFp2N1dlWGRHM1lHaEpFbGM3TjdaV0JmVzhoUFY1Y3JraVVQYkxkTC1waXEweWJ1Skp4UERIU25uSnVvd3dwUnB4TURjbFNPejBqdVhwVU9sTUN6UzV3?oc=5",
+          "published": "2026-12-21T14:32:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+          "publisher": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUR4d1lGYlFKR2h1bmRUR204QUlOX0NDeW9UcEtxWGYzQ2RnU280TVVwcGJtR0VIc3oyLTNXSVlBNUprUXdCYURLWFVJT1BtUmwtODJDbGxNZy10X2pfQ2FZVGlSNkw4UktkS0dxQXRRRS13TFdXaUNlYnRkbFA2REl3bU9sNVlnRG9RUFdaRHcxRld6UEE?oc=5",
+          "published": "2026-12-21T15:00:45+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.664,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 임직원 1만7000명 개인정보 유출…해킹 가능성에 무게",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XTm1MRTVsY2ZxRk5MSkV0LWwycGZINk54VEtPZXk5elE2TVBNY1c0VTc2dm14d1Fhd2xydlVZQ2hOX2ZGb0VxLWhUWFJ6MHJhT1Q3Sy1DYkVEWV9BQ2c?oc=5",
+          "published": "2026-12-21T05:19:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "외부 해킹에 한수원 임직원 1만 7천여 명 개인 정보 유출",
+          "publisher": "Tbc.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2FuR3pwQzkxN09kREo3aDBaenY0eDc3bkwzRWRjMm45TVVMOUtfbF9LZmRld3BuVXVfYXp0MUNCbkxYd0RIM2ZRaWVXa2Z1OWZpSWtaZ25US0Q3aFRYLW5kYmQ2R3l3eWxLWmZtMnpwM1JOVGxnVlNwOHE2Z0hvX0o3ZUdDdw?oc=5",
+          "published": "2026-12-21T12:02:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.54,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[단독]원전·공항에 ‘드론 방패’ 세운다",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VWDZWSUppSWgtbE9ETXlvUDRtbVFYNGdLUzFVdTJfcUk4RUh0aVhqUFpJWHl5MWZ2SFBnWFluQXJTZ0FIU3R4SFdBOFhQOTRhaEHSAVNBVV95cUxOVkFPb0ozdjl0UmFTVlpSSG5jRXFGdVlXSVZXNEFYTXhNN2EydWxQTFRBNElHRVFVMVEtTDRwYThHbUl1eEh5MmU2SU1jdWlpT2RGMA?oc=5",
+          "published": "2026-12-21T08:33:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[보도설명자료] 「[단독] 원전·공항에 '드론 방패' 세운다」(12.21.(월), 서울경제) 보도 관련",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqaXFXeDdzV2k3MWw0Rm45TnpmNjNwcG9KanVrcjdvNnIzWmVHM3BaeVp5d1ZVT3ZaYWYzQTEtU3FaV0FTY0tna001d2xHTHBCU2oxOGo4SndwbE5JdVU1S0Raa0NhYlJlTDd4UTJQWQ?oc=5",
+          "published": "2026-12-21T11:28:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.516,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력본부 새 수장에 이돈국 본부장···안전·기술혁신 경영 시동",
+          "publisher": "프라임경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jUWllX19OYUdZYmdTMXc0N2NEb1kwbWtlUndFYnctUURCd2xqUU43Y1AxRmJoS1l6bXUxQXc3SndXUEhYOGJfRWsydk04bG5ibjRXQzY0YnY1LV9Bd0xnaUd3TXlCeWxQODdNd0dRS0RSdw?oc=5",
+          "published": "2026-12-21T08:40:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원전 새 수장에 이돈국 본부장 \"안전부터 현장 중심 경영·기술 혁신\"",
+          "publisher": "경상투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fbkMtSnV6eEdEcUtWTzZ6YlVtNS1JU0VuaFkzdHlWUzBjSmNuWUUtYXJXTTdvdS1mdUp2MVNWUkhBSVBoeW9jY0trcWlTSUd3dVlOMlN1XzlQNXl2ZXRmdTFoN1ZleWc?oc=5",
+          "published": "2026-12-21T10:42:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.484,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력본부 제34대 이돈국 본부장 취임… “현장 중심 안전 경영 실천\"",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Uamh5Y0VBbEhBLVkyTUg4WGtjU21KbGctcHZZUWozeTItNkVXcnhmTVY4c2U3Ymlid0VKM0cyTWpObHdROEF3WFZOaTJSWVAycTN2Nw?oc=5",
+          "published": "2026-12-21T09:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 이돈국 본부장 취임…안전·현장 중심 경영 강조",
+          "publisher": "드림저널",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BOEp2Q2JGYzhNdXdWdkdVQlRoQjF0bWhXSW1QSmQ5OW9XdFVoQ05zRWktU093VDZ3VDN6anVhNXphSGNzQlE?oc=5",
+          "published": "2026-12-21T10:01:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.456,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+          "publisher": "데일리시큐",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pejV6bUJsY2tZOGE4cmNyY283RXlkNVRLSW1LZVJSN3lRUnZpeXJYdXBBM3FtOHVvNzZKVkl1WjFNSXN4SzROZjRlYXQtZG5FcVlxZl8zNndYVGlBUVdaWmJ3WVo2Q3BOVmlMUw?oc=5",
+          "published": "2026-12-20T23:39:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "산업인력공단 8만명·한수원 1만7천명…공공기관 잇따른 개인정보 유출",
+          "publisher": "이뉴스코리아",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tRnJ0Y1A3aThONjNYMjN1T09xUlNBNTVaS2FQeWNvbVNKMjNIVllpVl8xbmtCQ0licUNndkhtdEd2ekVVZ1FLM3k5bHUtdVk?oc=5",
+          "published": "2026-12-21T06:14:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.298,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력硏 “韓 원전 도입 경험, 베트남에 전수한다”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eGFsZWZfWWNsMlZjNlVyZGF3bUtKN3R5NTlGSm5sUHJINnNVaWZjczQ2Nm1naEtsU2s0eVdUc3Q5a25RZEFaeUQtZjFRZjZjMHAtZS1SNmY4NExVcXNWMTJ1eHRnZw?oc=5",
+          "published": "2026-12-21T03:25:16+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 베트남에 원전 도입 경험 전수",
+          "publisher": "충청뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZVR5N0p4WWxONW9XVDRJclFkel9zcDQ3UlFfcmpGNVREMGlKT01VVXZFMi10dGxCZVRhUzN4MU1wWGF3RXZwUWptRl9NSnNocFNhWFRDY08yNGZlM3JEcnRrbGJhQUY3RXln?oc=5",
+          "published": "2026-12-21T05:30:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.268,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 97
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 61,
+      "kept": 55
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 71,
+      "kept": 65
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 164,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 4
+    }
+  }
+}
