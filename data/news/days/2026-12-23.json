@@ -1,0 +1,819 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T21:31:45+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Argentina seeks developers interested in SMR deployment",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-22/article-8692/argentina-seeks-developers-interested-in-smr-deployment/",
+          "published": "2026-12-22T19:00:16+00:00",
+          "feed": "ans",
+          "region": "해외"
+        },
+        {
+          "title": "Argentina seeks developers interested in SMR deployment",
+          "publisher": "American Nuclear Society -- ANS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemR5eTMyR09nOFY2ZS1ScUotRXdxZEpPTlI4Z195cWNXUWxCeGtuc2FpTjYyRG95dG44SDQ2S2VXRFEtOHFEbnYwWXVRWGpkX2laUnl6SWM5bklQN1MtaFNOOE0zZVNtS1ZOei1HZV9hZVR3cmhoN1FacWkwU1hyT0Jmd3NJdkJ6anpvMnJaQzFiWXF3RTBqM3ExdG1jdFhlYnBDX1RPVlA?oc=5",
+          "published": "2026-12-22T19:02:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.897,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92b0tqUTVNdlkyOVNUaXdqcXlYTktIQzZvd2xFX0dweTRNeFM3a25obmR2M0x6VnRIbWNtbkJYbF9sZUtjaWZjSzJLTW9oMXVhbGNqVnQxTTV1cjB2cGhxZjhYVE5mel94ak05OdIBcEFVX3lxTE8wM0VYMmFjRGJZdTUwTlRDVnBXa0RRZG4weWFMdWhpWnFZVWtodkZ1WXM1NmxmMFdiV3NmYk1TMEg0WTRxcFFVbDlBQnUxZnR6VVhwa193c0RHbU5rTV9IWjZWaFVQVURFSUxVdUZXTnk?oc=5",
+          "published": "2026-12-22T07:00:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xQ0lqdmM0X2hDam5RYmFBeWhINlJidUlrbWlyTkRmQklkNUlvZENTRy1tczNjLUNFT1RFUHpBRDl2cmllTUt2ZVNSMUpwSHlaLXRqRE9nRnnSAVhBVV95cUxNcUNJanZjNF9oQ2puUWJhQXloSDZSYnVJa21pck5EZkJJZDVJb2RDU0ctbXMzYy1DRU9URVB6QUQ5dnJpZU1LdmVTUjFKcEh5Wi10akRPZ0Z5?oc=5",
+          "published": "2026-12-22T07:09:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "인사이트에너지뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ScTN0MFhGeldIMU5JMjhTOGU1Tmt3QTI1bXltUE9MczJ5WW1TWVJrc3hHakl1WG5SLUlOaGxtMVNGWFZ4UjZSdXhiVDczOE10T3RabFdBaFJBb0otYjBCVkctLXdJQUHSAWtBVV95cUxOWWVueWdJOWVsaTVOUjNmR1hUOTFGU0xFLVdHeDRrMDQwdGwwUktlbVRLbGZjemlidWpTTi1JR1hUYVJnZUVndDR2T3BxWHQxaHU4d3JudU9HbUJ0N1MtMklELUVHNUtyLXRmVQ?oc=5",
+          "published": "2026-12-22T07:09:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ObEdDZUNUcXlhZGc1NHIzME9mNzBiX0F4dzl3UkktR2VlRDZCakNxcVRwb3BFM1A1akFQTW9oWndxOVRVUW94TTQzT1FiczE1NGR1M2h4TFZXcEnSAWBBVV95cUxQNEplRE9TblJCLVdxM0pXSUFKWXo2cXBCZXpFRHZoaHZFWE9EbmdHTHhwZWNIVDlzcTM1U0tNRUtxSWxVbERUMHVNNm1LZzczQXlOQVJnQW80bnphekt0bjQ?oc=5",
+          "published": "2026-12-22T07:14:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "주간한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpSXpjTmtnNEV4dHA0Y19BbjlQdnRpNTFmQ09jQUw2MGJ0RkVobVhhSGluVnFheG9kUEZMMERmUWRXazhkRGNOR1Z6ajBId1Foa3BsNnB1UnBWd3huM3l6X3BRS0tqcFVIV1FYTlZPX1XSAXRBVV95cUxOU1UtRXVHdEdvZ3NCd3NTYXFyMHR2RVNSc0NUQ0N6YXk0WTNOTFFoTEFaNkQyMFJKVXFfTF9mWHd2MjNhUHFvS21paXdaLVM5N0RobDVfbUZTVV81VXRlY1AteEl5X1lJcmhidUFXTnYtQmRDNQ?oc=5",
+          "published": "2026-12-22T09:24:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "이뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tQ2g0YnBpNGk3d3Q1YUQxMjhnTjBYRUxxdTJtMVJMUU9rSGFaQm5PQldraWlCTG9BZkduNHAtdzV3Wk5MbWhzNVkxN19SUzl4NVJoYmFXanhLQkRLbXlBcVJrNVB5cGE1b3FVbzNLa0NGeVpG0gF0QVVfeXFMTS1DaDRicGk0aTd3dDVhRDEyOGdOMFhFTHF1Mm0xUkxRT2tIYVpCbk9CV2tpaUJMb0FmR240cC13NXdaTkxtaHM1WTE3X1JTOXg1UmhiYVdqeEtCREtteUFxUms1UHlwYTVvcVVvM0trQ0Z5WkY?oc=5",
+          "published": "2026-12-22T09:37:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4WFpTczFBRV9UWVZGenJHU1ljWVExTTJGdlRIYzNnT2hQcF9kVzBJejlNeFpYd3FGd2tiZmxUWVZlNmhXdnpjRzlITDIzQTZjOHQ4NkpFd0N2VUlKTks3RE9XTDRVQQ?oc=5",
+          "published": "2026-12-22T10:16:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[인사] 한국수력원자력",
+          "publisher": "에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ycWVjbkgyUXFvVmdoRDRIR05fTmxQc3NEd0Jmbk1BQ2M2SG9ncVhnMWMzRnZTQ0pxNExpcVlPcXkxa1J5eGdPcXgwRVQ3bEtkWWxmUWpTZ3l5UUttMkQyam54MFNZcnJ5NU5TR1BHNnNzUQ?oc=5",
+          "published": "2026-12-22T12:08:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.609,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 에너지경영 국제표준 'ISO 50001' 인증 획득",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aSm9FWWxFRW00YVNRakhlM2RmS1JTOGg4YnJTYTRWcWtXYzl1TzZVZmZSd1NUSXF3anozREdRRk1XdUF6dnJCU2dMRUlQWWphbWNQcy1nMWcyQTg1alpDc1V1TTNSRHd4Wm5BcHAwaDZ0QQ?oc=5",
+          "published": "2026-12-22T05:46:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 에너지경영 국제표준 ‘ISO 50001’ 취득… ESG 축 강화",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fRTJqR1hRc1V5ZTd3ZUJYZWJoT0FQVUVkTWhKZWdVa2NGMDcwc2RaNUoxZjM4UGFsel9NMGt1MUZOdWZlRTRLbG5tbjZhNGJ2N2dHODNVN3lhbWZHc3hoVWsxSGhwQnhmRUJNRDB3eFM?oc=5",
+          "published": "2026-12-22T06:44:15+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 에너지관리 ‘국제 공인’…ISO 50001 획득",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tLXFxT2lpOEpSZXJ0dGRxdFBwazhLWWRScEtBODdQRFJ1UkczQ0l0bTUtem4zc1NMVEl5a0hZNWpwb1BoYVlBc2t5d0o2U3paRlNZTkpXanY3dENCLWlsWHU2MlY?oc=5",
+          "published": "2026-12-22T08:58:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 에너지경영시스템 국제표준 ‘ISO 50001 인증’ 취득",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tZm1tb0s3LVZKNUJBOVBrOG1mcnQzR3dfeWU2SFViVS0xZU4ydGt0RDRTLUVMNU4xdzAxRkZQajlzNkxmeUV6RGlwLVJWamwtM0pfcFZDLVVPY3NjT0tBblZ0b3JVRzI2?oc=5",
+          "published": "2026-12-22T12:07:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.608,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nukem and UzAtom form joint venture",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/nukem-and-uzatom-form-joint-venture",
+          "published": "2026-12-22T15:35:32+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.753,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Pre-licence milestones for Orano's US enrichment project",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+          "published": "2026-12-22T15:31:14+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.75,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ORNL researchers use machine learning to analyze MSR fuel component",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-22/article-8691/ornl-researchers-use-machine-learning-to-analyze-msr-fuel-component/",
+          "published": "2026-12-22T15:27:53+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.747,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan to revise Fukushima nuclear plant decommissioning road map by next summer",
+          "publisher": "The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWFZ1bmFHVnF5V09Ua3BWQnJITDZrQi1BNGdEclJPTGdtRGhRbmVyNTQ0RmFwZW1ydm1rYzZqbHZnRkVNSnM0eGpvUGprZTBKaWdOU3A3R01zVm0wd0E2bnJqT0xaNkg0Wlh4Q0V2UVRBLXdnUmNsbEFZNzdfQUpxcHBoT1kzSVJ5RllsSDk3RVhCY1M0MEQzWUNMR2NMRlA3TTBmeTI4RGZvMnpVN3JUZVdHWnQxZXREcWRrR2JSZVE?oc=5",
+          "published": "2026-12-22T06:44:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Japan to revise Fukushima decommissioning road map by next summer",
+          "publisher": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tRy1xWGYybURld1RMTC1JU3c2RElpdXI5QlVQbDBvRmhlRTVSbmdUSHhXUVFQNFBYclp1cWhSU2EtLWZIdTRMTnpQMUlackNXUDd1cEhDSVd0NnljX3pEMVdDZFZCa0M1a3g5YmdzLThOQ0U?oc=5",
+          "published": "2026-12-22T08:32:21+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Japan to revise Fukushima nuclear plant decommissioning plan — OilPrice",
+          "publisher": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXRhV3J1YS1GTWFpRjlHSGFFOW1PaEhnOGt6WUlIUGZOczhJT25tdVJhckFvZF9nOWs1MzQzQTlVa3QtMGExenRZbUx0N2g0STRMdDRjN3MxYklLVVFiUVNTZm9KaXl1RUU5TVJZWWVDVHQyVGRYbFM3Z0lmanh0eTE3SzFDSnBrWExjUTJnNHF4QkI1dU9pR2VRN1hySTN4NkYtUVYyVG0wa00?oc=5",
+          "published": "2026-12-22T15:06:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.733,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력환경공단, 지역사회공헌 인정제 보건복지부 장관상 수상",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ya3R3X0hJbDV6NHN5YXVLcU5lMVEzN1YzdEFOakRnRTQ0OVlkaU1uSE4ydXdyMjhfUE1JRnhoMDBqRkpvcTZucjAyNFhab2V5UTJvOXF5MWlLb2o5aUxNcjE0dWxIUks2YnEzVWVaam1zQQ?oc=5",
+          "published": "2026-12-22T01:50:41+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력환경공단, ‘지역사회공헌 인정기관’ 선정",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41QzkwdHRpY2w0WHdWbXg4eUF6aHl0LVJjTEM1OGhJbm9SaWhrM0o4WDU3X2N4RDI4akMxQ3J5ZGZ4VlZzRnRIcHhJNC1yQ3gtRjRfbnRCNVJ1S2pRWThUOTdYT0VpVEFJ?oc=5",
+          "published": "2026-12-22T11:57:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력환경공단, 지역사회공헌 인정제 장관상",
+          "publisher": "프라임경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nOTdMNnNCRE1fQnVZRXdKS2VseWNlU1VlT1ctbWRzYUlKQXN2Tk1xM0E3S09HTlFRQWlROWlxdmNVSUh1TG1NckZOdVpWOUx0Vko2eHVROUFialo4d3IyUkVJOVUwTFpEeTR1aXZDMA?oc=5",
+          "published": "2026-12-22T14:53:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.723,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Czech measures meet EU state aid rules, European Commission concludes",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+          "published": "2026-12-22T14:38:53+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.713,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "부동산원·한수원, 감사 노하우 공유…내부통제 강화",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVV9vcWlpU0VGNTNEQi1CQlprcXlERHFnb2xoVWdxRG56cVVxbGFYbVgwVG5ReUtKMnAyQTFuNUQ5eTVUY2xBclg5Z01rU2JzNEliWnZjbjhfNm5McTlrVdIBeEFVX3lxTE41U0NmVlBDNkFzYUpocWROWVpEbnN3Z1JNN0J6dlhCdTNVeG82RmhCRjgyUXk2NjJ3QWJLWW1EZ0d4S3ItalAtX0NlNmQydmM1SWR5dHNuRE5NaUt4LWp5a2hkZGxNbjVLX3Y5UlBrdFctdFFqd0xiMg?oc=5",
+          "published": "2026-12-22T01:51:20+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "공공기관 내부통제 강화…부동산원-한수원, 감사 업무 협력",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZZXphWEFub0dRaVBvbGxGYzBSUFA1X0N6VzF3UFVPTHJkeFJqYW5oVlpGa19NWWpkYWt5VFZ5bWpCd1RhZXpEc1NGZmNFbW83eTVTUzdrSm5teU5yOWlYNEp2VW9Lamo5cUZlbTVrbkw?oc=5",
+          "published": "2026-12-22T06:36:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국부동산원·한수원, 감사업무 협약…내부통제 강화",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMi1DVXZkYXFwR0djSEI3WmZ3bTJZYThMSWtZZ3RkMzg0RTc2c1VjX1M1TUtUTzVPN2ZhamJsYjRIX3luemVMTEZOTWRfbl9uclk1S1JtMTQ0M1RTc3hobmh5VER3TU5ZckRsbUt3?oc=5",
+          "published": "2026-12-22T14:12:59+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.695,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "A year for the books",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-22/article-8602/a-year-for-the-books/",
+          "published": "2026-12-22T13:27:48+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.664,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Beaver County’s nuclear plant could be expanding",
+          "publisher": "WPXI",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNk10eThHWEVOSjctVXdsN2NjNjRncHJwNlpMNG1WUWJselBaSm55cmNucTlGQmxYaFRMcGlfdkIwY2ZyWV9RellnYlBJUFhjNlVrMkFNaWg5N1RfQXl4VFRkNmpHd2dtRWVHQ1VtOHJ5eWpvUmVRMzRBQzZJR3NaNDdhb1ZOT1Z3WW16VnJGTlFmM0wxSF9EVk5fLTNKUjlHMHUtSUhxUXBTa0Q0Y1JQWmtR?oc=5",
+          "published": "2026-12-21T23:35:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Beaver County’s nuclear plant could be expanding",
+          "publisher": "WPXI",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3dnVW51bmkwaHJtbHhuclVYUXo0Z2VhbHU0b2JKZHBpWGFRQVBoTVNWZkdyNy1zbF9hSUgzRWJiMWFfdFlCNm9NQXkzcHhWVm9KSENRNk80NzFKVVBMRm9yWS1jSTQ0M3ZqQllYNHdJVjRHOVdLelItbjR6VDRKVUtjeGVFOWJ4SlF5T19iS2RxUWNGZ2h1Q0VETlhNa0lKb05yakhhaTIwOU3SAb8BQVVfeXFMT1JZekVWVDNyZk8wN2k2ME45M0N1RmFpZWJDeWEzNjhoZ0dtWjBoZFdQOWRUWGNZYXFhSXNBdUNud3BpNzF4emVuTlZVeFlGRWlMRkk5R0NXckdaNmM1VXMtSFpnNjRIZHZBeE83MnV2c205ZGF1eWw3OHFRdGhVNFNSamRNUkFvb0N2NDcyajh4Smtlanc3THJGWE5FRFJLbTBMano2YTNkTG9KVy01WjRjaGU3QTYtWEdwSnNkdWM?oc=5",
+          "published": "2026-12-22T00:23:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Beaver Valley Nuclear Power Plant could be expanding soon in Shippingport",
+          "publisher": "Beaver County Radio",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVJGejNpV3FsWXhjY2V0UEdrRVB4MlE4dUw0NjhVeHF0NDgtN3BQZVlFWFp6NXhOZVhIMTU0bG9Td0NfWHVfQVBmbkdOdVRuR0xUWDZtSTc1NWJQaXFIejk1WUx3YURydkotM1pkNXhuR1ltajhRUnhPRkd0QWluM2k4SzdzQ0JXZmhuQ051V3YtMlM0SVZJbkQwanBRS3ctcG9GS1ljVm1QLW9NcHc?oc=5",
+          "published": "2026-12-22T12:45:35+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.635,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 월성본부 월성 4호기, 감속재펌프 정지로 출력 자동 감소",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aVWN0MEVxcEZtUGp1Q2VvcnlWQmd6V3Z4dnd0R0ZNcmxNU2FFV0p3NXZGeFF2dExvNkwwS1NmVFk3bWdZS191WVhCX3MzZWVWT1ZvZ254WnpxX2RSZGxr?oc=5",
+          "published": "2026-12-22T10:59:49+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "월성원전 4호기, 감속재펌프 정지로 원자로 출력 감소",
+          "publisher": "KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBodThiZElxRTlhZE51ZWI3NFdraFV3WTdwRF9xWHgyMGhQbGVjRTVkV3VBM2tiQzN3akFoS0IwRk12NldDbjI4M0dhZlNaeWt2TXFvQ2xuQdIBU0FVX3lxTE9ReVZEczJLUU94RF9TTWEtY25NUHU3Sk5BOW9lQ2tMMzVYWGltOE5pUmlSYlh2OE9UWFJOOU10QnlHSk1paGpGR211WjRkWGFnbXFR?oc=5",
+          "published": "2026-12-22T11:58:06+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성4호기, 감속재펌프 정지로 원자로 출력 1.7%까지 자동 감소",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWHI1dGdVdXZDM0ItaVBVb25ITGxRa0tKdzF3dk5aWm43dEhINTBxTzlzOUg0T29hcE15d2pYamJVRFJRc1BwaVQzdDlGV0VUOUJtTjFEMll6TXhMcTRGeEFWQVdsek1GTWVlatIBcEFVX3lxTE1YNlkxQ05vYlpnbGpqRFFQNjBGOURvY3U2aUVsV2NSZElYMnctaHJwekg5VERIcXJvd0ViNEFFY3hudU1PdkhmeWpZUDFjRFJrUXlxREkyVzVkem81cUtXMkNXckZqeGlic1d4X2l5czI?oc=5",
+          "published": "2026-12-22T12:24:51+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.62,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "(인사) 한수원 월성원자력본부, 이돈국 제34대 본부장 취임",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PZ2JQWG4wdnR4SjRkQTJNNjZYeUNVdlJtcWVuc3FXVVZoZ0xnWG9ZZ0JfTEJubFpadzR1M19wSmZVUjR5NzlXaDljVjJyaUg0TmMtSnNwcElxZlhEMnA0TTJLbmdwUQ?oc=5",
+          "published": "2026-12-22T00:54:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부 제34대 본부장에 이돈국 취임",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUUo1YVFsOG1Sai1VUU5JWDZ1aTlVUGJTNUY0SEd4MGZNcV9GSmhDa3Q4M0x0azc0dFFKM1h2bG1hNWZoRFdOS2pjVzB1Q3NiTUh1SGNRWE5kajJOSF9nNUNuRm1tZnowU0E?oc=5",
+          "published": "2026-12-22T05:34:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이돈국 전 중앙연구원장, 월성원자력본부 제34대 본부장 취임",
+          "publisher": "뉴데일리 대구경북",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZzJ5RkpjNnNSTFQ1cDU5QzRpdENJMlR3NUZzVDVyTkg3cG01OFM0TUQ5aXVBdktlemZNalhUQ1ZEaU83U3pLdGlTZDNRTDFVamxRbHJXUTRWVWctZ1NkM0tfUVN1UzdxR0lwTUF0aTlVZE1OV2VldHFn0gF_QVVfeXFMTmVsbGU5cVVDTk1pQjcwbUdTUzhWOTNvVWZKcldYR2F5MjVwM3ZmSG9xLUNSMTJsZ1VCTlMxdVNqLU1kWC1HblJMS19mSTNUQTV5QlN0UFB2bE0teVgxTm03QUNFOVcyUldES0swbGNWSURJTHI2MjdjbUgtamZnMA?oc=5",
+          "published": "2026-12-22T12:12:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.612,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Peab to help develop SEALER reactor buildings",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/peab-to-help-develop-sealer-reactor-buildings",
+          "published": "2026-12-22T12:05:38+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.607,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Akkuyu units mark construction landmarks",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
+          "published": "2026-12-22T10:42:21+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.549,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국부동산원-한수원, 감사업무 협력 강화 맞손",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XZHV2MEJiY2Z1aWVjYXdrVmkyR3dBUWZzdkdMeFhBR3Y0VGlPYXpyODYtTDFiVlkwVzh2eE9aS2pDRVdMNHdFd1JucmxyR2U2NEZVRFgwMUE?oc=5",
+          "published": "2026-12-22T03:05:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국부동산원·한수원, 감사업무 협력 강화…적극행정 지원체계 구축",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aN2U3RnUwQ254TExJYW5BdF9SanJBTHJtR0RGS1ZPM1ZlM2VyOWNvcmJjVXktazRhbkpVTFFkR092Y1g3MnlDTHFCak1OYjNoN2NBeGotV0dDZmZnaUVfZ2dSOEExOUh3V08tRGg3a05pQVXSAXdBVV95cUxPbnpSemRxamN6eUM4NENENHNiOWs1eTRXZWhpRzdVd2I1UHNMUmxmejY4ek5xYVZQMVlZMGttUThmeFlKQUtGbVc1TTRxVVBwdExWVEZ2YXVuY0cyU0o4Tkp4dEduYVZoUXNyNFNyQlBWa0tmTUJFUQ?oc=5",
+          "published": "2026-12-22T05:28:43+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국부동산원, 한수원과 감사업무 협약 맞손",
+          "publisher": "대한경제",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoakhiVHlRNHNLQk00czY2c1Ytd2pseG1xWlh0ZWtFMFBVaFliTmxOSXBGRC1fWkNNOU91UlQ5UFk3bE9sQVA0QjlIdmVDSzUwS3MtNGxKcW1uOHJTc04tSEdfUklkaTBCQkNnaW9jMFpGak1v?oc=5",
+          "published": "2026-12-22T05:28:52+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.331,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "부동산원·한수원, 적극행정 지원·내부통제 강화 맞손",
+          "publisher": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01azBnSmR3c2c3OEx6dGJPVDZHYWhTd0pkM25BZzhTRTBKS0U2U1JZUGNNMnNsSkIyUlFYQjJjOFhiWnhEaGVTbDVBZFkybXZUQWc4czJNQUV0Z9IBVEFVX3lxTE5Sek9XTW43R1pLUkoxWnNzYlYyNE42S0RwbWRxakJMTXNvR2h5eElRcHVhTHVyU3BibGlubloydjdYb0I4RUJ4eEtyV1FxRExlaS1sbg?oc=5",
+          "published": "2026-12-22T01:56:08+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국부동산원·한수원, 감사업무 협약…적극행정·내부통제 강화",
+          "publisher": "파이낸셜리뷰",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zZkdjczIwT203TFFkQ1N3NHNnMEg1cjN2MmxPdFRKOEp0X0dGMXAtZlZNNEVBaVJvbGlVSU9NRUl5YUlzOE5LYjRxa1kwc25PaFJWS2pLeGpfcm5JSTdmc0V0WnNsUjZrZGotOWh2ejFnSDZseWc?oc=5",
+          "published": "2026-12-22T01:59:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국부동산원·한수원, 감사업무 협력…적극행정·내부통제 강화",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Z3hfejI1UGZQXzhEQVdSOWllYkZ6TkZfYnZnZ3Zfa0VHQXBGUFB3Y0Rlc0NPeldfRkl2NUxtdHROTXpDSWFsd0JMZE1yZUo0dlBzWkFaMm55X29l?oc=5",
+          "published": "2026-12-22T04:41:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.298,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Beaver Valley nuclear plant looking into energy production expansion",
+          "publisher": "Beaver County Times",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRENMN25VMDlXYklhU1ExcHRsSEh2WWpsVUxTQ0d2Z0N1ZGhJV0FQQkJxZHM5UUM3dTNKZ1VoOUI4TjNwSUY2VHBsOGxzUjhkeGFLbGFoRHNINHV2WHFGNW9QOXE3UzBBcmZtVGFFSkVmWGo1QlJwS2hSbnNQVjVDM3BIVTBpQjd2VFNISDZtSHRYY3FLRHJNNE5hOTVsQ0pRZG5sQVVpX0tyRWxFT0FXZmEtYTNOdzJwN2ZJdEdMLVBpb09CMUtSVFByQWVMN09TbWJnUk9FWE9sSFJPN08wRWNMU3lLNElRNExRcm5uNHF6LTNselUyU0tR?oc=5",
+          "published": "2026-12-21T22:02:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Amazon, X-Energy explore expansion at Beaver Valley Nuclear Power Station",
+          "publisher": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjRfODRrRVhHV2ExakF6Mm1rdi1MNTNJcEtnX1c0OFpTdmNQdFhhSF8wRmVFSmYxUEJnLTEwLXNOVFlDalZYekxtZkVRSnh1YkRiTjlQWThScTRnelZMc1d5blRvdGJkUFpuNTZaSUFvUzdpT1g0cjQ5WXRrbXJkVFpMa2g1dTJFNlh0RFlWUmFVbXoxb1lqYzgzVTVLNExMemRzRWNXT2xrOVEtdG9GY0ZtUU8?oc=5",
+          "published": "2026-12-21T23:13:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Amazon, X-Energy explore expansion at Beaver Valley Nuclear Power Station",
+          "publisher": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHlLOVBPYXVfUS1NRlcza1ROV3FyNFlndGJzd3k3VmhESkE2UEswdjdtZEVsVFlzaXRTWTdzTDFzSEgxZE5RS1pXaFVxOTRvVERjZmhFMkZ5c2dzRlpjZ1VybkZYMGtSQ2F3OVZXTEpGTmJjcU9NOExHMkl6T1NUYk4zUHFndldvWm8wNHFoNnFtUQ?oc=5",
+          "published": "2026-12-21T23:24:32+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.078,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력본부, 경주 전촌1리서 벽화 그리기 봉사",
+          "publisher": "투어코리아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91TThKMnpxZk9wRjRpV3JOLWc1OU5ad3JuMG5tejFoY0JXOEJBMmpBWkpBZGUxNUo1NUplWUM3MWJqVUx3WHhhbXpFZ0tGLU9vWlRoNUMwaG5RSkFzWlhqXy1rUWZZRURtOFRGX2lR?oc=5",
+          "published": "2026-12-22T17:26:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부, 경주시 감포읍 전촌1리 벽화 그리기 봉사",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1laThVVWhLRFY3Y0NKVHBkNFA0VlRfQzlOUTRWc2lPLXVXTm1LaE1GcGtGTVk2Y0Q0cEpIZkR5MTBXQmRPd3htVnVQLVJnMU5HZnprT0p2Rlo?oc=5",
+          "published": "2026-12-22T18:52:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.889,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon Stock Edges Higher as Chip Stocks Slump, Lifted by Nuclear Power Deal and AI Shopping Partnership",
+          "publisher": "International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1ZPeFZpOGM2TENpUkdJRV81c2syU0VFLUY5alBCYWtTeVh1azIwNlV5RkdrZnhZbFF4Q3NhRTBxSlM5NHNDTWhudTh4bXU5SEVKZXN2N1lGVDVZUlpYczZBSllLUGFnZjRvTnhLd2c1RHExWGoxbGwtZWVZN2o5N0E2Q21rbW9SWXE2dzZR?oc=5",
+          "published": "2026-12-22T15:30:37+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Amazon Stock Rises on AI Partnership and Nuclear Power Deal",
+          "publisher": "KuCoin",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTlnNkVCSWw1RU5lMjRvMWFGSFlqM0R4WTIxUGs2R1FQVnFBZGsyZDVJMk5IUU00TGtYRnl0bFR5akFreHdrVEYyN0pINVl4QWtMQWdtdU9WNXV3b1l3Z2tGblRycHlnWXBydm0tZjFiektiejU3LUdQWW5rQm96dHB2NDFGbHNoMVdZS1VrWmpETGVQVVpjcg?oc=5",
+          "published": "2026-12-22T18:08:52+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.859,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Egypt Targets Early 2029 for 1st Nuclear Power from El-Dabaa Plant",
+          "publisher": "Sada Elbalad English",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzd0VnRES0tpT3JoQXhfOW0tTk9xUzNlaV9nWV9RNVFyUXA1SkpEd3hKU0hDcHpNZWNNdWxyeW5KMDc4MDBGNTZDeG9iSjdvOWNaZnNnQ0x2ODd4ODFiTXhqMFg1NnRsSklQbmkzNjJjOGxJVXNHMktIMnB4Nk5GeHJzdVhIb2l0LUdr?oc=5",
+          "published": "2026-12-22T07:18:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Egypt to Start Reaping Benefits of El Dabaa Nuclear Plant in Early 2029",
+          "publisher": "ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2RyeTRjQWVRRnRpNXJWWmtxZGxQcjVVNk9hX0Z6ZDFwQ3d4MHUteV9fbGRzRTFnSXVjeENpOVhxUHd2QUNqRGlRanVkN214bWdNM1dUcmg4N0Z3ZG0zdmdObjBNT2M4NHlpUEpLUUpXdzEzdkxpOUhTVHJKaFBaaklOaDFOWVB3U0xpT2xILWlTQlNnUWRneDRwaktPMmczeTkzemlCZnowUQ?oc=5",
+          "published": "2026-12-22T15:10:33+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.735,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon Signs 20-Year Nuclear Deal With Vistra",
+          "publisher": "ESG News",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nV0xvd0Npb1FwVnVLZWhRUE84bkpYaUZqNWRKcklqLUtyTmE2OWJDXzF1OWNBRHpVS0NsRS1OZmdCR2ZuM3pCMTFhVmdkWElzR0drMDdDb1F4YkdJOWdBc0lXMlcwVXBURDFPSE93?oc=5",
+          "published": "2026-12-22T10:54:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "(VST) Vistra Jumps on Amazon 20-Year Nuclear Power Deal",
+          "publisher": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWV9rRllucW9kem5VaU9CaVIyZFY1MzFCNlU4NlpyX2praGRQbl9qOFAwc3N1UkM1U2ppdjNNdGdTZWtPTkNWd2NxTVBWVmdHbEF1YTA5c244T2xVbGctZ3pJdEZHNXd1cVNRRzBINl9vNkFiSlJSUHhhRXVhWEpNci1XNTRoR09iVXBWVVZjMmNELV9OWEE?oc=5",
+          "published": "2026-12-22T12:19:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.616,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "European Commission approves Czech aid for Dukovany nuclear power expansion",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXVBWDVZcTNCcGVWMHVubmNoRG53WktKaWtGdDNPbFRBYmhqSG9SSVNQNkM3NHpubXJHNUxmYnJLZ1ZvSzNRZ2xmd2szZ1U1TXJUalRKZngtSEtreTlJVmF0bjZqMWdxYWpXU0tHRWo0QUNvTE9vTWdYaUxieG5uc2ZUMXM2OHkwOTc0SWFMbFBfVTJhRHl2YmV5czNkUEcwSzBSbE43TUp4WnFpTmhnQkNVOUYzTWkzNEg4M0RrdjVBQzhQUmhZ?oc=5",
+          "published": "2026-12-22T11:56:26+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "European Commission approves Czech aid for Dukovany nuclear power expansion",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjdBcEJoZkNGa2dDWmVNaVZ2LUYzQjhncUtBSEU1ZlRUeDVlVTZBVjRvWVZ4Rk8wYzVsU040U1BFQUZRVTYxUkNFcGpKSzdMQkRkZHJpTFdfU1lVYllPMFpiQUk3VGNSZUI4X3hkRTBvdXdUUkxCQ1Q2eUthNEtKeUNpVTRrelk2WWMxeWpWYmt0dFFuaktINkFfbVBHdnllX0JEeW0zWmNUeEJtaXpBZzlDR3djOGZ0eFQ0UG9MXzI?oc=5",
+          "published": "2026-12-22T11:57:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.601,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성 원전 4호기 출력 감소…월성원자력본부 \"안전 상태 유지\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTDB4V3Nva0JIczdFNjNmVUNMT0ZVNG5HQnppNEphX0RIRGlQdDJ2ZUprWmlISndGaVRWODVRTzhjbC1CNnplaXlmMDZUNGxEWFR3dVZiZWdlYVXSAWBBVV95cUxNOC02TE8xWnJndzBRUlhIZXp4UWczNDRiN25DRU5ObXVzX21HNmlJUXc0Sk13OUlZSG9QOTZZaDFfbnpyTVJ0YVNQTlZBWlQ2YnFfUC10ZlBJSkRXNmVxWUg?oc=5",
+          "published": "2026-12-22T10:43:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "월성 원전 4호기 출력 감소…월성원자력본부 \"안전 상태 유지\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12LUFtUFRVcW9FMndHWFJyeEVZSUx6Y1BzQU5PcFIwbTRZNlNYb3A0S1hnSFBfN1lLcTNUdlk1enBOMFFxclFUeGtvb1N3c1o4eUE?oc=5",
+          "published": "2026-12-22T10:43:14+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.55,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국방사선진흥협회-한국원자력협력재단, 방사선 기업 해외수출 ‘맞손’",
+          "publisher": "한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53ZUE1akF1WHZxVnQ1SjUwaVpKcks3UElvQ0piTXlLazdVLWJmbGE2YmZJbTJRUHRzQkdRdFJyVm9yTTZiQkhlMGdsNGVWd0JzcU0tRVNTeUhuZEVibUNDcnVaOHJibjjSAWtBVV95cUxNVmV6YnNLVEpsY0MzQWtISmRWajJiaUNJX1JvVzgxR0phaDVKcXJrbkotS3VtYUgwZWV3aFZ4UFAyUjFveWl4ZVdzY3ZNR3p2U0RhZ0F2NWpBbFA2ZGdTbXFKRzROaW9MVUhUQQ?oc=5",
+          "published": "2026-12-22T09:19:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "방사선진흥협회·원자력협력재단, 방사선 기업 해외 진출 징검다리 놓는다",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByQVhINy15SGRrZDdmMVNlNFplRXNtNWFGSHJyZFB5c0ptWW5rR3Y2UURjZHh0WnJFYkhySW1iSHRJb1FTVWpteDZ5ZlIzdnNXdU5veGxmakVQdWJLanlmTVN6ZGxhRnpTaExocNIBcEFVX3lxTFBvUlJCWnFiSm8yS0VpQno3YlRZaEw3b0dFQmM2YklmZjdpSW1HMVQ1YWx1bFRrVE5JVmozNHVfaWlKRWRxWU1pWFVmVjM0MVlpWG5ZT3E3U3lHQm1BbHVaNTFOX1JJd09JMk1PMnRFcm0?oc=5",
+          "published": "2026-12-22T10:35:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.544,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[속보] 월성원전 4호기 출력감소 후 정상화…감속재펌프 고장",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50Q2dma1FIRGZ6MkFhS1ozbHlBbmlTcnNvb2dMdW52SUtOeV9WeTJaQ1pINVQ2ZjloYldYTEJoY0pjcFh1eTlGY1dnazNhbFAtTDNHdmJkRjB1aXBX?oc=5",
+          "published": "2026-12-22T10:16:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 월성원전 4호기 출력감소 후 정상화…감속재펌프 고장이 원인",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LOEt2UnpSVGZUVHRjMGZaTl9vOXJVSnFjVExPLVphSDZnTV9NTkFBYTR1YXVVV1pMZHBOTHlqNWIwdURXSTNFS2FWZmU5N0V1allZdlJGQi1BVEtw?oc=5",
+          "published": "2026-12-22T10:29:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.54,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "SMR ·반도체·AIDC 등 영남권 성장동력 가속페달",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6MEIzS255R0NwdTI3MlZSOGpBR3FPdXpvZEpDaGt6Q3oyeTB1REN4ZFZ1MUFPdFJMcERCT2Jpc3hNY1VWMjNpV0VRRGcyT1dDaC1hTkRtckNiSVZtYl9WMHlMcWNiYkFuVTRBdnNzUzdINXRLOG5kcw?oc=5",
+          "published": "2026-12-22T01:29:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "SMR·반도체… 영남권 성장동력 가속페달",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YcmxUSi1TX0FRQ2NnRzZYVnpmZWNEYW0wMFRHR29Vd3FveTllU2VSa3FrcmdRYjQ2WUpKMzdFWFBGY1drTnZUNTY2MnhDRTFFdWd1ejFrQmdjdkIxbmtTc3pXUFJ4RUQ1VXlxOEt3ZEFIdnZm?oc=5",
+          "published": "2026-12-22T09:24:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.495,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 한울본부, 문화행사 모금액 883만원 카페 알움인에 전달",
+          "publisher": "국제i저널",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56RlV5bWxla0tUYktGd01RZEhnem1BaHhCTjUxXzFBcG0wU3pRV0F1U1A0MVpQcUg4UkZyNlp5UWxiZXM0bVJLb2xKUFJkVndxUnNUWEVmRXNKZDU3LThfbVlKV0RkZG8?oc=5",
+          "published": "2026-12-22T08:22:08+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원(주) 한울원자력본부, 문화행사 모금액 883만원 지역사회 전달",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GdFRhcmhqQmJwVnlEU19yUV8waUF4VlEwdl9GS1FaUTZycXFVelpuVDhrRHp6NzZsUVBtWElCdTRnZEFxR1o2ODZfc0Z2bDhVcDBmYVJic1M0ekFiRURRLXNLWVcyVGZENEE?oc=5",
+          "published": "2026-12-22T09:10:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.485,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "딥아이, 원자력硏과 SMR 비파괴검사 AI 공동연구",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUmVPLTZQdHJjZDJBUWZza3RNVkFHMGRKMGd0aHBoT2hUb0d5WExidUFoSXZObzFsMGpsZFQxUmNVa1Q0OUFaeWh3aTU2amI2dkHSAVNBVV95cUxNTjAwTFY5bmpBOHUyRnFadU1UWHNiTjNKY09TRjZlQXU3WldOcDdkVzJnaUMwcDk0bUY1OXhlWjN5bTZQOGZnMlNqbGowWTFLY29wbw?oc=5",
+          "published": "2026-12-22T07:55:33+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "딥아이, 원자력硏과 SMR 비파괴검사 AI 공동연구",
+          "publisher": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OMDBMVjluakE4dTJGcVp1TVRYc2JOM0pjT1NGNmVBdTdaV05wN2RXMmdpQzBwOTRtRjU5eGVaM3ltNlA4ZmcyU2psajBZMUtjb3Bv0gFTQVVfeXFMTU4wMExWOW5qQTh1MkZxWnVNVFhzYk4zSmNPU0Y2ZUF1N1pXTnA3ZFcyZ2lDMHA5NG1GNTl4ZVozeW02UDhmZzJTamxqMFkxS2NvcG8?oc=5",
+          "published": "2026-12-22T07:55:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.433,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 97
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 47,
+      "kept": 32
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 100,
+      "kept": 96
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 167,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 3
+    }
+  }
+}

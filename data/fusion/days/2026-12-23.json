@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T21:31:48+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Poll: Nearly 70% of American Likely Voters Support Fusion Reactors",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjJIV2g5NlRUWG53ZEUtWE5KR1JJWTBOZzZQVHNtX2lGVW5fc0VfT09zNV9saC12YnRDVnZUZl9OV2ZLSDFGRXBESmItQ29lbk5zeHRXdmdhUTFiOFlVV0U3OTZ1UDVjVG9pNDB3WTZxZWdRQndCaFpDZGR4NlBPd3liS2ZQWER3QW1zN1dFcXkwdzdK?oc=5",
+          "published": "2026-12-22T10:32:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        },
+        {
+          "title": "Poll: Nearly 70% of American Likely Voters Support Fusion Reactors",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUjFvN1JOdGFNbHc2dll4TmUzZS1zYmQ2eDgxQ2VsNG5ZM2hXUTZNOWN6RFJrWWFmTFgwWHltSXpUbC1uQ2UwX09vekFZZWdQZUxlaVM1emkxZnVhRjVMaktVa3Y4XzBoTGxIcWVwVzBabU12bG9EMVpxWENWYlZxMDR2YjJ5QWVxQ0xpWVhQY0k?oc=5",
+          "published": "2026-12-22T10:32:13+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 1.542,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 시민과 함께 인공태양의 미래를 밝히다",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRYXJDUkdrZWxYMXl0LTgtZFFCQ2pQcUhudDRNUEltZm1nVTlvRXRVSHBGYTBKOEdRdnZ4NnhXR0FabnBJMUZrQWY2b05LZzRpdnRyakZMTVB6eERVNkFGMG5iTVNWMzFzUUNn?oc=5",
+          "published": "2026-12-22T03:43:31+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주시, 시민과 함께 인공태양의 미래를 밝히다",
+          "publisher": "웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DLThYR3JnOHJyaUlrRkR5T1hKS0dqb1NpaTlHcVFjcnM4RF9YQ2hCdkd5MkhDcU1UR1BFMXZnZV92Q09CSTFMV0N0TXI1Sm5jM0MxZVk2Nzk2RW84VlJjdlVXU3duUjdGeFhJUTJQZkxiUQ?oc=5",
+          "published": "2026-12-22T07:26:05+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.413,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "First Light Fusion simulations demonstrate pathway to simpler fusion power",
+          "publisher": "ADS Advance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtYlVfSWwwOXhSNklEaUhJNC1qLVhkeGZmUUJ0cUg2M1VSVlMxZ2lrZ3hOa2QzYzJfUUQzMHA5T3lCYVZINVJyRlBnU2dTTkxzWGpOTHFQZDlFc09NUi1yX005TXYySzUyQkZ4amJFb05KaUtIRURJ?oc=5",
+          "published": "2026-12-22T17:14:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.821,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Truth Social Stock Crashing Precipitously After Merger With Fusion Energy Company",
+          "publisher": "Futurism",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2dndlJzcEpPQXRhaFZxdFhhTktMZDNRZlAyNU1IY1FXNWxzWGdkeDRNV3ZEc2g5ZU1ld2g5OW1Id2w0cUVzd2tKbDh2NGNFdV95UGZoMGFBcmhyVlNJd1JMVV90bm1ySmZvTFpwOEZpNmtWX0lRNm1WbHc5amwyRkE4Z3c4Rk9pV3J2MXlKcldHQ3BJbDB4ZWlEc3RjR00?oc=5",
+          "published": "2026-12-22T16:43:06+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.8,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "US lab to test Blue Laser Fusion’s nuclear fusion reactor chamber for repeated blasts",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGN4ajAxMDRpZTRidWltM0hDLW4ycXN2d2JpcnNXRzNoZHJ0UDhORDRfY1FsSHNxYzgwX2ZQMTNiLUlJZlJGd2VOMFBlLXNqdU0xTmlSa1VLVzA1NEJNZkwzekdLTC04alpVd0lQaW9LNGhCNWhYRFJ1MDY3Smp5UmRhNzd1cVFWSjFyTEhYRF8?oc=5",
+          "published": "2026-12-22T15:13:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.737,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ITER: 1,400 metric tons Precisely Positioned into a Narrow Gap",
+          "publisher": "All-About-Industries",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzZ0YlRVdGg1MktQeE40amlCOFVrOHFwLXJKYzlDUTJJMlFpUmktdmNXdWJsVHhsS0oycDBwcWRraG5vNkM4aF8yV3JQeTJRSFJFQlgzSUFqY1d5RFRzelliaVFLLXdZcmtUSHYwN2xBdHJDOF8yb3ItRHNMUmE0Z1pJWFJjcFhSWlVjM29Sdw?oc=5",
+          "published": "2026-12-22T14:53:50+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.724,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia’s Fusion Technology Gets a Major Boost as ITER Expands Its Heating System",
+          "publisher": "Frontier India",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEtTUEcxdEE0bkY5Y1dBWXhwWEtJeGUydFVIeUxycjhrblNiYjBrZ0g4LWFnYnROZ0xsamJGSUZVV1NVOHlUVWpwSWptS096SlZ1ZHdlMHFseGV2VTc4WWxwUU0zWHphR3pKMkRmaG9JQ0NacW9yZWFpN2V2NE1ZV1NyOVhpOWhrdFJDUTNpU2dkRW1paXRFcUFkczdHRU1DYS0zU19KVUYzQQ?oc=5",
+          "published": "2026-12-22T13:55:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.683,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위, 핵융합 기술개발 연구현장 점검",
+          "publisher": "인사이트에너지뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lcEs3SWlKMWw4VWNOUnRxbHJDT2R6bENuS1g1UkYwSmRrN1ExbWlHTGVEM2hja01aQmNZQkpaMFNNNHJKZEc0bVBBMzVITnQtNnNZSVprQzdOenhFY3k5OHZJQzltWkHSAWtBVV95cUxQN1FUbDlyeDZ3Nk1EajFOVzBKdEVNWHpQSHFQX2ZYbTBfcnZOM1BLWGdFSWwzbUNxZDgxZkxOc1BiR0dfWnlUWGgwMFlzWG1CNUVWZTFEWHFpOWdhZ2puejF3LVhyWDAtS01Pbw?oc=5",
+          "published": "2026-12-22T08:34:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.46,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "'원안위 사무처장, 한국핵융합에너지연구원 방문'",
+          "publisher": "에너지타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyN3Zsb2xNQW1UZFFjTURhS2RXNWpES0xtTi03dTJOSktrdTlTZEdTQ0s2dU52ejd1VEJmT1FTc2ZOOWhRal9sU3ROczFDTDNkMkxGTERrMEI0a3hrcEp4Y0wtSjRadmVVSFBJc3lOZXdTUdIBdkFVX3lxTE9STFhFTGdSR3F1UDV0VVJhclpBa05lX3hYSDRmVVBsdTdFS1JBYjR2X3hQUVpTdmcwYWt6TEJfUkRBUl80Wm5ZYldkSU9sVFJpTHJFbUp1Y0diVmdLcmFZV2trUUFnUkV2eC1BV25ZSTdCeUdzYkE?oc=5",
+          "published": "2026-12-22T08:29:14+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.457,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "General Fusion (GFUZ) stock price, news and earnings",
+          "publisher": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ma0FLUnZpNXUxeVQ5Q21hUERiaXNicjhaMllOd3VBU0lCZ0NMd1NmNnlvVDdtMFQzUktSZkJ4RUxQYzhPdmxkaXVwLUVwUmty?oc=5",
+          "published": "2026-12-22T06:52:17+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.389,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 1조4813억 사업 본격화…핵융합 거점 도약",
+          "publisher": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHMW1NbVFrODdUTVNoRHFLUTJTMWtmNC1BQjlFSGl5d2dDQXpQUUxTVTAwdHJFeFlJcWo3b00ya3RfZzJsU29KU1d4MU9fVDg3djl5Z0ZRelh5bHpKQlFvcjRJRzZXNTBQZ2ZCag?oc=5",
+          "published": "2026-12-22T06:45:37+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.385,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion Energy Sector Sees Direct Public Investment Opportunities Emerge in 2026",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelZpLW5BR3pfRVVhQXdJa1FOTDJMbkZVc2YyZnhrWUIwczBzU2dPQ3R6emhXQ0U4QVQ2QXdqaDZsVTVfWXgyR0VTZEkyc1JKMU5WUzJhRkN3NlE0Zi0xTml0VUZaNGJrTUxxWlQzcmh2RkhuQzV2TnZtTUdHWnR4enc2bzRBSTBLNTZyY1IzcHJLbzg?oc=5",
+          "published": "2026-12-22T06:27:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.372,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 경방] 24개 기업 220조 녹색투자 지원…SMR·핵융합도 키운다",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ga0EtUEFxejRfOUFpdVNpWnpPMkFTYlhaLTlwWXNGRzYyWkUwTjR3ZEpjZEFra3F0SnVNR3JfLVNBTFZNbWpNNmhuM3JJMGh4TFhiUA?oc=5",
+          "published": "2026-12-22T05:43:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.341,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[인터뷰]오영국 핵융합연 원장, “핵융합·AI 접목 중요...나라 전체 '판'도 키워야”",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UlY5dU9NaU5fc04tdE5uMEdldFRmQ3h0dTZSd1ZNSmNNSkEtOXhUdkw5VndMMWhNZ1FKWld1Ukg5OGVXazloWG0tcDlQZw?oc=5",
+          "published": "2026-12-22T05:00:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.311,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양 기반 핵융합 산업 생태계 조성",
+          "publisher": "더리포트",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsTHVrdnR4Vm01WXgwTzhmUWxOT3Y0RVJZZzlUeGtaYmhucTN3VDlQYWhmWWlQdkx6WTZLOFFLTi1IcV9yc2U2TDRjMmp1MUd1UWc1ZVFudk9oNDZidFJVOEJBV2JuOU0xak9xeEt3?oc=5",
+          "published": "2026-12-22T04:50:02+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.304,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "1조4813억 ‘인공태양’ 나주에 뜬다…핵융합 산업·일자리 창출 시동",
+          "publisher": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91NjUtNWpranYxOEtxUzNRTURhYTZ0QjNKRWFfY0ZNbG1kWVV4b1FmaTZodW9WWDc2QjlKem52VFJuWW1sNW9JR053NVpLSm5YV3Y3dkJKemZXSHlHN0tVbnd4ZEFUcGpNMjd6R2JiZw?oc=5",
+          "published": "2026-12-22T04:32:55+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.292,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주 나주서 인공태양 포럼 열어…“핵융합 산업 중심지 도약”",
+          "publisher": "https://www.theleader.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVjdRWjNiY2ZUT19fcHU4dnkwRVhrczVPbVI3ZU9ySl9PQVlDMy1kY1oteU1aWlBwLWcwZEF0b3ZzMTN0UmtfZ2hTbGtuX0xHalY0ZUxZZlFKRG9UMVBURHEyRVE3ak1wX2pHTUN3?oc=5",
+          "published": "2026-12-22T03:44:59+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.259,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 예타 통과 후속사업·산업화 논의",
+          "publisher": "브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MenBRNUZxYTZ2ZC04akJBTW05WFVWOVBiNkd4VlBlcEpfNEpkcUxUV2VxMXRSZGFxWWZ5MkIxbi1oMmJoRGRPdGNlbi1XV3ZETmZfSTYxSGdhdw?oc=5",
+          "published": "2026-12-22T03:39:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.255,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양 포럼 개최…핵융합 산업화 본격 논의",
+          "publisher": "전국매일신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrOFgxS0d0ZlY2czlSNjJFS2ZleGMtY2pvVi13LWpKcmZTbmJ0bHhOQlc4emtzODdQd3BrRXA4LXVUNUtYZkR6UVJpZmJiblRBdVZTVlIzMG1yNHEtcHBQUzQ4TXZXYkJTa3JvQVZR?oc=5",
+          "published": "2026-12-22T03:20:45+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.242,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 분야 전문가 집결···나주서 전남광주 인공태양 포럼 열려",
+          "publisher": "스마트비즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWWp1QXAzb2xYV3hiOW5GcG5JWHY0d1N0Y0dzekRjYlBZNGJnNkFJa3k2aEk2RXdPemZOY3dtbmdMTW5zaDVwX3RKQW85aFQ1RGhNN19jdG1YR0JtZHNHdFJZNTBmQ3IzTzR0Tw?oc=5",
+          "published": "2026-12-22T02:57:41+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.226,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "양자컴퓨터·핵융합에 4조 쏜다…정부, 7대 미래기술 육성 총력[2027 경제정책]",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVkdhdnpXTFpZdTF0czFCV1JQVEh1dFRJbnREcDNFUEQ3TXZCc3pqdl9pcS12UTJUbGRycDdTbzBnTXVuZS0wdVlhUHRVWDBObUxiQ051bkdpSE9LSGRQNg?oc=5",
+          "published": "2026-12-22T02:33:21+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.209,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주, 미래 에너지산업 거점 도약 박차…1.48조 인공태양 연구시설 구축·배터리 산업 육성",
+          "publisher": "투어코리아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XejNnS1MtaEI1WFBkNnFuaWxMc2k2ZWlZS09XQmpzVlJVc0ZBSzZHZVV2cUlVclNKZ0x1ZDlVekVmZlpPUzI5TUhlZktnNDlsbHpmTHBsRU9tYk8tLU5YMklmY3oxRDFkNm1FZmNn?oc=5",
+          "published": "2026-12-22T02:22:26+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.202,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "양자컴·핵융합·우주에 4조 투입…정부, 민간과 투자위험 나눈다",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yVDJQV3VxR2k5em1MaEZkeGRzZnZKNjlKbVJrc0VWZnRBRDVuXzI3UzUwZUREdjQtbS1icDdRSHZObnk0QktSUTRYa04tQ0Q4T1RHV1VuZzlZNWp5aEx3UkYxZlZRQQ?oc=5",
+          "published": "2026-12-22T01:34:27+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.169,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "전남광주시, 1조4813억원 인공태양에 반도체·AI 접목한다",
+          "publisher": "MTN 머니투데이방송",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNmpiMHd2SGRhYVE3Y3g2WlExZVR0ZnkxSWlEdFB6YU5obEszclk1ampNdkRyMGlJUXVjMnBwY2JmN2xjZFNjdFc3Tm81U2x5YnN4WFp1SWVGdmJIdWJ3?oc=5",
+          "published": "2026-12-22T01:26:37+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.163,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Poll finds 77.8% of voters back fusion energy for AI power needs",
+          "publisher": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkYydG13ckk1c1ctNFpCTmdueXU1YnprZG1IMEJXN0pGYWdfUk92WTR4c3V0R2dRV1E3UXdkX0JFakJrcEs2ZWY2dllvVl8xX1pxMUpkSHBYNzZZQUh4cTNlT0F3cmNXUEpOQ1ItRGhrQXRMSFpFVU8zLTdySzFiU1ZDWXYxaXI0eUFOS1Q1RlpmT0I3ckZzdzc4QjNrNTFJb0Z5NzJNdlNzQnN2R3Br?oc=5",
+          "published": "2026-12-21T22:36:27+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.045,
+      "id": 24
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 34,
+      "kept": 17
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 27,
+      "kept": 10
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
