@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T21:20:18+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+          "publisher": "Phoronix",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZmNJUEdpblgyYjB2dkNMY0h2bXotRzRmalhXT2xZT01UUjR5SWM5T3plcGY1Q1p1VlRTeE5iZXpGb2s3V2R2YnMxSmhSYW9WNXpGRWRORXc4eU5ZV082VExVOGU?oc=5",
+          "published": "2026-12-24T20:50:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.979,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear fusion startup Pranos in early talks with Premji Invest, Paytm founder's family office to raise ₹100 crore",
+          "publisher": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZVRkYndTMGw1VVNERUZlMXVYLUJ2M0lwdW1SQWVvTGEtSEU4ZC1MOGRnSnhQZnVubXBUSlhaUjNHY09QWmZfc09FQjlOT1lNajVaT3dGZlV1MTBRNFI0M3NZTXlmWnMxVWtTbnBPZVJiYVZLQVlSd0lLX3VWWk81LWt2UVloeWVOM0lnRlFYMjRLZk5tZGxlWndRRVc0Q2dLdEJ1WXhZaWctT1dTT0VlSXJJXzhXRW1DYTBzV3BCZHdUb3BjRWg4SmI1ZVc4T21WVGE1ZElRa2UxRThrWHBtRTVpSjJxamJadVE0NDUyWXRxUS14VzNhNdIB_gFBVV95cUxQekVHZzh4dU9ETmw0VEZsMm9Ib3BYUFFPVHlFR1BHT1NIWGdNeVcxUVgyVGhZakNtWFZpOHJTYUxsY1g4NGVMRUlCeGU2UkZLZURFLUpBY1BiaC1XVjUzUWNTeEo4X2lLRmtaaS1SX19jM2gwSGF0dFhjeVpBMWhDYWtWMVAxMURtLXAzNUxGMWlLdlZXZEc4UXJZTktGQnA5cXJBekgzQ291dzJnWTRtUjNNbVJWTlYyWFJkTllOZXNtSDh6aWM4a3ZsX1ZOanpvdzY0UFBKaHRKMmhzOXFvcnNlOVhRbmg4YWpORkhHQVZwZU9TektKZHUxbG82dw?oc=5",
+          "published": "2026-12-24T11:55:35+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.608,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "〈WCM 기획검증 ②·끝〉 나주 인공태양, 선거 20일 전 부지 축소 질의받아…마을 주민 설명은 선거 23일 뒤",
+          "publisher": "세계중심나주뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLMlh0Tm9oRklhbV80MHVLUGFKZDItZjBCZTNtUVRPeTBoaEFGTFZDbFU4TVNnU2ZDLTYya0piZXlRU05RbnpWUjd0d1B4M0xnUXNZd1FydUkyV21SaksyOGs4Y0hHcXB0OHc?oc=5",
+          "published": "2026-12-23T21:44:49+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.017,
+      "id": 2
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 3,
+      "kept": 1
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 18,
+      "kept": 2
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 46,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}

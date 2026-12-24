@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T21:20:16+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한전원자력연료, 웨스팅하우스와 제조장비 공급 확대 등 협력 논의",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CeFNUeWd5bkI2SFdIcmdaODFaQ3dFa1FIaWdlYTBZWXBaSUFPZ0dIZi0yRmJxMmhJbG5hdmhRLTdSeEw3aDJzNjZqX1JFRzFQSFVXa2dhcFg0bUE2UnJ0VmNsdFZPUmtvQ0Y5c2xma3pvUQ?oc=5",
+          "published": "2026-12-24T00:16:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 웨스팅하우스와 고위급 회의…원자력연료 제조장비 공급 확대 모색",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdWctVTQwejZHY0RMNTBTRlpLb2dTRXU4V1hUaU1iNEt0ZXN3YjlQTkRzRHBRanNJb2ZPUy1zekhBcnBwWFFwQnZTV3JSbUNQRG9WYnQ3V0h0bU5TbE41bzA5MmZ2bkxmNXhwetIBcEFVX3lxTE9tU3F0S1RONk5FOU9WSFhpclMtYUotaWsxVmQ2aEVlWXMzNDMwVmMzODBQQTlfdGZsX3h4WHMzaUdFTWlDOVI2ZWlJcmN0djNkU3RaUkd2Nzh2R2Q3UlkwMjV0YnBxd2JqSTVkUTNMT28?oc=5",
+          "published": "2026-12-24T00:17:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료-웨스팅하우스, 원자력연료 제조장비 공급 확대 ‘맞손’",
+          "publisher": "한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13b2Y2R2lLZnJJRzlCWVZKZy12UUJKR2d3aVRVUjUxM01yMjJhMTV2aG9FQTk3bzMwdEF5RkxDX1ExWGpVdUtCYldad29XeGg4V0JDV01zRl9LYzhLdEFMYVA2MDdXRmPSAWtBVV95cUxON0d6Zk9yb3Q5OEVfclppcmVNd29yV3lMQjFLZFd3MUJNbHhLZ0NwckNWSUg0ZXdIQ0ZwTEVJYmZKbURRX3F1T2hGM1N0TXh1OG1QZl9EVjIzcjZXR1hVZmNBRm1mVUE5WWRoRQ?oc=5",
+          "published": "2026-12-24T00:33:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 美웨스팅하우스에 용접장비 공급 확대 추진",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55enZxTWc1SW9QU0dsQ0hzOHR0SjhsTERGc0NUN1FVV0pyODN2X2xIaTkzOXZSZ21meTN2cTZsQ1hNNmlXNGo4T0dKQWt2RmNZb3VnYXRqTkxBbU1FNjhscUNwXzhDbl91RjkwedIBcEFVX3lxTE5GNm9rcnpSUUpFRkgxblkxUF9Kck8xZTFKQWtESjZkeE1LeXJjXzVLczl0dnczeHVoMTdpZWdqalVGWGZfc3dDdXRpaE5ic1haN0xUNmowM2JHTTU4S3N1ZEMxbWhnMEdONEYwSVphNDU?oc=5",
+          "published": "2026-12-24T01:10:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 美 웨스팅하우스와 원전연료 제조장비 공급 확대 논의",
+          "publisher": "국토매일",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBTWlRjdF9tSElyVlFiTTF2TV9HLTIwMkc2akgyRzFxN01OdkcwbFBEWjZac2JRVEtBVEFzWTA4RGdWTjVU?oc=5",
+          "published": "2026-12-24T04:30:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 美 웨스팅하우스에 韓 원자력연료 제조장비 공급 논의",
+          "publisher": "이투뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnV2ZhTHQ3dGRrb1UySmRsTXJQM1hLSU1HUlpuUVFpUzBOWnd3aWFMY1MxbEJ2ZWloSVdKcWFqV3BRNElkcVF3ZFlhRmhqdjRrTGhTaFRCQVdkbGF4QWVaRmozZVRsNzZL0gFrQVVfeXFMTktjTjVOdWZKbHppbElwRmR2S1UxSmtpbms3OGlOblBGdzNnVk5Bb2k3UDFWQmwtSzNVM01GZFoyMGF3UGRnUXJCOFlCRDctZGUxZXVQSVc4ZnJRRGhDeTFFMGd0WXJqbTF4ZXc?oc=5",
+          "published": "2026-12-24T08:53:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한전원자력연료, 美 웨스팅하우스와 협력 확대 논의",
+          "publisher": "굿모닝충청",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjTTJpQURGTElSNVp0eElWUlBtd2twa0pmanB0SG1zMU1BZGNsTUtTdkRRbHVtRF8tNURncnd3NzM0TmoxVWN4WHVCVlF1QjNhWEFDcVFMWUVVU2ptYzNSYUw2WkJXbzk1SXRVLVk1NTlKdw?oc=5",
+          "published": "2026-12-24T13:50:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.688,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창 수상",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JM3RCX1lfNGozblNCczJTbnktSEtpWC1tNkhQS1BfYndNN2c1LXdiaWdEZkVMeTdvV2VUQ09BRVRLWHhEUElWYnktcVhfZmxFWGxhUXlVWkxlVElLZXpuYmp4ZFJWLTU4TjdIeDFGQmFtQQ?oc=5",
+          "published": "2026-12-24T06:29:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 첫 대통령 표창… 148곳 중 1위",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93cllsMEIyS3p5N2VSbzRYaDMwX1VjRWtCelNGM2hNM3c0MFMxUUtJOURBdkRoMmdzcUVmS3VxUzdlOTZSTThzV2l5X2FHZjF0QmVDTHN1TVpoNXpSb1RuNGRuVU9wVHFHZXZaN0NoSmQ?oc=5",
+          "published": "2026-12-24T06:32:45+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 첫 대통령 표창",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLLVNIYklJSVowN3dfMGhsdkNxXzNLeERpZ1JkTDJmal9sZm81Y3QtV05HRzN0MENzNkJEbHVaR3l4ZEYyMlpyd2JaNkhtZE5jU2RNYVZPSDJURUhKcEtHQzgxX2wzOV83MnpvU0NWVUNKUDTSAXdBVV95cUxONlUwZjZwdTB2ZWNOZUt6dGNJQnV1THNvTFhYc0dmM210VG9Xa1hCV0RQbng5eDFIMlQ2QWtEZDllNEg4ZEVLdDhvY2kxNk14QkpOSHA2MlNJTnhsUk9JZ3Y0QnpEUmlnSTVXSTVvYVlvbWMwNW5qZw?oc=5",
+          "published": "2026-12-24T06:34:20+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창…148개 기관 중 최우수",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tZjg3dWVUUDYybTlJMlp2Y2kyYmFRLV9mRU1fTFlVVUowRFBZLVlKSHNEUDE1ZXAwNWlTUC1HX0VYVlEyTmVoUW9yU0RrU2FNX3c0c3E4TG9ONlRrNlQxdTB6OGJyOV9hMDBKUHpFTQ?oc=5",
+          "published": "2026-12-24T06:35:44+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창 수상",
+          "publisher": "직썰",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ld0VxcmpnNDBhc3J3YXhmTlFrWWU0VDZIV2dtbzQtUXVyVVlMSUxiRWFCYURLV1NWMWhrbE9GZWVXMmlFU1pONlEwQ1ExQ0Fkb21xbDJ1aHVxUzJKc1pSWElwYkNZZ2FL0gFsQVVfeXFMUHZzelo2NGZSM0Y1UDQ4VVlYNnp5WUtWdm9PUW90QVlBV2F6QW9LVDJaUERCMjFzcTFFS3BNeDd3OWZNWXhjMHRDSUNnbDFIOFlDTW8zYlFrTzYxTExrU2RTRnhURllEb2hpYjFK?oc=5",
+          "published": "2026-12-24T06:38:53+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 ‘국가핵심기반 재난관리평가’ 대통령 표창 수상",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUjFuSm01NmxUS203UFJNLW9FbGZ0LXZxUnJaa2hacXlqUnJ3Vmt2Wm5mQ256TGdkSTM2SWx6cEhSMU5lX3ZySkozQjRQSVNSVEltUDBUYXVkWTRiNlgtTTVHOFRqbXpTSHRvdlR3?oc=5",
+          "published": "2026-12-24T07:15:16+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창",
+          "publisher": "메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12YkhhU2lCU3J0cWhBbHdLMUk3NWRNZW1DN2hralBwZWZuc1ZOTVN4WTRLeW9nN1pSZGZ5NHJPdTQ0MVpEWkRDRWpUYlREcWNTMTlDc3BrX2NkMElmN2ZqWg?oc=5",
+          "published": "2026-12-24T07:45:33+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPTF9jUi14cE1yNUVhVEUxRmpOYkh0VUV0eDg1VWFpNUN4dUlCQ1NXUElaVzVoVkRjam91T0lOQnBaWmxuRGZ4VzlXYWVmRmE4VG9NaHpucWlfVDExU0EtQWFDV2RnbDBOTXNEd3NfT2FaSUdPMzRDc3hYT0EyWjNQWGVCRVhKMTU2alZ4NUZueThzcTE1VDBIeEw0LWZ6R29DaTJZa3p6ZE1ZLXQwLThRSjRDem54U2pwa1VwYUo4c2R3YTdQa3lsVEtoN3F2b0ttZzdyTWhfbm13cmpSMWZxMHZodEZaNnp4YWVlUldzb21KdXJnUXN4VG5fOUhQNkhNd2NwR0Frcm41YWQ4aWFPMXZ2QXNYU1M5MHgyMWlvUkxON2podmROZ2lkUGszUQ?oc=5",
+          "published": "2026-12-24T07:58:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ‘국가핵심기반 재난관리평가’ 대통령 표창…재난관리 역량 인정",
+          "publisher": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EdmZiLVdwR0p0aXJGWmtfYWtHdzQwdzFuV1pJVDVnVWJ1RE5MVWVPUGt5MzZUY1ZnUXNfRVc2NEFhQjRlRUJVUGRwSG9IQU5zQnZBTjJ5WC1ZZF9tQjBpLW1IZnBwQlVYR3hiTzJEdllFSjNM?oc=5",
+          "published": "2026-12-24T08:10:46+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 첫 대통령 표창",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4MkU2Q1Q1UWJGSW1qV3Y0dWVLNkVTU2k5bmk1TkxDRFA4VUVLbnlyQVVMX1NGQkJXZnE0S1FLZHNETHlla0lMNm1CZUg3S285c05QSHRpY0JrcDV1b0E?oc=5",
+          "published": "2026-12-24T08:15:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 첫 대통령 표창",
+          "publisher": "메가경제",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rZ2wzVTZVVUlIaF9LMHlDTDF0eF9ReURHSE9zbEJzOWR3RVVxSmtlWG1rdERtT2JhSHppbzlSX1V5anIzRkdJN2l4emVmUlR1djBKZXpJTGF3VG04UmNxUGxWVEF3aWdGWXR0cUMxcTZKVzFB0gFyQVVfeXFMUDJQUkZPcWQyVDVzSjlMd0M0Zl9SV1ZrdXlDR0FtNkoxQUQzMkRCTmxsa0ticTBnNmZzOWM3R3Jzc3ZhMWlsSk1XSVZUSGNsRE1SREhfaWoxdm0waHNPazJhUkR2UHF6dlBoNks4TkVlMFpn?oc=5",
+          "published": "2026-12-24T08:31:03+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가서 대통령 표창 수상",
+          "publisher": "데일리한국",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53anVqOURVQVBqQ0JScU05RXFkQkNYSlp2aFBLcm5vT3ltWl9CQVNrX2lxbzNZZjBEeFlCOGx4SDB6WGk4NGtvR3pYNnlCNFl3T1RVTnZSSE1yUmp4WWlKNWRKU0dYX2ZVNTJQQ0tWSdIBc0FVX3lxTFBtSjBXNFpLdE5tZWRrYy1ZRWRWVk9Ta1oyUHpoaXBPSzdWUXo2alIxVzAzMllHREpKdmZpSzRXNVNyMmFMSm12NE9VbnlGdkhIb3Q3TE00bUktcmg5X1ZtWHU3blRuZ3FaVmQ2bF94UnI1cFE?oc=5",
+          "published": "2026-12-24T09:50:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 대통령 표창 ‘영예’…우수한 역량 대외 인정",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ydWsxS21pLTk0a2RlbDRUaVNMZmxIaVkxalVLcWgzZkdKNFJyT2c0elg2YUdHOS1LeExkQjV2cUozQTRqMGJxZjdlbklWdDUxdFFBYkFCSU9mcWlSR1hWUGJJX21VcTkwVGVydtIBcEFVX3lxTFB2cGEySE9DbWJPa25UcVFYeHVwUFJzNHhMdk1kZHFxc01haGtNcDhOeDBoZk10LVJLN1lYZ002MlJuRjNrSlI5YVFZUFdFQ2wtc2p0Q2J4UzlxTmF5dzBiZ1hpTldDSVktMTJvQ0FzbGw?oc=5",
+          "published": "2026-12-24T12:00:17+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 첫 대통령 표창 … 안전관리 역량 입증",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VQ2dLbEwwVTNndDVvY0UxNzNaZHd5XzR2ai1MS1k5djFkbS1fWFR0RzNwQjkya196aU41NXpvajJBbHNzYjdFME53UlRXanJEdVJ0V1c3alRwQWlVUkJ2TUxaZS1TNmduS0tScA?oc=5",
+          "published": "2026-12-24T13:01:51+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.654,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 성주 소성리 주민태양광 착공",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cFNiSlJMcGhUcVVlSjA2WVpGa09DWUhteTU1WmhUblpUcVhpT0VQWHdxUnExVzJYaE5EdnB5V3E5Y0FGNDlnU0djMk15M0dhWWNQRW1memI0Mk8yOG54M3dQZFkxRFZOd01j?oc=5",
+          "published": "2026-12-24T00:53:55+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 성주 소성리 주민태양광 사업 착공",
+          "publisher": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1COTNJb0VER0xubzBubWFNZ2xVM2VtQUVhTDhLZy1NX0haWjBXZU1IT0pDVXJESFRLMExoSGdGQy12bzBiVTJLdnhNdUJvbDRBRDJmendnUno5N2xLak01QTl0ZENJQQ?oc=5",
+          "published": "2026-12-24T01:22:45+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 성주 소성리 주민태양광발전소 착공",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vdWJ6cGZJWEhha1lET01BYm9lZG02dzMwZmc0WHJEWktMeTFoU20wZy1LV3JZSlB3ZzQyT3NqNkh5WHJjVHNRdWpXa3Y0SkR5LWRzRXNGbEM?oc=5",
+          "published": "2026-12-24T13:45:37+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.684,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "(인사) 한수원 새울원자력본부, 김종철 제8대 본부장 취임",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LSFpxcGFQX0E2cXpZRnVyVlp2WDdKalBFSkRhZ25JLVBUa2c0NWZDSjhMSTZnZV9iR0Z2WkJOT2Rfb0JvSkRfcF9JQ1djaUtWU3dUZjNfM1I4ay1maWRRcmwwUUljUQ?oc=5",
+          "published": "2026-12-24T01:29:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 새울원자력본부 김종철 신임 본부장 취임",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RVR5Y3FYal9zRVZZNVpsMkZ6S3ZVX3lMNnBVXzlsckhpTlFaVS1WeEFsXzBhSl9UT2xNTy1XdEgwZHVFS0lraDcwWWFYeG1IdnpXLVozRjEtQQ?oc=5",
+          "published": "2026-12-24T04:57:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "김종철 제8대 새울원자력본부장 취임",
+          "publisher": "에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZWVFQVVFQTWNlVndkbnBKVFRBb2EtMTNlTHdQMFNnNl9TUVIyOERvb0RaWEtTaFNJR0l5QjloaVFoUFNOZkE0aFpYOWl5VHg2SVZoT3RTa3BKaHRySVBFLXRLWGZOOTlUdk1ieEhVdzZtUQ?oc=5",
+          "published": "2026-12-24T08:44:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.475,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "SHANTI Act rules on nuclear power cleared, notification awaited",
+          "publisher": "Decode Civils",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWUpJZThEbHJQX0J0R1p1OGc1U2hKbW5BVk4zUlNXNjU3NlNhbDJtbWZRSl9EclBJUDM5OWdJTkJZaUx4VkhlRWZTcVJwSVJEbloyZ0s5b0RZM3FQenZGcEhGWklhSDVQZW9NM19pYXlzZk9nLVhZSWRQTktlMDBEdzFrV09rRlJQTFk0a1N1d1R3XzdJbENhRmtUX0FTd0pLNWs2cG1NU0d3a3BCazVUQXllUFlBQjRSVEduamlXZkFTMW1Va0VzQTV1MEp3YW1XZlE5WDlZWEtKdEREMlV5aF9mcXhFU3FraWsw?oc=5",
+          "published": "2026-12-24T01:30:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Shanti Act rules approved; private nuclear power generation awaits notification",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDY4aG1wNFAtZlJMWUpMTHQxaGVORFZjNUhIQW9Jc0RaczhZOHMzOTg1aEwxc00xSEdWbVBkN3FqYXhnUGxRUXVjN1R5MHozOTBVanJ1R3lhR0VFQldYLUJSVTdpakxqNFk3dXFWU010NHFVQzA2bnRQYXRPRjhzU0hLSzRJRzcyc0tIQjRWSnF1X0MwQU8tWg?oc=5",
+          "published": "2026-12-24T06:45:40+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Nuclear Power Rules Get SHANTI Act Nod",
+          "publisher": "Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUxrSFJUcFdyTW1ucDZURzNjR09fVWdLMGtMendUMDRjUVI3YmtOZzl3WnRJaVItbXhYRjh4VUZDSnNReG5JMGNNZThGOEd4VUNmdmU3WVppQk5Wb3NWUG9yOVNZMWJhRzhzZVIxMEZaTVdfZEw3QmFYWEpkOGxFY1pkc0ZMWkc5eTh2d0FSY9IBkgFBVV95cUxOVHZ0a3JCazItNXlTcVYzeklRbGtLQm9UQjh4Ry1vTDhrbWRhZnVLUjM4X2JoT0FvZFB0TlJXWFNVM3Q5NlpUSnJPS3R0UWZDRldwU3VJcl90d1U5X2FEdWFVT0xFMUFpX1RJWG5ZUWRqSk0tWDl5eUtMWmNTMlZUYXBMY0VRNTk3eThtb2hldFRvQQ?oc=5",
+          "published": "2026-12-24T06:50:55+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.396,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한울원전 1호기 디젤발전기 성능시험…\"연기 방출·소음\"",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82ZmxPYkQzMjNvUE1uV2hZT0hRb2hGU3pPYzFtT05pYmc5TGlINkQyNWoyU2RHR3UwaDNqRWVxLXZtaGJLaU1rUUs5SUtPRmR3d1puTUFhbVNIT03SAWBBVV95cUxQLW41TlZrSGxCMmNZcHEyTzc0MWROZ3A5NlRXdDIzQmJNYmJyM3FJVTZuOHRreDNSTFk1N3pwNE81THVjeWdmbDgzd1VPNEdfM2w0WEpPWmVGalhtR2oyc2c?oc=5",
+          "published": "2026-12-24T00:46:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한울원전 1호기 디젤발전기 성능시험…\"연기 방출·소음\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQTkyX09lNjJNellfYXpIc05Id0VZTHQ5YUtDemZiYVJiZkxlNXBRWDNzNXpCZXkyVnVEQTNfd2ltSHc5MkxTbmtxLW4zYWRBMmc?oc=5",
+          "published": "2026-12-24T00:46:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한울원전 1호기 디젤발전기 성능시험… 연기·소음 양해 부탁",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFc1JTWXVfXzM4eFREZnoxQWdsWW5XbTg3OUh4SjR3RWUtSkNOcDJrQy1XMHNlZENFczJOLXB2eHRFSUMwZ3pEVmtaWXhEd21fRER2Z3VjdnNzdw?oc=5",
+          "published": "2026-12-24T01:55:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.191,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA head satisfied with diesel supplies at Ukraine’s Russian-held Zaporizhzhia nuclear plant",
+          "publisher": "Internazionale",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQk9QNkQ1WUk2T3YxOXo0VmRZckV3RU5odVV5LXBIZ2QycFBoSy0zc28wTlNkbjU2MnNxWUFqTXdlT25veEVCTVVKeWtfdU15TWdzS3QyWlVma1p3eWgza0NodkZ1cldTS2lBdEtaU3ZMdTVkMHpsc2c0Y3Y3aGRfd0Z2STcyU0tNMkNLRjBDc0k0Zjd1WHQ0WFltU1VPNXZhRlVfVEpsOFNqWnRReVBEQW5uZXNQbUlGa3RDV2htNUVTTV9iNWpkQjNJMGtwU1hEX2FQWWhOZEdXZy15NmdnSko0RDZwOTN0VmROR3Vn?oc=5",
+          "published": "2026-12-23T23:38:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+          "publisher": "AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDREZTdFUEVDRHJYWktkdEcwZUxWa0lqU0ZhUmI0T2twaWFRTHVDdVctam9KVGw1cVRLcWtfTzdNTlQ2bmdpV1ZMVzB6YWVLd0xRTlhIRE04NkdzSUdTVjE5ekExcTZ3WXNjMVBlOUFSczBaOUlLRGJLYjQzakhBNWNNNmRQNlNO?oc=5",
+          "published": "2026-12-23T23:38:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5",
+          "published": "2026-12-23T23:38:08+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.096,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Status check: Where are the RPP reactors today?",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+          "published": "2026-12-23T21:47:21+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.019,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "SHANTI Act Rules Cleared: How close is India to private nuclear power",
+          "publisher": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkJCb0N6WW1GbENpUElaU1JwVEVSeTRBNUswZGZYUFRCbXZWSm1Tc196YVpxTFZzQ2NPeFlBbGxtVlhOSnYzd19YVlpjY0lnSExId3F2THRvMU1RNGxpTDlobG1zd3o4Q29xWk5GMHUxaEFLdGR4NFZLQzBGM3NvZkRldUdkZDRyd000SGhPdGV0cU4tY1lza25CMEtDc0JNX0pmUHhoTFF6cm5XZ3ZfMFpJOE02Y2xmLXZ3RXJB0gHEAUFVX3lxTE0ySDJCNklkbFl3UjlEUElmeHpoYWJUOENGcEJPZVFQbS1tSDlYWEtOSDI1c2dWVmZOYVVtLWJUMFBDRUpBR0E0RDJuTFZPUTh5eTh0Y1RIdlF0Nk9QTXUwc2p2Vld0SXhLNVRoMjhMa3ZBRkctQ2N5THZ1Q3dDMXVmVktGRDNkcWtRb2FPNE1VekRMNDh6eU9TQnVsYUVydExmNUhrY3Z0N2VaWXNDYmoxMFVCOXpkM1EtUUl0RkdLOGZ1UmI?oc=5",
+          "published": "2026-12-24T06:24:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India's SHANTI Act opens nuclear power to private, foreign players",
+          "publisher": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlB4Wm1DZGJ3SUdRU2lYWElVNk9KNXh6RDhrUHpBOWR3Ukg1NWpIODRST19xaTdXbHFKdV95bjZxd0p3ay1BMzU3R1hQNl9rNU83R2JBUzYteGJOcjFpQUFPUzVrN3lKQzNZMUw4cTRpb2F3VjdCQnRKcmNMVUU0MzJhcUNRQlNDUE0zMkllSGYxLU52d1hXRnZfZi1Vc3Q0NnUtSjVXdHo0Mk8weXc?oc=5",
+          "published": "2026-12-24T16:07:22+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.783,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 월성본부, 지역주민과 함께하는 송년 감사 시네마데이 개최",
+          "publisher": "국제i저널",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RekZVQ25acGhzQktvUEVWYkU2RXhGUlFONzl2R0tGYXRscGFxRTFnendBaWFxUUl6dk1JVXdSbzFEUUoyNnJIdmpqUlV3ZzU5c1NHYXdKcHZRQ1BlSFdNS1luX2llWVU?oc=5",
+          "published": "2026-12-24T08:24:10+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "월성원자력본부, ‘지역주민과 함께하는 송년 감사 시네마데이’ 성료",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UVFRScmVaQXZndnBnd1plaXM1Wm9hVUs1MC1GWk9SdkUyejVPZmhhRkpkV2lHSWx4SFI0MUdYWWQtQmF3bk9FUUZORzVyQ3RETmoxMWRDQy11eGEzZ0lLakI0R2JHQzJwZlF5Q9IBcEFVX3lxTFBoMWhUdERmSnItRWo3UGNkZU1YQld2dkRWUl9mZ005LUNBUGthdG4tU2Y5SlBKel94TGhUYk1uRDhLTmktbjVVMmF0ak1yMkNjQjdpS2tyMzNBUVhYYVNTSG54Y3Z1WDBJbHg3Q2dUQ1g?oc=5",
+          "published": "2026-12-24T11:16:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.581,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국원자력마이스터고 재학생 10명, 경북 원전해체 실무교육 첫 수료",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wSzZJTkZ6dWx2TFdOcW1UWXJ4RnNYWjhRWXN5NUEtbUJ6NlA1SEh2S2MwSlVPbWp5c0JQRUNCSG5MRDhuOXpTTnhpYlF4YUdyTFRQVEFuenh0RWRF?oc=5",
+          "published": "2026-12-24T09:22:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "울진 한국원자력마이스고, 원전해체 실무교육 첫 수료생 배출",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fZUtqYU0yeUdxSS1VU1R2MEItbkhrY2NzMlY2bGNiLTRqekdub1ljc1pDbnNMa0dYdU5tMXVPU1JpRENPaDI0ZUoxZWhwMlJuQ1FWTnZmNWNtZw?oc=5",
+          "published": "2026-12-24T11:09:18+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.576,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India Targets 100 GW Nuclear Power Capacity By 2047",
+          "publisher": "Sarkaritel.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnN2OUVSTzAwLVU2WnY1Z1dhWEhNeXJwZmU1RkdWR0dHdHlpanJGNVBiSEdDMHh3c21DZUdib3VEWXJoZVdXbnEtZFNXV2U4dkZSZ2NjVi1qZ0x2TUlySExkM1JIZnliWmpKZEU5M0lGVWV3SmljV21xZFlydzd0Rg?oc=5",
+          "published": "2026-12-24T00:32:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India Targets 100 GW Nuclear Power Capacity by 2047 Under Expansion Plan",
+          "publisher": "StratNews Global",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3gyVjc3UzVtNTdhYUZCUGR2Snctek9ZWkZjUVhYM2pNOHJ6VW5qbWtXY01acVdwenVqdGZ6UHMxbE0ySTNpUzhTZ3VDcy1SZHFLcGhDdERiSDNTZGtCcXdRX2J1R1UwaGpHVDVueFN0cUdGWnVraVEyRy1zcUp3cEFDVzA?oc=5",
+          "published": "2026-12-24T10:42:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.557,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제2026-21회 원자력안전위원회 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tUFppUWNiZkpBTUR6bkVpbzM0MzFHUDBta3I0WDc4OUJ0S2lpdEZTTWMyLUxGSk5heW1DQW8tUm5SUzYwdk1FWGF4clgtVjdxXzNwaFA0ZmtadWhUNkpkVjBn?oc=5",
+          "published": "2026-12-24T03:02:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, ‘제2026-21회 원자력안전위원회’ 개최",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kUGJsY0VlaEJlSXR1VGp4NUtCNzFJdDQwU3RYam5xRjlfa0ZTaVM4c2JDZnptdTBDSTdxS3VqeVhNRFprZW5aOUxsZXR4YjBwTjlxV216S2RkaFNuLWV3Uy1DQXV6WW5t?oc=5",
+          "published": "2026-12-24T10:35:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.552,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "국립창원대, AI 기반 차세대 원전 제조혁신연구센터 사업 선정",
+          "publisher": "CNB뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54eDA4YVVSOGE3OTBkZDdiUDltdlZjdEQ4QmhGWE95cmZXSlQzSU5mNGJDbnBGWlA0NWNIYWdtWkt4QXhOblg4VVhYeHU2X3RhMHBxWlhZbk82aDZ2cTNpMTY4enF2bTR0Xzd3?oc=5",
+          "published": "2026-12-24T08:53:20+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "국립창원대 AI 기반 차세대 원전기기/부품 제조혁신연구센터 사업 최종 선정",
+          "publisher": "베리타스알파",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PY3dLMHFjTXh0bmpRdDZqX1dOZ3B5SElXNUN2WGFEdVc4TTU2Smt5LWdZQ3VYdlRXRWRNZGpzSnE3djQ0ZTJ3ZndZWlNYazlEeDFXOW9BNE1NcUx1SkpDei1RTXhWQlZjVFpqdg?oc=5",
+          "published": "2026-12-24T10:35:11+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.552,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경북도 원전해체 전문 인력 양성 첫 결실...10명 수료",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBybEExWWg0eUdwQ1JwNGVhYm5LTGJmRHhZRzk4a3Q5ek9POXZOUC1CUHY1bWF1cUFvTDc5aU8wWElqemthcEZiZVJmdTdqUzJnSkJwRkpkMFcxZw?oc=5",
+          "published": "2026-12-24T05:53:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "경북도, 원전해체 전문인력 양성 본격화…첫 수료생 10명 배출",
+          "publisher": "NSP통신",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xX2FIMVJRRWVuWmZuX2gyMTM2X1YzbUZPM0xzTEhxUEZSMXFkLWdQSVpIZ1VfUVd2eEdPZGhmUVVTUjNRYkhxRXdzQWFuaTZ6eGxIVG9Jd1RVb0xJUFRoWg?oc=5",
+          "published": "2026-12-24T09:23:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.503,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경상북도, 원전해체 전문인력 양성에 42억4000만원 투입…첫 수료생 10명 배출",
+          "publisher": "이로운넷",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcWQtTkNfdU5QTXhZUXo0UmR2ZHUxQzloai1zc05DVWVGUno4aExPeGQ3eE82bnFmalVFWENDdnl0NW1xc0ZDS3VhZWx2NFV0S1g4XzlGTXdsckZsNFFHV1JhMnpSaTA?oc=5",
+          "published": "2026-12-24T06:34:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "경북도, 원전해체 실무인력 첫 수료생 10명 배출…2029년까지 42억 4,000만 원 투입",
+          "publisher": "메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRjdWMlA1MG1vbEJ3cFlta1F6d0twdmZuc1RUNENhUzZFM1NTMUN1aGZFajRuLUhfN2V2a1VrVnFMMUJKTXROU3RXdHdzRU1Ud0V5dFlyamRSb3RfWnJ5Xw?oc=5",
+          "published": "2026-12-24T08:38:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.471,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "월성원자력본부, 경주지역 복지시설에 연말 후원금 전달",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54c2k3OF9tQ24wVzcwWTJBRjhvMzNvT3FLZXZmYk9KMVE2aERsckI2Rmh5RzZibzkxVTFNMXFUOWNNTWp2Z0lKaVhTcXhKSUhqSzhCaUFaaUFFZElnT242S3pqNGcxT2Z1aUhJWVpoVXVGQQ?oc=5",
+          "published": "2026-12-24T05:18:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력 월성원자력본부, 연말 맞아 경주 지역 복지시설에 후원금 전달",
+          "publisher": "메트로신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yTnBzd1RVNzhvWWhfQngzTlJodTZadllvdUhBcHlodXdiRHRmOE9Fc0dFYVlSZ3BkNVZPUG5aX0pQQUJYWTZabmV0RkNLcFFiaDl3R1lkc2lyRFV0R2N4aA?oc=5",
+          "published": "2026-12-24T08:35:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.469,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력안전재단 김천행에 경주시 반발…\"수긍 하기 어렵다\"",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdU05M0c4ZkYtQjFmSDJVOExUNGF5N21BQ1NaLTM1ams0bmtvT2ZlV0E5a2pkaFlTVy1kZXF4VjctSUxIc3RvbmwwOW80b1VmT3c?oc=5",
+          "published": "2026-12-24T05:39:48+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전재단 김천행에 경주시 반발…“수긍하기 어렵다”",
+          "publisher": "경주시민신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcGRLdDBJemwxR3E2Z0ZLYUxKUzlJcWpwdkFJNGdZM1dMNG95cm5LRDlnN3UwR2hUSTVRb0xQWUVmTEJ2aWtyc3A3MlU1UkVwQy1UY2hIWnNfdE40ZEdhMw?oc=5",
+          "published": "2026-12-24T08:03:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.446,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국수력원자력, 국가핵심기반 재난관리 첫 대통령 표창",
+          "publisher": "비즈니스플러스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xb1hVcVZ6YXVLa1o1aWM1cmVxclNUUVNTcmJYdVJGeGJXakplS09XNlFlOTJpTlJIVUtSNEJ4Y1dJNV9DcmhycEJUa3pXSkk3dVZsRjRlR0xfTVFDekxVcDBFZUFCcU9TdGIybzB6NA?oc=5",
+          "published": "2026-12-24T07:22:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 국가핵심기반 재난관리평가 대통령 표창…제도 도입 이후 처음",
+          "publisher": "더트래커",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ck16aXNxanRVSGxGZ0VlOHlESzlYUjl3N05LQlRqeWhhLXZKc1o2QU9VZ252TUVJMEJ1ZXZIa0ZvdXpWMHZpbURrNG1hUzEwT196eWFRdl8?oc=5",
+          "published": "2026-12-24T07:53:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.44,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "동남권원자력의학원, 감염관리 우수…질병청장상 수상",
+          "publisher": "의학신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IT0tvYy12T2dxMEY3RUlCeF9HZDg1VE5LM19KMjEweFZ0WjBlQ1FtbzUtMHMzNGtaVEkwVW1wTFVQOXdjOHdUZVl5djVGSkxvWURhQ0laYjJfTVJUNmlyUXpvUFI4V3p2MGc?oc=5",
+          "published": "2026-12-24T01:49:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "동남권원자력의학원, 감염관리 우수기관 선정… 질병관리청장상 수상",
+          "publisher": "뉴데일리",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEQkt2QTlzMzFxZzI0Nng0MVJ6VmR0SndGdE1qcFJBLUtsTmV2ZWNiTFBnd0N1WlJLNlZPM05fMC1tVFh2MnpsZjNLZ19ZUW1uN2FtRk5SbzNlY19yOFp1SGF6QTVJOW5lVHRaVlVkTk40cXZNYXRla3ln0gF_QVVfeXFMTkxydWcxcWMxTUdEeVV4SjAzaWRtdFFkb0pxNEJxc3R6WEJoTVVzcElVWWw1cENmUEZSak9YX2dVOS0wQ0dIVFRaeXp0akVmeXdOVTgyVzZ6Rk9lWHFQdEhpaTVHNlNzTGhxM203U1I0ckRxWWFpVjRaMlpJUkFGNA?oc=5",
+          "published": "2026-12-24T07:51:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.439,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0RXX2ZlazV2SnZRQ2VDQmNNajk1S3RwekVuOEJza2R4QkR4UnQ3bGFCM2lvcG03NndySGNONUZtLWRPQ2tiT3dtMHJCZFI1bUQ5NTk2NzdzWmhvYlVJbU1CQmpXN1NOVjJvc09JV3h2S2FnVHZPd1lsU2NlcWFMZTRNUEp3WFdYUDNGcVZLbnVTR2xfY1dlMTZHbUlxNlhocXR4MEJnMUI?oc=5",
+          "published": "2026-12-24T20:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.944,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Boric acid ate a football-sized cavity into the steel reactor lid at Ohio’s Davis-Besse nuclear plant, forcing engineers to borrow a replacement from an unfinished nuclear plant before installing a more durable one",
+          "publisher": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZOFFzNDJJbnJnd29aUjdiMzl1eUE2NUpUeVAtN0hkYlMwOXBZcExiSEsxU2NOZDItaGZUVWw0NE5FdVFVWW5tWnFVZWN6WUpQOEpWcklTYVB5ZFdUcExNLTZDX2JWQzBrT0E?oc=5",
+          "published": "2026-12-24T16:40:59+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.806,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Meetings held with potential bidders for new nuclear unit in Czechia",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnVKOGh1ZENVVFoxYzEwcm5sNmlScV9YekZfZWF3TTlaZHNEVW5OTnctV2pudzZYVHYwdHJ5N0sxQm5sZjluTVBnd3pobk5ZTzNGbWs4bHg3NHpXQ19kRU83MEFBRzVONDRRS3NubVkwb2NaRHpNc2dtQXRLcTlQM2hRZGxfVFhpRGlJcjdaa09fbnV0OVF1N1BkX2pkNEtneEdzZEhoMVUxcE0z?oc=5",
+          "published": "2026-12-24T16:09:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.784,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan's regulator approves restart of first nuclear unit of the same type as Fukushima",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEY1VWRIVWVIT0EtenNsblFJNUNWVUV5cFAxSjFvY2tfQldVVEk0bmgzTzZ5RVZHVUhpZ24wQU9fTDhOX1YyY2RhcDJxY0d5S1VFMXZXampyV0NmcE9rUDRPVWd0VkMxekhFUjhrSHYzN1dKVXh2c3IwSXpuWFJMNGswaTdSLTZldUI5MGN2WFlrSFMwMm1pQWNDdTZLVTBzVlpycmpGQ2M4ay00T1JPMEplSVc0MU1xU2xEZGFpMGQzbTg?oc=5",
+          "published": "2026-12-24T16:09:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.784,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "EU approves two new nuclear power units for the Czech Republic",
+          "publisher": "Mining.com.au",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGVwZVhfWUFJcnVxVjd3VmdzMEFIT3pYcGZtNVdKUFpiajJMSGI3RmVZZG5oOEZZeENrMGg4ckFSNVY1TUdsaHQwQlF2c3l5SVlQMGFuZkdRYUhZYW9JVUtnZnM3WE8tRFBFOTZrTGZ5M1M5TEZpYm9rVFZLcEFCdENIYWEtdnVzcjY3bThB?oc=5",
+          "published": "2026-12-24T16:07:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.783,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ranked: The Countries Building the Most Nuclear Power – Visual Capitalist",
+          "publisher": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEt5SDJ1Y3UwcUxhYUZ6dTFsQkFoQ1QyRVQ4R3IwSk9lcHZyTThvUXVnT2xaUmg4dVFSZjhBUkdrbUdCbXNLVzlWdDlYbEpPX1BDU2dwVEF4aFFsakJ5Y2hWV2pVSkJEcTZRZnJoOGc5TU0wdE1hYll1Q3dIM1RXM281a3l2WUxvOG5YZ29wNDR4bC1YWExVdFJfTjVwLUEzd3c4?oc=5",
+          "published": "2026-12-24T16:06:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.782,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Shipbuilding giant joins forces to bring mass-produced nuclear power to life",
+          "publisher": "Energy Live News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkZUS0lwbzdLVlpJaHpyUmJEeEh0eTlZRHZvVGt3dUpJY0ZyU0VKdV9CWTVwZ01vbmJpQmx4VENSME9DZnhyc1BsbHRsaWhsRDhhdVQ0clZDU0lsa21RNE9sQlRwTDdUVk92Qk1TclRmYTFBdjRwQlkyWEtCZWVzOE1XVXIzLXlta1JhcnZPN3Y0UjVfdk13LWVmOFF0eHNqX0dlQ0h4Umlyck9qZXdENGJHaEE0ajFiazlN?oc=5",
+          "published": "2026-12-24T16:04:09+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.781,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon Stock: Vistra nuclear power agreement highlights Amazon's expanding AI energy needs – What Investors Should Watch Next",
+          "publisher": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZWFlVE9wYW5VWTNjbmtUX25PSy00bWM0czRCR3NWNFlHYldRNk5aX2JBcGF2bnNqb050MDJUSHNOLS1ZY3UyLS02djFTM1J0el82STJtTHk3YlI1SXZhU1U0M0swcEZaZVFqVUVUc3dOM2drQ3ZQSVY0ajQzbWgxX2tvQjNPamttMy1HVHhWOHM5LS12VWp0VG5taVpQSzRDRElYLVpzS1c0Nm9jbDJWT0xBNHVmdG9DX2EtM3BuR3pjSlhjYUc2LWttNzBXd2VETXF3ZDA4em5iZ1JMcjVTZS1XMUhKc3RGMy1QaGVtUQ?oc=5",
+          "published": "2026-12-24T15:36:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.761,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+          "publisher": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnpZTU1rRUdJVWRSdnRVV1IxUFRtVUJzb0ZxZE5QVG1aV1RJejRHdG83QWVvTXEtMVVtUEZWbmtBdEtGRV9GVEpIS2ZSM080bGMzZ0xPUFVFeWhibFpaa1piUFZZMlM4cUJvX3Jjb2JBRkVDRHlmTjQxc1hIRHNEdjMzQlluMjljS2J3V1pYeXJaQXFteXdWdHZia19ZV3c?oc=5",
+          "published": "2026-12-24T15:31:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.758,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How Nuclear Power Can Build Africa’s Skilled Workforce",
+          "publisher": "Independent Newspaper Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb25wTXdFcmpEYnJIRUFfWXh6UFVxMUl6THhUTnREdkpWODF5Z19aa1VtQURNQkNaQ09zYlV6YjBwN0hKWFctODBCd29zUUJQUXdYSlJMMmhQbVNPUGc4c3VLcE5XczZieThIeV9mby1meTVmNDNodzVDVU5iVURxTkpRWQ?oc=5",
+          "published": "2026-12-24T15:19:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.75,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 97
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 48,
+      "kept": 32
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 58,
+      "kept": 50
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 46,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 0,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    }
+  }
+}
