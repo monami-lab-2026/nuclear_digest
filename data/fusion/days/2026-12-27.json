@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T20:10:41+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[기획] 석탄발전의 빈자리, 핵융합보다 SMR이 먼저다",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeFhodVZrdkxUelNkeVQ0UkZKMWhFWENJZGtyY19vbHV0RGVST1MzcmlBcld5UFFWdklBcWhCZlFEWTNlclVGMFMxTDU2Vi1mTUhmNkRrWTdHUWF4bGZBSGhqdEg?oc=5",
+          "published": "2026-12-25T21:48:12+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.068,
+      "id": 0
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 2,
+      "kept": 1
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 8,
+      "kept": 0
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 41,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
