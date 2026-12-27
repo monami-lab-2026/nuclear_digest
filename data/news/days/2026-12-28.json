@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T20:43:42+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Rooppur Nuclear Power Plant's first unit gets licence for trial operation",
+          "publisher": "Somoy News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1abWxOcXJ6QmVMeGVDZmFrS3hDYm0zM0FFQURXamp1aU1IZGF2UmtteXJGRTc2ek1rVWFidzA2WUp0SmZfMjZpZzFwWk1ZVmh5a1BEWjdEVG8zMFhGelBKa2s0bFBYdEhEMTFoQlliRDBvbnFlT0E?oc=5",
+          "published": "2026-12-27T11:26:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rooppur Nuclear Power Plant Unit 1 Receives Trial Operation License",
+          "publisher": "https://www.businesstimes-bd.com/",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GOE4tYUN1bkhKVGt2SFBfTmg5Y3BwVFE1UFhtT2o2NVhDS1lGVmpZR2JjdnNKY0hrU0ZjY2hFNE85QkFzdkFnc0MxZldWWWNyZE15MlNHaXgtLVZteUE?oc=5",
+          "published": "2026-12-27T11:44:55+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rooppur Nuclear Power Plant’s first unit receives trial operation licence",
+          "publisher": "Daily Bonik Barta",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zM21qNEoyelVsU1Nua3EyQm5VQkExOTBPdUVrWXlDY01wdi1hTXFjTTJyWWZTODYwZVlqajN5bEp1bnA3eVhyOEpWV21seGVvQW1odFpMeHMwWklNOG1MemdoSQ?oc=5",
+          "published": "2026-12-27T14:48:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rooppur nuclear plant gets licence for trial operation",
+          "publisher": "The New Nation",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3LUFlZ18yc2RHN0tlV29PTzdUYlY1UjdqMUhVVWpVb3hHcjNtbDA1TFVFRl9uV1FnX0lTd0pzMF85aWRGSm83ZmlCTDJPems?oc=5",
+          "published": "2026-12-27T15:26:14+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rooppur Nuclear Power Plant’s first unit in Pabna receives licence for trial operation",
+          "publisher": "The Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUk05di02NEVaek8xNmo0QVRmTDItNG43UVZZbE1DWU0tdmRtczlTRFVGUDNubFowLUpXR184SFMyYmF5aWxsTThuSUJXcjVzYVB1XzhKaWR2Tk1uUmhYTFN6YlpnaW9HdTB0T21HZm13TTlFS2tlOHdPQ2xlWVQtbnYtbXhQQkI4X0xXMmpyMVpCdVpfeDJqeWZ6ejh3Rko4WEx6Q2JMeklyRi0ybjR6RmJOc2dsVHNl?oc=5",
+          "published": "2026-12-27T20:12:31+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.978,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Iran Plans 20 Small Nuclear Plants With Russia, Says Its Program Is \"Stronger Than Before\"",
+          "publisher": "JFeed",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWDdfYTRnQW1iZUxrYjdLRE1ZeUtOcGF6czY4QU04V1VwQWpEMW1remlSXzBZbGhhUkJrRW1oUjFGSEhBLXVad2NSb0xiMWpWYmJLQ2RhYVFpaFktWGtTRjBibEVXa05YbjROZDBoRXBMVjJQOUROVFgtNU4yYTFIUlgwcEZkUQ?oc=5",
+          "published": "2026-12-27T16:37:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Iran plans to build 20 small nuclear power plants with Russia",
+          "publisher": "AzerNews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vWXVudTdLVmMySWhoeHhNNnptSGx3ZXRDSjhWb2Y4VU13YXdqV0tlQlE1Qk1lR2lpVmVScEs0eXZ5MS1Bb05HWERpQTdKakhXX19KRw?oc=5",
+          "published": "2026-12-27T17:59:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.886,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 국가핵심기반 재난관리평가 ‘대통령 표창’ 영예",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Tb29KUkM2M2dtejZySGhmWnZlWFNyZ1luREswUmhtY0lPRnJfNm5oZVFXdFlzOTlNdmhpYnVhOXFpYmVBMkZ5RDh4UmRkRDUtZElXdUxMSDZKUQ?oc=5",
+          "published": "2026-12-27T03:44:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 국가핵심기반 재난관리평가 대통령 표창 수상",
+          "publisher": "시사통신",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmZKWFUxalRWV0hnMWsxeWw4RDNkNTFJNC03OGUxWlE2a1hSZFc3VW1PSUdqcEMyNG5sWF9vSlRmS2JaeWd5WncwSGZJN3hOcUozdWZvbHZaVGJQeXhId2dIQWVmVW830gFrQVVfeXFMTlJUR3dReVJyWEk0eTRTdzVzd080d2F5UER5LUsxT21XUzVPMEdkVFA3VS1pQ1pDdWYxeUgtTEFtWVYyTEFiU2NJLXYyU2NNUno4ckpnWWNPazNwSzVnbkdHQi1HbkE3THVHcjg?oc=5",
+          "published": "2026-12-27T04:35:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.327,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 내부 동선까지 추적⋯위치정보發 안보 위협 [새는 위치정보, 커지는 보안 우려 ②]",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54dVRCaVJHdFhNWXNqUVE4TGMtZ2NFOVhtUVJlTGFHUEFDVmxOdWtzVTQyVUVQeWQyaEhjRUhsdWJmQy1vQ2Q5N2RfVWJUZl96REdpbQ?oc=5",
+          "published": "2026-12-27T20:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.97,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대만 해상풍력 2035년 4배 확대…가스 80% 급증·원전 재가동 변수",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVZ3WlFtazJyeXlUb3F5NGlTTWlKQjBtWHRxM091dEZuZ1pBak5FRjFkMF8tNHh5aE8xbUxfMjNmT296N24xNUt4TExXeVB3elVtMnBiemt3blRreVQwTWNCMklnUTI2b3dvaEM1R2JSdzN3R0xXODQ2Z0tZNmhBM3ZB?oc=5",
+          "published": "2026-12-27T17:20:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.859,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Vernon’s Vermont Yankee nuclear plant demolition nears completion",
+          "publisher": "Brattleboro Reformer",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzd6LW9jOGFpMkV0a3dsNXlpbU5DdG0zcG44R2ROemhxcTh3czc3Y3c0NEo3VXFpTmVyZElaQ28zd1VKcVlWSEhjSkg3bTJ5aFgtbkJRS0liY1lSMnZNRFoyZlE2aGQ0UDRGR0N4Yk9LNDZfS1lUNGRCY292bExNdl81QUU3VFU3c2ZOalhLdw?oc=5",
+          "published": "2026-12-27T16:56:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.842,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "美 싱크탱크 \"한미 원자력 협력, 산업 넘어 전략적 동맹으로 발전해야\"",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSXhIbndjZGwwUzRISnl1MTFRdDAwTVVfaDRyb3ZMMUdTWUhVOEVfMDFTajF2Ni1ESVA3TUNkSkNZbUVEa0F5WXRRX2R3MmdrRUJWMEpoWkgySnNCeUNSWDdYMjhWYnpH0gFuQVVfeXFMTzVWQWFWR0VTbnc5dE1fN1RxemIxbTNPSFg5eC1uanl4eWNQN2JDS0RSM01GQjNZNWNyMjNLT0E4REZiR2FONG11cF9Rbms5cWx3bUUyeWVMWGZXXzQ4RmlSdTVEaXBPMWhqZ1Q1T3c?oc=5",
+          "published": "2026-12-27T16:50:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.838,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이란 \"농축 우라늄 해외 이전 없다…핵 활동 오히려 확대\"",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VeXdJTEtVaDF2WDhKNldRdHl5VU9WdDgzYTNxV3NrRC1Vam1lRTZXNkFKbi1DSU1POTRpZTVPMENmcU5CZHJ3cktHbVBEa1ZFeDBHekdTRFpNUkNONk9YUtIBeEFVX3lxTFBnQkhtVFJ2UUtkY3psQmVWRUd3Q19nbE1INzdQY3VraDBNVDNvQ0IxZzJGbU5aRTJ2empMVHRjeFE2YVN5dV91TTNWTFgtdVB0UmFvWTRmaHczNGNyeUVhOVpHOFVvT2piRDJycGQtUE5xbXlfN2dOYw?oc=5",
+          "published": "2026-12-27T15:50:49+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.797,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[미네르바의 눈] SMR 개발에 가장 앞선 중국... 그럼 우리의 대응은? (3) 경수로형: 인허가를 앞당기고 공급망을 키우며 첫 호기 완성해 수출 표준 선점",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBINGJ1WUlGVFI2RkRkQjRiOTd2WGJGbk0tbExZenNkZHNtUDl3UTlDTjBFQlV6MTQzdU1OUlo4ekd4SlhoNTlRMm42LVY4M2RfTUdJS1lBNENldFdlbFE?oc=5",
+          "published": "2026-12-27T15:31:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.784,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "두산에너빌리티 약세, 미국 원전주는 혼조…성탄절 연휴 뒤 첫 장 흐름은?",
+          "publisher": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41N2RWREJoSUtPZWN2aFR2c1ZXWnBDN2p2bDVuRDR4cWpGYXhkMTFJWEp6QlFxRWZLdVNVT1dqaFJGVGVtV1lMM3pxcnExY0tiNjVmM3hZTHBiXzR5bFc3aU1OYVh2cFpN?oc=5",
+          "published": "2026-12-27T15:10:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.768,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan’s Largest Nuclear Plant Has Only One of Seven Reactors on the Grid",
+          "publisher": "Energy News Beat",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQby02dF9PaVZkY25tR0RCRVoyOTdwdXRGZHBBaU40QjJJM3NRRXFHLWMwbTNDWVl6SVhPUFRtXzBtY0JIclVaMU53dXhzekJkeEw3R1FSd1pwZG9BUzFSdVo4NDNfdUlsZ1lpUWVyQmhUSk95ZWloc3lJSXExOFItX3hjb0VnWkYxdldjb3dQUExaOUEwTWNMdkRsSXJlVVdKdFpWQVlUWTkzUQ?oc=5",
+          "published": "2026-12-27T14:25:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.737,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이란 원자력청장, IAEA 사찰단 입국 허용 계획 없어",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtVERwclZjM2Jzd1dRMTZ5TmRReEVULVNXREhQSzJkcXB0d1RIbmFCeVdsSXdjb0V1SGJmeko5ZjNNSFdEUnd5VHNEYnhpU0xjTEJkbkNkN0TSAV5BVV95cUxOT1N2U01WVGNxMWduTFdKSThiRDBSN041R01MNENRQi1sal9KcVJmZl9pSExQZW03TjBGWXV2V3lUSUswV21QYlczcE1fZk4tNWdGdm8ybUNnRVh3TnVn?oc=5",
+          "published": "2026-12-27T13:53:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.715,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "창원대, AI 원전기기·부품 연구센터 사업 선정",
+          "publisher": "경남매일",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1admhaMEEyYWV5amhwaGpRR09vZDd1cm1fbG1DUGZBYVBDR3NscWI4RVpLYmFNNDVVcWs5UkFTQlBLVDltSmQ4b0FVM3gxamc5ODRheS16akdxYzNzTjBqY2dtbklxazJG?oc=5",
+          "published": "2026-12-27T13:49:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.712,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "범한메카텍, SMR로 두산에너에 '도전장'",
+          "publisher": "경남매일",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xb2lrMGtzQ2xEeWNxbTMyNW1IWUdEY3dLOGV4S2JxZGRmWHNWU3N4d3p6a28wVXo4REtfM185cUNycmE4bjlJRWthMkwyeG9HMUZqcXBIQVRYcHRFRU9vcUt6NzFNX0xmNHc?oc=5",
+          "published": "2026-12-27T13:40:43+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.706,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "울산 동구 해역서 규모 2.1 지진…원전 정상 가동",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81bnlQNy11Q0VCc0pWY1RpU1lXQlVBUE5Ea2JuVWZWUk03WDY2d3lWQTdnTFViaU9UMmNGTmNJQmd6bExjcVdRM2s1ZjJVWG05VS0xOFBBaldmLTNld3dfdHBneUpudw?oc=5",
+          "published": "2026-12-27T12:38:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.663,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "GUEST VIEWS: Nuclear power plants are safe until they aren’t",
+          "publisher": "McAlester News-Capital",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXJpNGIwalJZdkdjR3BJcTkwbWxTS2R6M0pEV2UtOENFY1NzeHAxa0dQTXN5aldPeUwwNXVsczluM3luOWtDaEk5dVc2SlptaEFhbXlQc2ExclI3NVVWV2hoRzVBa3ZmeVdOa0tXdldidTdQZlAtQVlYY096eXhWV1FYME5FRHZCSGYxcVhEbnVXMF9KVEVvT29Pb25ZaURrdndxWk1felZrMmpjWkVTclJzeUZQMGFqbXFnX0FMR0U0bEU5V1ZoOTJBWUZnNkp2dXpHNldpRjNuaG1jSEptbw?oc=5",
+          "published": "2026-12-27T12:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.636,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Four nuclear reactors near Maesteg not ruled out by new Welsh policy",
+          "publisher": "Swansea Bay News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDBZb2tqd1pLX3JBY2oyZEs0MEFqRTFTSjRfMThMUXliMlZTZGp1QnBSSnNqcm5Qa0dZVlpNTGQxcFFRQ1BraU4tRE5tXzUzN2sxVjFKWnZmNnZlX3NXa2dzSHZ3eWY2ZDIyNUM2T2JaTDJGS0RjUnJiRFBCdlFCaldXdk41eE1kWWxpMmRzNFZfajNJa2c?oc=5",
+          "published": "2026-12-27T12:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.636,
+      "id": 16
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "‘Stronger than before’ — Defiant Iran on nuclear development",
+          "publisher": "World Israel News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUNPRWdNY2NHeUQ0b3NuNnA1eThnNkdlT1YweC1uV3B4UjdUYU1kYXJTS0hEU2xnV1R5enFBLXR6S01LVWRjNEtNRG5ScHU4cmMyTzNpQy1pZm1tNm5TRGNWZmw0V3FQMFNLU1JHM19QQnVEWnhfdG1IcWRhS3dTdlpvb0FUMkt2SFBtdU930gGTAUFVX3lxTE51SHRpb1RDOG54OGZEX2hFTjhFZjV1R2J1cHNyREotbnlVcE01NnF5c3dRWVpnMURfdjR0MUVCLVRkdVZEZmI0Q0hJa2hGYnNQZ05QWjVnODl2MkRRb3BRRS1LMnhJbUlqeWZBX0pHSzBwbGcyazJEX1MyRHdLQTBMV3pYeEstVHhJdGY1VGxCUU9CNA?oc=5",
+          "published": "2026-12-27T11:05:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.598,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[경남도의회 ‘재검토 촉구 결의안’ 의결] 조선·방산·원전 등 핵심기관 추가 배치 요구",
+          "publisher": "경남신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53YTJFM0ZoaEMzSllnb1ZhQ2N6SkZKVmN3dGwwQkNORzVjd1dWeThSM1hXNzUtN2NxX01NTEV1ZWlYb3FzQ3FITHlzWUcyZENNVW9UT0s2MjE?oc=5",
+          "published": "2026-12-27T10:20:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.567,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, AI로 지키는 국가 전력망...재난관리 대통령 표창",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rdUg5Q1dsOHRVckJJNllDM1R6UEJlT2hMcFF6RFV2U0hJN2ljN3FqNEFVazFvVTNjdHphdWp3YmlwRTVuN3dub2d0S0ZZTHREeWR5UHd6aG5FY2UzWjRoeVNXQXJhT2YzaFE?oc=5",
+          "published": "2026-12-27T09:25:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.529,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "12차 전기본 내년 1월로… 원전·석탄·송전망 계획 순연",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfNWZUM2dvWHE5Mko5ZW5STW92cTVPa1lvd0htY1dQdGxzX1lZOVpsT0NNbUtpUzUyRUxSbFNONlNLejR4dkZNclhScXZVZGIyeHpHcldiRWFxQQ?oc=5",
+          "published": "2026-12-27T09:14:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.522,
+      "id": 20
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "경북도, 원전해체 전문인력 양성…미래 26조 시장 선점 나선다",
+          "publisher": "경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iRkFUXzhQYm1CeHE5WnNwc2lBdVBMZlNOVjM1N092V2lBTEFHY2hWS1FiYUV0VDhZRkU5Tk5VN3ltbzdQVktjbXJGMnpVeVJIT0FBa2I4WW82UFZRaVlCSGpTZWZKX05WclJtR0l4TQ?oc=5",
+          "published": "2026-12-27T09:07:09+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.516,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Iran Sets Conditions for IAEA Inspections",
+          "publisher": "WANA News Agency",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSjBMMUhHczgzdzdpcFpUNVhOY1lJd0RDejRrQ2dxUEhGSnhVa2lndGtoWlBLVS1fT1E3dG13UkxaMTZfR20tMG80VmliaXp2aXF3SF8wTklCTlpzNkptWkhPRV9tU3RjWlhNTG5B?oc=5",
+          "published": "2026-12-27T08:58:47+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.51,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Government Clears SHANTI Act Rules Paving Way For Private Nuclear Power Investment",
+          "publisher": "Mena FN",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzNSSlVpWUJGZW1sNjUzUUZGNzRyS0NCXzhRejA1UjZ4aHdkQVJTZGt4QzRVeGdBVVI3SkM1NVNzU1dGYWF5X2I1MmFxc294MWJwdldXZjN2ejctNm16bGM0ZUd6NHJTS2hiXzlZZ2FtclR6WWw4WGJBQWtxUExYTVlxZG0ya3JTY2hfSGxWZjF6Y0VialhlRkVfekF6RW1BeWhsMFZYOFBMVWNQSTZWTWZB?oc=5",
+          "published": "2026-12-27T08:44:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.501,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "“Strength in Designing Projects Such as Nuclear Plants ... Expansion of Overseas Engineering Business”",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5ZjNDNTk2ektEX3Q5ZjRoem54NFV2Q0V1bS1RXzhiMDl2MTZFVnBlWkE1VzhvcElBZ2NZR1ZUOFd4dWJOZ2Y3Um1iemluam1IRV9j?oc=5",
+          "published": "2026-12-27T08:00:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.47,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "AI Data Centers of Bitcoin Mining Companies Monetize Capacity Equivalent to 1.5 Nuclear Power Plants by December 2026",
+          "publisher": "Iolite（アイオライト）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yNUVld0Q4eGlvVDZDOGtHS3BIY25YVFBZdy1JZVhMWjBHMHQ2N2hVU1dLRU9mMXZZNU9OZkNaVVlQZFNVcU90dDlUWDRkSWJDM1RyZQ?oc=5",
+          "published": "2026-12-27T07:00:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.429,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Zaporizhzhia nuclear power plant has enough diesel for around 20 days",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHQybEdoREdmdFE3UzVmanYwMkFuVi03RmZLb095Rm13QVRXelZDMXNpbU02UURocU9idnNjYlRBZlBtV2FfME9QMlptVk9qYUwzWnVQaFBNUTdNRHpyOEpJaGEyYk5ZYzAtZHAwMFNIeTVvLXpIYUhHeGtVQ0FLbmxVTkVoMDVHZnZqeHM3M3c3a1E3TDA5ZUxvVDU3TVZ1ckp2ODZqU1VjMXJ3cFE?oc=5",
+          "published": "2026-12-27T07:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.428,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How Far Can Russia’s Burevestnik Nuclear Cruise Missile Fly?",
+          "publisher": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE5aQzVfRUFId1B6STJ5YlMyVUw5VWZhR0VXVkh2bzJ1MVlDdmNvQXlEcTcyN1plN3Bva0RKY2c2QllYSHc5bk15b0hJbUx2N1c0YjQ1M0wtMm5ndXlZYlJMdkozRm13YXVqN1NocEFVUGpPZjBJa19ZVG83SFVpTG04YlVzLTJxUmFLbkJZaElyZ0V0Um5KRlhHZFhTdw?oc=5",
+          "published": "2026-12-27T03:50:02+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.296,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "“Specializing in Nuclear Plant and AI Data Center Design ... Aiming to Become a Global Engineering Firm”",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3Q0xtdmZtdHpwb2xZcUM0VHZsbUtEV185cVRDa1lNTUh5cWdNZHJsd3hFckZGSTJNMkk0dHhYQlRSQzgxemROb2U1a2lUZGdSM2Rv?oc=5",
+          "published": "2026-12-27T03:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.261,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Refining the institutional framework and strengthening nuclear power regulatory capacity",
+          "publisher": "Nhan Dan Online",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWxRT2N0Wm9ERFZ0QXBRcEZyemFSWDVJZFIwdEVnMVB5TVNRVFUwQXA2aGpUTUU5Z2NxUHVXZjVyaDNmZmkzN1J5cGU0ckpOd1l0Rkx4YzdLYlBtUlJTTENndnNLU1kwZlJvR0NFUThOU2U4a1hhTmNSVXhSaWRKeHVmVGIyQUdDcnhXb2hmUFBPYldScTJUR1FoeVlQd0JOYUZjekl5Y0lRY0djVXRqZEt5NTAzUGNpWGVuVFNzNHQ4cEdB?oc=5",
+          "published": "2026-12-27T02:56:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.259,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 56,
+      "kept": 44
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 18,
+      "kept": 1
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 48,
+      "kept": 22
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 41,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 168,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}

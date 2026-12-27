@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T20:43:44+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China completes 582-tonne Superconducting magnet for next-generation fusion Reactor",
+          "publisher": "Mjengo Hub",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVNlQ1pnRkNxYXo5UmtobDFrZkVrcnZVLWlYdkloeHB6Wlp3QjQyZnpOVEVzSDg1V1ktQXRTVlhuY1E2bjE2LU56NDdSZVJUa2NaT0xiUE5hS3A0MVBYWUJMRlQ4aU14b1VkXzFjcjhPNTdJbkx5WFRITjRyS1dENFlWME9ZX3FLcFVoQ1hvYkVfc1FUbWtzSTgwR0ltRHF4ZjdaOVFqcHBqbWhYZUlOZU5qbU5YYm1tNXpnNEtCQQ?oc=5",
+          "published": "2026-12-27T13:36:08+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.703,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "“특허 데이터로 이길 산업 찾는다”... 일본, 17개 국가 전략산업에 IP 랜드스케이프 도입 추진",
+          "publisher": "특허뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zaFFZa01fdlNvdFRaSjJCTkJ0a2dvSzloZTZGTFFiVEtXV0pNdWZLdlpHUngxRHV1N2ZxRXZDa2lQRXZNdXA0cg?oc=5",
+          "published": "2026-12-27T12:22:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.652,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Japan’s fusion energy startup to begin power-on tests at pilot reactor in 2027",
+          "publisher": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DYlFYZzlReXJobWhIMlhLLTlOMVNHLXBmeTlqM1hDT2NHV1FBYkJURlNBQmVubUJ5bUpoRzhXUjAxQUFvLW56QnJrMXd0TjBfZ0hCXzFZYnNhaDZndEE?oc=5",
+          "published": "2026-12-27T10:06:59+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.558,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 44년 난제 풀 실마리…ITER 가열출력 43MW면 가능",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BWkFBZFRDSGNCN2g0UzkwRkxTUURfdURnS1o0czM1NXhsMGR5aW9vUkxqZlRGLXRDS0h5V3hFa050VHZlOUhoSjBSbldQQnZnWWVBd1JMc2d0UWllRmV0OTd5MVI?oc=5",
+          "published": "2026-12-27T07:14:44+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.438,
+      "id": 3
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 7,
+      "kept": 2
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 9,
+      "kept": 2
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 41,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
