@@ -1,4 +1,47 @@
 {
+ "308316": {
+  "id": "308316",
+  "inst": "한국원자력통제기술원",
+  "group": "연구·안전·규제",
+  "title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
+  "start": "2026-12-23",
+  "end": "2027-01-06",
+  "hire": [
+   "정규직"
+  ],
+  "kind": "신입",
+  "region": [
+   "대전"
+  ],
+  "count": 4,
+  "url": "https://job.alio.go.kr/recruitview.do?idx=308316",
+  "src": "https://kinac.recruiter.co.kr",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "open": true
+ },
+ "308180": {
+  "id": "308180",
+  "inst": "한전KDN",
+  "group": "기타 관련",
+  "title": "한전KDN(주) 원전사업처 원·발전ICT분야 전문위원 채용공고",
+  "start": "2026-12-23",
+  "end": "2027-01-06",
+  "hire": [
+   "비정규직"
+  ],
+  "kind": "경력",
+  "region": [
+   "대전",
+   "경북"
+  ],
+  "count": 1,
+  "url": "https://job.alio.go.kr/recruitview.do?idx=308180",
+  "src": ".",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "open": true
+ },
  "308040": {
   "id": "308040",
   "inst": "한전KPS(주)",
@@ -17,8 +60,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=308040",
   "src": "www.kps.co.kr",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307994": {
   "id": "307994",
@@ -38,8 +81,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307994",
   "src": "https://diramsjob.recruiter.co.kr/career/home",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307840": {
   "id": "307840",
@@ -59,7 +102,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307840",
   "src": "https://recruit.incruit.com/knfcinsa",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-28",
   "open": false
  },
  "307733": {
@@ -82,8 +125,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307733",
   "src": "knfc.scout.co.kr",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307711": {
   "id": "307711",
@@ -103,8 +146,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307711",
   "src": "https://kofons.recruiter.co.kr/appsite/company/index",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307697": {
   "id": "307697",
@@ -124,8 +167,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307697",
   "src": "https://www.kings.ac.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000245&nttId=5373",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307616": {
   "id": "307616",
@@ -145,8 +188,8 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307616",
   "src": "https://kins.recruiter.co.kr",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-14",
-  "open": true
+  "last_seen": "2026-12-28",
+  "open": false
  },
  "307568": {
   "id": "307568",
@@ -187,7 +230,7 @@
   "url": "https://job.alio.go.kr/recruitview.do?idx=307366",
   "src": ".",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-28",
   "open": false
  },
  "307317": {

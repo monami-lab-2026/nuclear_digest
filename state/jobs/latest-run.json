@@ -1,28 +1,28 @@
 {
- "run_date": "2026-12-21",
- "started_at": "2026-12-21T11:37:07+09:00",
- "alio": "error",
+ "run_date": "2026-12-28",
+ "started_at": "2026-12-28T12:15:43+09:00",
+ "alio": "ok",
  "news": {
   "jobs-ko": {
    "ok": true,
-   "entries": 65,
-   "kept": 5
+   "entries": 69,
+   "kept": 10
   },
   "jobs-en": {
    "ok": true,
-   "entries": 10,
-   "kept": 10
+   "entries": 9,
+   "kept": 7
   }
  },
- "news_items": 15,
- "finished_at": "2026-12-21T11:39:21+09:00",
+ "news_items": 17,
+ "finished_at": "2026-12-28T12:19:25+09:00",
  "recent": {
   "pages": 10,
   "scanned": 1000,
-  "nuclear": 15
+  "nuclear": 10
  },
- "alio_date": "2026-12-14",
- "scanned": 530,
- "open": 6,
+ "alio_date": "2026-12-28",
+ "scanned": 480,
+ "open": 2,
  "alio_error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1051000/recruitment/list?serviceKey=***&resultType=json&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fa6bb49e0c0>, 'Connection to apis.data.go.kr t"
 }
