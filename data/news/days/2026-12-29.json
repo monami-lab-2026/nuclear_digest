@@ -1,0 +1,1147 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:38:57+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "58565 - Texas Dept of State Health Services",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58565",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        },
+        {
+          "title": "58566 - White Sands Missile Range",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58566",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        },
+        {
+          "title": "58568 - UK Chandler Medical Center",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58568",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        },
+        {
+          "title": "58569 - Illinois Emergency Mgmt Agency",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58569",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        }
+      ],
+      "score": 5.0,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUEya1cwT1FodjFPaklneEJfU2NlRmNlN0JSdXdxb0NTc1BWeWZUMFEyREJWcDZwNzREcUxFelNyT2dDY19GSVUyMG02Q196U2xBVTczYkEtUTRoclo1NWRqYWJ2VWJlWElpWHhZWFYyWkZzLXJ2TnAwTFo2S0xfLTJ2cUFLQU11VEUtX2JMMHZ2VGdjWTA1M1ZMcUVFbjlVTW9ZVllySWUtcnpLN0RxVTNiVXJpcTZlMm13T1NnbnJOYy1TUExmZjBZakI3NXdtSUhlY1RubVQtTVBGTnloVTJR?oc=5",
+          "published": "2026-12-28T02:10:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…‘BBB’ 획득",
+          "publisher": "뉴스퀘스트",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydFJXcGM3X1BGZkZYZFMxMEVGSjZkeGtIRG92U255MVhVS2hCYkdLVk5VWXRIOTR4MHhmdl9uOGYxTFJfVW5qaGV2X29mOG1hWExVRERoaDNsSWhnSWgtM2JYbkY3emQ0V1huM2NmYw?oc=5",
+          "published": "2026-12-28T02:12:41+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, S&P 독자신용등급 ‘BBB’ 획득…8년 만에 상향",
+          "publisher": "드림저널",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HRzdaNzViRjc4dC1FeDZjd1Z6VWlWSy1JOE9Yc2I3bTVoUjJlX1N3ZnNGdmgwZ2ktbGtGdWpoODhPRUFhbGc?oc=5",
+          "published": "2026-12-28T02:17:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’…8년 만에 상향",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5USmJMMUk1WkU0MGk2MmRlOFIyN2NmODhyTUpTRm1kVW91WFJaRkVGVjk3SlQzWDFtNGVsZkk0UGE0UmdUMFpjZGRFdWtDdjZKY3ZtaVpHTlUxbFd2LThjMHg3eHFfQVpxUnNZ0gFvQVVfeXFMT0l4cFlPWFJqQUtnMXdfNkFmMXpYMVIyZExfTkx3WWJhSUdvLXBIVkVxRlVpcERzQ3pGWGV5em1Zak5MZlNYYXk4anRRU3VZM0oxUTViMFc3Nk05aE0waXRWclQtYzhjTU12amg5XzVn?oc=5",
+          "published": "2026-12-28T02:19:53+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 S&P 독자신용등급 ‘BBB’로 상향…8년 만에 한 단계 올라",
+          "publisher": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UeC12VFBjRWlzblhqRTl6aVJKd0dzT1pmaWQ1QjBTb0ZXWTU5MWtjQnpGX2tXbHpuX0pQQ3FranhlY1R4cWdjQzFIdkw2WVp4VGF6NDZ3NEhiWHIxSWtkUm9qeTZPWHBhclh4RjR6VjRtYkk?oc=5",
+          "published": "2026-12-28T02:22:18+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…해외 자금조달 청신호",
+          "publisher": "메가경제",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UQ3FTOVBYaU9HY1dacG5Zc3Ywc2Utel9wZmhxNkVSUUFfWXFCM2NSOUxNN2E4a1dnV0pJSVl4UXNleFUya3gwWTIwSGxrN2lyTF9YaV82UTU3QVo4VW1aakprUmpqRU5TOURjeGVzcHJRSVVz0gFyQVVfeXFMTm5XTnNJZmhSLXBSN19MT1BNS0xaVWY4WG5ZUHlSckQ3NVF1ZEdodlZvczFid05ZLXRMOUU1MVI1N21Ya2pzWTl0ZU1PMnppQWtEbmVhNXg3b2xJRWFoQllPVmlyYjdBT3pJYzlKOFhzZzhn?oc=5",
+          "published": "2026-12-28T02:23:48+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 ‘BBB’로 상향",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3NkS1RpeHZocXRJU1BYR0h2dF8ySU1WOU1ZQlRoVS00S0x4YkZCXzd6RnhJZVB4RVdYbERQdjlWdFJmQW5TVGppZWlPb19mWEEtREF4OXU0N25SQVNudkNPeG5uQjk1TzQzck5POTg1RDV6TDhvVm1IeDRvMHJMVA?oc=5",
+          "published": "2026-12-28T02:28:01+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’로 상향… 8년 만에 한 단계 올라",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4NkNoV2pmUUduTnNKOVg3YV9seHo1WGQ5RVk0TVRXb0Q0bllnQmZQMl9USXpYNUktRDY4S2owSWdyRW9ERUk3aHFwYXllTXRXSHBfeEJrRFRoQ21IeWZ3RXZtdnU5MkRnOHp5Rl82eU0?oc=5",
+          "published": "2026-12-28T02:33:16+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년만에 상향...ʻBBBʼ 획득",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53UnZSSnVuZW5pcjBqT3Z1YTMzNEQ0c3ZQYTl4YmhJMElhYkt4RlM1QmptcHlfQWpmX2MzelhDamVrbmtQYkNkWlZxdW1uYS1Lb3BCS2QyZFFuRkVq?oc=5",
+          "published": "2026-12-28T02:37:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "'원전 VC' 관철 한수원 S&P 독자신용등급 8년 만에 상향",
+          "publisher": "이투뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EaUhFMnA4WkV0aW1QdEI3OVRKOUhsM2p1NmtMeWJtRGRZaW5ZSFlKYzhBcmhNaDU0YTJidzRXVFB0d2Q2LUV6c083ZUFHdlZrclI2RkZLT243SlNueGRvN2dBZ1J3Nk050gFrQVVfeXFMTVFUUlVIZ3pOZlBtUlVRcWgwb3l5T3pyRnNEVzRaX2w5VFlIb0dpRXJYU0JycGZTYXh0endrLS1nSl9tOXNvYU9QaFlJMy1nanlyZGxyMGR0alFDb0pYZGxFTV9xb3ZyQmpiRGs?oc=5",
+          "published": "2026-12-28T02:37:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ʻBBBʼ 획득…8년 만에 상향",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsdGQ3MkRxcnh6cExzMmM1dWl0Q1RnMUgwTVFzLU5ST2JTNXVCYzdDX1BfMUZlQkRxWWtJN0VuNm9fb3NxRzl5d0tIeUZ2Q2VYTUdKekhldy0zZm1mNFJ6bw?oc=5",
+          "published": "2026-12-28T03:01:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’로 상향…8년 만에 한 단계 올라",
+          "publisher": "직썰",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NQW51cldNeU13NnVsQnpaNG91bHk4d1habWtLaXNBUGlubFZWdWlzSmRTVjh2OFl2dWpTV0gyaVBFaHg4NnRjX3NlaWxRX2pwUTUxLWhTOFNSQUtTMkF1emFSdmFreWI40gFsQVVfeXFMT29FMXIxTnhUa2J2Y2FNVlBlcS1LRFZBcGlZNk9DZFBPeVJTSVpBdGd0SHlRZk82NGhfMmw3M3kxQjVHUlQyNnJ4ZnV4WEFRamxoRXJWTGY0aFgwQzJPTVBkSlhvOFNFZGVLOXdT?oc=5",
+          "published": "2026-12-28T04:03:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…‘BBB’ 획득",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94eTNWekJmbGNPcWp0Q1p5NzFWYzNQYm9jbVBPeDhjdEQ0SU5zU29qM0p6Ml93UVNDcGp0UkcyVW9sS1VyRXpFWHUxMjF2bFkzMkduSkNiMnU5RlVhaVloWVJFMNIBbEFVX3lxTFB4ZEVpRmhrWXBnRUJOVWlJV0NUYTcteko3ZmNqcnNuRzlTaEJJYm9KWGdtRXd5ZnJoWmxaU0V0TzlKc2FQQWQ0X3NiX082a1FrdWNDQ1NMX2EzVlFYVE5vZUpNTkJQOHFvbk1Zag?oc=5",
+          "published": "2026-12-28T04:05:24+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 ‘BBB’ 상향",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZnI2a1Jka0MtNXJUOFQybmU1NHBUUnpvVS1zd0oxMF82UVhUOEQ0VDFGRVpMUWZsek90WjIzdU5OSDVpUGNhYmRONFBoME5sY0M1cA?oc=5",
+          "published": "2026-12-28T04:15:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향 … ‘BBB’ 획득",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZbjI3dDZCX0l1bXB4Mng0aGFiS2x5US1SanBKSzIzdEtlclZLeUZjaFhhWnVOM3RjLUxpZi1EdDJYenZEMXVKaVloVHBhZElSWFlud0Y0b2F0QkpfcGxyTzZ6OU5yT0xIQnVSYw?oc=5",
+          "published": "2026-12-28T04:19:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB-'→'BBB'",
+          "publisher": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qYlE2TG5pdkcxSjllWnJ0UDVNWk1zYlA3RTNjTGNQdmhWZzBSM0NvWFhsY1NDT2FMbmdjOFh2TXI5amhjWkdJSl9NQVl5dkNKX3FRdQ?oc=5",
+          "published": "2026-12-28T04:25:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’…8년 만에 한 단계 상승",
+          "publisher": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzNHdDUnF6WUtucUFFVHFZSnRHa0VQbVBZanpSM2hqX1l1anExbFAzR1E4UlAtRGZ1VEt4UVRtenZCWmtza3lVWTdJZVlUYVN2QlhFM1FNNm5hQQ?oc=5",
+          "published": "2026-12-28T04:44:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 'BBB' 상향…8년 만의 성과",
+          "publisher": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JYjIyci1BcDlUQkxFbDBPWnVnUlAxTUNSNm5tUnhHYTNsdFJiVnd5d25keTF4dERzaHhXMnNyQldpQjlRbXZSSkYtcXo4WkM2VUpWeVNSQklIUlc1bzZaRGpvQ3dCWWR4S3RSakNB?oc=5",
+          "published": "2026-12-28T05:16:06+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’로 상향",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SZ2VNSnZ1QWtTQ1BsOGs4X1pqU3ZScWJfMHYydy0tWUVTVGFyeU1LQ3FOOGs2ZWJKd1JIV0xtYk91VllfLVVadVlkd1R6MVFHRVFMT1lyN1cwYjAwT0RoSl8xcWxIYmlPanc?oc=5",
+          "published": "2026-12-28T05:23:24+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZE5vTHBzR2c4Z2sydWtrdExXNEdSeFNrQlU0VnZEWi0yZU11UDJ2MXh6LS05dGtzQ19oZDlmbl9ZTmNhVFlTV1lDRkJrUkhVY1d0TFN2WnJKUQ?oc=5",
+          "published": "2026-12-28T05:24:51+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "publisher": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJQkpxUEsyUmt3MFNoZHc1Z1BBZFV1eDBHOXUycktlR293aHdPUkUyLXJvTXJsbndMcFdBdllkU2ZSVF95MXhiWDBocWUxb3E2dVBJay1uNVpYdzZ2U0E4bll4a0o5VHpNYUx5Ui13?oc=5",
+          "published": "2026-12-28T05:32:29+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 ‘BBB’로 상향",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jd0ZVN0NNZE85TUdVUmVSMlJqaXFHTjl4YmppSWxacE95MG1VYnVKMHdJSVBWc1hQSTR4cWo3SUpCcDJIQUw4OEF6ZWJSczFZcjcwWGt0bzlYZGZodGcyZzdLcEJxU1U?oc=5",
+          "published": "2026-12-28T05:45:44+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 한 계단 점프…‘BBB’ 획득",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXpGY2NYM1NKZV81ZFpmdWlfUm5WX1VjRFBha3JodVpMNWVENWhpUllDVXhuUkVhYkVMby1KRG8zNS1MMHFOUHhxZHBuRk1sSVdYVVEyUTJqOGphMEZwZDdpODRZM01ZQjYteW1IT2xuNDN3TjlfaEpKM0djQUo3QnpnSUs?oc=5",
+          "published": "2026-12-28T06:18:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdnpYMzJyYVEzdGpQNE1MQUNBSUdPQnZHWGUxRHdoLWlreXNrM3U3NDJ3MTFRQV81UVBidFBJa0RyZUUtQ0FmX2t1X1duWFVQT2VzenJqS0xQUQ?oc=5",
+          "published": "2026-12-28T06:21:56+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향… 글로벌 자금조달 경쟁력 강화",
+          "publisher": "Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BQW1rTmNJbDJvckY3YWF2cHJpU2NKMjM4aGo1WThndFZKX2kzR2hUSnZQcFRuV2VmQW9QNms0bkpaeXdQSGJTcFkzbFQyd3JFc0NlOFFNT3JVSGY4SHhFak1BaVBkMjFnWGRPU3VHZ2c?oc=5",
+          "published": "2026-12-28T06:28:42+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 ‘BBB’로 상향",
+          "publisher": "경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tRUUyR1pvRjBDUG5SWVRWOGVTMTJDS19wTTl4UVR5bXFQcEh5cC1WVTVMM1ZuclJaTld6S0FodE5vN1Fhdkkza3ZRRjl6RzBRTGJLNUlHdVE?oc=5",
+          "published": "2026-12-28T06:33:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…‘BBB’ 획득",
+          "publisher": "미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZFhad29YSjdURFc3dHJlZVBncGpFSDBpU054N3g2bDFYMGhqMEcxZkU0T0J4ZVdqSWNQTGRIQXp1T3NUZGhpaHV5a09ua1UxY0JDdNIBWEFVX3lxTE9XM1JSbEk1bjdONnNTVVNMSWJwMm1uSWxVN2dkOWk3SHM0Q1Y2aGcyblhKMFptRW5UWVFqSTU4VmJSRFB3UmNxMnR2dG8wQlFPNE9VQ3JaNjM?oc=5",
+          "published": "2026-12-28T06:34:17+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…‘BBB’ 획득",
+          "publisher": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BdmFqR0pIaXJFS3NBM0Y5aVdTWWVzazhRQjhEMlBDckFNUXVhTlhFRkNLWUppa05EU0Jwbm5ZMXUyNTVMQWRVY2F4ak9scS1HMktNSQ?oc=5",
+          "published": "2026-12-28T07:10:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "S&P, 한수원 독자신용등급 8년 만에 ‘BBB’로 상향",
+          "publisher": "경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fYU8yVEVXcFlGLXQ0aVM0UHAxSmlGZF9zazNiS0VPM3RjcXdoYlFMODIycU9La3dLY0FxMkpvblB5cWRKWUZKTkQzdGg4RjdwWlFjcHk2V1NuanZ4V1REeTJUb2pXenVndnZ2TlFjNA?oc=5",
+          "published": "2026-12-28T07:32:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 'BBB'로 상향⋯국내 공기업 3곳뿐",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFQVozb2hhSXFidEVRSDhlUWplazVMSVIxLVNya3hDM2d6SXVBYkNDTDI2WE1GWFptZW1TRXhXOGItSTNZLTRaWHVGMA?oc=5",
+          "published": "2026-12-28T07:37:01+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향 … 'BBB'로 한 단계 올라",
+          "publisher": "뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVVURDcjFiSElnbFMzUGtmY01oY0EzdjFtbEpQR1o3QXVSaWw1aUtFd2tDaWRYS0xmTWJfeXMweFNrQWd0TFRYTHp4eTlFeTA1ZGd1Y2JwUldVNHZsY0JRODVvSWx0T19TQmdhR2hrXzg3eFdmeGdlcmhyb9IBgAFBVV95cUxOYUp2V2p5MW5qejJuR0FiOWg0SnVyME5QWXlZSldESG43MVJRNHJ5WWpicVhYVnoyWVk5U1RNTy1JR21MbnVwRmhKRHJoaDk1Vjdmb3AzTzEyMi1md3ZEeXlZX2dPUzYxS29OUlQ5NkF1dlBXVGNyUEFfVlJKTDFDRA?oc=5",
+          "published": "2026-12-28T07:49:27+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 ‘BBB’로 상향… 3대 평가사 ‘최상위권’ 안착",
+          "publisher": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FRnJHRWt6V3MxSGdBT1MzQ0RpN0ZFcXk0eEdfVWMwZTViWHFyXzl0dHdRazFnYUpiOFZ2b05BUzgzVWItVDQxWGhrN2taa21LV25HeTR4R1NjeHJNVFhBdlNKSTBGVkhkbGxjNHZR0gFyQVVfeXFMT29JSVZ0WWYtT3BGeHljZWZVTkF1WmJoc19mdXR0V29Ndkx1UGJYVHB1UDFuZS1URjItamZIYTBGa2YzWTM1d1F1TUVKRmJBSExUQ004YVoxMm51dzA4aDlVeFVtVjJDeUpJcFJBdVE1VTN3?oc=5",
+          "published": "2026-12-28T07:59:09+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 BBB로 상향",
+          "publisher": "뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QTmg1QXlxeUxZZTdyanJWTktjWDdNZGJsMlhaMGRkUGczY0dRSU1HT2FVVkZ6akgzUTdMRkVaS3hvX3puSnhxdXkwZXZKUjdBeWgzdnY2bWFLMDNkenYyTVhub1NXUkR5MVE?oc=5",
+          "published": "2026-12-28T08:02:21+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…‘BBB’ 획득",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DamFPTDRxakt6RDZ0bGtUamwxZTY2NC1pN1BmZmJheFNwLVlIVzRYQ2J0OUlPUFJkeWg1Wlg3NGdrU2lRNWJsNWlRRHZqeDBKTUJKMnJuc2lNaDYta2c?oc=5",
+          "published": "2026-12-28T08:16:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 독자신용등급 ‘껑충’…S&P도 8년 만에 상향",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EREduM3Q4QktBYVUtN3kwX2ZrN3dvb3AxSzdvZWRTVlVqQmtTQWZnSVVOOEFLd2EwakZqTThxNDI2Z1VZYWptN1M3MFRoTFlEQlhkb0NpbGdYczEzZnpGQ0U4NjdsTnRydkRRSdIBcEFVX3lxTE9lMnJPTGE2QUpvNm00emdrMm5GOUpCUFExMjRRY3FmNkZoV3hVZHBxUmROdDFYSTNWVTUwY0VEaHJvZnRnY2Y2cXAzUDZwRVhteGRoLXdWeFB3OTlBNkNwbmJSell2R3hIVFN4ZkJybDM?oc=5",
+          "published": "2026-12-28T08:17:15+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 BBB로 상향…8년 만에 한 단계 올라",
+          "publisher": "시사캐스트",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3UFRLMFduM09MWGVwNXFhQW5tbTljczdNVHV1RVV0aVNfYk1oTXE2MGNRLVFMREhjclBZRDJfU3hrTV9aMlNEZXJiWUJjVGtjd25VWEZvN0JfcWVqYW02RUQ4YXhrVVVw?oc=5",
+          "published": "2026-12-28T09:02:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 BBB 획득…8년만 상향 ‘공공기관 최고’",
+          "publisher": "에너지플랫폼뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uaXk5aFkyNHU0aEVQNHJ5T0N6clhsNlM4NTRCX0hlaktqQU1LWTVNMnc2WUR6dFE2NWVic2tlNldtQ1otclZwV042OEVpZVNzeUZRQ3B4dkpnbEZZaW9LbVAzeFJZc09fUmktV2ln0gFwQVVfeXFMT0JNZTd2MlAzZFJIYUJqU1JmU3Q5REhmbEdNRUFTMEdGVll3WGtmY19SRHVTNU84ZjIydVc0eHoyaWhxcmtRLUpsX0MxVW9FSlBaVVFUVmJNeUdMenB4VHRzNlF0WDhqVkhoZF9lN2p3UQ?oc=5",
+          "published": "2026-12-28T09:29:56+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 'BBB'로 상향…국내 공기업 3곳뿐",
+          "publisher": "로이슈",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03SWxrb2QtemNrcWI0ajMzR3I1bGpmZEFfZEo4elZnWUxCVTQzWmMzWjZnM1dqR0dPWDFvRkZ1RTFLd3VnWjJqbU1XTUlGd3A1ZWRzQ1k2VFZKejh4a1BUT2ZrelhGSTkzZXZXN3VVQk9TWEZLRVhlUHVn?oc=5",
+          "published": "2026-12-28T11:10:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 8년 만에 상향…'BBB' 획득",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iM0p6NmZ4ZlNpTlJ5Wl84NDEwRld1cHpFWWFldUlENWdBeW5sSkxScHZIaDVKaEs1Vk1TSnFmdGh3NGhHVHpDWUpoSjZPdU5lNmlud25aS3AwVWJiek5hRGZMQ2Uxcnc0cEE?oc=5",
+          "published": "2026-12-28T22:30:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 'BBB'로 상향",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ONHBWUlY1X2hBWGlCcTlqaE1Pek9uaFRrLXJIazFhQm5CWUVpOFVBa3k3RjNDbm1Rek9KTk5CcHotQTBjV2ZwRnRiNGNZeXBmOFpUbktZOVhYYWdVajJ5MHVvaVdEYkpVenFB?oc=5",
+          "published": "2026-12-29T00:28:56+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.993,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Rosatom begins physical startup of Türkiye's Akkuyu nuclear plant | Daily Sabah",
+          "publisher": "Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTk4xQVR1ZmV2MVptVHRmOFZtTHNkSDUzY1hxc1FHSS1iaXZGeUhmVy1vMFpTRnFlckxHMTB1M1lMUHU0V083SEwtLUdyTVVDZDN5b3lFc0lDa3dmYTFmNnpQOEJSbWZyWWFjb3NPR2lPdUExaWVNdl9hakRreVk5c1VFX2hkZG0yaU1SRmowLWZpX2RkMXVZYzhIY1p0VFlLeHB2Z0JpMzZrd0hk0gGyAUFVX3lxTFBtYkFqdWd1VzZCV2VkN0FYX2xaSWRiYnB5MVRKa3RmdkpiZ0tBRjFTc3h4RTZqQ3pleEl1NWNLS3Z6VDJkcjEtQmdGQ1FSd0JJQWRibDJySG1BUG1nalFoQjdPeUVxUHRIWVkyMTZHZERoMnRrVFJEVzloRndhLVlva2htNEtmeXM1U0V2OWtxNDZ5bHdxbUstaTRiR1lIRjVMdkw2T3BUWTZuRnVSdl84LUE?oc=5",
+          "published": "2026-12-28T09:23:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom says 1st power unit of Türkiye's Akkuyu nuclear plant enters physical startup stage",
+          "publisher": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUG4wZWtIUHB0Y3dBNXlnUmJNdllnNkdxUmI4UVZ1azZCY25TaklIZ2hRMFhMWmEyLXBlM3hKR0J3d1EzSVRnMWpveldZNjBoU3RyRnYwUlFEZnFUYTE5NmowbVhCWURsYXdZbWRwcHN3N1BSZjJNWk8tNG91WWJuVjVfM2xta2lzd3BHTU5EaDdkd2E5RjNEQmlIeEtzWGFEWUd0MDQxRGo4TVItd21HX3lzNVU2RW5ZOHVNZGVmTWMyWl9WcUM2aUFGTQ?oc=5",
+          "published": "2026-12-28T09:55:04+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmdKRk51RWI4NmRHbWxlMDB3X2VsazB0cU5tUXdHYVdzcnNKWnM2dml3NHZkWG9PRzJ3WnY3cm5DOU8yVXRReXY2WXBFSDEydExZNVFSYVJ1dDZhTnJtYjF4TGVlRG9Zc3Bkb0pUWTQ2VENrZnRMN05RRi1HVG52TkZ2TDRfSUFZbGVZU0tReV9jb1c3U2IwRVR4M1FrOHNhNnJfSS1QenFmd19iTmFZS2dn?oc=5",
+          "published": "2026-12-28T10:55:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Türkiye's first nuclear power plant enters physical startup phase: Rosatom",
+          "publisher": "TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00bW4xbmo4QUZhaDk2b3MyRWVWNWQxc0V3Wlk1MVBJY0xILTI4UldQdDFUeFMtM0hsVHdWcjRZVmkwaC1JblVNNEMwUDd5V0hVMTdpemNvdUc?oc=5",
+          "published": "2026-12-28T11:20:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom begins physical start-up of unit 1 at Turkey’s Akkuyu nuclear plant",
+          "publisher": "Cyprus Inform",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmw3ODlWTmc0SVNjUjBOblA5Ynd6QkVqcThmbHpRTjloUERra1hrUzJWcFp3cVVXUndCSmFqV2pGWnBmalBLeEZnNmJZZWV3UDQ0LW9HRTJoaWxDR1dqcEFIMmw1Uk5QWXU3eTR0NWJicXNhQThXRHh5RGtmUXIxR2NzSnFzY1IzeU5oR2hzazJmVkt6d3BZZTRYLUttMkFsYkkxMHVOVHV5dVZOQjNV?oc=5",
+          "published": "2026-12-28T11:59:19+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Akkuyu Nuclear Power Plant in Turkey Begins Physical Start-Up Ahead of 2027 Electricity Generation",
+          "publisher": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0FzNjl1Z1hyblowRDI5UXR1M3RfaXZaLXZRSzZEUEFfOU5fYnNTa2pJbUUxOUE0STJacms2TXdYN0Z2dENtVmk4Skx3TlJoamJWemd2VW55OXZWZ3hjZWswQ0JfR3RBaHE5SFFPbF9jT3M3V25fbEZYVkk4UUJBMGIyT1VrNXlzNXcyRFFPS0tRTWdTUkdkTW9rUnkxT1FtQ05UXzVkUENoOVpZaUJmcm1xX0NYUTlhSXQ2ZkxJOGEtdUZEOGJBYlZSUTc3dVEyZFE?oc=5",
+          "published": "2026-12-28T12:12:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom has begun the physical startup of Turkey’s Akkuyu nuclear power plant and is seeking investors for the project",
+          "publisher": "Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd01zOE85VWVFSnNqT2F0dXcxTE9aaHgzc2c4UThpRGVVb0NvZXZHYjhOaGJ3NHlIZkJiOG1NQWR2dUVsdmFJa0dhMkZJX0x5SEVMRVQ0SE4yN1lqbGtKa0ZIczlCcElpVjI1MEV0RmNoRWVOazhONkstV3R6RjJyLVBHZWlQMk4tVGJaLWlZdVNzMGVmRnFNOVhOOU1tckVLT0k1YXB1S1I?oc=5",
+          "published": "2026-12-28T13:32:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Turkey’s Akkuyu nuclear plant enters physical startup phase",
+          "publisher": "logos-pres",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHV2SkFsejNIM0RCUlJjdVJWZkw5RXZRcUlVa3YwNjZoUjhsdk9LdldrLVZtU1B3eE5WWWF0bnA4MC1lVUZsSWpWU2Yxb3RCWUF4ckJFVGVXM3JMb1NWcGRoTERnNnpkNTJkLU5XamJaUGctZzN5M2RyVVNCN2hKOXhmeUswNHQ1c2dwMkJKSGVlUVltZnJBWHdsTWVIWWRuMl92NUpiSGx3dF9hYms0QmlwNXhKX18zWXFKY0pfejlYcVhXaFFJYWZMT0tyNGNkbmNfUw?oc=5",
+          "published": "2026-12-28T14:44:24+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom starts physical start-up at Turkey's Akkuyu nuclear plant",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWZYY2ZFZnlJUjhwc3h4bVc0Wm9JVk11WW1NY1VHbk5MSi1GMi01VGxUM3ROdTZOUEZxckhSQjZpTnF4MFZGaklManNTb096SE9kSXhRaGx0WnFMM2t4NjdkYzhOS1VkZGJ6ZENucFppR3FvaGM1QVVIQmxPZnhycFhUTGhITTk2ci0wMTdn?oc=5",
+          "published": "2026-12-28T18:05:36+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom Begins Akkuyu Nuclear Plant Physical Startup",
+          "publisher": "TechnoSports Media Group",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUt5aXVvTXFXUThvNWhFb0NDSkxXRjhsdzhzREZ5V2Y5WW1ld1E3bTAwbEtEX3d4VUd5WWdJdDJCb29RcG9ZX1BuZHU1Vk9kVXdPTlRfeGJMWVU5Y0YzeHF6aEVrN0s5VmdQVmFPZVlsUWJiSDl5bDB0TVpjVzVQMWh4X1JIOS1leFQ3OUZjdGVnZHZRS3hiQl85WQ?oc=5",
+          "published": "2026-12-28T20:52:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.843,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "'제16회 원자력 안전 및 진흥의 날' 기념행사 개최",
+          "publisher": "환경법률신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53Xy1FdHN4dGtUbDFZOHA2MjczZ3lrdGFVTUZrQkROYkhHaTE4Z1lzWHBQbnRFS0M4RlhPZHB0UkQ5UTQ5R3RHTDl3M004NkRGd00wOVkydXNLOThVZTI3TGRmV1M0U25xbGc?oc=5",
+          "published": "2026-12-28T05:24:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "(공동) ｢제16회 원자력 안전 및 진흥의 날｣ 기념행사 개최",
+          "publisher": "서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UX1Y5VzJYSE1qMk5HTUlmb1pSamU0bFptSG1EUktHY1ZxTEhsVS01eHpWLTVWT281LWo2cGlyQ1dJYmppOTBiWEctanQzMGMxNC1WSnVlTVhJelBFRXdIYjN3?oc=5",
+          "published": "2026-12-28T06:03:30+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "‘제16회 원자력 안전·진흥의 날’ 기념행사 개최",
+          "publisher": "www.ecojournal.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JUzk4a2pXTFF3NHRfTDdQYXpXdHdwMGcweG45LXVoZUxtLXBLSE01YkV3Nld0bFlZOGhFNVFWWEVZaF91MjVSUHU0OUJUWHFZOUlzOVd2NDNfb3AyUU0zTzJDSVlrekIzVnd4MWlkdTZCZw?oc=5",
+          "published": "2026-12-28T06:11:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력 안전 및 진흥의 날 기념식",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BcGlQYkZwWlNxTXZsckhCNUdmajRBeDkyTGdOTHEwbmhxTGQyLV90ODFEUDJpSmFjeXJRY01hRktBM2VzVG1teVpKOVBlYUNHY21xOGZoczU5U1XSAWBBVV95cUxOV3hoS0NQR1NCLV9KUzI4dFN6VmR4UmpBa2plaUtrWXJGZXd5OTUyRllBUmcxT1FqbHY4OF9FRnRGRVAyTE40cjlXMG8xaGtpSGlkQ1RfRlZFOFREYWJkSWc?oc=5",
+          "published": "2026-12-28T06:49:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "제16회 원자력 안전 및 진흥의 날 기념식",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YcDl3bTR1U04yYTlsVmxrR2wwSFJjOG44MlRxY3BsemFvTFB6WXVoS1FYVW5hNmQtQTI3TjNxN0hjX2U3MTBEd2RfWXBQVTktR0hxU3V5aGl0emfSAWBBVV95cUxQTFc1OUtyN040N0tySHpuRk51SHplQVhqUXFfVUhpQ3liM1BrNy04MWtWN25JSVBiVzNuQ050OFBFRXNVLXZ1S0k3UEpQZHFfR2hJTmRMZ1EyRlNXNk1GcHg?oc=5",
+          "published": "2026-12-28T06:53:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력 안전 및 진흥의 날 기념식",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbFhKMlZtSE5YNkdneEpqLW1PQ1FSOS1fbE56OXVKYWRYVzRqMTZ3SUdnRnl2R0V6NWhBZUVZUlVPYWRBNE9XZkMzZmViLTJseUpkNkxrMnlocXPSAWBBVV95cUxON0g2NlhzYzZXLXZiaVJ0cy1XMkRnYmJrc0sxXzFvOEVtM2I2Qk9tbkU1S3VYbC1jYjNhdXJ3SXMwNEl3WnlubXl4UFdILXNlZE5PTVl6LXp2ZVNfc2tySzM?oc=5",
+          "published": "2026-12-28T06:54:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "제16회 원자력 안전 및 진흥의 날 기념행사… 글로벌 시장 공략 가속화",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtMmZsbExUSFBzRlVuUkNvOGZFbllORTVFNkM4MDlWRW4xS2l3c2loSEdkQlVZdlY2SWZ2eDh0Y3EwQkdNLWNvQ1FPVnZQa1owaXk5NVo3NlFnZnVtMmMyR3NJdi1yYUN3RV91WXhmbklBQQ?oc=5",
+          "published": "2026-12-28T07:35:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[포토]원자력 안전·진흥의 날 기념식 개최",
+          "publisher": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LaWRHNjBhTURGOWhhOUdmSmszM3lwYkdCMThucEV4VWg3dUtUVHZFWnF6Z1VJMUt0cVVhWml0RlVteE1WYy1KRmZmNFFrQ0UyN3dnSVZPclFZakMxd3NaMUFwUUF4U1huSy13N253?oc=5",
+          "published": "2026-12-28T07:43:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회 ｢제16회 원자력 안전 및 진흥의 날｣ 기념행사 개최",
+          "publisher": "코리아방송",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83MmIzZ0I5QURiX1lXakZjQ1d0ODVIOEU5d1R6MmFybnFiTm8zSGMyNFd4d01wTGRCdmZvelVRbVRQTW5qQ0NtU2hlWGN2MXBaeC10QkhaU2RRRXBZeTJ6M1d6Y3ZHWUU?oc=5",
+          "published": "2026-12-28T08:11:39+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회 ｢제16회 원자력 안전 및 진흥의 날｣ 기념행사 개최",
+          "publisher": "OTN뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5dV8ybFRNZHN2Ui1mbUJoRDAtQ29EZGFUQjZKNmxhZEtEM2tQX2ZCWXpYVFpqQ3IyNy1yRXhWZzVuSkFGWF9nNWZRLVBxaGhUTnBEM0dKQ2J1Tjc3U0FOQmJEbFluUS1U?oc=5",
+          "published": "2026-12-28T08:11:39+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.314,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "58572 - Hope Creek",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58572",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        },
+        {
+          "title": "58570 - Florida Bureau of Radiation Control",
+          "publisher": "U.S. NRC",
+          "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en#en58570",
+          "published": null,
+          "feed": "nrc",
+          "region": "해외"
+        }
+      ],
+      "score": 3.0,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Akkuyu: Turkey's first nuclear power plant enters the final stretch",
+          "publisher": "Ink.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTlNRUwyZ3ZFV0R2aWpoQ2NMVHB1a3pHLXZkZmFRRTRZLTVIQ3RUUmVIRFo1TEFweUxSdUlLTDIyZURyTGxPUDNfOWVOTktUX1lqNTJodWMweTZJdXlqVXQzbU5LU0R5QkxQMjhZOVNjSUlFel93Z1d1Q2JjZDBVZGlHSnRIbTJPUXo0OHpIelJvckpDYW1ZeEZSVjE?oc=5",
+          "published": "2026-12-28T10:01:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Turkey’s First Nuclear Power Plant Enters Startup Phase",
+          "publisher": "GreekReporter.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RLXZ0ZlJvRFVBVHROaFZBMnBrd2RFajVENHZMM1A3dWN1S2hmT3AtdmlMY3JhbFUzRjBLdTJRZzg5S2tBUkFDcm9McWZnUnNpc2NzcVctSlVNOEtVWjRYSmh0LUw4akJDYzN1NWJTVWNxc0puTlRqV01faXlldw?oc=5",
+          "published": "2026-12-28T17:07:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Rosatom starts loading fuel at Turkey’s first nuclear power plant Akkuyu",
+          "publisher": "Balkan Green Energy News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEhpVEtXaXdOb0VveVdXMXhsRGpaMzVuWm9Qd1VaVmU1a3RCam9EdGV5RHBHQ0xkeXAtYXp4OEZDaEJ2MmdMdzdzYlRoTnNzMzhtdWxJaXdFZ2RCWGJOR3RWUGZMbmtZZTZ0MUZmQWkxbk5NODN0Rms5a0J6elRCczR0WEpQSVcxZVY2QnE1X3BLYmgwZWxRMVMyUzBpUFV4Zlp3aGd6QkItQQ?oc=5",
+          "published": "2026-12-28T21:54:35+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.886,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "울진 한국원자력마이스터고, 원전해체 전문 기술인재 양성 박차",
+          "publisher": "www.hidomin.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qSHJ4cUFSTXdPXzJ1aTBCTFZxNl9iRmVrZWVINkVlel9tczRMa1ZxV2hieGpyS21MZFhLOHhVSy1DbXZEZTg2MzRscVpjSHY4SE04ZEhQRTR6LUQ5T0NiNWg3REREeDByNnc?oc=5",
+          "published": "2026-12-28T06:57:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력마이스터고, 원전해체 기술인재 키우다",
+          "publisher": "영남신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WOVQ5R3dsYnY2eWxtNy1zaldWbWJnaDRhLWdtd1FuVlV3T2ltWjdCTzI0U1pZc1pPRmtDSDhvTVpaczcxQlB0cnhsT0dnOGd1ek9ESDFrMHZrR1BqVnBwZ01veGZ4QVNwSUVUQzRB?oc=5",
+          "published": "2026-12-28T08:43:33+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국원자력마이스터고, 원전해체 기술인재 키운다",
+          "publisher": "울진21",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vemQ2VGd1V1FEcGU0YVQ3T3pBVHdMOGpROW1acmhtYklIdHo2U2thSXNMREVsVHlMNmNhQkZOSGhJOE9LTzlJdDdVR3pFTlhzOFgwWW5nclRxcTdraExHNmhR?oc=5",
+          "published": "2026-12-28T10:27:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.409,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위, 원자력안전 규제지침 신설…예측 가능성 높인다",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kMWtKakJNbVI5c0Y1V2d3RVp2VTdiTm5NT05MQlBnczhDNkpmbjFjaVE3eFI2NlJhY0J0THhQZFRUQlNxREJMLTc0OU9CSXgtUGdRMEc0N2I0a2V2ZEQtSTZMamptT1VvVzZISWVyWnA1WFJIZ3prVtIBeEFVX3lxTE9kMWtKakJNbVI5c0Y1V2d3RVp2VTdiTm5NT05MQlBnczhDNkpmbjFjaVE3eFI2NlJhY0J0THhQZFRUQlNxREJMLTc0OU9CSXgtUGdRMEc0N2I0a2V2ZEQtSTZMamptT1VvVzZISWVyWnA1WFJIZ3prVg?oc=5",
+          "published": "2026-12-28T04:52:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, ‘원자력안전 규제 지침’ 신설... 연내 공개",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wM19NaEFiNWx0MDgwR1dWeFNMR3VUQ3BrUXZ5b25sTS0taU5hczFWYmVNeXhmMkVYUXV4NmpTSEdydTdlZWo2Q2g4XzlZNjh0TDV1N3hCbTRtR2tJYWVmN1NaVkk4RVE?oc=5",
+          "published": "2026-12-28T05:27:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전 규제지침 신설 “인허가 예측 가능성 높인다”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96TW56b3N5NUNXM3dvR09tLU1pTE9HRkdZQlJ1cFRRbFNEVUFKS25CUjZabC1TSnpFT2c1aS15Q0tpRS1iQ295bU9PMXdiSkJzUHNTNVd1UDRPdFhBb0NwaFpZNkNXQQ?oc=5",
+          "published": "2026-12-28T10:16:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.401,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "'한국형 SMR' 개발 주도 김한곤 단장, 과학기술훈장 웅비장",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZDlLSXlvT18ybzB5aUhRay15Um41NUdDMEo2cklvUVdrNzUzSHlkLVQ4UWxpeWs4RWQ1dkRocU44d3RvLU9FVlZHS2h4b3NnVXRqRHNQeEMyWlXSAWBBVV95cUxOM3FEbENCclRhdk5jbkZkT0NYcmVZYnRFN1hTUnhWT05FUlBBRHQwSjR2emNPLWdCVWJoMDhvcFlHMlNneTh4Q1oyU1l4azlNdHZJWXF3a0hCVGxjY3BsVEI?oc=5",
+          "published": "2026-12-28T05:00:02+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "김한곤 i-SMR 사업단장, 과학기술훈장 웅비장 수상...한국형 SMR 개발 공로",
+          "publisher": "산경e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKZFJXZFZCay1UcGptTm5rZTJMUHBWbkMya3VmcklhMmZIaFU1N1VSQnU1R0Y2b0lMYmdBVFQ2d2pQTkJSZlBWQmNrUUxtc3llY0I0VktSbDFWZXBXbnBENDBxVzc3RUU?oc=5",
+          "published": "2026-12-28T05:34:23+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "김한곤 i-SMR 사업단장, 과학기술훈장 웅비장 수훈",
+          "publisher": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0VWVOUFZYS0VNVDFHWURDZzhsQm1FaldfVnA1cFhsSTFTMXlBcDFkRWNuRVl5Wk9MODBUa0dFNnZ6aWFTbDExWnhma0hkb0tfZFRxNGhiVUVuY3c?oc=5",
+          "published": "2026-12-28T07:32:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.287,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국수력원자력, S&P 독자신용등급 'BBB'…8년 만에 상향",
+          "publisher": "KB Think",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QQ3pYYzdiYTIyWlRTcnhqM0czUjVVMElXQmt4TG5neXdyT3NLSC0xV0xQR2JpTnV3V3lXV0RCZ1hlYXNZYmFSWVpTbm1FSzRWYjJ3TmRVX1IzNEdxa01PaXpDNlpPUEVYZDMxOUQ5Sk14UQ?oc=5",
+          "published": "2026-12-28T05:22:26+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, S&P 독자신용등급 'BBB'…8년 만에 상향",
+          "publisher": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53aEhDYmpSTUNLMFdzSGhpN3owTU4ydXk5bDEzcWtVZ2ZWekVRZ0RWYlI2RjYzY3pCa055dEdJNFZQTHEyaWV2VkhGRnpidHRpcndqMnRtc19TU2MzVGN5cS1zaE5mZERhbDE5LWlDWDk?oc=5",
+          "published": "2026-12-28T05:22:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, S&P 독자신용등급 'BBB'로 상향",
+          "publisher": "글로벌뉴스통신GNA",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYdDNaVEJNZjRxM1lCbHlsSVE0ZnVqVzhjMkdqOW16WUJDSXJHRl9CUkIyS29xUjJpVXVyNXBpS2txdGllSXVkTjh3SGxWWVktMWNlQkdvMVVTMk9DVU5ta0FHX05LY0VlNi1IRU1HYldjZTJX?oc=5",
+          "published": "2026-12-28T06:49:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.258,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제16회 원자력 안전 및 진흥의 날 행사가 '대한민국의 미래를 이끄는 에너지, 원자력'을 주제로 28일 서울 중구 웨스틴 조선 서울 호텔에서 열렸다. 배경훈 부총리 겸 과학기술정보통신부 장관이 기념사를 하고 있다. 김민수기자 mskim@etnews.com",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMihw5BVV95cUxOc2V6Q1JfSEUtU0dBMGFmdHNQNWs2Q3g1Y1ZBV01IbU1ZZnBPZVM1LTAxaVNvUG9xbnluY3ZXdXVLa1RVdnhyYkhnLXNvREpiZXdSaTVHYmhWVS1oWkFabUxDVDZEd0NHWEFjYnBTeHRCMDQzd2NuZUNaMnFBd1kybUREUHdNd21IVHEtZ3d0eGN1NTFzZEZHSkFQSi0yeml2cjF4YlQ0QTFEXzZYbmc5ZnU0M0UzcnlCX2diRzVaVU1TRGZ2R1RZbmpMUWVKOGVvT19POVhNaWpuajU0SVlvN1B6SHFIaHQ3WkhYOXRtSnRBeVRZNzMxU3p2RGdRRi02eEk0bTJCZzhzMzNDa3ZZMDBSdjhYcGh6eENaZkp2ZmVPaTlBMlE3RW1rcm1QaC05NFp5OFZwTWluZFM2bV9VcUlaYTZ3ai1qOU9OUmM5eVNfaWRjRnVJbG5ucldDU0drS3d0RzJXRkNRQlJRTXJNRWxZSHZMeUlNaFZrYVE3V0MtUGFYeTRxYlV2b05wMkwxV3FSRElia3JTZTlVekV4NXI4eGZJZDF6bWJXcmUzTjM0ZUY0SGs1TnVZZzdnUnVzcVNSUDdnaUdPVXpnQkFSMjlNVEFOQVhLVWJocXJCTkxTRW1EallQcGUtMVdqb0J4emNvNVc0cDRrdTFLZHNySzEzQWdUckROeHI1ZU1kSlRuVjhQUGtNdHR4RDVrbUd6STJ5V0lQMGIydXBCekxZdUNGMzdhYmN0Y3ZLSXcxd01XUjRRbTVTSWZ1aThiME1zVVZVN1FBY3lhUUJwTWdmUjBwMGFiWW1Ma3M5eUloMFNXQU9EYjdZcEZVUWhxUEpQTkNGWGxjYU5kb2M5NExxU1VnUjdwUjJzckc0TFNNc0FEYjk1RVhDRVk2ZUtzTUNKamdoWk5PNDM0VnhjMm9IcUd0NnNPV0wxQUV1cEtaRlhyX09laTB6cDZtOGUwb3VEdWtzeDdkOGF5d0hpRTZSbzFGbmVwSmNkNWZBVW1OaHUzSkhXd19nZzdFLTZKOVpiN1hRMlhjZVhPVlVORU40RWpsbGZBTlpLNUY3Zmo3a09mYU1xWkt2dlhKbm41b0RuUXhubEwyYXFQZkVFLThZelVZM0NQN1NLWU9tZE93UVlvaVVuOUxnMmQzRVB6cmFNV01Id1daSmFPbFM4RnI1bVVia1hEdEFVWmxTRXdxcHotejlwM0g5eHBGSktCYzVodTFyUzBpVGtvazdrM1FQaHR6ZThXcXBWVERYa2IwelZROTZuNk9SWkMzbXo3cVNLcnl3dGd3WFZMNWRWa0lTakpzalFMdWppVXZENnlsWTRtWlpqeHFiZ3ExOGY1TkNZbDNfem81T2ZtMDc5QjN4Ylo1MFd0UEJJZlNuWGlBNkg1UTBIN010VTJUUGxudWIzYm81elpGbEVERkZwUUxTYUZ2NERUWUVmUHVtcV9MZkd5ZW4tX0hYWXFXZ2wzeWxSQm9MTF9Ga1RQMGZVbVNtUDRWeXVwb0p0SGhaelh3aktmMXdXTnNocFkzV2Y5a2wwY3ZYZUdIdzJycXBkMVFoanRiQTNmejhZajBLNlJTblJ0M081XzlCaHJwTUdVSHlXbkQ3Y2xkaE9pNWpFS1BPQi1Id2RRTEdvcG5nc3BYSHRyaTYxZGJFT1JlaGQ2eUxsMW1hNWQyeldFUElJZHNqVmRFUE9CVzJuWGFWSkZEQUJuNWIwYXd1MzlMbWRrWUVHYWRaakxWYzBVTWVxdFVqejlfNU4zMWl3NmpWcVNCV3dhSmcxX251NjFGYURVa2V1dmlxcE1CQVZtTm56RVVCWUNwb0tTX3NDYVBJN1ptVDlQeldhMERLeEtMWk9DQmo1OURwMGZfRkZHd1Jsbmw0cjN4WE9fRlBHZ3JTQXlnLXY2b0I5UEJlT2hQUXAwLVotVThLOW81VGJ6Z0FHbnVEUkFWUjMxdU5tQjhjOGxWNzdmOTExUFRDX3F3bktDVDAwX1B0UUUtTUFmTGVrdlZxZ0l1dDRGV1B1ZTNBem1BZTE4SXBPZG90MnVsMFlybXpjMGNQVVZ1ZEJwaU1fa0VxTEdSM0MwSVBUMjBzOGl0bmpTQ25FRlhIZWhuaUV6c2syLUoydHRmUHV6YXowb09SVXNWRmNUelVWdG8wejBrakY0QlhrVFdQTThrRGY3WXlnaThYZTZ5aXRxcDBNNTAxbWViVFI2Wl94WlJNdDZCN24tOHNXblYtX2RPQXVUbzRGcXJxNGxySF80VGZVOVZpWWNHeFZ3cXJBNG1WelU3bERmRDFuMVdDRkVUbDFiSml4U1d6X2FwemFkTTF3dURMZFV1RDR2cFNVS2wyT3NoTGE3OFJpSXlRdTVhamgzRThLVTZqQkpfdw?oc=5",
+          "published": "2026-12-28T16:03:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "제16회 원자력 안전 및 진흥의 날 행사가 '대한민국의 미래를 이끄는 에너지, 원자력'을 주제로 28일 서울 중구 웨스틴 조선 서울 호텔에서 열렸다. 김규성 산업통상부 무역투자실장(앞줄 왼쪽 여덟번째부터), 배경훈 부총리 겸 과학기술정보통신부 장관, 최원호 한국원자",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi8hRBVV95cUxPa29ralQzY01XdER2MkZLUVZJUDEtRkRlOFZidk1CUVM5RGNTNkZaUmc4TDBVQ3paMnB0MlZyQU1zZ1pvSEZtNF9WN2ZvNlpxbkZIa3gtVUNvYmlEXzRaOUlYQlRGeFFDdjdlcFNPc083U3FOZ0luc0wwZFl0TlJZMnVMM1RFQTV5cGV0LUdua0pUUXdjUTk4c2JjVzl2ZW1ucldjUWJFVnIwekJ6MjVUeHFiQjBPcnFkdDZoeGxrVURabjdnbldMb2hBSnlDdnR3TkZkRUJLelVaSTNhQ2RHVWFBUGx1REkyM0ZWQ3VMUU05bEhnaENaYzNqc2UxdFozY041bktuSWd4YzFCa1BEbGZ6VEppQ3U5bzZ2WTJmMFRjWGV4dVlzSWl3YllCa29nX3hRLTM2R242UGhrbkxlMmhENzBGeUlIYW1SQW9lY1U5X1NqTjFEUUxTaUhTZThGemtqY0JrUDNCYkUxcGZQVS1WVWxyMTFXbGVmM1FfUk9WZUFjN3J5cDd1TkZQRXdTb3FVOXh4SG5qSHQzNHM2UTFDZ01zOWc0eEdBMllRUElQeWQ1WmQ0c3VaYnlxNmxPR1FEeWVjMm5uV3ctdDFqXzFQOWQtaUtDWEF6UjZHTkcxTU5pODhXcVBqalQxQTFxUUg3dG9UUk1vLXkzaU1NaVF2ZzhDbG55cGdKdWh1WkJaWTVwOWhIakphalZxcTE4TldHdjZMVlRSWmwzWGVzNnd3TkNYZE5MWEtnYUhCSWVQNWR3S1diaEx6RkVtcnJmWXNlWWx6RHhGdEpsVnFBbnpNdzdlc3N2OUFIb3l3clJfWFU3QS1NWjlxMXdDaTB5NFowZ19Ib2hza0ZuZXVtRHpTeldDckhDNGVROFpQeUktZUhOTktrUXVQWTh0VzZCT19CdDZuNmdHdVdYUmtvZklQM3FXU3dYVlMzYXAtdmdkeHdnR2pXWlBzYlN3SUpoZnJpQzRQWkUtU3lRdzZKY05CclhCQVhpX3hFYzZsVWptdTBUcUI1NFY2T1RtYTM5MGFSZl9pZFlwU1BMZzJLcFlrSVlnMzJfSjR5T2dOSUlZdF9tQnJrbVdwMHVlYjFqaFBzaUIyS1lDT1lGMWpfamk3Mmx1aW9QWTY0a3RsakxpR1gtalYwQXVwQjdrelA0bFNLNW1zQ1FMQ1NubkluUGdrV0QtdnFuRV9VdkZvWC1IVF93enVEdHFWWnZCS0V5ZnNtSlVpQ1NkMFJjczVfWWFBTGxZX0NTbFRCN1RIX1dqNHFiNTZBUG1NTW1yT1QyMGlPQjVIZEpWbzVJcmUyNFc3UGtrS3ZmSG5NaTFISnlfbHlqQkI2R21kMWdsSUVLbV9id0VndkxWUXpmTGltUXIxZ2Q3UzllSWVPbVkxSXVQZW53ZmR6enNvRTZRM3dfc0dGMndiRkVJUGZMQnU3b25QSW1ZMlFmbzRuRWFyOTdCWFdST3BXbDh1N19icWF4SkRvSzFCQXNGNHNVTEhFNHFCMHNJc1dmNkRMeWNzaG9DQ1lFeVJPZzhBbGdBd19lN29IWmtCVVBCSlh1T1kzcXhtV0kzLTRyTEo5cl9pa0VWVVlneUJ2NGtpWUpOckJJdWQzNXZ4V3dUU3lJZzc4QXd1Qi1rZU5QR0FVcmRBOURGTUZ2R1FtU0FXYzlNMFZsSDBwck5EU1VtOHA4emVwY1FvZlk2UVJjbEJOaGU3NktCY2l3LXBYb2Y5WHRlYWJXN2MxS1pJTzM4aG1RYTZfVlFERVNoeHJTZ2lMQmhwcG51czB0TjNFLWNvUmxhY19wSjdSZUowbVRhSTlqV2tidDhaZ1RjUUJlZG1HcVdWLV9hNE1mM25DQ0J0Znp4bF9UbEJQWEpXcTh4U2FyZWxqVWNEdWhXQldhdkVrMW1FM2FUV01PZ1U0b3hDMEJIYm9qMFU2Q2FOZXpKcXhMZmlyZVJUZFhRd21ZWks1SmxrRmJ1SFNpTWxTSEZibVc0bmtjb2FDc2VRLTFXbnE1Y09kYlRGQmJDd0VQZEFZWUVCU1hueTBqdUdUZmVlbDZUUEJsNEZINU1xS2N6N1JpYU1fU0JnRWNnSlE0Q3BHNVd6V0R1bVNvZmd1TU9lSTZ4UUdCdU0za0hyNWl1SmRrUmZPaXpjd3JEMEZ3anFtYVRnZ1F2ZlJVeWl1UU9Gak9aLWdjRVRhU2RTQ3ZHblBCVUhnYmxycWN2SThTMDMzTVJFRVBBWVJrRTFkUmdkT0lLUnFXQWNkLTZRSnZ5UHg3dUJyMk9Ham83RnBydll0cEx5UG9KUll4LS1qVnN0YXRJOUlTRGEwNkR6UWtiVXR1OFVUakIwdloyYW1zSFRoazduaFVjQU1za0ZNVjh1cmtRa01HS2xySDRRYzVpd1ZiMXFGSlVuNEFvc1M3R2NrMHlrQWFBbV9WQklRVnpJXzVwTk1oeEpKOWpNeUJ6dVRlSFY5b0lzR2FYbEZKQWtuTDFfZ1A2NGhRRXh5UlYzSWl3WDcyZDJ4QkJ5bG05MkttcDFVZlk1U3hZbFp4cU52dzBCaGtDX2ozLVJtY29ETnlicGRWbHZhdUJ6M2xPY2R3V2daS0lzdlRFUEoxcHFKRXY3Y2pNTUJXblNOYXpzLVZhX0hCSnRMSGUtUHV2Vm4xaWI2Z2NKYk1WMFJLRk92ajN2TWhoUkR3cnRpOEF6aEQxT29IWnVPX09UX29FMldrWUNtcWRHNTdBRG44WE9zVWUwQW5tUUV1THdyZTBXWFZIcE41blJ0WDFtSUppV0hUQjdjTWtINl9EQUwxeGlqUXR4ZkJaelZ5SWFyYi1PN0Z2Q2liT3Q4NzlHVUMzOG5NOS1GWVdiTFNGcXJSLXFURXYwZDRaNF93YW93QTQxYms1R2VuTWc5ODJ2bG52d1NnTXBjOUtUQnVZRWRxeHJQU2xEQ0tiUnhFaDk2UXo4SjNqUWVKLThRN25jVGxSeTNPQVhqV01JZ0hOZ1B5Z2Y2eWtPR1htRkdCOTdVMXpYY2JZcklPZnktazVXdnRxZ1F0RHB4VjVuVlVwaGJMeXQweV9VX2RXTnBSbTZsV1RhSGlKc2p1MGkyZC1MamhiSW5xbWdkUU95dGhoczhUWEg0RkctVk9OekJfMnJQV2szSGJLTGczMy1UUm0wQ2tYUUN2cXB6Znk4YmMyMHhTdDNKenRnVlRidF91Rk1jRDNWZXgxcFdpNjdGcnlUaFFkY1hsQUQ1ZVlUYW9KTDNxeFFEVHJOUWFVaElyRmVCS2VSWUxjUFVhMjFCNVFfZUJtVlZJd3RrQzVSN2d5R1FxY1p1SnlLYXFZck9MYWdUZWIwbERoTnVPenRObEVmRU1vZnlmSzQxSkJMbnJ6ZTM5WkIzUWhFNnRyQnpnOWdxaDdzOVN4Y0ZkZW5ncUdkSVlUOE9pS0hwSDdqNk5zT2h4Y2ExbGtEbnlLN01SQ2dOZ0FfMzBNM3AtX2xhWk1zbGh3TUpGZkh5aEp6emtjM3dQcWRYNVIzWW95Z3NyUnNoVnhGRE5JTHh0Z0ZXMUVxNXNmQ1JGRGw1Y2lR?oc=5",
+          "published": "2026-12-28T19:05:44+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.769,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russia's Rosatom prepares Turkey's first nuclear reactor for launch",
+          "publisher": "Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlN5QW1GN3FHT3NJeHJ5OWU3c0w1LVgxMmFrY0Z3V3REdXF0bmpiVVNha2pVX2RzVjlfR3JJanBmM0hKVi1oOFRpVGZmRmVkRzhKenpiNU85YWdEZlBHSzROSzdBYk9XWHBYUkliTWtFaUtubFVSM081YW9fYnZZNGxxU1RheFlvZnpxOUFWVWpKTkZ2emExRHhMMXVJLXcxMDZWNFlrT2ZyUQ?oc=5",
+          "published": "2026-12-28T15:45:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Russia’s Rosatom initiates start-up phase at Turkey’s first nuclear plant",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE0xdW96cExBTlN0OS1BZVF0blJDa25BbHVqR1VwVFpjT0pqTjVwbjM3NUdEMVZkOGlUS04zdHQwaE1UVDRNN2UteTlZOWJYaHJ3YXMtR3Rpb1JBeWY0XzlNV3Q4RUxFckV3QUtxZmpJcjZyZXFLcHRBRGJXSHVFYWFldWxFY1phQV91NDFGRXllYU1fQ3VEVA?oc=5",
+          "published": "2026-12-28T16:06:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.644,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "배경훈 “한국, 차세대 SMR 공급망 주도국 도약…실증 속도 높일 것”",
+          "publisher": "직썰",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uR0dlVTk3eVBydkZzNDhkaHVPTkhfdU5FNVdYNm0tc0s3X1dvakFfRHJpTkc3WGVTbnlFNEd2ck1NVUVyMEp3RlFkMWM2TzlnQ0hQM3lqalJ3UGUtcjI4S1U3WXpWYWVj0gFsQVVfeXFMTVluS3piSkg2REx2d0g0UGZXdWtqVUxYaUFMMG1KM3FTSzE0NHlobmI2d21XN1VjY1J5bndGVXpucTNOYU1yR0FrRXY0Uk43WktKUVBYS1JkbmYwNWVxbVplNzVWWkhTc2RacjIw?oc=5",
+          "published": "2026-12-28T08:18:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "배경훈 “한국, 글로벌 SMR 공급망 주도국 도약”",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MNWw2b25lVGVMWWNDc25rMEVXZlJ3bmY0cHYzdnhKVUk4dFhTOFdCV1hWcjk5bm0taHhBUDhVcFlXQmdlRVp5Y0hrUnhMRjNBN1dQVi00X0U0RzFLclN1RW8yVzRUZ3VVWkE?oc=5",
+          "published": "2026-12-28T12:11:52+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.481,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "i-SMR 개발 이끈 김한곤 단장 과학기술훈장…원자력 유공자 16명 포상",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JbWh0OFRQSXFtR0R2X1poSkwxczRrWmo3LUNaOWtsVUo2S0V3eER5azM2c21LMHRSZGZ4RVpFd0J6ZFNwSjczcXlBd2puS2VuZW1sdzNCS2xRTTRFcjFBUNIBeEFVX3lxTE5kOE03LTMtTzZlSFljdngwZ1M4N3ppajg4ZzNCalB4X3VGNHhtSm94ZGVrdGRyblFMSHl0Vl93WWN6YVRWVUs0V3gtQVJURGZhNHZPYkc2enFIUVBmdGJKeVlwSmhvNjJNUUxvODRDNDFKS2I5bXFLeQ?oc=5",
+          "published": "2026-12-28T05:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국형 SMR 개발 이끈 김한곤 단장, 과학기술훈장 웅비장",
+          "publisher": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51UWRVZTFJcnEyLUJRZlNtVWJ4ZEJEVWtpbE14UjhTVy1TTkdpU200RnZQWXRkZnJyckZPNGlOa3Ffd29TenhtSWtWRGpweFlEaFVnaDl1NXVtUdIBX0FVX3lxTE45ZXV0UDR6OWRoQ3NBM24zUGZieXdmRmlfc01hVllnR2g4TDJGczJpWVZBRnJ1MEFGY0tuTzJpRnlZV1pQbVdNT2hKbDVRSE1pd2d3T1FkWGZSazRKRVRV?oc=5",
+          "published": "2026-12-28T11:27:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.45,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "We will finalize our position on choice of nuclear plant model during 2027, Armenia minister says",
+          "publisher": "NEWS.am",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Lbm5PYVZ2RGJCSFJhTy1kb0VXcEp2WjhjdUx3SDl6cUlKbEZTamxEek9fZUh3RkdqVUtmMEdTUWRkUndHSG5Z?oc=5",
+          "published": "2026-12-28T07:41:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Armenia to select new nuclear power plant model in 2027, Minister says",
+          "publisher": "Public Radio of Armenia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVU01emplYjZYRERzeTZjX1Q1OEJScE1XYUUwcWxldVBEaXg1cjBhTjhIS2F6YkRxajBqUHpOSkhvbURvb0VzMExnT1hVUE91YkFiaHRCYmR6eF9IVkMteUxiaVZOOEVuTTJWRTNnNU9qNndVVFZTTllldmd1NWtjLTJpcFozWGtCVGVSSERueWVKcWw0bGNoMjNMM3dBOXBXSzQzdm9fYw?oc=5",
+          "published": "2026-12-28T11:08:44+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.437,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 독자신용등급 8년 만 상향···무디스 이어 S&P도 올렸다",
+          "publisher": "이넷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzcmJBSlZjNDhZU1hjNlducVB1VXRrUGhVbS1KVXBWaVdVUWtuV0tHalY2MEs1T1BfekE3cWt4N3NzTld6V2QyMGVjOUlqWU5vcW1MYV9Sa2ZVdHRRSEdIcUx2MTBPcm9GWDgxeNIBcEFVX3lxTE1Vbi1nSHBtSml0M3l2TS1WTkprRXdQbDRhd011dlJoRmNCM2hXdjRJcDRfbERCRy16dmJwR3Nuc292Y0hOTWQzMU85b0t2cXBwSDI3ZGlDT1JNZXpoaU5UaEdickYtWUxLUmRRWnFwMzI?oc=5",
+          "published": "2026-12-28T02:14:58+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "무디스 이어 S&P까지…한수원 독자신용등급 잇단 상향",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtX3JqT3JKczg3V3hUQ0VsZTVBZzBoWlJIaFhYX2JidUM0TWxiLVFTeXg0YjNpVnlRVm1zQ2ZEZXFZeWNMc3ZzS3Z5WTRDdDVERnNsdXM1Uy1GN3FRc3p6b3g3NkFBYy1DbkFjVw?oc=5",
+          "published": "2026-12-28T10:24:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.406,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제2026-22회 원자력안전위원회 개최",
+          "publisher": "도민연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdlFiTzhHMHhRQUNBeFVrM1l0SmhlcHFPcHhNTlhlY0s3emZjT1RDbUZNbEFaSUlJUTd3TGxFdGpZaFVLNzRLWW9NaWpPVzF5cmxBWi1UX1FyR0pvNXVmMnR6cmM2b2Etc0E?oc=5",
+          "published": "2026-12-28T07:58:14+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, ‘제2026-22회 원자력안전위원회’ 개최",
+          "publisher": "발전산업신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VdW83c0ZDZjdocm0tTTM3WWEwRG1ZSF9zTFEtOGZwV21xbHB6R2x0cE5JM2ZSX3dIQ2JFZFkxXzhtV1dITGFENUcySm5MbkM5Y01TVlBuaDRkM1BrOFV3d2Z4S1AySU9v?oc=5",
+          "published": "2026-12-28T10:02:15+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.391,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "부산 도시정책·비정규직 시의성 돋봬… SMR 안전에 관심을",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHE4aXdTd3J6d2czQzh2ZGNtUzl2WTNoNUlkSHRxc2JuRy16ZUxZNVU0N2tYS2ZEY1U0aEFsWllwcjNoRjVYbXFuTzNnNVJHdExwRDJRXzZWUjlaN1FVb0I0SFRGOWdlZnpQVlN1Tnh5QVIxTGNqUUtmVS1pRDBsOUZ3blV2ZnZsckwtSmhn?oc=5",
+          "published": "2026-12-28T05:24:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "부산 도시정책·비정규직 시의성 돋봬…SMR 안전에 관심을",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPei1WUlItOEgtMml4QWhvRndweGoxWDRXQmF6LVREVHBVdGZrWVpPUnVIQTBEVzZiUDB0dGpUQ1AxUlBqLU1wY2xTN1YzNHpiQ1RETW9BSVpMWlhGRVgySGt1b3NRR0tLU3F4aW8wR25NM0JiMnMwWk1IT2hIeVhpdkNUcU4yOEZPaE4zZ1Fn?oc=5",
+          "published": "2026-12-28T09:28:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.367,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위, 원자력 안전 기준 해석하는 '규제 지침' 신설",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wUWRONUI4Ul9lMVJoX0Vra2VlWEowODVfemdzRC1iMm10dEd4RDZhUmUwUnZaR1RzQ0tneU0wb2FLU0pwWTAzNk0xY2NfWl9HRW5pNUVqTGdBTmPSAWBBVV95cUxQM0lWNnpSelVub0tOLV9paF94M0FvN3l0ZEtBQ095QjUyRk4xMHRfUnJWLTJJVGVBT0d5T2UwR2NpQjJOai16SVNhenRrMHlvY2FmLWNyekNxeEJEcWx1Mm0?oc=5",
+          "published": "2026-12-28T05:02:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, 원자력 안전 기준 해석하는 ‘규제 지침’ 신설",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xSktrUXVZTHhUUkNjQll1eTRKWXpxNXo1M0dxNnFnWnBLS2F2dEVrd3ZaR2hzQUxxNEtZX214SGVDcFk1SE14ZUZOaXh1dU9STkZzYmUwXzh4YWM?oc=5",
+          "published": "2026-12-28T07:13:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.274,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, S&P 독자신용등급 'BBB'로 상향…글로벌 신용도 개선",
+          "publisher": "노컷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMlpWU2lGOERwdVZ5Z3UxVkJaMVI5X1hXdXdHZUpfVEVITnpvLWNLbzh0X0hPdTFrWTFaWG1MLXpyNGdNZUhURnpvMXRSR3lLOGc?oc=5",
+          "published": "2026-12-28T02:25:23+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, S&P 독자신용등급 ‘BBB’로 상향 평가 받았다",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92U3VZdTlwcGdqdHlyaUZTcTZuRzgxVVBuQTZoNFdvYlc1a2xZLUR6bW5meDMwNEtlLWVFOG5xMThGUDRDNndBU1BBdEpTTXU1QlRZcFhZUnlTVXdBeXMwcnVHMFdCeG40YXF2NmRZSXZrQQ?oc=5",
+          "published": "2026-12-28T02:48:13+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.09,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "제16회 원자력 안전 및 진흥의 날, 미래 원자력 기술 경쟁력 확보 위해 한마음 결속",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DQVhhVDZ5NktUaU1IV3Qyd2YxQlJkeXdLQzZ6LTZnSWhmZXJTNVpxSjNOSXNyanVIN2lRWVBkZ1dvQVF1UWZPWVo5YkxjWnBaYzdaZlFxNnhOQk1IbEpCUUU4VUI?oc=5",
+          "published": "2026-12-29T00:19:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.986,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What Vistra (VST)'s Amazon Nuclear Power Deal Means For Shareholders",
+          "publisher": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2NPU3hzcmp5NWIxRlB0NXZUMHdlaEh2Q25CaDNNVGVDZ3Nwa25Ic3ZBdEtkTmUzNWFoaFV3dnZKcjJYaEo5SVhuTTdFd21GTjB6MVVHMVBHU0tyVmkzaUtkQTAyR3Zid2UxMk02aV8xQkpDdGliRzRrcHI0STVqNHQ4ZmNkZFRJc01KeUZUWVlDOEx4NGMwNUp1Ri1COUNWdms0UzJjNVBxU3NNX0drM2gwcVdicnZFVlc1U0lBek_SAcYBQVVfeXFMUFpiRG0wZWl2eU5ocDltem5pYU43ekVlUVZlWDg0Q3JfXzdWOWZ4WDlrTDlKa21ONUNwRmRlUE9Cd3dHNE9oMUFpa1Vrbm8zR2EzbEIxYnBuM1RhZ3FVclZqSktpdFFsQkxfR2UwOFpCYmFSV2xHWWdnQzhHSkRzQTFVbHZmYnh6Qmd2M2FvQ2E5WUY0UmtVX3BBak9DUEF2Vzh6N2JLU0ZiZThGRHZlMWRfcElNOGF5TVB6UHZZMTUwUV94dzlR?oc=5",
+          "published": "2026-12-28T23:12:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.94,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "When Could Taiwan Restart Its Nuclear Power Plants?｜Politics & Society｜2026-12-29｜web only",
+          "publisher": "天下雜誌",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PbmFGcnlPVXpNS3FPQmsxU1RmYUF6N0NqSU9Nel9zSGpEQzcxVzVZRnZUVzNyajZfbVVmSVZEMXpmREJ0V1liZzFyRGpxWTZQdmxXOGFRLTNZQm1FNy1LOFpzVUw3OXc?oc=5",
+          "published": "2026-12-28T22:48:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.923,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Owners of Yankee Rowe, other shuttered nuclear plants, will return $134M to ease utility rates",
+          "publisher": "MassLive.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjZhR3NiM1Fxc01sS1BSZDN3a0Y5MzJYaG4wdkhfRmx4cmhfOUF1b01iM1NxZEFsWnhGM1hHWThhWHRwYVFLMWZJSUlpazFQM0Y3RHdBajg5YmdpNVJzekxZOFdGU2VwNXR1SHNCaUhoOUFqQzlJVkxxOGxYTGtYWGxLT05wLTJ2VmNqNk5yTmxRR2d5TlBqQUtNT3BCMnZMbXpDT2RzQXpsM1RyUVd6YlM1WDhrRERPRU5jQzdSRWdueVpSVG5GUjVwZVdHQ01hNm9DTWxBNTc?oc=5",
+          "published": "2026-12-28T20:34:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.83,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+          "publisher": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU25mVm4tUTRNZzNPUzNkSWttRWdicEx6NXBKSHU1TEYyZDJCVnctdjBzVkdhZDBUUUtjUFBacVlBam1MeDd1X2ExSWl1N01QV003eDF1eFBFdHFiOXhTTEliR1JzNV94WjNBcXREb0c1UGxJNVlJSlZLdE9SVFdfd2F5dUVpY1hsandob3VqMTE1aTBOd1I2VWFSamd1QQ?oc=5",
+          "published": "2026-12-28T18:54:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.761,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "The exact model of nuclear power plant to be built in Armenia will be known in 2027",
+          "publisher": "JAMnews",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEw5ZDVld0QzTmo1eHhjdTZMclhRaUZVWWhkb2dNQXpWRldBVkxvUHdQaTlHS1VWYW5yYjNfWmpkQm9QLWJOcWpNREtKMFZkXzhyMzJNN1BUeWdickhxc1UySU9ianVKUW9qWTNjMEdYRFdOX0pwODhlbjI4WVpnLTItaFRnTVAzLVdjR0U2ejJxbUV6Sm1KRFBsSDRlTXhIMEVFWnYtV04?oc=5",
+          "published": "2026-12-28T18:28:53+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.743,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Modular nuclear reactor swells Argentina's 2027 power call portfolio",
+          "publisher": "BNamericas",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQnRBX2dsUHI2VjY5bEt5ZjFJV3pXMUZQaVdhYldsY3M2Q1lHbndaWnp4c3VndUFLc1RzR1VVR3k2MDVaMjcyYjEtbkF1clJpSFpiRHFISXM0cEhuWHE3eFJUNlFNOWlzaGJGMmxfWjAxbXZHMmV0X0NoZnlqOVNyZlNUWU9uejF4MGQyTk9tdTc5em9Ta1ppdlU0VURBc21zNjZwVlY2b0lpUQ?oc=5",
+          "published": "2026-12-28T17:37:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.707,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Armenia eyes Rosatom for next nuclear plant as EU push continues",
+          "publisher": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUYzLVYzMnlJLU1EbmQ1VVl2NVZ1WGpzUE1YZm1pZUhadlp5NGpGMjd2TGs2aF9kb3ZvdG5PTV9INkFldmlXMXRuVFdzUlM2dzVjQVVZOHJwRjlLOGotMl9rTkx2U3RQYXltMF9lUUxoSTl2RTExdGFCVUNnUVFjaDc4TjdDMEQ1RGdfLUFlZ1lyRW1xZF9GRg?oc=5",
+          "published": "2026-12-28T17:04:20+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.684,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Why Israel needs to build a nuclear reactor",
+          "publisher": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSF92YlBPR19ac2JfMkV4cFpEVGtsTm01dV9oUGZ4SEFkekFMZjhCNzRvZmZycGd6dkN2R3RmTFZDMHl4VDI5WEhqS25GOHpwN3NGaWhQQkhabUtLSzRXVFF4R0Z2T2FsT1RiMzBYMkhxOWJySzk4UnItelBuTXRWeFZFOHBoSlZYVTE5OGhjRQ?oc=5",
+          "published": "2026-12-28T16:20:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.654,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "State-Owned APS Reconsiders Finishing the $11bn Palo Verde Generating Station Nuclear Plant",
+          "publisher": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXg1NGhKNmRCMFptVGJyeEthM0FuaThkSmZNNGlaT09sX0RPZlhmSUQ2NU1wZGlUSFZvWnQ5T1Q3RXVaZTlPVlV2VGxjSEJvYkotVVdyNkREQzdWUTQ4MXZ3N0ZRYUprOEtIZFVyQUZZaTQzUGpjcHFfS2E3cVJCclpDYUVUbmFFcGV4VERPU3hPS0hTTXk2TGgzU2hTRnZKZEZuU3ZYR2c1eDN2UjR3WXptUms2NVFMS3lnci1rUlh5R3FqcU5r?oc=5",
+          "published": "2026-12-28T16:17:15+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.652,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 93
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 66,
+      "kept": 51
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 68,
+      "kept": 62
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 37,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 6,
+      "kept": 6
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}
