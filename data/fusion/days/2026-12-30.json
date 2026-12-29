@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T22:15:23+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Donald Trump Owns 42% of Trump Media. Today It's Falling 4% to a Record Low as Investors Question Its Nuclear Fusion Merger",
+          "publisher": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ1NPYzBUaWNpbGF6ZTNIYWRxbVNpcW0weVFCbTBGd2hvUkpnVUttcWxlNktkQ3Jzd2VFQVhBb1NqZG55RmtwQW1kejYtVTZDMXhtS050MHpMejdYMUk0dWNxbWE3S044NkpRN3dWX2VhdGM5blRCa0oyRDJtcGw2eVRPWDdmWF9uM3pKSDdLcENWYXd4RmpSbFlva0xSaUsydFk0V0JGVmdraUJHRjBGTlpWRm1RcGhiUVphNEFRTHdiczlFUXl0dldsZGREX05jMk5iWnpZRjk1dkJHN0VPWm1SczF1akZtZ0RNQlF5Q0w3alFjckE?oc=5",
+          "published": "2026-12-29T18:53:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.859,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "NovaFusionX achieves first plasma on its Nova-1 fusion device",
+          "publisher": "Energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlU5cXFkWFJaUjcwUmJlNzQzMGd4YWk5TnVyMWNDTVZ0RkFubTd5Um5FSHZ3WU91NS02RDNJNTJILW85TWxLamNseG51b3JvVFRGNzhUZjJTTnM0bDE1MFpCMTA5Yjl1MWRvUFZ4blFvM1ZqRHJtaTRyMkZGV210Y2Z1MXNKLTZEUDBZRQ?oc=5",
+          "published": "2026-12-29T17:26:26+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.799,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[테크] 中 '인공태양' 핵심 시험 장치 '츠샤오', 입자속 10배로 끌어올려...세계 최상위권에 진입",
+          "publisher": "내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ed211YklRZFBxM05zRkRvYmlpUFNUNGxmdDB6SVpNOFplTVJ0cEFZdGtxLXlBTnhyNjJRckhsMi10YWlvdG4xbko3b3A0eEs5R2xMUzRydG13NjdJUmhYY2hmSWMyeUpSeEJJa9IBcEFVX3lxTE1sNDJjZ2hGcDQ1QVkxT3FhMUcyNHhZUUlXMVo3NjFXcjhrNmllQ3FaZFRXYTU5YTNnV0k4a2NvdHlkbjVfRFRYYUFaS1o4cnBEVVFIdTdnMnFZeFZ4NENKU2M1WEFjMW9CRnFWcWx0Y1U?oc=5",
+          "published": "2026-12-29T11:41:38+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.56,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How Fusion-Energy Enthusiasm Powered General Fusion (NASDAQ:GFUZ) Higher on a Quiet Holiday Monday",
+          "publisher": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNklvOVdEREZQLVpRTk8tOWlVV29vaG8tQXdkQ2w5VEpGZU5MYllveGVRdXVyY3RDektzZU1sMG90MmhWNGpldWxRQWFKSFFVWllNVDkwbkRsY0t3aWszWXZ4UzNpb1JNMUlaSThaX0JmTU5BMjRWOEdYT2h3R2M4dXFlaXRhVTJwaE9NU1Q1aklqTUNOTFAzLTRQb2d3WDhhalZXa1BhbjdzYzJiYmhzNjczdFVWNkFGOTNyNGRYZ2VQRmdvNnc?oc=5",
+          "published": "2026-12-29T11:23:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.547,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, ‘인공태양’ 핵융합 산업 ‘핵심거점’ 육성",
+          "publisher": "전남타임스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DaXJoOWpETWZkU3hrbS0zVWVWX2g4UGY3VmcwRWFjMXdZbVB4SXJOQWhETVBFbjVRVDVRR0YycHYtNm4xX1ZsdWVQbHRmWjduVnRwSTdhd1BndnY4Z0pDR2lKTUFndw?oc=5",
+          "published": "2026-12-29T07:51:45+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.4,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[나주 시정] 공공기관 32곳 집적·인공태양에 글로벌 에너지 특화도시 도약",
+          "publisher": "뉴스프리존",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OczRwd3NZZEtyWHBGUjlnXzdGMVRLR29WZlZ3TjdVMEpRd1dwdE5WVl9uTXZiZXByOEtUN2E1SFdhYzRldHRkUTR3WGFRbG93NnRZbzJQQkR0RDQtbWNCMkRSUHlxRDE4dlIxelNWSTEzMnPSAXdBVV95cUxOTzRiTUtTR01vUEctMWdqWk12YVUwLWl5VE95SHZCRGZ5U0ZaWjRmbDcxc1k1OUtXdnh2R3VzekVSV0VqdmZZc29DaXBUcDB0OHFCUmtHcXAxVVVacksxTDlLMXZrcno0UDVxN0RxZjhKRjd2Ny1OMA?oc=5",
+          "published": "2026-12-29T06:40:36+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.351,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, '1조4800억원' 인공태양 사업 발판 삼아 핵융합 산업거점 조성",
+          "publisher": "녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYaWZzcW1hZ3d6emkyTEFhckdDU0h1aDZCbTJCNy1wYXI2WTNfTmVxN3o2bXIteGJzSW5XdnhqcUJFSjhqa3FqMXdTQWNSdWVGak4tdldLRzB1Tjg3Z3FZN01Kc2M1ZUJG?oc=5",
+          "published": "2026-12-29T03:47:09+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.23,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China's Controlled Nuclear Fusion Theme Heats Up: Lanshi Heavy Equipment Hits Second Straight Limit-Up as Financing and Experiments Accelerate",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucUdTY19ZZUx5VDNsVGVlc1M3aWxlYTBhekJ6eU9SbkItTTY4WjZTVHduUTNGaXNzYURNakhCTGxZblZRVnhibm1yTnlYSHVVazh2Zm5QX21Ha1FMNUFZVUhKXzRlbHB1eVVyZG9XX2xVM0piZVE?oc=5",
+          "published": "2026-12-29T03:25:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.215,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "윤병태 나주시장, 2026년 송년사 통해 “인공태양·공공기관 2차 이전 확정… 더 큰 나주 미래 열겠다”",
+          "publisher": "광주일등뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0weTBkVGpvV180VkFTbEhQLU1PQXdoVzNxWGprbzFxMS12M2pzRkJlM19DSnUyRS1fd28yTUZWeFpGeUNicFNIR1pxZlplNzlyMTVMUEg4VnVfS2t1UmN5WGdlbTZqYzjSAWtBVV95cUxPdDFxLWJtTkhNWWMxeERWTVdPLU10aVpZVDR0dkdBbUhhSzRuajdCdTktWXZ3ZjdEZEZHbXVmN1pPM25qMzBUX0RVcjhyOFNySFVzeU5iVFVueE9DelFRNlp0UDRkOEVrOHl5VQ?oc=5",
+          "published": "2026-12-29T02:28:58+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.176,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[송·신년사] 윤병태 나주시장, 인공태양·혁신도시로 나주 대도약",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wQlEwNC0zd3ZDRlRmVHdaVFR6YUNLS2hnRk9zTmRRMlM4ZGlxN3I0eTRJczdkNGU1bGNTWFUxak5VZ1Uta3V3eExxMks3N2pFajJEc3JiWU9EaDgyTlh0UUZ5MFM4N190WlRrMHlHQmjSAXRBVV95cUxOYzA5U0hZRXRNV1FVTGdfX25nR1dYWEl4aVc4MF9DWDFnSXR6SDF6Ty0wdE5rNE5abEE4VTE0MzRObF9fd3h3OWVUX2laOFlTLUROQTVqNmpIWHZrd2UtdV9kTXVJeW01Nlh4Zmpja2tSOUdjdw?oc=5",
+          "published": "2026-12-29T02:10:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.163,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "윤병태 나주시장 “2026년은 공공기관 2차 이전·인공태양 유치…나주 대도약 기반 마련의 해\" > 뉴스 | 온라인더뉴스",
+          "publisher": "온라인더뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YckFWMGRNUy1IVTBBWk43Wjl6MERmRThmZ0JiOTlybEpmRVJvUGZsUDRvUjdJdTFZM05Fd2xTS1ZRVWNUTHM4Qmd2eUdGZ0hOY0Z4TmFIcFhKdWozUm1pQ1NUVWpfeklDdGk1TGJn?oc=5",
+          "published": "2026-12-29T01:49:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.148,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Iter — Energy company",
+          "publisher": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZbERvcTdYUFd6YjdkY0pjWjVFbWJnbmFQcHR2bDI0MUNGYnAtTmNpMWpzMExxd3VmYmN3dW93dHNtaXlFcXcyN1h0WQ?oc=5",
+          "published": "2026-12-29T00:05:41+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.077,
+      "id": 11
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 12,
+      "kept": 7
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 15,
+      "kept": 5
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 32,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
