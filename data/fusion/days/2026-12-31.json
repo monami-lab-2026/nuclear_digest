@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T22:12:18+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 토지보상 돌입…2027년 3월 협의매수 추진",
+          "publisher": "일등방송",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xMjhXMVhxdmJXZ2NLVlNieTZvUm5MdldIUDVoY2EwOVRrNEJZS0o2V1JaNkZRaFFNc0c1RkdnbG5OTi1QMmc?oc=5",
+          "published": "2026-12-30T08:35:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        },
+        {
+          "title": "나주 ‘1조4813억 인공태양’ 연구시설 토지보상 착수…내년 3월 협의매수",
+          "publisher": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85TUFXbG41bUxWZWU2Vnc2TllwOHNjTUZ1Y1JaOXlNR28zbks1elRtZzlwRGdhbTAxcGFaaExCd0dFR0NyUkJ0RVpmUDZrSGR5cmRURVg4bVkyYlVWQk9EajZ3VnJCVjV3SklEb1R1UQ?oc=5",
+          "published": "2026-12-30T09:50:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 1.485,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China boosts fusion energy research with tenfold increase in plasma testing power",
+          "publisher": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUo0UjBiMzJhOGFPTFFjaWhwOW9yWlhsaDA4STVURl9Xd3ZabEF4WjFjNXZDa0FHeWxIMkhkR1FWRkE0V1JPRTE2YmtXNW9jM3ZzcHFtQWNmWnRQY0lvdVo1QWpZbVRheTFQVVRvbHJ5LXgyakEzb1ZfTFBaZk9NNEZYVndDcFQ5QW9xMzBIUk1GeW01Q1hOblN0YnpKSGVSMzBsZGxKZE41cGNJTFRJalF4Y0xZbThmc0RWS2V6a2ZyLU0?oc=5",
+          "published": "2026-12-30T20:30:36+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.929,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "엔비디아, 핵융합 연구 속도 30배 높인다!",
+          "publisher": "데일리카",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UQ1FubXZyNzdFVVVlWk1IR2pJcldCbkRZM1NBTnkyU0NMU1oxZ2JzZzF6cEFhNXlicHUwNDRFcGVldTRSaUVxaENwN1BZN2VhLWN0NVkzNFZ4SlduMk9wMEZfWGpMcWZlMDBzVjJYQUp6dWRyTGc?oc=5",
+          "published": "2026-12-30T17:02:49+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.785,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Faces Cash Crunch After Nuclear Fusion Merger",
+          "publisher": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Qak9TT2kxdlF3R1J3N3M5aUhuTEhjNWoxTGRudW1KNjhNd2lQRVU0ekctYjlQOG0tU2JYTGhFRjRrODRIcDhiUzNaZzJaVEowV1RtWjNZR21HN200M3p2Ug?oc=5",
+          "published": "2026-12-30T16:27:01+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.76,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5",
+          "published": "2026-12-30T15:54:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.737,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Chinese firm achieves First Plasma on Nova-1 nuclear fusion prototype",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcGtrUWxDc2tQcmJoNWpQbXNMNTNrVEl2RzlOWkhnUlB2eF9xaEVDNmo5NExkNE83aWRLSlNHdDNyOFEtUjVIcVBxcDk4MGpnRW9uWEc3bW5tbWphM1I1R3EtOWU2cGRJa0s1c3V6LXdhSm9icVkxYlVB?oc=5",
+          "published": "2026-12-30T14:05:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.662,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China Fusion Startup Reports First Plasma; Founder Says Helium-3 Fuel Supply Is Unproven",
+          "publisher": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanJRQW1jcmo3SzkyRU9wSjdCUUgyZ1R5R1AyV2duYnltNVhFUWZSdFZJZUo5c3l4V05LaURpVGJzRGFwa1FnOURCNWNLMnJyN015WERibmRxbVpOSFlpQW9rUUxYSjBIa01LeElIZkJlLS1fODlwSkNPN2lUYzJwSkg1aEg5Nm83c29hT2ZTdXRZZ016ekJuTWFDT3RZaFBueXU1WnZEMXdqaDhiU0NjMklXWmFwU25STlhXSUdKME9OOU9fQ0tDSHF2VDNqeXk1WVM1Z3VR?oc=5",
+          "published": "2026-12-30T12:45:29+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.606,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "TAE Technologies paves the way for hydrogen-boron fusion",
+          "publisher": "Energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHBCeEcwZ2lVTzQtdFhvbEhZOVB5VnBHOWVPbWlDbnItY3pSd0hYV3dKS3ZSQ3htZ1AtNTR2TU9tVjJPR1I0MHRJLWROTnpsQkJ4UGEtSWZlVHoxVHk4QVk4Y3hZSFNMOVFCLXh0TVlIYWNPS2xZSWV5bWRpVlN0Rmlxdnprdw?oc=5",
+          "published": "2026-12-30T12:09:02+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.581,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "포항공대 물리ㆍ첨단원자력 윤건수 교수, 2026년 핵융합 진흥유공 부총리표창 수상",
+          "publisher": "Usline(유스라인)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16VlFVb3RCSldpWGZJNDNTOEgzWDdRVFk2T1RtRjNFUVoxeTdVZnM5dG9oUDgtZGVlZElJZlhsQ0hiR0ExYXUxaUowUVR4bDZmbURWTVNleUNxV3lqeklYUWFtTU1HUdIBaEFVX3lxTFBTZy1aaEpTZlF5d3hIRWdXNTR1c2lQc2xSb1JnaXR6LXVWc3Y5Vm0tSW9hT0ZVd1ZjM1ljVzdmaV8zaUxDbHhjeFlqdFNNZFJHcjdfR3ZOQ1lqQm95alFGWmh4ek5fbTd3?oc=5",
+          "published": "2026-12-30T08:38:51+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.435,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 부지 확보 본격화…내년 3월 보상 협의",
+          "publisher": "브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tbHJrY1VqUENiNzhpa21oS2NlSWM4VmZCTjMyRnozR05tcUgxNVNORG9VM3BxNDVrQXVRbUxNZG05QzBfSEhscXlYVGExeE9ibGNwLWg2OFJNZw?oc=5",
+          "published": "2026-12-30T07:32:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.389,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "인공태양 품은 나주, 연구시설 구축 속도…토지보상 절차 돌입",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQLUxyRC1Fa1BGelI1T0VCeHhsaG5WZklOR0hxeERpN2lOekotWEhGMzRHR3lId0NIbGk4ZUdjR0Rja09VVUNxU2RXZEhhUQ?oc=5",
+          "published": "2026-12-30T07:24:07+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.383,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, '투명한 토지보상'... 2027년 핵융합 연구거점 구축 속도",
+          "publisher": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTGFDTTBySmFueGR1QkdCX0JEQ081Z19IVHBBRmdkcHdkdUgtZUtKYjhvcnoxaGd0QnotTlcydWo2RXJiLWRDNUFtelBwVUxFRmlFYk4zaXRLWFo0OWVuOHhFU1ZNOGxkUUN0RDJUUVDSAXRBVV95cUxOV0RtZjhacUNYcjdxbGhhb2hFMVB3el8xNEt2aE9XZ0VWYU9aMmxBMF8tOXNRem42Zjg4OGxnakNUSlZhWmRlSTFmNGtnR0VaYnhGdXh1OElVdV9GOUFWZjQtWlBpWDlQS21RRjdVcHNOcEU4eA?oc=5",
+          "published": "2026-12-30T06:52:15+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.361,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "유치 1년 만에 실행 단계…나주 인공태양 조성 첫발",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcktWZlBHQmJCUk1MTkF3aXRzak9YZkZtNVVhZXdhclRnMHJZVmlBalNoQjBNTWZDS2JqLUdGckNIRHdVRGdCTDFYRURoZldIOW9zZmlqblY4QQ?oc=5",
+          "published": "2026-12-30T06:28:57+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.345,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양 토지 보상 위한 감정평가 관계자 회의 - 보도자료 | 기사",
+          "publisher": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YY0ZOZ0VseURfWFNkdUVhWWllRzQ0dXlDT3gxZldPMTdLLWQwSGthWUYyTDk0M0p6czU2N1lmRHB2S1ZFZjNXempNcUFjSkNucWpQQV9oNm1vclg1X2E0?oc=5",
+          "published": "2026-12-30T06:27:05+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.344,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "China's fusion device achieves new performance milestone",
+          "publisher": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFg5b0lOaVJLOWJkWjI2QUppVmZ6czBMRGdvWi1FUGdROFZtdEJyUVBlR1ZyTlp6TmpyLUZhR09YYS05MDNSRFhVUXlaNktGQk4wYVZQYURBbWEyT1ZCbVhtTmlhVmNtU3NZbUIyeWIwNHJ6QzlfQVJYOFdIWklmbmRNdHJBYjZYX3NteGo4UVN6VUdaNnpwcWJ0Uk45VC1ROG1SLXVrWk13SU9ZaTd1ejB1bw?oc=5",
+          "published": "2026-12-30T03:05:35+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.204,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "中 핵융합 ‘노바-1’ 첫 플라즈마…발전단가 1센트 도전",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yYktnLXZ3MmYza0JURkQtend1ZzlDbmUtb1B2U29YN2RqNWhfcnF4UUJXd1BIS2pPTDFRVUt6c2ZkNncwVi0wUHAtaUppTzUzdUhONlhMUDYybXhObmNVWWxDSHk?oc=5",
+          "published": "2026-12-29T22:26:03+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.01,
+      "id": 15
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 11,
+      "kept": 10
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 36,
+      "kept": 7
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 31,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
