@@ -1,0 +1,204 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T21:54:54+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "윤병태 나주시장 “인공태양·2차 이전 발판, 글로벌 에너지 특화도시 도약”",
+          "publisher": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5mdWxwLU1aSHl3UVZ3VHVkeksxVGhzLTE2ekV2T2xpWGRvMS1SNTBTYkpNWTVwQVlmNWZNNnA1UGdsQQ?oc=5",
+          "published": "2026-12-31T19:50:00+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.913,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNDAwbUxfb0Jzc0NiU3dvWWU1TlJHZnRBMFdiV0lWWmhlOUhtZzdsWVhyRUFhMWthUUpqb2dVNGFOUFFjNXkzRERPZWxNeXhMeG4yc1RnZjhuWWxMUE1yWm56NFhuTGlQUWRXZFRKWU1nQUFKdVA5aUdGX0M0U1Q0YVgxUXlycDdvVV9OYzJGRXBHRHYxd1VuMTNmQ1BfZHVSVkN3Nm04d2tWdkp0cWx4YnFZZDlQdWdwbTFKMklkS1dyUkFrZ3lmcnJ0cFJnMVR3LVB2TVlwbjNWSHFENVozYW9LMnBZWVQweUIwb0piNDVXRThHVlhxVXNleDV0akJ0?oc=5",
+          "published": "2026-12-31T18:55:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.875,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "핵융합 신생 3사, 설계·AI 실험으로 비용 절감 모색",
+          "publisher": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Zdlo3aUNSTTE0SktIamVNeXdldkNqZWc0MExyanJ6RTljUlZvTDJvbzRMQmVBbDRUMG5PZWVwV3lDUVFVbHBvRVd1NmZwZzZjWXMw0gFYQVVfeXFMTmdOaUY1V25GU3diTjZ1SGJfRU5pRElpYUhGTlJBVnppdmdTMjRUQjZQX1dUYUhkM3dlNHYtaVRaVTNGcjg3azdhVTlpR3l0Z2FOQXhqTTNPQQ?oc=5",
+          "published": "2026-12-31T16:46:45+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.786,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Fusion startups redesign reactors to cut costs and speed construction",
+          "publisher": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDZYSDROUDkzdGtqcXRITUNVUVZOckczTWNNakQ1bXNfa2kxdUI4R1dSdUg2VFg1R01KS3VwUmRYazhVdEJFeVN6RUU0Mlo3NWI5RXRreUw4VUVwbmp0TFR3N2VXZ1EyUTlNd1hLRkVLOV96SmdBd0hHbHR1cmpXS0d5U3lKTk04bVBNNW1XS1NIeW4yRWRJNWd2T09JZnNXM0xITkFnZXBCODhKTXNTaFZSX2tpYU0?oc=5",
+          "published": "2026-12-31T16:27:34+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.773,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+          "publisher": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFE3UnhvYVZZZEswbENRbHk0NFdMQkJGSFJMMXFiczdsMFJrNzdNTlFtMDJhY0JvSjRJSUJVR0N2YnlIRnRDSGc0QkdIOWNBa1lXd1JXdDFEUkptSl9IMy04VmZpcU9POE9rWG1nMmNnSlJBaXh5dG9NdEQzSktzREUwMHlLRHZoVmFXR0RMMUd2a25KVDhoY0tPTGdWWTdFb0FnWWs0NGZ3blFYSkE?oc=5",
+          "published": "2026-12-31T16:10:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.76,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "publisher": "MIT News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5",
+          "published": "2026-12-31T16:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.754,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Chinese Scientists Boost Particle Flow Tenfold in SWORD Device Simulating Fusion Reactor Conditions",
+          "publisher": "Inkorr",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZHFtcXYwY3JwWU5mVTlFYVl4ZktrRDYzWEVmMkwzTkdPOFVLSC0ycWNkbUxfYnRUa2tMdDJqamp0LU5oZ1VGREEybmlrU3ZOYWVMSDBVLXpqSXg2NkVMVkxKUjN4YnR0UkFlMUVKSEpvTEdLWFRUV0sxMzc2b0ZqR1k2Z3o1SmV6WVZQQXE4Z0s2ZnNzLUVZdUtoeHFkOFNyX2pvb0pxVG5FNW1pcnJ4M3lmb1RKWHRDVzlDWk5IdVpLamRPa1hZNU8zcG84ckXSAdQBQVVfeXFMUFNWWl9XY1BXOEJWVG96QzZLRlNBdVNudUJIdnliVnAzY1RvRUQ3M3J4aEhNcWJOUFFaMXpFdzd4STA1eWpIV1BON25DeThQZzVVM1l4Ny1hSlhBVm1hbGVkNl9hZmRUSUxFQjRpRUF4X0xJRjdSU1hDWktXaFhNaDJsQTJMRjBsdjhwTmlQM1FGc3hBV2g3RU5kMk03TmktMXBuXzRuVzZXSmY1dHlTbjlXNmdJSDVnU0otSXdGOTlpUHJHTmhnLUhTM2pIUG5zQ1U2VGY?oc=5",
+          "published": "2026-12-31T13:21:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.643,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Investing in Commonwealth Fusion Systems | How to Buy Pre-IPO Shares",
+          "publisher": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRnRZQ1U1NU9RaThLTVVlS21oTTladWlUY1hVNXRFN1dFYlJ1MUNvUFEtRWJGQmxrV1dGOEIzcjZuMzhFWUdiQWFqb0RrMkJvN1hwekJWSmJQSXV2UUd0V1liVWkwQmx3aGZVMDYxeFdPTUJJWEoxNjh0b0NtWUQyVzFhR1MzNkE5NGtIZk11SEdmT2dDUUVXQw?oc=5",
+          "published": "2026-12-31T13:00:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.629,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주 인공태양 연구시설, 토지 보상 절차 착수...\"사업 본격화\"",
+          "publisher": "오늘경제",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSVYwcmtmMkF4RXo5WEFqOS1DRWpVckE1eEd4cXhuNTdtN0hQQXotMGlGVTlCZFA4VWJ5UXFBVlFqNWpvTC1MbzdjSHh1Skdnc1c2V05qOFc2TDdDeEhpR1BGU3FpOXZCYUNxWkNoaFk3d0k?oc=5",
+          "published": "2026-12-31T05:26:14+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.313,
+      "id": 8
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시 인공태양 연구시설 부지 보상 착수…3월 협의매수 계획",
+          "publisher": "한방통신사",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVDJCcFNyQzdzTWFZaEh6clBZVG56N2xUUDN3MkpqT1c3dFNXOVBTT196LUdwTFU0eE5JT0tWa204a3VGTUFtV2U3QUFwZUhTNjRWMzFHZ3ZyTDg?oc=5",
+          "published": "2026-12-31T03:29:57+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.233,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "As the 2027 Engineering Validation Test Looms for Fusion Devices, China A-Share Fusion Concept Stocks See Orders Arrive First",
+          "publisher": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wektzenM5QjJYbmVsUUhtYzFyTFRwQ3RseUlOelBXRkZabVBvSU81SHlSZ3lncWNzUmhueTRvV1RtNDlJQVhNLWRsMzczcFhHY25RN01YVXB4WHZRd29wdHJiYW5TXy1xN3d0RHF2eTZqcFV2TUE?oc=5",
+          "published": "2026-12-30T22:25:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.021,
+      "id": 10
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 32,
+      "kept": 4
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 32,
+      "kept": 7
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 27,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
