@@ -1,0 +1,579 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T22:18:54+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Adani unveils Rs 2.5 lakh crore nuclear power push as part of five ‘generational bets’",
+          "publisher": "Telegraph India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlk2cGF6b2h4X3FROWIyQW0zNENZeFo0YXNORGZnNUlJVlJZNUt3MzNEREc4ZTc0UUNNbk82b1pLTU41cEczSFdMTWIyM2NrNGFyS1drN1daa1NISGV3aFRzeFc1UUdYSlhuczJFOE44OV8yeVhrWVVYOEVyY01yY0EzZ0NEZGhGLU5ycWF2ZUY3OXNDaFNDUTk4MWU5aS00NWVHd2xXTXpXWnFteEZDQm1abHVWUUQ4OU5ORkd1bHhvTnFFN1NmczNrOEI1QzRVNEHSAdcBQVVfeXFMUHJQZjBPWGgtWnVXc3p4Vzhubk0wcEhaZnFzTlFXM3B6dmt3M29WQ183NGI0UC1yYXlDWXEybWtkUDE4QktINnJjZWFoQXZCZl9KaGQ3WTlHYlNlSXRlUzVCbEctcDRCUEk5WEtyd1p5OXphdXJpRmptOFVUTlp0cFFwcXBpTjNCempJdGxwcnFTME1UMEFqcjdTMHhSdjZtdVZYS0x6V0dfUW40SEpOWlU5enk0TG0tNkRWLXhfbGtVY0xTV1pNcWZuMjZnRGpUMHpJYWlQM0E?oc=5",
+          "published": "2027-01-01T09:22:43+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani plans Rs 2.5 lakh crore nuclear power expansion",
+          "publisher": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFUlY2NDZ6VDEzMV8wZVdPNEdHaWdxYXdaTnl5dGVzUHdQUmZhY0JpN2x4d1ZPanZIc2h1QVB3MVlhS3JCdWI3cHRMSXBUUXBhRENtY1JhVHZ0ay1SWTRtV2VQUGFCTzdSSjlFVlFxMGotWWhlYTU0d0tR?oc=5",
+          "published": "2027-01-01T09:22:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
+          "publisher": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZVFhMmNCMl9zelZSeUpHeXhySzR6VVpya0twWjBTV1A5dGRpTExKRGdpblVvUkQtSFNVcXFJR3ZqTWkwYWFGYUt4UVk2YXV5MDdwbUs5WlJPbXFIVjVhTWpjMXJKUFdBMVR2Qk1tbm1sUGx6Nm9HZ1FkMHZoc3F2clNtREJrRVRlWDdpZmF0Uk5VeGtBVG1HS3p4ZDl4QXhLdVZHdUFOZHVwQkZuOTJPaldjWlNVM2N1M2JBWEJGUUR1dFZsSG5JYTZoZElVNTE0eEFuM2dEOW15Zw?oc=5",
+          "published": "2027-01-01T09:31:32+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani Group Unveils Five-Pronged Expansion Strategy, Pledges Over Rs. 2.5 Lakh Crore for Nuclear Power",
+          "publisher": "Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnpaUmFzdHJDWV9qSDNOVUZob3JLX3B6R2JmX2VHZW9UV3NwLTI3SkdLRm5ueU5NbnZJZkJIRkN1RFhQNmF4U1VrZ0Q4QzZ5RGE4Mm9QNWV3TGlTMHFWLU1JSGN6ejM4LWJUWGp0WVphY3dkN1A4UDNRWV9TSk5QYkFMTEJpUzRQZU5OWWllc2k?oc=5",
+          "published": "2027-01-01T12:27:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.589,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Adani investment plans target nuclear power and AI",
+          "publisher": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOankxdE90Y2RuTnhpOXViMXB6ZHYtVVhCVElCS0pQdlZEcUd4RVc2bXV3VUdwTmVMZW5wR1FsMHlvSjhmMVJjM0tXQzJQZktrVXFZeWNTQ1ZiM0ZMSE1NWmtHNTF6UUZUQ2ZudHR1aloyNFBaSG9WLXBXX2NicFdBdHV1Unk?oc=5",
+          "published": "2027-01-01T10:15:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani’s nuclear power plans target 10 GW capacity",
+          "publisher": "Urban Acres",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdEtqd3o2SlBnWEp3WlNTYUN1TTRoQlZYOUpqQ2tYRnZaV09hVXRCTXFiNE10N3cxUnQxNTQwN2hZM1pQWEJvVmR2aXR1YVNaY055OXhGdGFvNnd4ZndwM01HTEFhandSc1dhR1BtalRXT21VS0luQVhULTB4R0pzSU93NTg?oc=5",
+          "published": "2027-01-01T10:50:46+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani bets big on nuclear power and AI with £99bn investment plan",
+          "publisher": "EasternEye",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQblQ4VVU0VzV0Vk5pcXVQTXhTUVpyV21rNW8xTWJhRVVRaHp4eldxQ0FyeW8teV9rNGRNdlZfX1J6UFZjMGw5b28xRmZOQ2NjcHBwLUtFalJLY2xuUUJMVVdQN0wxTmYyNU5jWkJBSzI4U05oVkNQb191VzVHYWtHY0sxSjFveUF6cHZKbHplQnFvSzU2U01iZVN3?oc=5",
+          "published": "2027-01-01T13:26:10+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.63,
+      "id": 1
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "AI, nuclear power, aircraft: Gautam Adani's 5 big bets for India in 2027",
+          "publisher": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW10eUZDTXQzcWZ3dlo2TC00WGkzUjlmVG1NYU9YTWpsQUxQUzlPZWdWS2lwZVBlV1FWTXZMWktwOVF3U1ZkNTRPUGx2VGZGZlEzeHRLbUVrNUNGT1oyclVFX0ttYlBmaEg0dWFLcUFkOW5yMF90UVNOUVBLTjJhazNRRGxZWEE5UXMwc0JtSXJ1cVpYTEFkSG1NaUVZZWFMX0QwQ0xrakt6WVpQYlZGRVRKdENUYnItNGdhSzQzZGQwYkcyN3ktZkFlUnpYU3RGODRuR9IB2gFBVV95cUxOeWh4Qi12dU4wUXNRQmVWOFRjdllOdmVhMUk3Szh1RElfNE01ckliQXNiRE1zWF9YZGFhdVhiai12UUVTcjZ6M01DeXVTZndfMXdxbnlLa19Ld2toakd5dmQtem1kZlJ3VXBBSFNfNVYtVzBuZ3EtZ0JjazRQWGVlNVpGNWZ5U1NudFBGUjdERHdUSU9GUG1NZFdjQlpBRHV3RHpOMkdrWF9lRXFscWt3ZmdrQWpfRVZBcWlIZl9wb2V6RGlXY1JQUFRsckFIMHoyQXlwdzlVbW92dw?oc=5",
+          "published": "2027-01-01T09:04:01+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Indian billionaire Gautam Adani plans $27 billion nuclear power push for 2027",
+          "publisher": "Billionaires.Africa",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlZNNEx6REhnRWs2V19RanRYSmpCX3VQTGR6cXR0NUFFNDdDRnMzZ0pobEJralhHLTNlYUh1X3dIQ192alo1NXJ4c2FWOXJ1Mk9NVnhTd3gxZEx4MVhrRDVfdFI5RUIxMlpTbFhoVTN6QndJMVNjeE9MODEyVDhpWDJ5SF9pbWpwVmg3WWNQTTBCZnBjRGwyLVc1dVZ6N3haRzMteEpfU09xSkdkZmJ4Ni1fQ1I4ZlpxeXdwRg?oc=5",
+          "published": "2027-01-01T21:01:05+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.946,
+      "id": 2
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Adani Group plans ₹2.5L cr nuclear, $100B AI data centers",
+          "publisher": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNzdPSmFWamVkRGhySG5UWTBURlg3Z2VobVZXZE9zOXB6Ni13aHl4aTk2VUMxZ3YzVnB6RXVYNUVCU3NtbTIzSkdQUEM1ZWRXT0ZyUFdnVXZ3RzdXMHBjdWR4cWpZWVQ1NFNXQzRwYVN0a1ZMbTc2ZDZJQXBVaXU5ay1KQmVGdHN3YmY4U05Yblo2MHJzOVNVR3pnLVlMQzU1RkVuSWJR?oc=5",
+          "published": "2027-01-01T09:33:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Adani group plans ₹2.5 trillion nuclear bet, $100 bn for AI data centres",
+          "publisher": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVpNT2lPMWZ0OGFUMFhiUGRQdWFzaUVaNnI1WngyNWx0SGFCOElvUy1IQWk0TEliMjBJNkVfYWl1ZWt4cFRFVVpKUjZzcnBIWEd3OUFFcnQyNG13amdndDdNUUxqSk9WNXBFaG8xN29ZSVhQZl9hVERkUGp2N3VWQ2NYYmdxOFRZcWhzZ2poYVF1VW9uTkFyZ0NWZFFTVjE4S19wVko1TlNJWHVYT3hFdW8tbGhiekhDdnhaZ18xTmt1YktMbDRXUDNBRWhVWkZ3azJzQ9IB2gFBVV95cUxQczFsRGZoM1d1M1A2X3pOTVZDQWVENGk0UE1JNjZZcXdGLWhhbEZlN1BSelV5eTJFakdTRGJXbkJzb0hjS19JOTE0cDh0ZV9ieUJuMVVPUzdFTEhhMkgwNm9UVWhhZWNIU3FUTXJ3ZmpPWTRwTGRPLWxwazFjT0xHbldaejlsYnJiZGhYTXBzeUdnTnd5ZXhWeFNDbU1UazJOSVhEQ09tT1ZCN1hPdzZCWEtra2djbkFQTnJ6eUlrY05GbUZGeFR4WV8zUlJXQUtKcUxYTTd5OFByQQ?oc=5",
+          "published": "2027-01-01T16:01:39+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.738,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Snowy 2.0 spending could have funded multiple nuclear power plants",
+          "publisher": "News24",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOczlCUllxa1NvVGYzR2ZVLWhxc2pTck1SY0tKTFpjWlI1THB3VmZZay05M0pkY3dFaWxDcG9qdmpBLTViSkU5QVVLN3R4dGY5LWFzQ1lkaXppc2RVcnNqSmNSTzd5T0tVQzhzRjRLcVFvVXp3TkRTNGlieU5YZVRUbVpPekxLRTlJTjJMV2FGUHNPb0h2X0pLSlpsN3FmcjNNUjFDTnh1SGhuSXJRc3pONnVtcW13WXlPTTdTYS10X1FudExPOEgxNHFBT3k4dGs5NUg5UVpuMHZ5dFpXWjFzZzRMZUlqb3J5MEc0eTU4dznSAfYBQVVfeXFMTUsteHhIN2djdThhNjMzSHBaYjZwMUJaanpiTVI0NW5wVzY3TlprbEEyVDVFRVQ1VlBEUVpESDhKUlRmcjBYajA5Y3RJLTRTRUlNbVVJa3o4dWFON3luNnBOenl1UHBJVHlieWd0REZBcjRWYmNKZGpxYWtDMnRfVENFWjRRamJuRzdrbGtLenhOSUw2ZU9qQVl5RGl6eUR1Mkx3dUZla1QwblZ3aDczeW9pR2VWWWNvNUFmQjJDeXV5Y1FUenBBS3Uxdk1iMFlrN05wbGE3b00tYUV2dDJtT1NPYmM2Mzd4T2p5b2gtbXRYOFJQX0pn?oc=5",
+          "published": "2027-01-01T08:22:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Snowy 2.0 spending could have funded multiple nuclear power plants",
+          "publisher": "NT News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWV2VWZCSFl3RXhDRmV5VzFjU1NIMV9Sdk1fZEJnbWNBSzJBbk16cUYyQ0U2U3lNa21uaU9VWjB1VXVTWGx2M3duZjlWbGtGQXQzYUk4c1I3ZUpxcXVwMnJvMHcwb2dXTU9wZzRaYk5ULTd5TkpEbHllYWdRYWtMZ1gyMVNrT2NMdGlqYXpXel83UEwyaV9kNm9YTHVNNzVncktWRUpJeDBXdjZyZlVraHBJV3BCYWQ4aFZaYW5KclZLU2o0WTNIUnBQaUNBMFJkUGJvRXU1WU1JMWJ2?oc=5",
+          "published": "2027-01-01T08:22:13+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.419,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[K-원전의 힘] ① 기술 수입국서 수출국으로…한수원, 체코 원전·SMR로 '다음 50년' 연다",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5veUF6X1dPbmFkdUpQZ0gxR2d6N1NpV3k0OFNvcl9WVEJwWEhDRnNVZDNVZHprWFkyaXVONFBSYk5OLTJHRlF6ampvTktyVjh0MEFQYlh2WEFsUklB?oc=5",
+          "published": "2027-01-01T05:30:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[AI카드뉴스] 원전 기술 수입국에서 수출국으로…한수원, SMR로 '미래 50년' 연다",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfbk5kWlJZQmllcEF6WjZHQkR6RUNTamg2NTJVUWhENGFmRE5zT0hieW44NG1jUklHemxBRVVXS1hYd3N1VVBPMERLanRuaGh2aTJuajFoY04xZTlU?oc=5",
+          "published": "2027-01-01T06:00:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.32,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년사] 박정원 두산 회장 “AI 시대, 반도체·원전 적기 투자해야”",
+          "publisher": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1penNwOWhFRlV5YXZzMzk1WlN5dndlTWZiajJ6MUhEX1dWaENCT1ViY1k1RTRvcWxjcmcyZW9DOWpwRFQxT1VBSXN2OUFBUk9IQ1c2bGM2OXhrTDR4TUJ6NHpiRml5cjZLcjc4MTMyTXLSAXRBVV95cUxNZ2h1RFY1Q1NaWU84dHBPaWpIZ2xzakdyVkdBc2VoYThiRUFvVEloenhRbkJWN0VBQlZMZFA5cWk4c2kwYjJNdG53OUZZMmFlT0Q2emtvclN4a0ttTk9rd2NpWk41M1VuM2g2UG9KcEEzWlVVdg?oc=5",
+          "published": "2027-01-01T01:17:28+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[2027 신년사] 박정원 두산 회장 “중요한 기회의 시기”…반도체·원전 적기 투자",
+          "publisher": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5leUNwd3Z6QWo0LUhoOXd6Rll0cDl3VnA4TFkxcDdQUWtud2dTWjVvT2lJSkc4ZGdDSlNKbTJ2NFJzODNMdTRQdUhIdzNoYmJOblJsX0NXM0ZhQTlPTDNPb2h3UnFqSmJ2UVNCRA?oc=5",
+          "published": "2027-01-01T04:35:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.261,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "김성환 신년사 “재생에너지와 원전이 조화를 이루며”",
+          "publisher": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qanJwd19PQzZzLVV1clBmdWZTTVJVMkZydkhlb2pQUFE2YUZvcl9IUEFwVllVdVBjRWN5eDZsNEpIRkpQQkZzd3BWdw?oc=5",
+          "published": "2027-01-01T21:34:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.969,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs",
+          "publisher": "Neutron Bytes",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkNwZklWNVFwcTJsNUFxdndWMG9md1hINmY3Q2tLQ2trZ2tGckFKcmZmV2d0TjRiS3phOENpTmlBNjFkYXl3V1BHakpDSGR0ek53THpxek00dWlCRG0yaEtjWDVpbk1oRFBfYXZBQmpBc1FlcV85MThhUFFnNERKWEdzVjA2Qkw0MXFyMm9FUDJTaGltSWYxeQ?oc=5",
+          "published": "2027-01-01T21:20:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.959,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Poland should sell nuclear plant, airport bonds to ordinary savers, ING Bank Śląski chief says",
+          "publisher": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1p0a2NISlhabGNVeWxBQi1DcTA5Y1N4bkdvSENMaDZldkNGV1NuTHVCdkhFTEt2T2toVkJJblVkVnJDQmZDMDd1V0V2RkpfaU1aZmxQc0ZCazNSUjVaVS0xTGhVY05kSmh0YzJ2cDdJMDFwNU41ckJvc0xtc2w2M0oxQk1wYzFSNUFqNlR4d2lFeVM1bVh6c21LX2kzeVMzMW1BRjlkbzdqZ0QtNzdjcnBzdUxkSG9lZFplMExR?oc=5",
+          "published": "2027-01-01T19:35:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.887,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[기획] 원전 5년 차액계약…한수원 투자여력은 충분한가",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15OXhNQ2FoM09xbVJzYnZWeHFpeVVLYy1sZE5NMjAyOGJWRWc0clBBMVlqV0liZVoyTmlZeEx0eUFfX0JPTHNxdEVHXzJGS1RDTV9kSEgxbTdwYjAzbXJLV2dTdXA?oc=5",
+          "published": "2027-01-01T19:07:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.867,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Think of Your New Year’s Resolution as a Nuclear Reactor",
+          "publisher": "The Free Press",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzUXY5UHEtMTMtbVdCeUJ5Y1BEVERRXzZvSE9GYTdtbUlpTHZRMGJkQ2xuMUlfZHZ5R3VMRTRfSTI2ck8tNE5IYlk4ZXZGdzNCSTVDS0ZLdVNnNmRBYzhyRThrb3dwRVdsYjJSMVAxSnNRQ0k?oc=5",
+          "published": "2027-01-01T19:01:29+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.863,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년 원자력 기획] 美 5대 빅테크, S&P500 나머지 기업 전체 투자액 추월 전망… AI 패권 경쟁의 승부처는 전력이다",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDT1FfSi1QdUFvczZTQmlOVmVfYkt5OHRiYlB0VXhxdnAtOGJPbGtiY09NQnFjTjlKOEd4THZ5dlVodEd5VjVwQV9mbUprN1ViRi1pSDREZzBucnVNOUFYQ2tkcXd5MEsycUlv?oc=5",
+          "published": "2027-01-01T18:53:29+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.857,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년 원자력 기획] 햇빛과 바람이 일주일간 부족하다면… 독일 ESS 300만 대, 전국 전력수요의 41분 분량에 불과",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaDMyTVU3VzZFWDk0REU1R19hSVpZSFZydEIxQWlkY0JZeXB2cV8xZE9pcXdQOXp1c2NIQ3dMOUtEUUlMczlFWmNkYUNiUGhQM3FyTE82RVl5SnpqUVdqZjlxV1BuRGw2cG1Z?oc=5",
+          "published": "2027-01-01T18:53:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.857,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Adani Group picks 5 long-term bets from AI data centres to nuclear power",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzlkYUlxNkNqWDhjdHlXckljTjZOZ18xVkN3MEtRSVZXVXdwbko2QS1qVmVpbW9EUUUxMkR0VmlaTEhIUEtkVEJxZnRpNy1HeXRlNUJtQWs2d0NPVzhIeXh4MjJCLUhtRFhnWGNKTjdQckV1TFRzWWpoS3VXNDhDbFZTV1NZbEZhMXhyZ3M3WDBrYTdLVUNxQnJmMWVaT3BZbmQwQVBuZWVfakZ4Y1QxRk9BREY0bVFrc3NiZDdMS19hZWdqekcyOUtsRDZkV2x6OTdoZzlfQ2VKVFZtZllWdkpPNjBzMVRyOGFaZNIB8gFBVV95cUxQb2pLWFBKejNXWkh1a2xPSncwZWg4eDl0X2I0TXh0Q3AtVm15NW1acU51OC1ubU1LSHVVTTg4RUpNZkRDZkRpaEFwV3czZkx2MXdZT21tNjBXWll3cVo3bnEwUFBoekZsZEtFeUgwSGptVnVCOGhaM0p5aFNLek5NejFKcHJJallNNHNmQ3VSUkxwcnBYWXJFMlB6aDRkS1pRRXlGdGtOb2c2T3FpVXljN0VkcExxNXNNT1JQMHpsaE5NdXU2YmtOTmVOT292NC1LeURUOVpDQmktSG82enplLW52ZVc0ZGlKcmlpZjNEcmd1dw?oc=5",
+          "published": "2027-01-01T18:41:53+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.849,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear plant could be built in south Wales without UK government signoff",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDlOUmd3aFl2MlVFek9LdndkTHNDQnI3ZWRWdTFnV2pENGVleWFCVEtfY0FoWGM5NnpMU05QUVVNc3ZERzNheWJwdVY4RnA5eWt0cGpWTjU5U01wMWRjUUJ6MVBxaE5zWGR6alRaRXlTcG0weWJlaHBKczFCU1pXbjd4NTdMMm9zWDJZWURmRWhOZG42OVNpWXhoVGFSQk9sX2hiWWxtYWZ4RWl2RWREREYzS0k2cFZWMnVDY2NKX1k0VTA?oc=5",
+          "published": "2027-01-01T17:35:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.803,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년 원자력 기획] 원자력 VS 풍력, 누가 자연생태계를 더 잘 지키는가… 탄소중립을 넘어 생물다양성까지 평가해야",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMQVpZNk5MUS0yUS01bXVKdTVIZnVKMFh6MXZmemlrLVZFTmw5ejA3Z2lQalNvOG5KTncxcGtzRm5Rd2RqcXVKRXdBcFBrOENqZnNYWWYyMDVHM3dlSjZCWW1YdjItUUo5b0tR?oc=5",
+          "published": "2027-01-01T14:16:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.665,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년 원자력 기획] 美 텍사스 데이터센터에 130GW 이상 전력 필요… AI 시대, 전력이 곧 국가경쟁력이다",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VSVFsTTAzazRWejJrT0dKeGRWa015Q2RPTkM0NGJmcFBTSDdxaUlkU0xTZm1kRDVKckwzZllOQWNEQnVwd2YzTVRrYXdlYkQ0Q3VDOV9aS3VjM1NfLUo5QTBtUGhDOEhRaGVV?oc=5",
+          "published": "2027-01-01T14:16:26+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.665,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "중수로해체연구소 조감도. (사진=한국원자력환경복원연구원)",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPdnktcThNdGw5YUU1ZXJfbnR5eFNTSTlYU2hGQzZVUHNtazFrM2Z3R1Eza2JLMmg4RjBIV2tfNDloXzVLQWY4a1ZNRFF5a3pJV2F2bDJIcHl6SVpqZnNnakNidXNlQzFaVW9Yb0dqY3Q0ZVhmQ21ER3kzMmw5ckM5cEhHd0d6Z0JfckFNZ1BRaU9pYkxUeDJTbnNYclozenNYWXk5ODBYZzQ4U2tvNVItbjdNUndqVGJXM0RzblQ4OV9NZVRGdDBLa3VLcmxVcHhac1pGMzJhYko5aHpDYVlBV2l2bEtfM2c4cEVpMjRwaXUxMnZQbGx1bG5xWEFRM1RwVm1yR1FlOG1GWndJMWFTMGFWUms1LXJ3bUpQTzdRaUsxVkZEdG5BRlZGYlpZb0E0SnJzeU9DeDNBLUY4aE9SeWpWM185aUhWZnJMZVViX0EzeUZTcklpZVRyNnE1MGpyZ09SZkYtZ19UdTN4TzRmeWphN1BuMEt4RjlMRl9aRXM4bzlfdTFxYWg3Tm50MS1TV09xWWpFSnhnQkFYQ0diY0s4UXU3YmMyOHMxSDQyYV93VWhIR0pyNl9HaEZSR3M0MDF1OXhDMnA3Nk1wdEV1U21Tem5VLVdaUDhwYmxra29aYVN3QnpUOWJiTlhldzVFcWd5X3pUSTlBMmlrd1ZEV0dadFFFVWdzUU54MkswZ281T2U5cWliY2d6dG5DTUpLYmVWYlBjbnRKSzJUYUlCc0Y0Y2NuVnhqeGZkam82ZXlWbVk4aC03TEtIUHZkdmpwaXh2WVViUEdVcnZDZ3VoNlZLLUY1eGp5aGhyS2RmTThVS2VITHg0U0s2M0RMWHJZcG1HNHBTNTRJNFpBYjM5LXZ5VU5iZlYta1FaUURWQnhackJhMWoyQ2d3SWROMHNNSUdFa3p1Z3ViV29wN0ZOVTIzOW5HTk9DYnIyWUlSTW5TZENCQk5yWjlYdjd1U3BkbWRLaU9pUnBRX0gzbUl6SUlZNmM5bHQ0UlhUNGdQckNLOG1aMndlVTdBb2FGVWxOalAxbF9vNGpJZnd2eDRHaVFRRlpQRjgtMl9PN1k3ai05Zw?oc=5",
+          "published": "2027-01-01T13:26:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.63,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear power in the age of AI: Sudden load changes, heat for cooling and long-term contracts",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOVFGZUxoMC1xeWpYYkdoN2JnY0dQNkNaZUttRS1COEF6X0dxZXNZdm5TTzRaRkIzVDZlMkNKR3hWYTh4SWVoNmlIZlktcUh1OVlPLUt0SlpHRGNkQmZCTW4zOXhESkdTUUwzOXVueW9qSnVSLUhWZTRPR09MTzhDOG45c2xIb0JhSEJBblFmV3V1TjRrRkN6cHp5eFZ3REVSbDE5VXBWekVaTl85OUlnU21TUHAwck5NOVNpNUF0NndJeWJPRWJ3N2RzRQ?oc=5",
+          "published": "2027-01-01T12:16:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.581,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[2027 신년 원자력 기획] 독일, 탈원전은 깔끔하게 끝냈는데 왜 국가 활력과 산업경쟁력은 떨어지는가… 대한민국이 얻어야 할 교훈",
+          "publisher": "독립신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSnRMYmxBYmxHOExLVHdxc2RTbEY1SDg4dmd2Y0JLM2NDLXdLRGJsdXZrYjZnNG5lWDBHWEs2dDZFNkc3MDAyUTdTSGFNdktBUGlMWU54UFQzSS12dXNIZ3duQlJNa1pRb1ZJ?oc=5",
+          "published": "2027-01-01T12:03:38+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.573,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Czech nuclear power plants generated 30,75 TWh last year; despite decline, output was third-highest on record",
+          "publisher": "oEnergetice.cz",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa2R2bWF6ajZ6Um5Hdmd0bUpYSWpOemkzZWt5NzBsaUhSWTR3bG9iOFI5bDhiM3M5OHFZWEVfXzRnNHJpTUNEY0hxNGo1cXI1YjhwelZzRVRmaWVJSjAxSzFoMWgxTm0tUlJWNk1Nc1VNOXZvNy1QcHdBNHc4dGpGSkJMbS12aHhBdVdqd3J5X1ZmU2RpZ0pFdlg3N3NSNGxsSE5ZNzQxZ1NCbXQwbGI5d0RxaWZLOW1seTFpMXd4bWVsRDhUOUxOTWRqTExmZ3BpUGE2RW1ueEhZMnhmWmhn?oc=5",
+          "published": "2027-01-01T11:52:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.565,
+      "id": 21
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원과의 공동 연구개발을 통해 축적한 기술력을 바탕으로 무진기연이 독자 개발한 원전 정비용 장비 MST(Multi Stud Tensioner) 장비.",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMihwlBVV95cUxQeVFqaVBpSDR6WW9QNDAyWEMzVWk0Z2NHdmxhLTZ3T3Y0aU1nNzhiMnoyLUJralFlRXI5Y0ZCZkxDdGo5TVY4akdwUk1KWjZoNzliQ1hKNDhmUGMtd1dWdkZvWlUwaG9GdWNkazRlU1FBbWJHM3BlVWFOd3A0czVMVHBpeXpyWVpheVVldUgwM3ZNYnhUNHlEZlVDZHZNbVhLM3hEbUVMS3J0YXlNV2prNjRtelJRWEM5emZ1WDVKc0J6ZkdtbnlRdTVadW9FY2FxR2RiaVlFSldObDVock5SLU1NLU1Vd0oyODR3QlBzS2JqNUktaXNneXI2bjM4d1dfaFBrdm9jdUlxYjFkelBZY1kybTNFRTFmUThkTXYtQThLbjQ3NXZWMGY4Y0FRa3I0bUxjV0NWeFQ0aFBTc2JRWjlELUJ6cWYzZ0hIbTY3TVA3UTFjVUhDNHd4MmctTkxQRFR4MzlIWEh1cTUyNVdZbUg2UFZnNkVndTAyazc3VTlpYXZLczVVdWlmUHNHcDJiaGxvY3Bxdk81N1lGTDRhWlFRTFhINzhKY3I2RmJYLUphVWFSTlNNRGF5RzBQS3RwUUJEUnJYbC1zRmNXQnhDRksxTTB5dUpOX29jR2lLS2t0eGRWNkJ2VkVYTC1BS3FKaFR5ZWd0Zmk4dFZPdzB5TTRFenR0X3VGX1AtLW5Kbi1IMXRZbFU0Mi05VTNPUE1jNjJCdE5MWnNtcUZPZXNxbnJDVHJnQU5zVjNFZk1pY3BpdTNnV2k3WUtSZjBtam0xeDdlUlJIdEhSQk5ZRG5XbGRCeEZwWW9DM2o1NUNtUklBM19vT0I0NUNfbE5pOU5ZSmlabUJFRWhzYWZBcjNWTUlUTl90QVhnWW5GdmtpT3RWTnlFNjFoOHpNdXNwdThPOXE3ZUN5d01INDIzc3NXYUxvN1pKLWR4UFoxN2s3YU4ySmtHUTdCMFpQRG1zMFhGSFp5QWtvemxaS0VzTy1McHBRSVhhQjBpb3BHU0NmalNaWExhVkJrYTBEUWhSSS13N1d0X01mdXd2ZXA1QXBLM3Q2TWV1NTFQUWhOYmE1N0hBQUZHMEc3VS1yaFhhTjZ4SnA4Q2tOdW0xRjIwZGVDeHllZXZjV1JoOGUzODdMbTNuaUVWRlRRVXFfRU5Rd3BqYlRxUmROUFVIRmE0cVk2cFM1M2haQW1MajdUbHh6M0NrVkNraktYTlNFZnRmQ243TGR0M3dfQ2s4SjFTR3Y0ZGllQzhQMUxsckdnUHotNk1RYnlIeVl6V3NXdUlNamdVWFhzNW1yMDl1U1RKVkdMalY4ZVFCNjJacm9NR2tEazR0ZWlkTzFNaWNEdHUtaS1CeUx3RGxuWHB3ZkF5SjlLaVVwRXJTckhDUW9TYVZod3gwQUZpaHN6MF9mQTRpZFhiWE1PV2FOYUdMVWktczJuTWZWRHM4Wmo3N2F5WHBRVkkwVFhYRnBNUTV2YU1oY2lQYVBIUGhjbHBCb3FBbTBOV0g4aTN2X1FjS2l5MjdnMDRzVGYzZXc0?oc=5",
+          "published": "2027-01-01T10:58:51+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.528,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "문주현 신임 원자력학회 회장 1일 취임",
+          "publisher": "에너지타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hc0FNemctS3c3VzFLN1ctNFQxcVotYWRKdEVSdmtyNElEV3pjMHRieWFBd0RsQU10VmtKX3pPRUJLZ3pqbnJsejFMYmYzdm1BdVZOMEt0QXV0SlZKSkdrZktoN3lDR3NrNzhWNg?oc=5",
+          "published": "2027-01-01T10:44:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.517,
+      "id": 23
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이집트 엘다바원전, 전력생산 넘어 해수담수화로",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNjMzVVNRZXZJMllHY21zeTJ3OERaajg4NEdXZEpjTUpJMzQxeFp0T0k3Qi0yekVfSTM0OEc5bkwtR1A1c3E3ZG9nWVpzRFhvM0hCN3k3U3ZVVG5XVUpWVVM0a1Ffdw?oc=5",
+          "published": "2027-01-01T10:26:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.505,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "리제 마이트너의 유산 “미래 원자력산업을 이끌 여성들”",
+          "publisher": "인사이트N파워",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zSWZoM1VxWUo2ZkNpSi11T3ZZak1STlFubS0tMmk4cWFmeU9EWTRvYkpOYkZhNGg3dEZEdVRGY3hiOU9sMUUxdkY5TkMtVU5KbkhqTnNYaXBIMV9CQnZkeUpteXNOUQ?oc=5",
+          "published": "2027-01-01T10:12:45+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.496,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Big things in store for nuclear power in 2027",
+          "publisher": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFQtQlBJUjhaNHNhcGFOamc3T05wRUNzZmFkdTAxS2d2ZTJtS2gxdmQ4WTZmZGlfY3BnTkZVWlRPRFplNV9UYlNMei03b2M4ZGhfbXFvODlGalVjQlljZlZkS0x5b0xnT2tSdVQ3N3RHS1hibTFqZFVROXM3Z1VhRkU4aFliRVZlYkcyXzNobnBIWUxJSG9OZ1RPLVNtR040UkJCQ2tmOGhndS10WEMwQ3B4SGlIQnV6blFMQkF5VQ?oc=5",
+          "published": "2027-01-01T10:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.487,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "김회천 한수원 사장 \"모든 의사결정은 안전 최우선\"…'안전챙김 현장경영' 한 해 마무리",
+          "publisher": "컨슈머타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PM2Q0TXltYWkxM3dsLTE1SWxjZ3ZOY1JlNm1mY0VFeVZzVDdHS1FXZ1JoNWl6NHB6T0FOV1JDQS05TTBRbjdEY01ub0hnUDEzTmFFVnZuRWhXRnNiZ1dwSjk3ajdhcDM0dFE?oc=5",
+          "published": "2027-01-01T09:56:23+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 0.484,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+          "publisher": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEdDTXA5QUt1RGhfTW1TZ2JfUDJ5Q1NBR1NLU1VzRHVwOXRiX0xWTVFaUnNNV3hrM1BQeXI1VGFPbkRoU3FJMmVyWUNCSHdsM180QlVlQkNkWUtxMklRLV9iS1ZtUGhIRktBZlBrd05QeFpuWlJ5emRvc3p1bDk1bHJ0OXJkWHRzWXlQQkt6TW9qQXBMdlp1aktMak50aG5ES3hvcFFZaw?oc=5",
+          "published": "2027-01-01T09:39:27+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.473,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "New Nuclear Power Commitments At COP29 And Nuclear Uncertainty In The US",
+          "publisher": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakFzYVFRTjUxajNCUlhEQlJxUXl6b25aU21rU09hM3k5bXJyc1NYX0NFbGNSTW9INEE2VFBBTjlkcEdfVHc2eGZWamxVZ21GSmFZWkkzQ3FSY2FKb1E4S3VUVGkxVTJPTzZBRG8zbXp5Wl9xV1Y0S0NyRmx4TTVjdXUycHNwWHppUHhTamJPbm1hU2hGQjU0VzlRUmdxdkJJNVZ6bmo5c3d4UkdYVVdXdGh4QTFzaGlkUUlFclZLVTlxN0h6TzhJQnFucUg2aEdTd2ZQWmlScTlBUGFfX1kwMFI5M05tQk1x?oc=5",
+          "published": "2027-01-01T07:34:50+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.386,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 64,
+      "kept": 44
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 17,
+      "kept": 6
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 43,
+      "kept": 31
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 21,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 167,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    }
+  }
+}

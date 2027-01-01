@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T22:18:56+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear & Fusion Energy: Major Industry Deals and AI Breakthroughs",
+          "publisher": "Neutron Bytes",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkNwZklWNVFwcTJsNUFxdndWMG9md1hINmY3Q2tLQ2trZ2tGckFKcmZmV2d0TjRiS3phOENpTmlBNjFkYXl3V1BHakpDSGR0ek53THpxek00dWlCRG0yaEtjWDVpbk1oRFBfYXZBQmpBc1FlcV85MThhUFFnNERKWEdzVjA2Qkw0MXFyMm9FUDJTaGltSWYxeQ?oc=5",
+          "published": "2027-01-01T21:20:25+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.959,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "오영국 한국핵융합에너지연구원장. 사진=핵융합연 제공",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxPY2xjcWpWQ2RtMlBCWXZ4Y1ZRU2pCc3RLTkZuWWJ4ZlpDcnRHRHFCRzgtekFWdWhTY0VnRjZsb2huSE9lbjFXdHFvc1p5NVFDWGZySmphZV9FWWttaktlbGRkVTUwWUk3THIydm83RFJzTFJyQmpxWkU2TERhZHZXY1BFUUk1Y0N4MGJZeHA0ZGdIclJ4b0FrT2VkQzZfUFRBZzQxSUtpUDc3c1RodW42VHR3WnFDNXpyTjVjSEJOc1F6YWt6NXpJYWZQdnVlelFoMWZNLVBVd3RzaE8xWkJ3ZkJza0h4M2l0WUpRaHRrT3FIdnlGV2MyQTNTWE1kY3lCWFVqc09kY2c4RkVQQW5Fc2p4eTU3ZkNUQWlvOVdzbk9EeUhER1lxQWxZR3drS3F6cmdGV1dqdEFJRW1iZGt3NENYdG5WdzJ6OUNnUzFlQnRqQ3JBeHdiRzU4NGlpN0xic21iem5EV1RZN1F2QjhBN2FwVEtFWS0tMjljZmVpSVVTUHR0TlVCU2xtNm8wLUlzSGtydWlydzF3WnNhdzBIaTg5elZHRG04TERhR2RyQ1ppX01oaklOZ1JlZzRtcmU1Q0Z1UkNDOEY4dnljR2VoZEJGX2R5NDd3MkR2dEk3VThPbXlWSVRWRTEzQkIwY1R5SnJzQkZ5eG1zVGNpQmFlTVhHMXBMOVY5dnFYejY5MzhwdGR6ODFFOVIzRTBiZVYxTFd2NTQ0MGI2U0R3UlhyYWhNbDRsckpDSUNkQjRWdzU4M1ZDQmJYNWVrbXZRQWFibmdWSTZQN2lBSkJOVjlaeWdENVBNWkdJQWxobm1QTThfNzFNNjZUbE96VFMwMGthSVpIWWw2RDE2bnI2SUxxQWxlcEx4MjJxUi1TTG1ZT3BLaG4wWnVvZUFGRXZTYktzVFQ4d2wtSUlQeWU5YWdpNUNDS0lUaHMyWU4wa1ZXX1AzVHRQZ1BnTzNxMUpfNHlmZldidm5XU0VJbUdST3lmMC1saDBaQWROdUd3Y0xYVWcwX1U5T3hr?oc=5",
+          "published": "2027-01-01T16:07:32+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.742,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "보도/KAT, 핵융합연에 초전도 선재 공급계약",
+          "publisher": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPWWpnaWVVZnk1a244QkZUOTNMOVlsUDJmZTlJTUNGVnJnSWt0Q3JEX1hnSHJYRWlfV0dudE12cFlKVmZadjFJUFdqOUNGbG1ZMGVMN1lTNHJ4MzRBc3l2SGJiM3RPbUhmTmJTZ04ybFF3YVQzcDdRbDZyOVhGUHhKbnBPNlByRU5OWDRkUjd4dVRPenQwakV1NmxoeDFucW56V2VtWF9mdVFOdUE2X0hCWkN4NHlRanpLcnR4cnc2QmJobWRVRUdoY1lYbzRJQWpQTkdQVXF5azhhOFR6UzZCZEp2V3lJT0V5ZHhhN0cxRVh0bkRkSFRBaTVvSmprRjZ1WXRzYmcyallVUktUaEV6dWZocUJLT2JESzlXVVZRd0VLUFBqbUJYUllMS1VoQ1hxdEQ2dUxSRGxTeTdTaWpOQ1dYQldRTEt6VzNPQVgwaGlSZGtEVXVxNVlLLUpxeFVLSUM5dUxqOXctX3lRTGJ2cmdSbGdodmNlZFpHRHgyTExCU0xBQzF2Nm9aZUJoZFo2cVJsQ2F4cW1YV19oMThiTGgwRjVyOHZFYmV1Sm54UmUxTnNZQVl2TFNaMlFiNHdTVU1vMUNyYy1IYjBYVmFCMmNyRzVmaGhDLTlxbURKLXJScFliUlRyUnM0OVJiYmJ5QWZOak9OZ1E3RG1hYXZiWkZ6LUpqT3c4WnpDSDZqdHlvd2dYVE9JN29KU3B1dUZma3g2TV9FekdhcWpZRlhmRVoydHJkdHVtbnNfM05DMktvT3RPektONXdzRVZOTVVDRW41QmstaGpuajhYb19YQW9QaF9oeDBXQXI0LTl6aDktZw?oc=5",
+          "published": "2027-01-01T09:21:43+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.46,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주, 인공태양 연구시설 부지 보상 절차 착수",
+          "publisher": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kekFzSUtlaFZ0SnpQZnR2N19OY1ZFa28tRjdpNGlsQjBGaTJyM0FzU0Ezbzg5LXJMVGlrUzMxTWdlMldmLWo4SldVOHM5MTFMVDBDbEhxcGR6NDFvdUtHbEpVbm1TSnZuMVE?oc=5",
+          "published": "2027-01-01T05:43:41+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.309,
+      "id": 3
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Tokamak is a new KDE Linux fork built as a love letter to a faster, cleaner Plasma",
+          "publisher": "XDA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWNMSUp5UWNDOXNkNkpZQVZJcFVJbzhWMzNtanliaVdReWJtUnZ6eEk0TnNiVEdPcG03Y0Z0NDJoZWNxMlBsRzdhRFdobG1xWE9WVGd5aUZ4dUEtbjhaUlZLWUVSak9sSEJYLTVrby1LU3FuNkUwM2hjcnZ0RUk5cHZMZkxTSkZSdTVyZ0IwUTdTcGZHcy0wTVJyQVZUeUtIdURLSFZ3c2s5MklCLWZJ?oc=5",
+          "published": "2027-01-01T04:42:00+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.266,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[심층분석] AI가 핵융합 자석 설계 바꾸나…성능 예측과 제작 검증 사이",
+          "publisher": "데일리연합",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNXVlWVBYbmtLay04dlB5aU1BX04xemowRWJ5aGlnSm4yN2lLM0ZNd014TjQyZEZvX1gxVGp5dkkxc2tfZXZBMmJJVEQtaF9RakdqdFV6QjJYWE0?oc=5",
+          "published": "2027-01-01T04:00:02+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.237,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "10 Game-Changing Technologies to Anticipate in 2027: Fusion Power, Robotaxis, Gene Editing and Robot Surgeons",
+          "publisher": "International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SeTBKd3N3eG5lR2g5QnRWUlRrbVNfaXh1T3pQWWRIVXhpdmNpNE9HRG9XT1dON3hVSEdGVEdLcUs1ZTRPckZKUng3S3FzbGItU2pFbmxTenc5NEF6WTJJU2dGaTZaOTFqa0dkMXJYRFp3d2o4a0xmX0cxbw?oc=5",
+          "published": "2027-01-01T03:22:33+00:00",
+          "feed": "gnews-en-fusion",
+          "region": "해외"
+        }
+      ],
+      "score": 0.211,
+      "id": 6
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "나주시, 인공태양 연구시설 부지 2028년 2월까지 조성 추진",
+          "publisher": "여성종합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wenlUbW9fYTY3RU9IYkdpVnNWYVdzWTJBTFYwMVRMWWJwcjBhbWR0ZTZWTW5CUzNrY210VkpsX21IQmxBM3BEZm9LelI1MW1fNUxuREg2cS1qMUxkVkF1M2lVcDNJYlBQeDJiamZBbw?oc=5",
+          "published": "2027-01-01T00:57:46+00:00",
+          "feed": "gnews-ko-fusion",
+          "region": "국내"
+        }
+      ],
+      "score": 0.11,
+      "id": 7
+    }
+  ],
+  "feeds": {
+    "gnews-ko-fusion": {
+      "ok": true,
+      "entries": 16,
+      "kept": 5
+    },
+    "gnews-en-fusion": {
+      "ok": true,
+      "entries": 11,
+      "kept": 3
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 21,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    }
+  }
+}
